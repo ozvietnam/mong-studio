@@ -1,0 +1,152 @@
+{
+ "goi": "g-064",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2921:ct:40#n-alkylphenylenediamines, ví dụ, n,n-dim", "ketQua": "CHOT_8", "ma": "29215100",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (E)(3) gọi đích danh N-alkylphenylenediamines (dẫn xuất của phenylenediamine)."},
+    {"bac": 6, "chon": "292151", "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng", "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', khớp dòng các dẫn xuất của o-, m-, p-phenylenediamine."},
+    {"bac": 8, "chon": "29215100", "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.51."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2921:ct:41#n-alkyltolylenediamines, ví dụ, n,n-diet", "ketQua": "CHOT_8", "ma": "29215100",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (E)(4) gọi đích danh N-alkyltolylenediamines (dẫn xuất của diaminotoluenes)."},
+    {"bac": 6, "chon": "292151", "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng", "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', khớp dòng các dẫn xuất của diaminotoluenes."},
+    {"bac": 8, "chon": "29215100", "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.51."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2921:ct:42#benzidine (h2nc6h4c6h4nh2)", "ketQua": "CHOT_8", "ma": "29215900",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (E)(5) gọi đích danh benzidine."},
+    {"bac": 6, "chon": "292159", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', không phải phenylenediamine hoặc diaminotoluenes và dẫn xuất (292151)."},
+    {"bac": 8, "chon": "29215900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.59."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2921:ct:43#polyamin", "ketQua": "CHOT_8", "ma": "29215900",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (E)(6) gọi đích danh polyamin bắt nguồn từ di- và triphenylmetan (amin thơm đa chức)."},
+    {"bac": 6, "chon": "292159", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', không phải phenylenediamine hoặc diaminotoluenes (292151)."},
+    {"bac": 8, "chon": "29215900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.59."}
+   ], "giaDinh": ["polyamin thơm bắt nguồn từ di- và triphenylmetan như nêu tại chú giải 29.21(E)(6)"], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2921:ct:44#amino- và diaminodiphenylamin", "ketQua": "CHOT_8", "ma": "29215900",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (E)(7) gọi đích danh amino- và diaminodiphenylamin (amin thơm đa chức)."},
+    {"bac": 6, "chon": "292159", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', không phải phenylenediamine hoặc diaminotoluenes (292151)."},
+    {"bac": 8, "chon": "29215900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.59."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2921:ct:45#diaminostilbene", "ketQua": "CHOT_8", "ma": "29215900",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (E)(8) gọi đích danh diaminostilbene (amin thơm đa chức)."},
+    {"bac": 6, "chon": "292159", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', không phải phenylenediamine hoặc diaminotoluenes (292151)."},
+    {"bac": 8, "chon": "29215900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.59."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2921:ct:7#metylamin (ch3nh2)", "ketQua": "CHOT_8", "ma": "29211100",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (A)(1) gọi đích danh metylamin."},
+    {"bac": 6, "chon": "292111", "trich": "- - Metylamin, di- hoặc trimetylamin và muối của chúng", "daLoai": "Qua dòng một gạch '- Amin đơn chức mạch hở...', khớp đích danh 292111."},
+    {"bac": 8, "chon": "29211100", "trich": "- - Metylamin, di- hoặc trimetylamin và muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.11."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2921:ct:8#dimetylamin ((ch3)2nh), tương tự như met", "ketQua": "CHOT_8", "ma": "29211100",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (A)(2) gọi đích danh dimetylamin."},
+    {"bac": 6, "chon": "292111", "trich": "- - Metylamin, di- hoặc trimetylamin và muối của chúng", "daLoai": "Qua dòng một gạch '- Amin đơn chức mạch hở...', khớp đích danh 292111."},
+    {"bac": 8, "chon": "29211100", "trich": "- - Metylamin, di- hoặc trimetylamin và muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.11."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2921:ct:8#được sử dụng trong tổng hợp hữu cơ, như ", "ketQua": "DUNG_HOI", "ma": "2921",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Thuộc nhóm 29.21 theo nguồn chú giải, nhưng tên hàng chỉ là mô tả công dụng (một chất xúc tiến lưu hóa), không nêu rõ tên hóa chất hay cấu trúc amin để chọn giữa các phân nhóm mạch hở, mạch vòng hay thơm."}
+   ], "giaDinh": [], "cauHoi": "Hóa chất cụ thể này có tên hóa học và cấu trúc phân tử (amin mạch hở, mạch vòng hay thơm, đơn chức hay đa chức) là gì?", "thieu": "tên hóa chất và cấu trúc amin"},
+  {"stt": 10, "id": "nhom:2921:ct:9#trimethylamin ((ch3)3n), tương tự như me", "ketQua": "CHOT_8", "ma": "29211100",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Chú giải chi tiết 29.21 (A)(3) gọi đích danh trimethylamin."},
+    {"bac": 6, "chon": "292111", "trich": "- - Metylamin, di- hoặc trimetylamin và muối của chúng", "daLoai": "Qua dòng một gạch '- Amin đơn chức mạch hở...', khớp đích danh 292111."},
+    {"bac": 8, "chon": "29211100", "trich": "- - Metylamin, di- hoặc trimetylamin và muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2921.11."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2921:ct:9#được sử dụng trong tổng hợp hữu cơ", "ketQua": "DUNG_HOI", "ma": "2921",
+   "vet": [
+    {"bac": 4, "chon": "2921", "trich": "Hợp chất chức amin", "daLoai": "Thuộc nhóm 29.21 theo nguồn chú giải, nhưng tên hàng chỉ nêu công dụng 'được sử dụng trong tổng hợp hữu cơ', thiếu tên hóa chất và cấu trúc amin để đi tiếp bậc 6."}
+   ], "giaDinh": [], "cauHoi": "Hóa chất cụ thể này có tên hóa học và cấu trúc phân tử (amin mạch hở, mạch vòng hay thơm, đơn chức hay đa chức) là gì?", "thieu": "tên hóa chất và cấu trúc amin"},
+  {"stt": 12, "id": "nhom:2922:ct:10#methyldiethanolamine và ethyldiethanolam", "ketQua": "CHOT_8", "ma": "29221700",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(5) gọi đích danh methyldiethanolamine và ethyldiethanolamine."},
+    {"bac": 6, "chon": "292217", "trich": "- - Methyldiethanolamine và ethyldiethanolamine", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292216."},
+    {"bac": 8, "chon": "29221700", "trich": "- - Methyldiethanolamine và ethyldiethanolamine", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.17."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2922:ct:11#2-(n,n-diisopropylamino)ethanol hoặc n, ", "ketQua": "CHOT_8", "ma": "29221800",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(6) gọi đích danh 2-(N,N-diisopropylamino)ethanol."},
+    {"bac": 6, "chon": "292218", "trich": "- - 2-(N,N-Diisopropylamino)ethanol", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292217."},
+    {"bac": 8, "chon": "29221800", "trich": "- - 2-(N,N-Diisopropylamino)ethanol", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.18."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2922:ct:12#(2-benzoyloxy-2-metylbutyl)dimetylammoni", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(7) gọi đích danh (2-benzoyloxy-2-metylbutyl)dimetylammonium clorua."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2922:ct:13#meclofenoxate", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(8) gọi đích danh meclofenoxate."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2922:ct:14#arnolol", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(9) gọi đích danh arnolol."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2922:ct:15#sarpogrelate", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(10) gọi đích danh sarpogrelate."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2922:ct:16#arylethanolamines", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(11) gọi đích danh arylethanolamines."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2922:ct:17#tetramethyl- và tetraethyldiaminobenzhyd", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(12) gọi đích danh tetramethyl- và tetraethyldiaminobenzhydrol."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2922:ct:18#aminoethyl nitrate", "ketQua": "CHOT_8", "ma": "29221990",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(13) gọi đích danh aminoethyl nitrate."},
+    {"bac": 6, "chon": "292219", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292218."},
+    {"bac": 8, "chon": "29221990", "trich": "- - - Loại khác", "daLoai": "Không phải ethambutol (29221910), không phải rượu n-butyl D-2-Amino (29221920)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2922:ct:21#aminohydroxynaphthalenesulphonic axit, v", "ketQua": "CHOT_8", "ma": "29222100",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (B)(1) gọi đích danh aminohydroxynaphthalenesulphonic axit."},
+    {"bac": 6, "chon": "292221", "trich": "- - Axit aminohydroxynaphthalensulphonic và muối của chúng", "daLoai": "Qua dòng một gạch '- Amino-naphthols và amino-phenols khác...', khớp đích danh 292221."},
+    {"bac": 8, "chon": "29222100", "trich": "- - Axit aminohydroxynaphthalensulphonic và muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.21."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2922:ct:24#o-, m- và p-aminophenol", "ketQua": "CHOT_8", "ma": "29222900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (B)(2) gọi đích danh o-, m- và p-aminophenol."},
+    {"bac": 6, "chon": "292229", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino-naphthols và amino-phenols khác...', không phải axit aminohydroxynaphthalensulphonic (292221)."},
+    {"bac": 8, "chon": "29222900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2922:ct:25#amino-o-, m- và p-cresol", "ketQua": "CHOT_8", "ma": "29222900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (B)(3) gọi đích danh amino-o-, m- và p-cresol."},
+    {"bac": 6, "chon": "292229", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino-naphthols và amino-phenols khác...', không phải axit aminohydroxynaphthalensulphonic (292221)."},
+    {"bac": 8, "chon": "29222900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2922:ct:26#diaminophenol", "ketQua": "CHOT_8", "ma": "29222900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (B)(4) gọi đích danh diaminophenol."},
+    {"bac": 6, "chon": "292229", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino-naphthols và amino-phenols khác...', không phải axit aminohydroxynaphthalensulphonic (292221)."},
+    {"bac": 8, "chon": "29222900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2922:ct:36#aminobenzaldehyt", "ketQua": "CHOT_8", "ma": "29223900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (C)(1) gọi đích danh aminobenzaldehyt."},
+    {"bac": 6, "chon": "292239", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino - aldehyt, amino-xeton và amino-quinon...', loại amfepramone, methadone và normethadone (292231)."},
+    {"bac": 8, "chon": "29223900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.39."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

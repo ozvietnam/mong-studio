@@ -1,0 +1,44 @@
+{
+ "goi": "g-083",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2941:ct:6#tetracyclin và các dẫn xuất của chúng", "ketQua": "CHOT_8", "ma": "29413000", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(3) Tetracyclin và các dẫn xuất của chúng; ví dụ, chlortetracyclin (INN), oxytetracyclin (INN) *.", "daLoai": "Loại chế phẩm thuốc 30.03/30.04 và thức ăn gia súc 23.09"},
+   {"bac": 6, "chon": "294130", "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng", "daLoai": "294110 (penicillin), 294120 (streptomycin), 294140 (cloramphenicol), 294150 (erythromycin), 294190 (Loại khác)"},
+   {"bac": 8, "chon": "29413000", "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng", "daLoai": "Chỉ có một mã 8 số dưới 294130"}
+  ], "giaDinh": ["nguyên liệu kháng sinh chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2941:ct:6#ví dụ, chlortetracyclin (inn), oxytetrac", "ketQua": "CHOT_8", "ma": "29413000", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(3) Tetracyclin và các dẫn xuất của chúng; ví dụ, chlortetracyclin (INN), oxytetracyclin (INN) *.", "daLoai": "Nêu đích danh chlortetracyclin và oxytetracyclin là dẫn xuất của tetracyclin thuộc 29.41"},
+   {"bac": 6, "chon": "294130", "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng", "daLoai": "294110, 294120, 294140, 294150, 294190"},
+   {"bac": 8, "chon": "29413000", "trich": "- Các tetracyline và dẫn xuất của chúng; muối của chúng", "daLoai": "Chỉ có một mã 8 số dưới 294130"}
+  ], "giaDinh": ["nguyên liệu kháng sinh chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2941:ct:7#chloramphenicol và các dẫn xuất của chún", "ketQua": "CHOT_8", "ma": "29414000", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(4) Chloramphenicol và các dẫn xuất của chúng, ví dụ, thiamphenicol và florfenicol.", "daLoai": "Loại chế phẩm thuốc 30.03/30.04"},
+   {"bac": 6, "chon": "294140", "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng", "daLoai": "294110, 294120, 294130, 294150, 294190"},
+   {"bac": 8, "chon": "29414000", "trich": "- Cloramphenicol và các dẫn xuất của nó; muối của chúng", "daLoai": "Chỉ có một mã 8 số dưới 294140"}
+  ], "giaDinh": ["nguyên liệu kháng sinh chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2941:ct:8#macrolides, ví dụ, erythromycin*, amphot", "ketQua": "DUNG_HOI", "ma": "2941", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(5) Macrolides, ví dụ, erythromycin*, amphotericin, B, tylosin.", "daLoai": "Nhóm macrolides bao gồm cả erythromycin (294150) và các macrolide khác như amphotericin B, tylosin (294190)"}
+  ], "giaDinh": [], "cauHoi": "Hoạt chất macrolide cụ thể là erythromycin (và dẫn xuất/muối của nó) hay amphotericin B, tylosin hay macrolide khác?", "thieu": "Tên hoạt chất macrolide cụ thể để phân biệt 294150 và 294190"},
+  {"stt": 5, "id": "nhom:2941:ct:9#polypeptides, ví dụ, actinomycin, bacitr", "ketQua": "CHOT_8", "ma": "29419000", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(6) Polypeptides, ví dụ, actinomycin, bacitracin, gramicidin, tyrocidin.", "daLoai": "Loại chế phẩm thuốc 30.03/30.04 và thức ăn gia súc 23.09"},
+   {"bac": 6, "chon": "294190", "trich": "- Loại khác", "daLoai": "294110 (penicillin), 294120 (streptomycin), 294130 (tetracyline), 294140 (cloramphenicol), 294150 (erythromycin)"},
+   {"bac": 8, "chon": "29419000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 294190"}
+  ], "giaDinh": ["kháng sinh polypeptide chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2942:ct:2#ketenes*", "ketQua": "CHOT_8", "ma": "29420000", "vet": [
+   {"bac": 4, "chon": "2942", "trich": "(1) Ketenes*. Giống xeton, có đặc tính của nhóm carbonyl (C = 0) nhưng nó được nối với nguyên tử cacbon lân cận bằng một liên kết đôi (ví dụ, ketene, diphenylketene).", "daLoai": "Loại diketene là một lacton của nhóm 29.32 (ct:3)"},
+   {"bac": 6, "chon": "294200", "trich": "Hợp chất hữu cơ khác", "daLoai": "Nhóm 29.42 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29420000", "trich": "Hợp chất hữu cơ khác", "daLoai": "Nhóm 29.42 chỉ có một mã 8 số"}
+  ], "giaDinh": ["hợp chất hữu cơ xác định riêng biệt, không phải diketene (29.32)"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2942:ct:4#phức boron triflorua với axit axetic, di", "ketQua": "CHOT_8", "ma": "29420000", "vet": [
+   {"bac": 4, "chon": "2942", "trich": "(2) Phức boron triflorua với axit axetic, dietyl ete hoặc phenol*.", "daLoai": "Loại các hợp chất hữu cơ chi tiết ở các nhóm trước Chương 29"},
+   {"bac": 6, "chon": "294200", "trich": "Hợp chất hữu cơ khác", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29420000", "trich": "Hợp chất hữu cơ khác", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["hợp chất xác định riêng biệt không nằm trong phân Chương I-XI"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2942:ct:5#dithymol di-iodua", "ketQua": "CHOT_8", "ma": "29420000", "vet": [
+   {"bac": 4, "chon": "2942", "trich": "(3) Dithymol di-iodua.", "daLoai": "Loại các nhóm đầu Chương 29"},
+   {"bac": 6, "chon": "294200", "trich": "Hợp chất hữu cơ khác", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29420000", "trich": "Hợp chất hữu cơ khác", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["hợp chất hữu cơ xác định riêng biệt chưa chi tiết ở nơi khác"], "cauHoi": "", "thieu": ""}
+ ]
+}

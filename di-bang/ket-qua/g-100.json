@@ -1,0 +1,113 @@
+{
+ "goi": "g-100",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4016:ct:6#miếng đệm, vòng đệm và miếng chèn khác",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(4) Miếng đệm, vòng đệm và miếng chèn khác.",
+     "daLoai": "40.06 (bằng cao su chưa lưu hóa), 84.84 (đóng bộ với vật liệu khác)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng, không đóng bộ cùng miếng đệm bằng vật liệu khác thuộc nhóm 84.84"
+   ],
+   "cauHoi": "Miếng đệm/vòng đệm làm từ cao su xốp (4016.10.90) hay không xốp (4016.93), và nếu không xốp thì dùng cách điện chân tụ điện (4016.93.10), cho xe 87.02-87.04/87.11 (4016.93.20) hay loại khác (4016.93.90)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp) và công dụng cụ thể"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4016:ct:7#đệm chống va cho tàu thuyền hoặc ụ tàu, ",
+   "ketQua": "CHOT_8",
+   "ma": "40169400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(5) Đệm chống va cho tàu thuyền hoặc ụ tàu, có hoặc không bơm phồng được.",
+     "daLoai": "40.17 (bằng cao su cứng)"
+    },
+    {
+     "bac": 6,
+     "chon": "401694",
+     "trich": "- - Đệm chống va cho tàu thuyền hoặc ụ tàu, có hoặc không thể bơm hơi",
+     "daLoai": "401610 (Từ cao su xốp); dưới 40169: 401691 (Tấm phủ sàn), 401692 (Tẩy), 401693 (Miếng/vòng đệm), 401695 (Sản phẩm bơm hơi khác), 401699 (Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "40169400",
+     "trich": "- - Đệm chống va cho tàu thuyền hoặc ụ tàu, có hoặc không thể bơm hơi",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa không xốp, trừ cao su cứng"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4016:ct:9#các ký tự để đóng dấu ngày tháng và nhữn",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(7) Dải cao su; túi đựng thuốc lá; các ký tự để đóng dấu ngày tháng và những sản phẩm tương tự.",
+     "daLoai": "Chương 96 (con dấu đóng ngày tháng thiết kế để sử dụng bằng tay)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ gồm phần ký tự bằng cao su lưu hóa trừ cao su cứng, chưa gắn thành con dấu hoàn chỉnh thuộc nhóm 96.11"
+   ],
+   "cauHoi": "Các ký tự bằng cao su này làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.99.99)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4016:ct:9#dải cao su",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(7) Dải cao su; túi đựng thuốc lá; các ký tự để đóng dấu ngày tháng và những sản phẩm tương tự.",
+     "daLoai": "40.08 (tấm, tờ và dải cắt hình chữ nhật/vuông chưa gia công thêm)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng, không thuộc nhóm 40.08"
+   ],
+   "cauHoi": "Dải cao su (dây chun) này làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.99.30)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4016:ct:9#túi đựng thuốc lá",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(7) Dải cao su; túi đựng thuốc lá; các ký tự để đóng dấu ngày tháng và những sản phẩm tương tự.",
+     "daLoai": "40.17 (bằng cao su cứng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng"
+   ],
+   "cauHoi": "Túi đựng thuốc lá làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.99.99)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp)"
+  }
+ ]
+}

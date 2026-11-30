@@ -1,0 +1,84 @@
+{
+ "goi": "g-070",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2930:ct:21#thiocarbanilide (diphenylthioure)*", "ketQua": "CHOT_8", "ma": "29309090",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (D)(2) gọi đích danh thiocarbanilide (diphenylthioure)."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309090", "trich": "- - Loại khác", "daLoai": "Không phải dithiocarbonates (29309010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2930:ct:22#di-o-tolythiourea", "ketQua": "CHOT_8", "ma": "29309090",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (D)(3) gọi đích danh di-o-tolythiourea."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309090", "trich": "- - Loại khác", "daLoai": "Không phải dithiocarbonates (29309010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2930:ct:33#thiophenols", "ketQua": "CHOT_8", "ma": "29309090",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (E)(2) gọi đích danh thiophenols."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309090", "trich": "- - Loại khác", "daLoai": "Không phải dithiocarbonates (29309010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2930:ct:4#natri etyldithiocarbonat (etylxanthat)*", "ketQua": "CHOT_8", "ma": "29309010",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (A)(1) gọi đích danh natri etyldithiocarbonat (etylxanthat)."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309010", "trich": "- - Dithiocarbonates", "daLoai": "Khớp đích danh dithiocarbonates."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2930:ct:5#kali etyldithiocarbonat (etylxanthat)", "ketQua": "CHOT_8", "ma": "29309010",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (A)(2) gọi đích danh kali etyldithiocarbonat (etylxanthat)."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309010", "trich": "- - Dithiocarbonates", "daLoai": "Khớp đích danh dithiocarbonates."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2930:ct:6#metyl-, butyl-, pentyl- và benzyldithioc", "ketQua": "CHOT_8", "ma": "29309010",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (A)(3) gọi đích danh metyl-, butyl-, pentyl- và benzyldithiocarbonat (xanthates)."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309010", "trich": "- - Dithiocarbonates", "daLoai": "Khớp đích danh dithiocarbonates."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2931:ct:2#chì tetrametyl (pb(ch3)4) và chì tetraet", "ketQua": "DUNG_HOI", "ma": "293110",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (1) gọi đích danh chì tetrametyl và chì tetraetyl."},
+    {"bac": 6, "chon": "293110", "trich": "-  Chì tetrametyl và chì tetraetyl:", "daLoai": "Khớp đích danh 293110; ở bậc 8 tách thành chì tetrametyl (29311010) và chì tetraetyl (29311020)."}
+   ], "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là chì tetrametyl (Pb(CH3)4) hay chì tetraetyl (Pb(C2H5)4)?", "thieu": "tên hóa chất cụ thể (chì tetrametyl hay chì tetraetyl)"},
+  {"stt": 8, "id": "nhom:2931:ct:22#các hợp chất silic - hữu cơ", "ketQua": "CHOT_8", "ma": "29319090",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (4) gọi đích danh các hợp chất silic - hữu cơ; loại trừ silicon không xác định về mặt hóa học (nhóm 39.10) và este axit silicic (nhóm 29.20)."},
+    {"bac": 6, "chon": "293190", "trich": "- Loại khác:", "daLoai": "Không phải chì tetrametyl/tetraetyl (293110), tributyltin (293120), dẫn xuất phospho-hữu cơ (29314, 29315)."},
+    {"bac": 8, "chon": "29319090", "trich": "- - Loại khác", "daLoai": "Không phải hợp chất arsen-hữu cơ (2931904) hay dimethyltin dichloride (29319050)."}
+   ], "giaDinh": ["đã được xác định về mặt hóa học riêng biệt, không phải silicon thuộc nhóm 39.10"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2931:ct:24#sắt carbonyl, niken carbonyl", "ketQua": "CHOT_8", "ma": "29319090",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (5) gọi đích danh sắt carbonyl, niken carbonyl."},
+    {"bac": 6, "chon": "293190", "trich": "- Loại khác:", "daLoai": "Không phải chì tetrametyl/tetraetyl (293110), tributyltin (293120), dẫn xuất phospho-hữu cơ (29314, 29315)."},
+    {"bac": 8, "chon": "29319090", "trich": "- - Loại khác", "daLoai": "Không phải hợp chất arsen-hữu cơ (2931904) hay dimethyltin dichloride (29319050)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2931:ct:25#hợp chất asen hữu cơ", "ketQua": "DUNG_HOI", "ma": "293190",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (6) gọi đích danh hợp chất asen hữu cơ."},
+    {"bac": 6, "chon": "293190", "trich": "- Loại khác:", "daLoai": "Không phải 293110, 293120, 29314, 29315. Ở bậc 8, nhánh các hợp chất arsen - hữu cơ (2931904) tách thành dạng lỏng (29319041) và loại khác (29319049)."}
+   ], "giaDinh": [], "cauHoi": "Hợp chất asen hữu cơ này ở trạng thái dạng lỏng hay dạng khác (rắn/tinh thể/bột)?", "thieu": "trạng thái vật lý (dạng lỏng hay dạng khác)"},
+  {"stt": 11, "id": "nhom:2931:ct:3#hợp chất tributyltin", "ketQua": "CHOT_8", "ma": "29312000",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (2) gọi đích danh hợp chất tributyltin."},
+    {"bac": 6, "chon": "293120", "trich": "-  Hợp chất tributyltin", "daLoai": "Loại chì tetrametyl và chì tetraetyl (293110)."},
+    {"bac": 8, "chon": "29312000", "trich": "-  Hợp chất tributyltin", "daLoai": "Mã duy nhất thuộc phân nhóm 2931.20."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2931:ct:32#o-iodosobenzoic axit", "ketQua": "CHOT_8", "ma": "29319090",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (7) gọi đích danh o-iodosobenzoic axit."},
+    {"bac": 6, "chon": "293190", "trich": "- Loại khác:", "daLoai": "Không phải 293110, 293120, 29314, 29315."},
+    {"bac": 8, "chon": "29319090", "trich": "- - Loại khác", "daLoai": "Không phải hợp chất arsen-hữu cơ (2931904) hay dimethyltin dichloride (29319050)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2931:ct:33#metal alkyls, metal fullerenes và metall", "ketQua": "DUNG_HOI", "ma": "2931",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (8) gọi đích danh metal alkyls, metal fullerenes và metallocenes. Tuy nhiên chưa rõ chất cụ thể là metal fullerene/metallocene hay metal alkyl nào (ví dụ chì tetrametyl/tetraetyl ở 293110, tributyltin ở 293120, dimethyltin dichloride ở 29319050 hay loại khác ở 29319090)."}
+   ], "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là metal alkyl nào (chì tetrametyl/tetraetyl, tributyltin, dimethyltin dichloride hay loại khác), hay là metal fullerene hoặc metallocene?", "thieu": "tên hóa chất cụ thể (metal alkyl, metal fullerene hay metallocene)"},
+  {"stt": 14, "id": "nhom:2931:ct:4#hợp chất phospho - hữu cơ", "ketQua": "DUNG_HOI", "ma": "2931",
+   "vet": [
+    {"bac": 4, "chon": "2931", "trich": "Hợp chất vô cơ - hữu cơ khác", "daLoai": "Chú giải chi tiết 29.31 (3) gọi đích danh hợp chất phospho - hữu cơ. Ở bậc 6 tách thành dẫn xuất không halogen hóa (29314) và dẫn xuất halogen hóa (29315), cùng nhiều phân nhóm chi tiết."}
+   ], "giaDinh": [], "cauHoi": "Hợp chất phospho - hữu cơ cụ thể này có tên hóa học là gì và có chứa halogen liên kết trong phân tử không?", "thieu": "tên hóa chất cụ thể và đặc điểm halogen hóa"}
+ ]
+}

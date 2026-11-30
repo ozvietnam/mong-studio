@@ -1,0 +1,157 @@
+{
+ "goi": "g-080",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2939:ct:32#norephedrine", "ketQua": "CHOT_8", "ma": "29394400",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293944", "trich": "- - Norephedrine và muối của nó", "daLoai": "Loại 29391-29393, 29395-29398; cùng cấp 2 gạch dưới 29394 loại 293941-293943, 293945, 293949."},
+    {"bac": 8, "chon": "29394400", "trich": "- - Norephedrine và muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293944."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2939:ct:33#metylephedrine", "ketQua": "CHOT_8", "ma": "29394900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293949", "trich": "- - Loại khác", "daLoai": "Loại 29391-29393, 29395-29398; cùng cấp 2 gạch dưới 29394 loại 293941-293945."},
+    {"bac": 8, "chon": "29394900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293949."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2939:ct:34#methylpseudoephedrine", "ketQua": "CHOT_8", "ma": "29394900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293949", "trich": "- - Loại khác", "daLoai": "Loại 29391-29393, 29395-29398; cùng cấp 2 gạch dưới 29394 loại 293941-293945."},
+    {"bac": 8, "chon": "29394900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293949."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2939:ct:35#các dẫn xuất của alkaloit của ephedra, v", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Chú giải nêu ví dụ gồm cả chất thuộc 293945 (levometamfetamine, metamfetamine) và chất thuộc 293949 (etafedrine)."}
+   ],
+   "giaDinh": [], "cauHoi": "Dẫn xuất cụ thể của alkaloit ephedra là levometamfetamine/metamfetamine (29394500) hay dẫn xuất khác như etafedrine (29394900)?", "thieu": "Tên hóa chất cụ thể của dẫn xuất alkaloit ephedra"},
+  {"stt": 5, "id": "nhom:2939:ct:40#ergotamine (inn) (12’-hydroxy-2’-methyl-", "ketQua": "CHOT_8", "ma": "29396200",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293962", "trich": "- - Ergotamine (INN) và các muối của nó", "daLoai": "Loại 29391-29395, 29397-29398; cùng cấp 2 gạch dưới 29396 loại Ergometrine (293961), Axit lysergic (293963), Loại khác (293969)."},
+    {"bac": 8, "chon": "29396200", "trich": "- - Ergotamine (INN) và các muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293962."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2939:ct:41#axit lysergic (9,10-didehydro-6-methyler", "ketQua": "CHOT_8", "ma": "29396300",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293963", "trich": "- - Axit lysergic và các muối của nó", "daLoai": "Loại 29391-29395, 29397-29398; cùng cấp 2 gạch dưới 29396 loại Ergometrine (293961), Ergotamine (293962), Loại khác (293969)."},
+    {"bac": 8, "chon": "29396300", "trich": "- - Axit lysergic và các muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293963."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2939:ct:46#arecoline, alkaloit có trong hạt cau (ar", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại Cocaine, ecgonine (293972)."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2939:ct:47#aconitine, một trong những chất độc cực ", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại Cocaine, ecgonine (293972)."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2939:ct:47#được chiết từ rễ khô của cây ô đầu aconi", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ nêu nguồn gốc chiết xuất, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể chiết từ rễ cây ô đầu là alkaloit nào (aconitine tinh khiết hay hỗn hợp chiết xuất)?", "thieu": "Tên hóa chất cụ thể của mặt hàng"},
+  {"stt": 10, "id": "nhom:2939:ct:48#physostigmine (eserine)", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại 293972."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2939:ct:49#dạng khối không màu khi phơi ra không kh", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là mô tả trạng thái vật lý, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 12, "id": "nhom:2939:ct:49#pilocarpine là một alkaloit quan trọng c", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại 293972."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2939:ct:5#là thuốc ngủ mạnh", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'là thuốc ngủ mạnh', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào (morphine hay chất khác)?", "thieu": "Tên hóa chất cụ thể của mặt hàng"},
+  {"stt": 14, "id": "nhom:2939:ct:5#morphine*, có trong thuốc phiện", "ketQua": "CHOT_8", "ma": "29391190",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293911", "trich": "- - Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng:", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại Loại khác (293919)."},
+    {"bac": 8, "chon": "29391190", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293911 loại Cao thuốc phiện và muối của chúng (29391110)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2939:ct:5#rất độc", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'rất độc', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 16, "id": "nhom:2939:ct:5#tinh thể không màu", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'tinh thể không màu', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 17, "id": "nhom:2939:ct:50#chất lỏng không màu", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'chất lỏng không màu', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 18, "id": "nhom:2939:ct:50#sparteine, là alkaloit trong cây kim tướ", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại 293972."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2939:ct:51#atronie, được chiết từ cà độc dược (datu", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại 293972."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": ["Atronie là tên viết nhầm của Atropine"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2939:ct:51#cũng thu được từ tổng hợp", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả phương pháp điều chế, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 21, "id": "nhom:2939:ct:51#dạng tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'dạng tinh thể', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 22, "id": "nhom:2939:ct:51#là chất cực độc mà có thể dẫn đến nổ con", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả độc tính, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 23, "id": "nhom:2939:ct:52#có đặc tính lý hoá giống atropine", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả tính chất so sánh, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào (homatropine hay chất khác)?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 24, "id": "nhom:2939:ct:52#homatropine, tinh thể không màu", "ketQua": "CHOT_8", "ma": "29397900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Là dẫn xuất của alkaloit thực vật (atropine/tropine) thuộc mục (H) nhóm 29.39."},
+    {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "Loại 29391-29396, 293980; cùng cấp 2 gạch dưới 29397 loại 293972."},
+    {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293979."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2939:ct:54#dạng syro lỏng không màu hoặc tinh thể k", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ mô tả dạng vật lý, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"}
+ ]
+}

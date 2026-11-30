@@ -1,0 +1,96 @@
+{
+ "goi": "g-084",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3001:ct:7#chất tủy đỏ (sinh hồng cầu) được bảo quả", "ketQua": "CHOT_8", "ma": "30019000", "vet": [
+   {"bac": 4, "chon": "3001", "trich": "(1) Chất tủy đỏ (sinh hồng cầu) được bảo quản trong glycerol.", "daLoai": "Theo ct:9, chỉ sang nhóm 30.04 nếu đóng gói theo liều lượng/bán lẻ để làm thuốc"},
+   {"bac": 6, "chon": "300190", "trich": "- Loại khác", "daLoai": "300120 (Chiết xuất từ các tuyến hoặc các bộ phận cơ thể khác hoặc từ các dịch tiết của chúng)"},
+   {"bac": 8, "chon": "30019000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 300190"}
+  ], "giaDinh": ["chưa đóng gói theo liều lượng hoặc bán lẻ để làm thuốc (nếu có thuộc 30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:3002:ct:28#vacxin", "ketQua": "DUNG_HOI", "ma": "3002", "vet": [
+   {"bac": 4, "chon": "3002", "trich": "(1) Vacxin.", "daLoai": "Thuộc nhóm 30.02 (trừ loại đóng gói trong bộ thử nghiệm lâm sàng thuộc 30.06), nhưng chưa rõ vắc xin dùng cho người (300241) hay thú y (300242)"}
+  ], "giaDinh": [], "cauHoi": "Vắc xin này dùng cho người (cụ thể ngừa bệnh gì: uốn ván, ho gà, sởi, viêm màng não, bại liệt hay loại khác) hay dùng trong thú y?", "thieu": "Đối tượng sử dụng (người hay thú y) và loại bệnh phòng ngừa"},
+  {"stt": 3, "id": "nhom:3002:ct:35#các vi sinh nuôi cấy (trừ các loại men)", "ketQua": "CHOT_8", "ma": "30024900", "vet": [
+   {"bac": 4, "chon": "3002", "trich": "(3) Các vi sinh nuôi cấy (trừ các loại men).", "daLoai": "Loại men (21.02), enzym (35.07), sữa chứa men lactic (Chương 4)"},
+   {"bac": 6, "chon": "300249", "trich": "- - Loại khác", "daLoai": "30021 (kháng huyết thanh, phân đoạn máu, sản phẩm miễn dịch), 30025 (tế bào nuôi cấy), 300290 (Loại khác); dưới 30024 loại 300241 (Vắc xin cho người), 300242 (Vắc xin thú y)"},
+   {"bac": 8, "chon": "30024900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 300249"}
+  ], "giaDinh": ["vi sinh nuôi cấy còn sống, không phải nấm men (21.02)"], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:3002:ct:37#virus, con người, động vật và thực vật v", "ketQua": "CHOT_8", "ma": "30024900", "vet": [
+   {"bac": 4, "chon": "3002", "trich": "(4) Virus, con người, động vật và thực vật và kháng vi rút", "daLoai": "Thuộc mục (D) Các loại vacxin, chất độc, các vi sinh nuôi cấy và các sản phẩm tương tự của nhóm 30.02"},
+   {"bac": 6, "chon": "300249", "trich": "- - Loại khác", "daLoai": "30021, 30025, 300290; dưới 30024 loại 300241 (Vắc xin cho người), 300242 (Vắc xin thú y)"},
+   {"bac": 8, "chon": "30024900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 300249"}
+  ], "giaDinh": ["không phải vắc xin phòng bệnh đã chế phẩm hóa (300241/300242)"], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:3002:ct:38#các thể thực khuẩn", "ketQua": "CHOT_8", "ma": "30024900", "vet": [
+   {"bac": 4, "chon": "3002", "trich": "(5) Các thể thực khuẩn.", "daLoai": "Thuộc mục (D) của nhóm 30.02"},
+   {"bac": 6, "chon": "300249", "trich": "- - Loại khác", "daLoai": "30021, 30025, 300290; dưới 30024 loại 300241, 300242"},
+   {"bac": 8, "chon": "30024900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 300249"}
+  ], "giaDinh": ["không phải tế bào nuôi cấy đa bào (30025)"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:3003:ct:11#các nước cô đặc từ các nguồn muối (như n", "ketQua": "CHOT_8", "ma": "30039000", "vet": [
+   {"bac": 4, "chon": "3003", "trich": "(8) Các nước cô đặc từ các nguồn muối (như nước Kreuznach) được sử dụng để chữa bệnh; những hỗn hợp của muối được điều chế để làm các loại nước tắm y học (nước tắm có sulfua, iốt, v.v..), có hoặc không được tạo hương.", "daLoai": "Loại chế phẩm đã đóng gói theo liều lượng/bán lẻ (30.04) và mỹ phẩm (33.07)"},
+   {"bac": 6, "chon": "300390", "trich": "- Loại khác", "daLoai": "300310 (penicillins/streptomycins), 300320 (kháng sinh khác), 30033 (hormon), 30034 (alkaloit), 300360 (chống sốt rét)"},
+   {"bac": 8, "chon": "30039000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 300390"}
+  ], "giaDinh": ["chưa đóng gói theo liều lượng hoặc để bán lẻ (nếu có thuộc 30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:3003:ct:13#dầu long não, dầu phenolat,…", "ketQua": "CHOT_8", "ma": "30039000", "vet": [
+   {"bac": 4, "chon": "3003", "trich": "(10) Dầu long não, dầu phenolat,…", "daLoai": "Thuốc pha trộn chưa đóng gói liều lượng/bán lẻ thuộc 30.03"},
+   {"bac": 6, "chon": "300390", "trich": "- Loại khác", "daLoai": "300310, 300320, 30033, 30034, 300360"},
+   {"bac": 8, "chon": "30039000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 300390"}
+  ], "giaDinh": ["thuốc đã pha trộn, chưa đóng gói theo liều lượng hoặc để bán lẻ (30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:3003:ct:14#các sản phẩm trị hen suyễn, như giấy và ", "ketQua": "DUNG_HOI", "ma": "3003", "vet": [
+   {"bac": 4, "chon": "3003", "trich": "(11) Các sản phẩm trị hen suyễn, như giấy và bột chữa hen.", "daLoai": "Thuộc nhóm 30.03 nếu chưa đóng gói theo liều lượng/bán lẻ (nếu đã đóng gói bán lẻ thuộc 30.04), nhưng chưa rõ thành phần hoạt chất (có chứa alkaloit như ephedrine, hormon hay hoạt chất khác)"}
+  ], "giaDinh": [], "cauHoi": "Thành phần hoạt chất trị hen suyễn cụ thể là gì (có chứa alkaloit như ephedrine/theophylline, hormon hay chất khác) và sản phẩm đã đóng gói bán lẻ hoặc theo liều lượng chưa?", "thieu": "Thành phần hoạt chất cụ thể và quy cách đóng gói"},
+  {"stt": 9, "id": "nhom:3003:ct:9#hỗn hợp dùng làm thuốc của các cây hoặc ", "ketQua": "DUNG_HOI", "ma": "3003", "vet": [
+   {"bac": 4, "chon": "3003", "trich": "(6) Hỗn hợp dùng làm thuốc của các cây hoặc các bộ phận của cây thuộc nhóm 12.11.", "daLoai": "Loại trà thảo dược thuộc nhóm 21.06; trong nhóm 30.03 cần xác định thành phần để phân loại đúng phân nhóm 30034, 300360 hay 300390"}
+  ], "giaDinh": [], "cauHoi": "Hỗn hợp gồm những loại cây thuốc nào (có chứa alkaloit hay hoạt chất chống sốt rét như artemisinin/canh-ki-na không) và đã đóng gói theo liều lượng/bán lẻ chưa?", "thieu": "Thành phần các loài cây thuốc cụ thể và quy cách đóng gói"},
+  {"stt": 10, "id": "nhom:3004:ct:10#các sản phẩm không pha trộn hòa tan tron", "ketQua": "DUNG_HOI", "ma": "3004", "vet": [
+   {"bac": 4, "chon": "3004", "trich": "(1) Các sản phẩm không pha trộn hòa tan trong nước.", "daLoai": "Cần xác định tên dược chất cụ thể để phân biệt các phân nhóm 300410..300490"}
+  ], "giaDinh": [], "cauHoi": "Tên hoạt chất cụ thể hòa tan trong nước là gì (kháng sinh, hormon, alkaloit, vitamin hay dược chất khác), dạng dùng và quy cách đóng gói ra sao?", "thieu": "Tên hoạt chất cụ thể và dạng bào chế"},
+  {"stt": 11, "id": "nhom:3004:ct:11#toàn bộ các sản phẩm thuộc chương 28 hoặ", "ketQua": "DUNG_HOI", "ma": "3004", "vet": [
+   {"bac": 4, "chon": "3004", "trich": "(2) Toàn bộ các sản phẩm thuộc Chương 28 hoặc 29. Trong số những sản phẩm này có cả keo lưu huỳnh và các loại dung dịch bền vững của hydro peroxit.", "daLoai": "Cần tên hóa chất cụ thể (trừ nhóm 28.43-28.46, 28.52 luôn bị loại trừ theo ct:13) để chọn phân nhóm 6 và 8 số"}
+  ], "giaDinh": [], "cauHoi": "Tên hóa chất cụ thể thuộc Chương 28 hoặc 29 là gì, có tác dụng dược lý gì và được đóng gói theo liều lượng/bán lẻ ở dạng nào?", "thieu": "Tên hợp chất cụ thể, dạng bào chế và công dụng điều trị"},
+  {"stt": 12, "id": "nhom:3004:ct:12#các chiết xuất thực vật đơn chất thuộc n", "ketQua": "DUNG_HOI", "ma": "3004", "vet": [
+   {"bac": 4, "chon": "3004", "trich": "(3) Các chiết xuất thực vật đơn chất thuộc nhóm 13.02, chỉ đơn thuần được tiêu chuẩn hóa hoặc hòa tan trong dung môi bất kỳ (xem Chú giải Chi tiết nhóm 13.02).", "daLoai": "Thuộc 30.04 khi đã đóng gói theo liều lượng/bán lẻ làm thuốc, nhưng chưa rõ tên chiết xuất thực vật cụ thể và dạng dùng"}
+  ], "giaDinh": [], "cauHoi": "Chiết xuất thực vật đơn chất thuộc nhóm 13.02 là từ cây gì, chứa hoạt chất nào (alkaloit, chống sốt rét hay dược chất khác) và ở dạng bào chế nào?", "thieu": "Tên chiết xuất thực vật cụ thể và dạng bào chế"},
+  {"stt": 13, "id": "nhom:3004:ct:18#poly(vinyl pyrrolidone) - iodine, là sản", "ketQua": "CHOT_8", "ma": "30049030", "vet": [
+   {"bac": 4, "chon": "3004", "trich": "(2) Poly(vinyl pyrrolidone) - iodine, là sản phẩm phản ứng của iốt và poly(vinyl pyrrolidone).", "daLoai": "Thuộc 30.04 theo ct:16-ct:18 với điều kiện đóng gói theo liều lượng/dạng nhất định/bán lẻ"},
+   {"bac": 6, "chon": "300490", "trich": "- Loại khác:", "daLoai": "300410 (penicillin/streptomycin), 300420 (kháng sinh khác), 30043 (hormon), 30044 (alkaloit), 300450 (vitamin), 300460 (hoạt chất chống sốt rét)"},
+   {"bac": 8, "chon": "30049030", "trich": "- - Thuốc sát trùng (Antiseptics)", "daLoai": "30049010 (miếng thẩm thấu qua da), 30049020 (nước vô trùng để xông), 3004904 (gây tê/mê), 3004905 (giảm đau/hạ sốt), 3004906 (chống sốt rét), 3004907 (tẩy giun), 3004908 (ung thư/HIV), 3004909 (Loại khác)"}
+  ], "giaDinh": ["đã đóng gói theo liều lượng hoặc dạng nhất định/bán lẻ dùng làm thuốc sát trùng"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:3006:ct:11#tảo nong vô trùng và nút tảo nong vô trù", "ketQua": "DUNG_HOI", "ma": "3006", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(2) Tảo nong vô trùng và nút tảo nong vô trùng.", "daLoai": "Loại tảo nong không vô trùng (nhóm 12.12); dòng biểu 300610 vượt quá 400 ký tự nên dừng ở bậc 4 để xác nhận thêm quy cách vô trùng và đóng gói"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm có đảm bảo vô trùng dùng trong phẫu thuật không (loại trừ 12.12) và cần xác nhận chi tiết phân nhóm 3006.10.90?", "thieu": "Xác nhận điều kiện vô trùng và quy cách đóng gói (dòng 300610 vượt 400 ký tự)"},
+  {"stt": 15, "id": "nhom:3006:ct:15#sản phẩm cầm máu vô trùng tự tiêu sử dụn", "ketQua": "DUNG_HOI", "ma": "3006", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(3) Sản phẩm cầm máu vô trùng tự tiêu sử dụng trong phẫu thuật hay nha khoa.", "daLoai": "Thuộc nhóm 30.06; dòng biểu phân nhóm 300610 vượt 400 ký tự và cần xác nhận dạng vật liệu cụ thể (cellulose oxy hóa, gelatin xốp, alginat canxi hay vật liệu khâu/miếng chắn)"}
+  ], "giaDinh": [], "cauHoi": "Chất liệu và hình dạng cụ thể của sản phẩm cầm máu vô trùng tự tiêu là gì (dạng gạc/bọt cellulose oxy hóa, gelatin xốp, alginat canxi hay dạng miếng chắn dính)?", "thieu": "Chất liệu, hình dạng cụ thể để phân định phân nhóm chi tiết trong 3006.10"},
+  {"stt": 16, "id": "nhom:3006:ct:17#miếng chắn dính vô trùng dùng trong nha ", "ketQua": "DUNG_HOI", "ma": "3006", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(4) Miếng chắn dính vô trùng dùng trong nha khoa hoặc phẫu thuật, có hoặc không tự tiêu.", "daLoai": "Thuộc nhóm 30.06; dòng biểu phân nhóm 300610 vượt 400 ký tự, cần xác nhận thêm cấu tạo vật liệu và trạng thái vô trùng"}
+  ], "giaDinh": [], "cauHoi": "Miếng chắn dính có vô trùng và chuyên dùng trong nha khoa hoặc phẫu thuật không (3006.10.10)?", "thieu": "Xác nhận điều kiện vô trùng, công dụng nha khoa/phẫu thuật và vật liệu cấu tạo"},
+  {"stt": 17, "id": "nhom:3006:ct:22#xi măng nha khoa và các chất hàn răng kh", "ketQua": "DUNG_HOI", "ma": "300640", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(6) Xi măng nha khoa và các chất hàn răng khác và xi măng dùng để gắn xương.", "daLoai": "Loại thạch cao nha khoa (25.20, 34.07) và chất thay thế ghép xương từ sulphat canxi (30.04)"},
+   {"bac": 6, "chon": "300640", "trich": "- Xi măng hàn răng và các chất hàn răng khác; xi măng gắn xương:", "daLoai": "300610, 300630, 300650, 300660, 300670, 30069; dưới 300640 cần phân biệt 30064010 và 30064020"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm cụ thể là xi măng hàn răng/chất hàn răng (30064010) hay xi măng gắn xương (30064020)?", "thieu": "Công dụng cụ thể (hàn răng hay gắn xương)"},
+  {"stt": 18, "id": "nhom:3006:ct:29#hộp và bộ dụng cụ cấp cứu", "ketQua": "CHOT_8", "ma": "30065000", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(7) Hộp và bộ dụng cụ cấp cứu.", "daLoai": "Loại hộp dụng cụ y tế phức tạp của bác sĩ sử dụng (ct:31)"},
+   {"bac": 6, "chon": "300650", "trich": "- Hộp và bộ dụng cụ sơ cứu", "daLoai": "300610, 300630, 300640, 300660, 300670, 30069"},
+   {"bac": 8, "chon": "30065000", "trich": "- Hộp và bộ dụng cụ sơ cứu", "daLoai": "Chỉ có một mã 8 số dưới 300650"}
+  ], "giaDinh": ["chứa lượng nhỏ thuốc thông thường, đồ băng bó và vài dụng cụ sơ cứu đơn giản"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:3006:ct:32#chế phẩm hóa học tránh thai dựa trên hor", "ketQua": "CHOT_8", "ma": "30066000", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(8) Chế phẩm hóa học tránh thai dựa trên hormon, trên các sản phẩm khác thuộc nhóm 29.37 hoặc trên chất diệt tinh trùng, đã hoặc chưa đóng gói để bán lẻ.", "daLoai": "Thuộc nhóm 30.06 theo Chú giải 4(h)"},
+   {"bac": 6, "chon": "300660", "trich": "- Các chế phẩm hóa học dùng để tránh thai dựa trên hormon, dựa trên các sản phẩm khác thuộc nhóm 29.37 hoặc dựa trên các chất diệt tinh trùng", "daLoai": "300610, 300630, 300640, 300650, 300670, 30069"},
+   {"bac": 8, "chon": "30066000", "trich": "- Các chế phẩm hóa học dùng để tránh thai dựa trên hormon, dựa trên các sản phẩm khác thuộc nhóm 29.37 hoặc dựa trên các chất diệt tinh trùng", "daLoai": "Chỉ có một mã 8 số dưới 300660"}
+  ], "giaDinh": ["là chế phẩm hóa học tránh thai dựa trên hormon, nhóm 29.37 hoặc chất diệt tinh trùng"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:3006:ct:36#các phế thải dược phẩm", "ketQua": "DUNG_HOI", "ma": "300692", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(11) Các phế thải dược phẩm.", "daLoai": "Thuộc nhóm 30.06 theo Chú giải 4(k)"},
+   {"bac": 6, "chon": "300692", "trich": "- - Phế thải dược phẩm:", "daLoai": "300610..300670; dưới 30069 loại 300691 (dụng cụ tạo hậu môn giả), 300693 (giả dược/thử nghiệm lâm sàng)"}
+  ], "giaDinh": [], "cauHoi": "Phế thải dược phẩm là của thuốc điều trị ung thư, HIV/AIDS hoặc các bệnh khó chữa khác (30069210) hay của thuốc khác (30069290)?", "thieu": "Nguồn gốc loại thuốc của phế thải dược phẩm"},
+  {"stt": 21, "id": "nhom:3006:ct:38#giả dược", "ketQua": "CHOT_8", "ma": "30069300", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(12) Giả dược.", "daLoai": "Loại giả dược không dành cho thử nghiệm lâm sàng được công nhận (17.04, 21.06,...) theo ct:46"},
+   {"bac": 6, "chon": "300693", "trich": "- - Giả dược (placebo) và bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi) để sử dụng trong các thử nghiệm lâm sàng được công nhận, được đóng gói theo liều lượng", "daLoai": "300610..300670; dưới 30069 loại 300691, 300692"},
+   {"bac": 8, "chon": "30069300", "trich": "- - Giả dược (placebo) và bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi) để sử dụng trong các thử nghiệm lâm sàng được công nhận, được đóng gói theo liều lượng", "daLoai": "Chỉ có một mã 8 số dưới 300693"}
+  ], "giaDinh": ["đóng gói theo liều lượng dùng trong các thử nghiệm lâm sàng được công nhận"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:3006:ct:40#bộ dụng cụ thử nghiệm lâm sàng mù (hoặc ", "ketQua": "CHOT_8", "ma": "30069300", "vet": [
+   {"bac": 4, "chon": "3006", "trich": "(13) Bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi).", "daLoai": "Loại bộ không đáp ứng yêu cầu thử nghiệm lâm sàng được công nhận theo ct:46"},
+   {"bac": 6, "chon": "300693", "trich": "- - Giả dược (placebo) và bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi) để sử dụng trong các thử nghiệm lâm sàng được công nhận, được đóng gói theo liều lượng", "daLoai": "300610..300670; dưới 30069 loại 300691, 300692"},
+   {"bac": 8, "chon": "30069300", "trich": "- - Giả dược (placebo) và bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi) để sử dụng trong các thử nghiệm lâm sàng được công nhận, được đóng gói theo liều lượng", "daLoai": "Chỉ có một mã 8 số dưới 300693"}
+  ], "giaDinh": ["đóng gói theo liều lượng dùng trong thử nghiệm lâm sàng được công nhận"], "cauHoi": "", "thieu": ""}
+ ]
+}

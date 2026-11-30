@@ -1,0 +1,731 @@
+{
+ "goi": "g-058",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2912:ct:9#butanal (butyraldehyde, đồng phân thông ",
+   "ketQua": "CHOT_8",
+   "ma": "29121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(I)(3) gọi đích danh butanal (butyraldehyde, đồng phân thông thường), (CH3CH2CH2CHO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291219",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29121 '- Aldehyt mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291211 (Metanal), 291212 (Etanal)."
+    },
+    {
+     "bac": 8,
+     "chon": "29121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2914:ct:10#phorones",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(5) gọi đích danh phorones (xeton mạch hở)."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2914:ct:11#pseudoionones",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(6) gọi đích danh pseudoionones (xeton mạch hở)."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2914:ct:12#pseudomethulionenes",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(7) gọi đích danh pseudomethulionenes (xeton mạch hở)."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2914:ct:13#diacetyl (ch3cococh3)*",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(8) gọi đích danh diacetyl (CH3COCOCH3)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2914:ct:14#acetylacetone (ch3coch2coch3)*",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(9) gọi đích danh acetylacetone (CH3COCH2COCH3)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2914:ct:15#acetonylacetone (ch3coch2ch2coch3)*",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(10) gọi đích danh acetonylacetone (CH3COCH2CH2COCH3)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2914:ct:17#long não (c10h16o)*",
+   "ketQua": "CHOT_8",
+   "ma": "29142910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(1) gọi đích danh long não (C10H16O)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142 '- Xeton cyclanic, xeton cyclenic hoặc xeton cycloterpenic không có chức oxy khác:'; ở bậc 2 gạch loại 291422 (Cyclohexanon và metylcyclohexanon) và 291423 (Ionon và metylionon)."
+    },
+    {
+     "bac": 8,
+     "chon": "29142910",
+     "trich": "- - - Long não",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 khớp trực tiếp 29142910 (loại 29142990 Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2914:ct:19#cyclohexanone (c6h10o)",
+   "ketQua": "CHOT_8",
+   "ma": "29142200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(2) gọi đích danh cyclohexanone (C6H10O)."
+    },
+    {
+     "bac": 6,
+     "chon": "291422",
+     "trich": "- - Cyclohexanon và metylcyclohexanon",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch khớp trực tiếp 291422."
+    },
+    {
+     "bac": 8,
+     "chon": "29142200",
+     "trich": "- - Cyclohexanon và metylcyclohexanon",
+     "daLoai": "Phân nhóm 2914.22 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2914:ct:20#methylcyclohexanones",
+   "ketQua": "CHOT_8",
+   "ma": "29142200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(3) gọi đích danh methylcyclohexanones."
+    },
+    {
+     "bac": 6,
+     "chon": "291422",
+     "trich": "- - Cyclohexanon và metylcyclohexanon",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch khớp trực tiếp 291422."
+    },
+    {
+     "bac": 8,
+     "chon": "29142200",
+     "trich": "- - Cyclohexanon và metylcyclohexanon",
+     "daLoai": "Phân nhóm 2914.22 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2914:ct:21#ionone (c13h20o), tạo thành nhờ ngưng tụ",
+   "ketQua": "CHOT_8",
+   "ma": "29142300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(4) gọi đích danh ionone (C13H20O)."
+    },
+    {
+     "bac": 6,
+     "chon": "291423",
+     "trich": "- - Ionon và metylionon",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch khớp trực tiếp 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142300",
+     "trich": "- - Ionon và metylionon",
+     "daLoai": "Phân nhóm 2914.23 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2914:ct:25#methylionones",
+   "ketQua": "CHOT_8",
+   "ma": "29142300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(5) gọi đích danh methylionones."
+    },
+    {
+     "bac": 6,
+     "chon": "291423",
+     "trich": "- - Ionon và metylionon",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch khớp trực tiếp 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142300",
+     "trich": "- - Ionon và metylionon",
+     "daLoai": "Phân nhóm 2914.23 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2914:ct:26#fenchone (c10h16o)",
+   "ketQua": "CHOT_8",
+   "ma": "29142990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(6) gọi đích danh fenchone (C10H16O)."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch loại 291422 (Cyclohexanon...), 291423 (Ionon...)."
+    },
+    {
+     "bac": 8,
+     "chon": "29142990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 loại 29142910 (Long não, fenchone là chất thay thế long não chứ không phải long não)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2914:ct:27#irone",
+   "ketQua": "CHOT_8",
+   "ma": "29142990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(7) gọi đích danh irone."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch loại 291422, 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 loại 29142910 (Long não)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2914:ct:28#jasmone (c11h16o)",
+   "ketQua": "CHOT_8",
+   "ma": "29142990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(8) gọi đích danh jasmone (C11H16O)."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch loại 291422, 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 loại 29142910 (Long não)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2914:ct:29#carvone (c10h14o)",
+   "ketQua": "CHOT_8",
+   "ma": "29142990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(9) gọi đích danh carvone (C10H14O)."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch loại 291422, 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 loại 29142910 (Long não)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2914:ct:30#cyclopentanone (adipoketone) (c4h8co)",
+   "ketQua": "CHOT_8",
+   "ma": "29142990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(10) gọi đích danh cyclopentanone (adipoketone) (C4H8CO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch loại 291422, 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 loại 29142910 (Long não)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2914:ct:31#menthone (c10h18o)",
+   "ketQua": "CHOT_8",
+   "ma": "29142990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(II)(11) gọi đích danh menthone (C10H18O)."
+    },
+    {
+     "bac": 6,
+     "chon": "291429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29142; ở bậc 2 gạch loại 291422, 291423."
+    },
+    {
+     "bac": 8,
+     "chon": "29142990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2914.29 loại 29142910 (Long não)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2914:ct:33#metyl naphatyl xeton",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(1) gọi đích danh metyl naphatyl xeton."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2914:ct:34#benzylidenecetone (c6h5ch = chcoch3)",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(2) gọi đích danh benzylidenecetone (C6H5CH = CHCOCH3)."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2914:ct:35#acetophenone (ch3coc6h5)",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(3) gọi đích danh acetophenone (CH3COC6H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2914:ct:36#propiophenone",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(4) gọi đích danh propiophenone."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2914:ct:37#methylacetonphenone (ch3c6h4coch3)",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(5) gọi đích danh methylacetonphenone (CH3C6H4COCH3)."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2914:ct:38#butyldimethylacetophenone",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(6) gọi đích danh butyldimethylacetophenone."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2914:ct:39#benzophenone (c6h5coc6h5)",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(7) gọi đích danh benzophenone (C6H5COC6H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

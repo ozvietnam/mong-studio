@@ -1,0 +1,633 @@
+{
+ "goi": "g-093",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3801:ct:15#graphite dạng keo hoặc graphite dạng bán",
+   "ketQua": "CHOT_8",
+   "ma": "38012000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3801",
+     "trich": "3801       Graphit nhân tạo; graphit dạng keo hoặc dạng bán keo; các chế phẩm làm từ graphit hoặc carbon khác ở dạng bột nhão, khối, tấm hoặc ở dạng bán thành phẩm khác",
+     "daLoai": "3802–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380120",
+     "trich": "380120     - Graphit dạng keo hoặc dạng bán keo",
+     "daLoai": "380110 (graphit nhân tạo), 380130 (bột nhão carbon làm điện cực), 380190 (loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "38012000",
+     "trich": "38012000   - Graphit dạng keo hoặc dạng bán keo",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380120"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3802:ct:12#diatomite hoạt tính",
+   "ketQua": "CHOT_8",
+   "ma": "38029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029090",
+     "trich": "38029090   - - Loại khác",
+     "daLoai": "38029010 (- - Bauxit hoạt tính), 38029020 (- - Đất sét hoạt tính hoặc đất hoạt tính)"
+    }
+   ],
+   "giaDinh": [
+    "là diatomite đã được hoạt hóa (nung có tác nhân thiêu kết như NaCl hoặc Na2CO3 làm thay đổi cấu trúc bề mặt, không phải diatomite nung thông thường thuộc nhóm 25.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3802:ct:15#đất sét hoạt tính và đất hoạt tính",
+   "ketQua": "CHOT_8",
+   "ma": "38029020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029020",
+     "trich": "38029020   - - Đất sét hoạt tính hoặc đất hoạt tính",
+     "daLoai": "38029010 (- - Bauxit hoạt tính), 38029090 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "đã được hoạt hóa bằng axit hoặc kiềm (không phải đất tẩy màu tự nhiên chưa qua xử lý làm thay đổi cấu trúc bề mặt thuộc Chương 25)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3802:ct:16#bauxit hoạt hóa",
+   "ketQua": "CHOT_8",
+   "ma": "38029010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029010",
+     "trich": "38029010   - - Bauxit hoạt tính",
+     "daLoai": "38029020 (- - Đất sét hoạt tính hoặc đất hoạt tính), 38029090 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "không phải chất xúc tác gắn trên nền vật liệu hoạt tính thuộc nhóm 38.15"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3802:ct:25#muội xương thu được bằng cách nung xương",
+   "ketQua": "CHOT_8",
+   "ma": "38029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029090",
+     "trich": "38029090   - - Loại khác",
+     "daLoai": "38029010 (- - Bauxit hoạt tính), 38029020 (- - Đất sét hoạt tính hoặc đất hoạt tính)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3802:ct:27#muội máu thu được bằng cách nung máu khô",
+   "ketQua": "CHOT_8",
+   "ma": "38029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029090",
+     "trich": "38029090   - - Loại khác",
+     "daLoai": "38029010 (- - Bauxit hoạt tính), 38029020 (- - Đất sét hoạt tính hoặc đất hoạt tính)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3802:ct:28#muội ngà thu được bằng cách nung nóng cá",
+   "ketQua": "CHOT_8",
+   "ma": "38029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029090",
+     "trich": "38029090   - - Loại khác",
+     "daLoai": "38029010 (- - Bauxit hoạt tính), 38029020 (- - Đất sét hoạt tính hoặc đất hoạt tính)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3802:ct:30#muội da thuộc, muội của sừng, muội của m",
+   "ketQua": "CHOT_8",
+   "ma": "38029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3802",
+     "trich": "3802       Carbon hoạt tính; các sản phẩm khoáng chất tự nhiên hoạt tính; muội động vật, kể cả tàn muội động vật",
+     "daLoai": "3801, 3803–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380290",
+     "trich": "380290     - Loại khác:",
+     "daLoai": "380210 (- Carbon hoạt tính)"
+    },
+    {
+     "bac": 8,
+     "chon": "38029090",
+     "trich": "38029090   - - Loại khác",
+     "daLoai": "38029010 (- - Bauxit hoạt tính), 38029020 (- - Đất sét hoạt tính hoặc đất hoạt tính)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3806:ct:22#lưu huỳnh và selen cũng là những chất xú",
+   "ketQua": "DUNG_HOI",
+   "ma": "3806",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3806",
+     "trich": "3806       Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+     "daLoai": "3801–3805, 3807–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Hàng hóa thực tế cần phân loại là axit nhựa cây/colophan đã tách hydro (3806.90.90) hay là bản thân chất xúc tác lưu huỳnh/selen (Chương 25, 28 hoặc 38.15)?",
+   "thieu": "Tên hàng và bản chất cụ thể của sản phẩm (dẫn xuất colophan đã tách hydro hay chất xúc tác)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3806:ct:24#các este rượu monohydric của axit nhựa c",
+   "ketQua": "CHOT_8",
+   "ma": "38069090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3806",
+     "trich": "3806       Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+     "daLoai": "3801–3805, 3807–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380690",
+     "trich": "380690     - Loại khác:",
+     "daLoai": "380610 (colophan và axit nhựa cây), 380620 (muối), 380630 (gôm este — thu được từ rượu polyhydric)"
+    },
+    {
+     "bac": 8,
+     "chon": "38069090",
+     "trich": "38069090   - - Loại khác",
+     "daLoai": "38069010 (- - Gôm nấu chảy lại ở dạng khối)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3806:ct:25#các hỗn hợp rượu dihydroabietyl, tetrahy",
+   "ketQua": "CHOT_8",
+   "ma": "38069090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3806",
+     "trich": "3806       Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+     "daLoai": "3801–3805, 3807–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380690",
+     "trich": "380690     - Loại khác:",
+     "daLoai": "380610 (colophan và axit nhựa cây), 380620 (muối), 380630 (gôm este)"
+    },
+    {
+     "bac": 8,
+     "chon": "38069090",
+     "trich": "38069090   - - Loại khác",
+     "daLoai": "38069010 (- - Gôm nấu chảy lại ở dạng khối)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3806:ct:5#chiết xuất dung môi từ gỗ gốc cây thông",
+   "ketQua": "CHOT_8",
+   "ma": "38061000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3806",
+     "trich": "3806       Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+     "daLoai": "3801–3805, 3807–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380610",
+     "trich": "380610     - Colophan và axit nhựa cây",
+     "daLoai": "380620 (muối), 380630 (gôm este), 380690 (loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "38061000",
+     "trich": "38061000   - Colophan và axit nhựa cây",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380610"
+    }
+   ],
+   "giaDinh": [
+    "sản phẩm thu được là colophan và axit nhựa cây (chưa tạo muối hay biến tính thành dẫn xuất)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3806:ct:6#chưng cất phân đoạn của dầu tall, một sả",
+   "ketQua": "DUNG_HOI",
+   "ma": "3806",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3806",
+     "trich": "3806       Colophan và axit nhựa cây, và các dẫn xuất của chúng; tinh dầu colophan và dầu colophan; gôm nấu chảy lại",
+     "daLoai": "3801–3805, 3807–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm thu được từ quá trình chưng cất phân đoạn dầu tall là axit nhựa cây/colophan (3806.10.00), axit béo dầu tall (3823.13.00) hay phần cặn hắc ín sulphat (3807.00.00)?",
+   "thieu": "Tên sản phẩm thực tế thu được và hàm lượng axit nhựa cây so với axit béo"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3807:ct:10#dầu hắc ín gỗ được sản xuất trong quá tr",
+   "ketQua": "CHOT_8",
+   "ma": "38070000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3807",
+     "trich": "3807       Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "3801–3806, 3808–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380700",
+     "trich": "380700     Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3807"
+    },
+    {
+     "bac": 8,
+     "chon": "38070000",
+     "trich": "38070000   Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380700"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3807:ct:12#creosote gỗ là một thành phần thiết yếu ",
+   "ketQua": "CHOT_8",
+   "ma": "38070000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3807",
+     "trich": "3807       Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "3801–3806, 3808–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380700",
+     "trich": "380700     Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3807"
+    },
+    {
+     "bac": 8,
+     "chon": "38070000",
+     "trich": "38070000   Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380700"
+    }
+   ],
+   "giaDinh": [
+    "là creosote gỗ, không phải dầu creosote hoặc creosote khoáng thuộc nhóm 27.07"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3807:ct:17#hắc ín gỗ (nhựa hắc ín gỗ), là phần cặn ",
+   "ketQua": "CHOT_8",
+   "ma": "38070000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3807",
+     "trich": "3807       Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "3801–3806, 3808–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380700",
+     "trich": "380700     Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3807"
+    },
+    {
+     "bac": 8,
+     "chon": "38070000",
+     "trich": "38070000   Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380700"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3807:ct:19#hắc ín sulphat, là phần cặn thu được sau",
+   "ketQua": "CHOT_8",
+   "ma": "38070000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3807",
+     "trich": "3807       Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "3801–3806, 3808–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380700",
+     "trich": "380700     Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3807"
+    },
+    {
+     "bac": 8,
+     "chon": "38070000",
+     "trich": "38070000   Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380700"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3807:ct:22#hắc ín cho quá trình ủ rượu, bia được sử",
+   "ketQua": "CHOT_8",
+   "ma": "38070000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3807",
+     "trich": "3807       Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "3801–3806, 3808–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "380700",
+     "trich": "380700     Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3807"
+    },
+    {
+     "bac": 8,
+     "chon": "38070000",
+     "trich": "38070000   Hắc ín gỗ; dầu hắc ín gỗ; creosote gỗ; naphtha gỗ; hắc ín thực vật; hắc ín cho quá trình ủ rượu, bia và các chế phẩm tương tự dựa trên colophan, axit nhựa cây hoặc các hắc ín thực vật",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 380700"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3809:ct:10#các tác nhân làm giảm độ bóng được điều ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm làm giảm độ bóng cho vải sợi này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00 hay 3809.91.90)?",
+   "thieu": "Thành phần cơ bản của chế phẩm (có dựa trên tinh bột hay không) để phân biệt 3809.10 và 3809.91"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3809:ct:13#các tác nhân làm láng bóng nhằm để tạo r",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm làm láng bóng cho vải sợi này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00 hay 3809.91.90)?",
+   "thieu": "Thành phần cơ bản của chế phẩm (có dựa trên tinh bột hay không)"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3809:ct:16#các tác nhân chống dính bết, chúng được ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm chống dính bết cho sợi động vật này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00 hay 3809.91.90)?",
+   "thieu": "Thành phần cơ bản của chế phẩm (có dựa trên tinh bột hay không)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3809:ct:17#các tác nhân hồ vải được sử dụng để làm ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tác nhân hồ vải này dựa trên thành phần cơ bản là tinh bột (3809.10.00) hay chất kết dính polyme tổng hợp/sáp khác (3809.91.10 hoặc 3809.91.90)?",
+   "thieu": "Thành phần cơ bản (có dựa trên tinh bột hay không) và có phải tác nhân làm mềm hóa hay không"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3809:ct:18#chất không thấm dầu nhằm để sản xuất chấ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm tạo hoàn tất không thấm dầu cho vải dệt này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00 hay 3809.91.90)?",
+   "thieu": "Thành phần cơ bản của chế phẩm (có dựa trên tinh bột hay không)"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:3809:ct:21#chất kết dính sử dụng để liên kết các ph",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chất kết dính này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và dùng trong ngành công nghiệp nào (giấy 3809.92, dệt 3809.91, hay thuộc da 3809.93)?",
+   "thieu": "Thành phần cơ bản (tinh bột hay casein/keo/dẫn xuất cellulose) và ngành công nghiệp sử dụng"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:3809:ct:23#các tác nhân tăng độ thấm ướt",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tác nhân tăng độ thấm ướt này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và được điều chế dùng cho ngành công nghiệp giấy (3809.92.00), dệt (3809.91) hay thuộc da (3809.93.00)?",
+   "thieu": "Thành phần cơ bản (tinh bột hay không) và ngành công nghiệp sử dụng cụ thể"
+  }
+ ]
+}

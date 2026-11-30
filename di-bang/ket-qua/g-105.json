@@ -1,0 +1,112 @@
+{
+ "goi": "g-105",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4421:ct:7#giàn, ký tự, dấu hiệu chỉ đường, con số",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "giàn, ký tự, dấu hiệu chỉ đường, con số;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (3) gọi đích danh các mặt hàng này."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Giàn, ký tự, dấu hiệu chỉ đường, con số này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4421:ct:7#ký hiệu",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "ký hiệu;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (3) gọi đích danh ký hiệu bằng gỗ."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Ký hiệu bằng gỗ này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4421:ct:7#nhãn hiệu trong nghề làm vườn",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "nhãn hiệu trong nghề làm vườn...;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (3) gọi đích danh nhãn hiệu trong nghề làm vườn."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Nhãn hiệu trong nghề làm vườn này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4421:ct:7#thang và bậc thang",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "thang và bậc thang;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (3) gọi đích danh thang và bậc thang; không phải cầu thang gắn cố định trong xây dựng thuộc nhóm 44.18."
+    }
+   ],
+   "giaDinh": [
+    "thang di động và bậc thang rời (không phải cầu thang kiến trúc lắp đặt trong xây dựng thuộc nhóm 44.18)"
+   ],
+   "cauHoi": "Thang và bậc thang này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4421:ct:7#vật dụng để trang trí sân khấu",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "(3) Vật dụng để trang trí sân khấu;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (3) gọi đích danh vật dụng để trang trí sân khấu."
+    }
+   ],
+   "giaDinh": [
+    "không phải đồ nội thất Chương 94"
+   ],
+   "cauHoi": "Vật dụng trang trí sân khấu này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4421:ct:8#khối gỗ lát nền, thường thống nhất về kí",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "(4) Khối gỗ lát nền, thường thống nhất về kích cỡ và thường có các mặt hình chữ nhật.",
+     "daLoai": "Chú giải chi tiết 44.21 mục (4) gọi đích danh khối gỗ lát nền; không phải thanh gỗ tạo dáng liên tục nhóm 44.09 hay tấm lát sàn đã lắp ghép nhóm 44.18."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Khối gỗ lát nền này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  }
+ ]
+}

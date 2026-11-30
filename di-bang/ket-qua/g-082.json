@@ -1,0 +1,127 @@
+{
+ "goi": "g-082",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2939:ct:70#hydrohydrastinine", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(25) Hydrohydrastinine.", "daLoai": "Thuộc mục (H) Các alkaloit khác có nguồn gốc thực vật khác của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972 (Cocaine, ecgonine)"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2939:ct:71#oxohydrastinine", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(26) Oxohydrastinine.", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2939:ct:72#tropine (tropan-3-ol)", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(27) Tropine (tropan-3-ol).", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2939:ct:73#tropinone", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(28) Tropinone.", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2939:ct:74#cephaeline", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(20) Cephaeline.", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2939:ct:77#alkaloit từ nấm", "ketQua": "CHOT_8", "ma": "29398000", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(1) Alkaloit từ nấm: Viridicatin* (Penicillium viridactum);", "daLoai": "Thuộc mục (IJ) Các alkaloit khác không có nguồn gốc từ thực vật của 29.39"},
+   {"bac": 6, "chon": "293980", "trich": "- Loại khác", "daLoai": "29391 (thuốc phiện), 293920 (canh-ki-na), 293930 (cafein), 29394 (ephedra), 29395 (theophylline/aminophylline), 29396 (cựa lúa mạch), 29397 (có nguồn gốc thực vật)"},
+   {"bac": 8, "chon": "29398000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293980"}
+  ], "giaDinh": ["alkaloit không pha trộn hoặc đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2939:ct:78#alkaloit từ động vật", "ketQua": "CHOT_8", "ma": "29398000", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(2) Alkaloit từ động vật: Histrinocotoxin* (spiro piperidine từ nọc ếch độc Nam Mỹ);", "daLoai": "Thuộc mục (IJ) Các alkaloit khác không có nguồn gốc từ thực vật của 29.39"},
+   {"bac": 6, "chon": "293980", "trich": "- Loại khác", "daLoai": "29391..29397"},
+   {"bac": 8, "chon": "29398000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293980"}
+  ], "giaDinh": ["alkaloit không pha trộn hoặc đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2939:ct:79#alkaloit từ côn trùng", "ketQua": "CHOT_8", "ma": "29398000", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(3) Alkaloit từ côn trùng: Coccinelline* Subcoccinella 7-punctata (7-spotted ladybird);", "daLoai": "Thuộc mục (IJ) Các alkaloit khác không có nguồn gốc từ thực vật của 29.39"},
+   {"bac": 6, "chon": "293980", "trich": "- Loại khác", "daLoai": "29391..29397"},
+   {"bac": 8, "chon": "29398000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293980"}
+  ], "giaDinh": ["alkaloit không pha trộn hoặc đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2939:ct:8#etylmorphine, dạng bột kết tinh màu trắn", "ketQua": "CHOT_8", "ma": "29391190", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(4) Etylmorphine, dạng bột kết tinh màu trắng, không mùi; được dùng gây ngủ và gây mê, thuốc gây tê tại chỗ.", "daLoai": "Thuộc mục (A) Các alkaloit của thuốc phiện và các dẫn xuất của chúng"},
+   {"bac": 6, "chon": "293911", "trich": "- - Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng:", "daLoai": "293920..293980; dưới 29391 loại 293919"},
+   {"bac": 8, "chon": "29391190", "trich": "- - - Loại khác", "daLoai": "29391110 (Cao thuốc phiện và muối của chúng)"}
+  ], "giaDinh": ["chưa pha chế hoặc đóng gói làm thuốc (30.03/30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2939:ct:8#được dùng gây ngủ và gây mê, thuốc gây t", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(4) Etylmorphine, dạng bột kết tinh màu trắng, không mùi; được dùng gây ngủ và gây mê, thuốc gây tê tại chỗ.", "daLoai": "Tên hàng chỉ mô tả công dụng y học"}
+  ], "giaDinh": [], "cauHoi": "Tên hợp chất cụ thể là gì và có đóng gói thành dạng thuốc (30.03/30.04) không?", "thieu": "Tên hóa chất cụ thể (chỉ nêu công dụng gây ngủ, gây mê, gây tê)"},
+  {"stt": 11, "id": "nhom:2939:ct:80#alkaloit từ sinh vật biển", "ketQua": "CHOT_8", "ma": "29398000", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(4) Alkaloit từ sinh vật biển: Varacin* (từ mực biển);", "daLoai": "Thuộc mục (IJ) Các alkaloit khác không có nguồn gốc từ thực vật của 29.39"},
+   {"bac": 6, "chon": "293980", "trich": "- Loại khác", "daLoai": "29391..29397"},
+   {"bac": 8, "chon": "29398000", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293980"}
+  ], "giaDinh": ["alkaloit không pha trộn hoặc đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2939:ct:81#alkaloit từ vi khuẩn", "ketQua": "CHOT_8", "ma": "29398000", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(5) Alkaloit từ vi khuẩn: Rất hiếm trong tự nhiên. Procyanine*.", "daLoai": "Thuộc mục (IJ) Các alkaloit khác không có nguồn gốc từ thực vật của 29.39"},
+   {"bac": 6, "chon": "293980", "trich": "- Loại khác", "daLoai": "29391..29397"},
+   {"bac": 8, "chon": "29398000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293980"}
+  ], "giaDinh": ["alkaloit không pha trộn hoặc đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2939:ct:9#codeine (metylmorphin, monometyl ete của", "ketQua": "CHOT_8", "ma": "29391190", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(5) Codeine (metylmorphin, monometyl ete của morphine). Có trong thuốc phiện cùng với morphine.", "daLoai": "Thuộc mục (A) Các alkaloit của thuốc phiện"},
+   {"bac": 6, "chon": "293911", "trich": "- - Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng:", "daLoai": "293920..293980; dưới 29391 loại 293919"},
+   {"bac": 8, "chon": "29391190", "trich": "- - - Loại khác", "daLoai": "29391110 (Cao thuốc phiện và muối của chúng)"}
+  ], "giaDinh": ["chưa pha trộn/đóng gói theo liều lượng làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2940:ct:10#galactoza*", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(1) Galactoza*. Là đồng phân của glucoza. Thu được từ quá trình thủy phân lactoza.", "daLoai": "Loại sucroza (17.01) và glucoza, lactoza, mantoza, fructoza (17.02)"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Nhóm 29.40 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Nhóm 29.40 chỉ có một mã 8 số"}
+  ], "giaDinh": ["tinh khiết về mặt hóa học (hoặc dung dịch nước theo ct:14)"], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2940:ct:11#sorboza (sorbenose)", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(2) Sorboza (sorbenose). Là đồng phân của glucoza.", "daLoai": "Loại nhóm 17.01, 17.02 và các nhóm hóa chất khác"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["tinh khiết về mặt hóa học"], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2940:ct:12#xiloza (đường gỗ) (c5h10o5)", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(3) Xiloza (đường gỗ) (C5H10O5). Dạng tinh thể màu trắng. Dùng trong dược.", "daLoai": "Loại nhóm 17.01, 17.02 và các nhóm hóa chất khác"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["tinh khiết về mặt hóa học, chưa đóng gói bán lẻ/liều lượng làm thuốc 30.04"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2940:ct:13#trihaloza, là đồng phân của sucrose, rib", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(4) Trihaloza, là đồng phân của sucrose, Riboza và arabinoza, là đồng phân của xylose.", "daLoai": "Loại nhóm 17.01, 17.02"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["tinh khiết về mặt hóa học"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2940:ct:18#hydroxypropyl sucroza*", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(1) Hydroxypropyl sucroza*. Là một ete đường.", "daLoai": "Không thuộc nhóm 29.37, 29.38, 29.39 hoặc nhóm đứng sau 29.40"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["ete đường đơn lẻ, không phải hỗn hợp trộn theo tỷ lệ chủ định"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2940:ct:20#sucroza octa - axetat", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(3) Sucroza octa - axetat. Là dạng bột màu trắng, hút ẩm.", "daLoai": "Este đường thuộc 29.40, không thuộc 29.37-29.39"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["este đường không pha trộn chủ định"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2940:ct:21#sucroza mono - axetat", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(4) Sucroza mono - axetat. Có đặc tính hoạt động bề mặt.", "daLoai": "Este đường thuộc 29.40"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["este đường đơn lẻ (nếu là chế phẩm hoạt động bề mặt đã pha chế sẽ loại trừ)"], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2940:ct:22#sucroza axetat isobutyrat", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(5) Sucroza axetat isobutyrat. Được sử dụng làm tác nhân biến tính trong vecni.", "daLoai": "Este đường thuộc 29.40"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["este đường đơn lẻ"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2940:ct:23#lactiol (inn) (4-o-β-d-galactopyranosyl-", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(6) Lactiol (INN) (4-O-β-D-galactopyranosyl-D-glucitol). Được dùng như chất làm ngọt.", "daLoai": "Ete/dẫn xuất đường thuộc 29.40"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["không pha trộn với chất khác thành chế phẩm thực phẩm"], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2940:ct:24#glycozit không tự nhiên (trừ những sản p", "ketQua": "CHOT_8", "ma": "29400000", "vet": [
+   {"bac": 4, "chon": "2940", "trich": "(7) Glycozit không tự nhiên (trừ những sản phẩm thuộc các nhóm 29.37, 29.38 hoặc 29.39), trong đó liên kết glycosidic là một chức acetat hình thành bởi sự ete hóa tại nguyên tử cacbon anomeric (ví dụ, tribenoside (INN).", "daLoai": "Loại glycosit tự nhiên (29.38) và 29.37, 29.39"},
+   {"bac": 6, "chon": "294000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "29400000", "trich": "Đường, tinh khiết về mặt hóa học, trừ sucroza, lactoza, mantoza, glucoza và fructoza; ete đường, axetal đường và este đường, và muối của chúng, trừ các sản phẩm thuộc nhóm 29.37, 29.38 hoặc 29.39", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["axetal đường không thuộc 29.37, 29.38, 29.39 hoặc nhóm đứng sau 29.40"], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2941:ct:10#các kháng sinh khác, ví dụ, sarkomycin, ", "ketQua": "CHOT_8", "ma": "29419000", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(7) Các kháng sinh khác, ví dụ, sarkomycin, vacomycin.", "daLoai": "Loại hỗn hợp kháng sinh làm thuốc (30.03/30.04) và thức ăn gia súc (23.09)"},
+   {"bac": 6, "chon": "294190", "trich": "- Loại khác", "daLoai": "294110 (penicillin), 294120 (streptomycin), 294130 (tetracyline), 294140 (cloramphenicol), 294150 (erythromycin)"},
+   {"bac": 8, "chon": "29419000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 294190"}
+  ], "giaDinh": ["kháng sinh đơn lẻ chưa pha trộn thành thuốc 30.03/30.04"], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2941:ct:5#chất có liên quan đến đường, ví dụ, stre", "ketQua": "DUNG_HOI", "ma": "2941", "vet": [
+   {"bac": 4, "chon": "2941", "trich": "(2) Chất có liên quan đến đường, ví dụ, streptomycins*.", "daLoai": "Thuộc nhóm 29.41 Kháng sinh nhưng mô tả chung chất có liên quan đến đường trải rộng nhiều phân nhóm (2941.20 streptomycin và 2941.90 kháng sinh khác như kanamycin, gentamicin)"}
+  ], "giaDinh": [], "cauHoi": "Tên kháng sinh cụ thể là streptomycin (và dẫn xuất/muối của nó) hay kháng sinh aminoglycoside/nhóm đường khác?", "thieu": "Tên hoạt chất kháng sinh cụ thể để phân biệt 294120 (streptomycin) và 294190 (loại khác)"}
+ ]
+}

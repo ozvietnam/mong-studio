@@ -1,0 +1,49 @@
+{
+ "goi": "g-078",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2938:ct:19#các kháng sinh (ví dụ, toyocamycin) (nhó", "ketQua": "LOAI_TRU", "ma": "2941",
+   "vet": [
+    {"bac": 4, "chon": "2941", "trich": "(4) Các kháng sinh (ví dụ, toyocamycin) (nhóm 29.41).", "daLoai": "Bị loại trừ khỏi nhóm 29.38 sang nhóm 29.41."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2938:ct:5#digitalis glycosit, có trong loài digitl", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ (1)-(4) của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": ["không phải hỗn hợp hoặc chế phẩm pha trộn có chủ đích"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2938:ct:6#dạng tinh thể không màu", "ketQua": "DUNG_HOI", "ma": "2938",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả tính chất vật lý ('dạng tinh thể không màu'), chưa nêu rõ tên glycosit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là glycosit nào (rutosit 29381000 hay glycyrrhizin/glycosit khác 29389000)?", "thieu": "Tên hóa chất cụ thể của mặt hàng"},
+  {"stt": 4, "id": "nhom:2938:ct:6#glycyrrhizin và glycyrrhizates, có trong", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2938:ct:8#có tính làm hắt hơi", "ketQua": "DUNG_HOI", "ma": "2938",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả tính chất ('có tính làm hắt hơi'), chưa nêu tên chất cụ thể để phân biệt giữa 293810 và 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là saponin hay glycosit nào?", "thieu": "Tên hóa chất cụ thể của mặt hàng"},
+  {"stt": 6, "id": "nhom:2938:ct:8#saponins, glycosit vô định hình có nhiều", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2938:ct:9#aloin, có nhiều trong lá của rất nhiều l", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

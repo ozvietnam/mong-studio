@@ -1,0 +1,173 @@
+{
+ "goi": "g-074",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2935:ct:5#o-sulphamoylbenzene axit", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams (nhóm 29.34)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550 (các perfluorooctane sulphonamide)."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2935:ct:6#p-sulphamoylbenzylamine", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams (nhóm 29.34)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2935:ct:7#p-aminobenzenesulphonamide (h2nc6h4so2nh", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams (nhóm 29.34)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2935:ct:8#p-aminobenzenesulphonacetamide", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams (nhóm 29.34)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2935:ct:9#sildenafil citrate", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams (nhóm 29.34)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2936:ct:101#vitamin d4 hoặc 22, 23 - dihydroergoster", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Đã hoạt hóa/chiếu xạ có hoạt tính vitamin D, không thuộc các mục loại trừ (1)-(6) của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại Vitamin A (293621), B1 (293622), B2 (293623), B5 (293624), B6 (293625), B12 (293626), C (293627), E (293628)."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2936:ct:102#vitamin d5 hoặc 7-dehydro-β-sitosterol đ", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2936:ct:105#vitamin e hoặc (d - và dl) α-tocopherol", "ketQua": "CHOT_8", "ma": "29362800",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293628", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293627 và 293629."},
+    {"bac": 8, "chon": "29362800", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293628."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2936:ct:105#β- and γ-tocopherol", "ketQua": "CHOT_8", "ma": "29362800",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293628", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293627 và 293629."},
+    {"bac": 8, "chon": "29362800", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293628."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2936:ct:106#α-tocopheryl acetate và α-tocopheryl hyd", "ketQua": "CHOT_8", "ma": "29362800",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293628", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293627 và 293629."},
+    {"bac": 8, "chon": "29362800", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293628."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2936:ct:107#disodium α-tocopheryl phosphate", "ketQua": "CHOT_8", "ma": "29362800",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293628", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293627 và 293629."},
+    {"bac": 8, "chon": "29362800", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293628."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2936:ct:108#tocopheryl diaminoacetate", "ketQua": "CHOT_8", "ma": "29362800",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293628", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293627 và 293629."},
+    {"bac": 8, "chon": "29362800", "trich": "- - Vitamin E và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293628."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2936:ct:111#vitamin h hoặc biotin", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2936:ct:112#biotin methyl este", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2936:ct:115#vitamin k1", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2936:ct:122#nicotinic axit (inn) (pyridine-β-carboxy", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Axit nicotinic được xếp vào nhóm 29.36 (loại trừ khỏi nhóm 29.33)."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2936:ct:123#natri nicotinate", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2936:ct:124#canxi nicotinate", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2936:ct:125#nicotinamide (inn) (amit nicotinic axit,", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2936:ct:126#nicotinamide hydrochloride", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2936:ct:127#nicotinomorpholide", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2936:ct:137#các chất tổng hợp thay thế cho vitamin", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(2) Các chất tổng hợp thay thế cho vitamin: [nhom:2936:ct:138] (a) Vitamin K3: menadione, menaphthone, methylnaphthone hoặc 2-methyl-1,4-naphthoquinone; muối natri của dẫn xuất 2-methyl-1,4-naphthoquinone bisulphite (heading 29.14); Menadiol hoặc 1,4-dihydroxy-2-methyl- naphthalene (heading 29.07).", "daLoai": "Bị loại trừ khỏi nhóm 29.36, phân loại theo nhóm cấu tạo hóa học (29.07, 29.14, 29.21, 29.22, 29.30, 29.41)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2936:ct:143#sterold, trừ ergosterol", "ketQua": "LOAI_TRU", "ma": "2906",
+   "vet": [
+    {"bac": 4, "chon": "2906", "trich": "(3) Sterold, trừ ergosterol: cholesterol, sitosterol, stigmasterol và sterols thu được trong quá trình điều chế vitamin D2 (tachysterol, lumisterol, toxisterol, suprasterol) (nhóm 29.06).", "daLoai": "Bị loại trừ khỏi nhóm 29.36 sang nhóm 29.06."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2936:ct:144#các loại thuốc thuộc nhóm 30", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(4) Các loại thuốc thuộc nhóm 30.03 hoặc 30.04", "daLoai": "Bị loại trừ khỏi nhóm 29.36 sang nhóm 30.03 hoặc 30.04."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2936:ct:145#xanthophyll, carotenoid có nguồn gốc tự ", "ketQua": "LOAI_TRU", "ma": "3203",
+   "vet": [
+    {"bac": 4, "chon": "3203", "trich": "(5) Xanthophyll, carotenoid có nguồn gốc tự nhiên (nhóm 32.03).", "daLoai": "Bị loại trừ khỏi nhóm 29.36 sang nhóm 32.03."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

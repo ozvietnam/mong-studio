@@ -1,0 +1,113 @@
+{
+ "goi": "g-081",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2939:ct:54#scopolamine (hyoscine), có trong nhiều l", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(9) Scopolamine (hyoscine), có trong nhiều loại cây của họ cà Datura genus; dạng syro lỏng không màu hoặc tinh thể không màu.", "daLoai": "Loại các nhóm hóa chất đầu Chương 29 và nhóm 30.03, 30.04 (dạng pha trộn/đóng gói liều lượng)"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391 (thuốc phiện), 293920 (canh-ki-na), 293930 (cafein), 29394 (ephedra), 29395 (theophylline/aminophylline), 29396 (cựa lúa mạch), 293980 (không gốc thực vật); dưới 29397 loại 293972 (Cocaine, ecgonine)"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một phân nhóm 8 số duy nhất dưới 293979"}
+  ], "giaDinh": ["alkaloit không pha trộn hoặc muối tinh khiết, chưa đóng gói làm thuốc bán lẻ/liều lượng (30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2939:ct:55#colchicine, tìm thấy trong cây ớt (colch", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(10) Colchicine, tìm thấy trong cây ớt (Colchicum autumnale). Dạng khối dính, bột, tinh thể hoặc vẩy màu vàng; dùng trong y học; rất độc.", "daLoai": "Loại các nhóm khác Chương 29 và 30.03, 30.04"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972 (Cocaine, ecgonine)"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["dạng nguyên chất chưa pha trộn thành thuốc 30.03/30.04"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2939:ct:56#bột trắng vô định hình", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(11) Vertrine, là một hỗn hợp tự nhiên của các alkaloit được chiết xuất từ hạt sabadilla; bột trắng vô định hình; hút ẩm, kích thích và làm hắt hơi; độc; được sử dụng trong y học.", "daLoai": "Chú giải gốc ở 29.39 nhưng tên hàng chỉ mô tả trạng thái vật lý"}
+  ], "giaDinh": [], "cauHoi": "Hàng hóa cụ thể là alkaloit nào (tên hóa học/nguồn gốc thực vật hay phi thực vật) và có phải dạng nguyên chất chưa pha chế thuốc không?", "thieu": "Tên hợp chất/alkaloit cụ thể (mô tả chỉ nêu dạng bột trắng vô định hình)"},
+  {"stt": 4, "id": "nhom:2939:ct:56#hút ẩm, kích thích và làm hắt hơi", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(11) Vertrine, là một hỗn hợp tự nhiên của các alkaloit được chiết xuất từ hạt sabadilla; bột trắng vô định hình; hút ẩm, kích thích và làm hắt hơi; độc; được sử dụng trong y học.", "daLoai": "Mô tả chỉ nêu tính chất vật lý/sinh lý"}
+  ], "giaDinh": [], "cauHoi": "Tên gọi cụ thể của alkaloit hoặc hợp chất hóa học là gì?", "thieu": "Tên hóa chất/alkaloit cụ thể (chỉ nêu tính chất hút ẩm, kích thích và làm hắt hơi)"},
+  {"stt": 5, "id": "nhom:2939:ct:56#vertrine, là một hỗn hợp tự nhiên của cá", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(11) Vertrine, là một hỗn hợp tự nhiên của các alkaloit được chiết xuất từ hạt sabadilla", "daLoai": "Theo ct:2, hỗn hợp alkaloit tự nhiên như veratrine thuộc 29.39; loại hỗn hợp chủ định/chế phẩm (30.03, 30.04)"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972 (Cocaine, ecgonine)"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["hỗn hợp alkaloit tự nhiên từ hạt sabadilla, chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2939:ct:56#được sử dụng trong y học", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(11) Vertrine, là một hỗn hợp tự nhiên của các alkaloit được chiết xuất từ hạt sabadilla; bột trắng vô định hình; hút ẩm, kích thích và làm hắt hơi; độc; được sử dụng trong y học.", "daLoai": "Chỉ nêu công dụng y học"}
+  ], "giaDinh": [], "cauHoi": "Tên hợp chất/alkaloit cụ thể là gì và có đóng gói thành thuốc (30.03/30.04) hay không?", "thieu": "Tên alkaloit cụ thể và dạng trình bày"},
+  {"stt": 7, "id": "nhom:2939:ct:56#độc", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(11) Vertrine, là một hỗn hợp tự nhiên của các alkaloit được chiết xuất từ hạt sabadilla; bột trắng vô định hình; hút ẩm, kích thích và làm hắt hơi; độc; được sử dụng trong y học.", "daLoai": "Chỉ nêu tính chất độc"}
+  ], "giaDinh": [], "cauHoi": "Tên alkaloit cụ thể và nguồn gốc của chất này là gì?", "thieu": "Tên chất cụ thể (chỉ có từ 'độc')"},
+  {"stt": 8, "id": "nhom:2939:ct:57#cevadine, tương tự veratrine kết tinh", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(12) Cevadine, tương tự veratrine kết tinh.", "daLoai": "Loại các nhóm khác Chương 29 và chế phẩm thuốc Chương 30"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972 (Cocaine, ecgonine)"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit nguồn thực vật (họ veratrine), chưa đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2939:ct:58#cocain, dạng tinh thể", "ketQua": "CHOT_8", "ma": "29397200", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(13) Cocain, dạng tinh thể; được chiết xuất từ lá của một số loài coca, đặc biệt là Erythorexylin coca; cũng thu được từ tổng hợp.", "daLoai": "Loại các nhóm khác Chương 29 và chế phẩm thuốc Chương 30"},
+   {"bac": 6, "chon": "293972", "trich": "- - Cocaine, ecgonine; các muối, este và các dẫn xuất khác của chúng", "daLoai": "29391..29396, 293980; dưới 29397 loại 293979 (Loại khác)"},
+   {"bac": 8, "chon": "29397200", "trich": "- - Cocaine, ecgonine; các muối, este và các dẫn xuất khác của chúng", "daLoai": "Chỉ có một mã 8 số dưới 293972"}
+  ], "giaDinh": ["không pha trộn thành thuốc 30.03/30.04"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2939:ct:58#cũng thu được từ tổng hợp", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(13) Cocain, dạng tinh thể; được chiết xuất từ lá của một số loài coca, đặc biệt là Erythorexylin coca; cũng thu được từ tổng hợp.", "daLoai": "Chỉ nêu phương pháp điều chế tổng hợp"}
+  ], "giaDinh": [], "cauHoi": "Tên hợp chất alkaloit cụ thể là gì?", "thieu": "Tên hóa chất/alkaloit cụ thể"},
+  {"stt": 11, "id": "nhom:2939:ct:58#được chiết xuất từ lá của một số loài co", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "được chiết xuất từ lá của một số loài coca, đặc biệt là Erythorexylin coca", "daLoai": "Mô tả nguồn gốc chiết xuất từ lá coca, chưa nêu tên hợp chất (cocain, ecgonin hay cao chiết 13.02)"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm cụ thể là cocain/alkaloit tinh khiết hay cao chiết thực vật (nhóm 13.02)?", "thieu": "Tên chất cụ thể và mức độ tinh chế"},
+  {"stt": 12, "id": "nhom:2939:ct:59#emetine, có trong rễ cây hoàng liên (ura", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(14) Emetine, có trong rễ cây hoàng liên (Uragoga ipecacuanha).", "daLoai": "Loại các nhóm khác Chương 29 và chế phẩm thuốc Chương 30"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972 (Cocaine, ecgonine)"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2939:ct:61#theobromine, được chiết ra từ cacao và c", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(16) Theobromine, được chiết ra từ cacao và cũng thu được từ tổng hợp.", "daLoai": "Nêu đích danh trong mục (H) Các alkaloit khác có nguồn gốc thực vật khác của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396 (loại cafein 293930 và theophylline/aminophylline 29395), 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["dạng nguyên chất chưa đóng gói bán lẻ/liều lượng làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2939:ct:62#dạng tinh thể", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(17) Piperine, được chiết ra từ Piper nigrum; dạng tinh thể.", "daLoai": "Tên hàng chỉ ghi trạng thái vật lý"}
+  ], "giaDinh": [], "cauHoi": "Tên hợp chất alkaloit cụ thể ở dạng tinh thể này là gì?", "thieu": "Tên hóa chất/alkaloit cụ thể"},
+  {"stt": 15, "id": "nhom:2939:ct:62#piperine, được chiết ra từ piper nigrum", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(17) Piperine, được chiết ra từ Piper nigrum; dạng tinh thể.", "daLoai": "Loại các nhóm khác Chương 29 và chế phẩm thuốc Chương 30"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha trộn thành thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2939:ct:63#coniine, có trong conium (cây độc cần) v", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(18) Coniine, có trong conium (cây độc cần) và cũng thu được từ tổng hợp.", "daLoai": "Loại các nhóm khác Chương 29 và chế phẩm thuốc Chương 30"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2939:ct:64#curarine, chiết xuất từ nhựa cây độc", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(19) Curarine, chiết xuất từ nhựa cây độc; dùng trong y học.", "daLoai": "Loại các nhóm khác Chương 29 và chế phẩm thuốc Chương 30"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit nguyên chất hoặc hỗn hợp tự nhiên, chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2939:ct:64#dùng trong y học", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(19) Curarine, chiết xuất từ nhựa cây độc; dùng trong y học.", "daLoai": "Chỉ nêu công dụng y học"}
+  ], "giaDinh": [], "cauHoi": "Tên hợp chất/alkaloit cụ thể là gì và trạng thái đóng gói ra sao?", "thieu": "Tên hóa chất/alkaloit cụ thể"},
+  {"stt": 19, "id": "nhom:2939:ct:65#porphyrine (alkaloit)", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(20) Porphyrine (alkaloit).", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2939:ct:66#tomatine", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(21) Tomatine.", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2939:ct:67#alkaloit tannate (chelidonine tannate, c", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(22) Alkaloit tannate (chelidonine tannate, colchicine tannate, pelletierine tannate,...).", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật và muối của chúng"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["muối tannate của các alkaloit nguồn thực vật nêu tại ví dụ, chưa pha chế thành thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2939:ct:68#hydrastine", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(23) Hydrastine.", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2939:ct:69#hydrastinine", "ketQua": "CHOT_8", "ma": "29397900", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(24) Hydrastinine.", "daLoai": "Thuộc mục (H) alkaloit nguồn thực vật của 29.39"},
+   {"bac": 6, "chon": "293979", "trich": "- - Loại khác", "daLoai": "29391..29396, 293980; dưới 29397 loại 293972"},
+   {"bac": 8, "chon": "29397900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 293979"}
+  ], "giaDinh": ["alkaloit chưa pha chế/đóng gói bán lẻ làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2939:ct:7#diacetylmorphine (heroin), dạng bột kết ", "ketQua": "CHOT_8", "ma": "29391190", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(3) Diacetylmorphine (heroin), dạng bột kết tinh màu trắng; được dùng làm thuốc giảm đau thay cho codeine và morphine.", "daLoai": "Thuộc mục (A) Các alkaloit của thuốc phiện và các dẫn xuất của chúng"},
+   {"bac": 6, "chon": "293911", "trich": "- - Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng:", "daLoai": "293920..293980; dưới 29391 loại 293919 (Loại khác)"},
+   {"bac": 8, "chon": "29391190", "trich": "- - - Loại khác", "daLoai": "29391110 (Cao thuốc phiện và muối của chúng)"}
+  ], "giaDinh": ["không pha trộn hoặc đóng gói theo liều lượng làm thuốc (30.03/30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2939:ct:7#được dùng làm thuốc giảm đau thay cho co", "ketQua": "DUNG_HOI", "ma": "2939", "vet": [
+   {"bac": 4, "chon": "2939", "trich": "(3) Diacetylmorphine (heroin), dạng bột kết tinh màu trắng; được dùng làm thuốc giảm đau thay cho codeine và morphine.", "daLoai": "Tên hàng chỉ nêu công dụng giảm đau"}
+  ], "giaDinh": [], "cauHoi": "Tên hợp chất cụ thể là gì (ví dụ diacetylmorphine hay chất khác) và có đóng gói thành thuốc bán lẻ không?", "thieu": "Tên hóa chất cụ thể và dạng trình bày"}
+ ]
+}

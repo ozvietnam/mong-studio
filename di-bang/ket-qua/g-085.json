@@ -1,0 +1,108 @@
+{
+ "goi": "g-085",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3101:ct:10#các sản phẩm thu được từ việc xử lý da t", "ketQua": "CHOT_8", "ma": "31010092", "vet": [
+   {"bac": 4, "chon": "3101", "trich": "(5) Các sản phẩm thu được từ việc xử lý da thuộc với axit sulphuric.", "daLoai": "Loại da vụn/bột da chưa xử lý làm phân bón (41.15) và dạng viên/đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310100", "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật", "daLoai": "Nhóm 31.01 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "31010092", "trich": "- - Nguồn gốc từ động vật (trừ phân chim, dơi), đã qua xử lý hóa học", "daLoai": "31010010 (Nguồn gốc chỉ từ thực vật); dưới 3101009 loại 31010099 (Loại khác)"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:3101:ct:12#các loại cặn của quá trình tẩy sạch len", "ketQua": "DUNG_HOI", "ma": "310100", "vet": [
+   {"bac": 4, "chon": "3101", "trich": "(7) Các loại cặn của quá trình tẩy sạch len.", "daLoai": "Loại sản phẩm dạng viên/đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310100", "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật", "daLoai": "Chỉ có một phân nhóm 6 số; ở bậc 8 chưa rõ cặn len có qua xử lý hóa học hay chưa để phân biệt 31010092 và 31010099"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói <= 10 kg (31.05)"], "cauHoi": "Cặn quá trình tẩy sạch len đã qua xử lý hóa học (31010092) hay chưa qua xử lý hóa học (31010099)?", "thieu": "Tình trạng có qua xử lý hóa học hay không"},
+  {"stt": 3, "id": "nhom:3101:ct:13#các hỗn hợp của máu khô và bột xương", "ketQua": "DUNG_HOI", "ma": "310100", "vet": [
+   {"bac": 4, "chon": "3101", "trich": "(8) Các hỗn hợp của máu khô và bột xương.", "daLoai": "Loại máu động vật riêng lẻ (05.11), bột xương riêng lẻ (Chương 5) và dạng đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310100", "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật", "daLoai": "Ở bậc 8 chưa rõ hỗn hợp này có qua xử lý hóa học không (31010092 vs 31010099)"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói <= 10 kg (31.05)"], "cauHoi": "Hỗn hợp máu khô và bột xương này chỉ pha trộn cơ học (31010099) hay đã qua xử lý hóa học (31010092)?", "thieu": "Tình trạng có qua xử lý hóa học hay không"},
+  {"stt": 4, "id": "nhom:3101:ct:14#bùn cống đã ổn định từ những nhà máy xử ", "ketQua": "CHOT_8", "ma": "31010099", "vet": [
+   {"bac": 4, "chon": "3101", "trich": "(9) Bùn cống đã ổn định từ những nhà máy xử lý nước đô thị.", "daLoai": "Loại bùn chứa kim loại nặng nồng độ cao không phù hợp làm phân bón (38.25) hoặc trộn phân hóa học/nitrat (31.05)"},
+   {"bac": 6, "chon": "310100", "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "31010099", "trich": "- - Loại khác", "daLoai": "31010010 (nguồn gốc chỉ từ thực vật); dưới 3101009 loại 31010092 (nguồn gốc từ động vật đã qua xử lý hóa học)"}
+  ], "giaDinh": ["phù hợp dùng làm phân bón (không thuộc 38.25), không pha trộn phân khoáng/hóa học và không đóng gói <= 10 kg"], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:3101:ct:8#những sản phẩm thực vật bị mục thối, chỉ", "ketQua": "CHOT_8", "ma": "31010010", "vet": [
+   {"bac": 4, "chon": "3101", "trich": "(3) Những sản phẩm thực vật bị mục thối, chỉ phù hợp cho sử dụng làm phân bón.", "daLoai": "Loại sản phẩm dạng viên/đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310100", "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "31010010", "trich": "- Nguồn gốc chỉ từ thực vật", "daLoai": "3101009 (Loại khác)"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:3101:ct:9#phân chim đã phân hủy", "ketQua": "CHOT_8", "ma": "31010099", "vet": [
+   {"bac": 4, "chon": "3101", "trich": "(4) Phân chim đã phân hủy.", "daLoai": "Loại sản phẩm dạng viên/đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310100", "trich": "Phân bón gốc thực vật hoặc động vật, đã hoặc chưa pha trộn với nhau hoặc qua xử lý hóa học; phân bón sản xuất bằng cách pha trộn hoặc xử lý hóa học các sản phẩm động vật hoặc thực vật", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "31010099", "trich": "- - Loại khác", "daLoai": "31010010 (nguồn gốc chỉ từ thực vật); dưới 3101009 loại 31010092 (đã loại trừ phân chim, dơi)"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:3102:ct:10#ure (diamit của axít carbonic), tinh khi", "ketQua": "CHOT_8", "ma": "31021000", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(8) Ure (diamit của axít carbonic), tinh khiết hoặc không tinh khiết.", "daLoai": "Loại dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310210", "trich": "- Urê, có hoặc không ở trong dung dịch nước", "daLoai": "31022..310290"},
+   {"bac": 8, "chon": "31021000", "trich": "- Urê, có hoặc không ở trong dung dịch nước", "daLoai": "Chỉ có một mã 8 số dưới 310210"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:3102:ct:3#nitrat natri, tinh khiết hoặc không tinh", "ketQua": "CHOT_8", "ma": "31025000", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(1) Nitrat natri, tinh khiết hoặc không tinh khiết.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310250", "trich": "- Natri nitrat", "daLoai": "310210, 31022, 310230, 310240, 310260, 310280, 310290"},
+   {"bac": 8, "chon": "31025000", "trich": "- Natri nitrat", "daLoai": "Chỉ có một mã 8 số dưới 310250"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:3102:ct:4#amoni nitrat, tinh khiết hoặc không tinh", "ketQua": "CHOT_8", "ma": "31023000", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(2) Amoni nitrat, tinh khiết hoặc không tinh khiết.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310230", "trich": "- Amoni nitrat, có hoặc không ở trong dung dịch nước", "daLoai": "310210, 31022, 310240, 310250, 310260, 310280, 310290"},
+   {"bac": 8, "chon": "31023000", "trich": "- Amoni nitrat, có hoặc không ở trong dung dịch nước", "daLoai": "Chỉ có một mã 8 số dưới 310230"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:3102:ct:5#muối kép, (tinh khiết hoặc không tinh kh", "ketQua": "CHOT_8", "ma": "31022900", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(3) Muối kép, (tinh khiết hoặc không tinh khiết) của amoni sulphat và amoni nitrat.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310229", "trich": "- - Loại khác", "daLoai": "310210, 310230..310290; dưới 31022 loại 310221 (Amoni sulphat)"},
+   {"bac": 8, "chon": "31022900", "trich": "- - Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 310229"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:3102:ct:6#amoni sulphat, tinh khiết hoặc không tin", "ketQua": "CHOT_8", "ma": "31022100", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(4) Amoni sulphat, tinh khiết hoặc không tinh khiết.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310221", "trich": "- - Amoni sulphat", "daLoai": "310210, 310230..310290; dưới 31022 loại 310229 (Loại khác)"},
+   {"bac": 8, "chon": "31022100", "trich": "- - Amoni sulphat", "daLoai": "Chỉ có một mã 8 số dưới 310221"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:3102:ct:7#muối kép, (tinh khiết không tinh khiết) ", "ketQua": "CHOT_8", "ma": "31026000", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(5) Muối kép, (tinh khiết không tinh khiết) hoặc hỗn hợp canxi nitrat và amoni nitrat.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310260", "trich": "- Muối kép và hỗn hợp của canxi nitrat và amoni nitrat", "daLoai": "310210..310250, 310280, 310290"},
+   {"bac": 8, "chon": "31026000", "trich": "- Muối kép và hỗn hợp của canxi nitrat và amoni nitrat", "daLoai": "Chỉ có một mã 8 số dưới 310260"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:3102:ct:8#muối kép, (tinh khiết hoặc không tinh kh", "ketQua": "CHOT_8", "ma": "31029000", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(6) Muối kép, (tinh khiết hoặc không tinh khiết) hoặc hỗn hợp canxi nitrat và magie nitrat.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310290", "trich": "- Loại khác, kể cả hỗn hợp chưa được chi tiết trong các phân nhóm trước", "daLoai": "310210..310280"},
+   {"bac": 8, "chon": "31029000", "trich": "- Loại khác, kể cả hỗn hợp chưa được chi tiết trong các phân nhóm trước", "daLoai": "Chỉ có một mã 8 số dưới 310290"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:3102:ct:9#canxi xianamit, tinh khiết hoặc không ti", "ketQua": "CHOT_8", "ma": "31029000", "vet": [
+   {"bac": 4, "chon": "3102", "trich": "(7) Canxi xianamit, tinh khiết hoặc không tinh khiết hoặc đã được xử lý với dầu.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310290", "trich": "- Loại khác, kể cả hỗn hợp chưa được chi tiết trong các phân nhóm trước", "daLoai": "310210..310280"},
+   {"bac": 8, "chon": "31029000", "trich": "- Loại khác, kể cả hỗn hợp chưa được chi tiết trong các phân nhóm trước", "daLoai": "Chỉ có một mã 8 số dưới 310290"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:3103:ct:3#các loại supephosphat (đơn, kép hoặc ba)", "ketQua": "DUNG_HOI", "ma": "3103", "vet": [
+   {"bac": 4, "chon": "3103", "trich": "(1) Các loại supephosphat (đơn, kép hoặc ba) (phosphat tan được).", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05); trong nhóm 31.03 chưa rõ hàm lượng P2O5 (>=35% thuộc 310311 hay <35% thuộc 310319) và công dụng làm thức ăn chăn nuôi hay loại khác"}
+  ], "giaDinh": [], "cauHoi": "Hàm lượng diphosphorus pentaoxide (P2O5) có từ 35% trở lên tính theo trọng lượng không, có dùng làm thức ăn chăn nuôi không và có đóng gói <= 10 kg không?", "thieu": "Hàm lượng P2O5 (%), công dụng thức ăn chăn nuôi và quy cách đóng gói"},
+  {"stt": 16, "id": "nhom:3103:ct:5#các loại phosphat tự nhiên thuộc nhóm 25", "ketQua": "CHOT_8", "ma": "31039010", "vet": [
+   {"bac": 4, "chon": "3103", "trich": "(3) Các loại phosphat tự nhiên thuộc nhóm 25.10, đã nung hoặc xử lý bằng nhiệt để loại bỏ các tạp chất.", "daLoai": "Loại dạng chưa nung (25.10) và dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310390", "trich": "- Loại khác:", "daLoai": "31031 (Supephosphat)"},
+   {"bac": 8, "chon": "31039010", "trich": "- - Phân phosphat đã nung (SEN)", "daLoai": "31039090 (Loại khác)"}
+  ], "giaDinh": ["đã nung hoặc xử lý nhiệt để loại tạp chất (thuộc 31.03), không ở dạng viên hoặc đóng gói <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:3104:ct:4#kali sulphat, tinh khiết hoặc không", "ketQua": "CHOT_8", "ma": "31043000", "vet": [
+   {"bac": 4, "chon": "3104", "trich": "(2) Kali sulphat, tinh khiết hoặc không.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310430", "trich": "- Kali sulphat", "daLoai": "310420 (Kali clorua), 310490 (Loại khác)"},
+   {"bac": 8, "chon": "31043000", "trich": "- Kali sulphat", "daLoai": "Chỉ có một mã 8 số dưới 310430"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:3104:ct:5#các loại muối kali tự nhiên dạng thô (ca", "ketQua": "CHOT_8", "ma": "31049000", "vet": [
+   {"bac": 4, "chon": "3104", "trich": "(3) Các loại muối kali tự nhiên dạng thô (carnalit, kainit, sylvit,…).", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310490", "trich": "- Loại khác", "daLoai": "310420 (Kali clorua), 310430 (Kali sulphat)"},
+   {"bac": 8, "chon": "31049000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 310490"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:3104:ct:6#magie kali sufat, tinh khiết hoặc không ", "ketQua": "CHOT_8", "ma": "31049000", "vet": [
+   {"bac": 4, "chon": "3104", "trich": "(4) Magie kali sufat, tinh khiết hoặc không tinh khiết.", "daLoai": "Loại dạng viên hoặc đóng gói <= 10 kg (31.05)"},
+   {"bac": 6, "chon": "310490", "trich": "- Loại khác", "daLoai": "310420 (Kali clorua), 310430 (Kali sulphat)"},
+   {"bac": 8, "chon": "31049000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 310490"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (31.05)"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:3105:ct:12#cả hai quá trình trộn và xử lý hóa học", "ketQua": "DUNG_HOI", "ma": "3105", "vet": [
+   {"bac": 4, "chon": "3105", "trich": "(3) Cả hai quá trình trộn và xử lý hóa học.", "daLoai": "Chỉ mô tả phương pháp sản xuất phân bón tổ hợp/phức hợp, chưa nêu thành phần các nguyên tố (N, P, K) và quy cách đóng gói"}
+  ], "giaDinh": [], "cauHoi": "Thành phần phân bón chứa những nguyên tố dinh dưỡng nào (N, P, K), dạng muối (nitrat/phosphat) và quy cách đóng gói ra sao?", "thieu": "Thành phần nguyên tố N/P/K và quy cách đóng gói"},
+  {"stt": 21, "id": "nhom:3105:ct:16#phân bón nitrat natri kali tự nhiên, hỗn", "ketQua": "CHOT_8", "ma": "31059000", "vet": [
+   {"bac": 4, "chon": "3105", "trich": "(2) Phân bón nitrat natri kali tự nhiên, hỗn hợp tự nhiên của nitrat natri và của nitrat kali.", "daLoai": "Thuộc nhóm 31.05 Phân bón khác (chứa N và K)"},
+   {"bac": 6, "chon": "310590", "trich": "- Loại khác", "daLoai": "310510 (dạng viên/<=10kg), 310520 (N+P+K), 310530 (DAP), 310540 (MAP), 31055 (N+P), 310560 (P+K)"},
+   {"bac": 8, "chon": "31059000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 310590"}
+  ], "giaDinh": ["không ở dạng viên hoặc đóng gói trọng lượng cả bì <= 10 kg (310510)"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:3105:ct:17#hỗn hợp phân bón từ động vật và thực vật", "ketQua": "DUNG_HOI", "ma": "3105", "vet": [
+   {"bac": 4, "chon": "3105", "trich": "(3) Hỗn hợp phân bón từ động vật và thực vật với phân hóa học hay phân khoáng.", "daLoai": "Thuộc nhóm 31.05 nhưng chưa rõ thành phần các nguyên tố (N, P, K) và có ở dạng viên hoặc đóng gói <= 10 kg (310510) hay không"}
+  ], "giaDinh": [], "cauHoi": "Hỗn hợp có đóng gói trọng lượng cả bì <= 10 kg hoặc ở dạng viên (310510) không, và chứa những nguyên tố dinh dưỡng nào (N, P, K)?", "thieu": "Quy cách đóng gói/hình dạng và thành phần N/P/K"}
+ ]
+}

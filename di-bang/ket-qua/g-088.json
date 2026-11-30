@@ -1,0 +1,93 @@
+{
+ "goi": "g-088",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3301:ct:4#ép (như là, tinh dầu chanh từ vỏ chanh)", "ketQua": "DUNG_HOI", "ma": "3301", "vet": [
+   {"bac": 4, "chon": "3301", "trich": "(1) Ép (như là, tinh dầu chanh từ vỏ chanh).", "daLoai": "Mô tả chỉ nêu phương pháp sản xuất (ép), chưa xác định loại quả/thực vật cụ thể của tinh dầu để chọn phân nhóm 3301.12, 3301.13, 3301.19 hay 3301.29"}
+  ], "giaDinh": [], "cauHoi": "Tinh dầu ép này được chiết xuất từ loại quả/cây nào (cam 330112, chanh 330113, cam quýt khác 330119 hay loài thực vật khác 330129)?", "thieu": "Tên loài thực vật/quả nguồn gốc của tinh dầu"},
+  {"stt": 2, "id": "nhom:3301:ct:5#chưng cất hơi nước", "ketQua": "DUNG_HOI", "ma": "3301", "vet": [
+   {"bac": 4, "chon": "3301", "trich": "(2) Chưng cất hơi nước.", "daLoai": "Mô tả chỉ nêu phương pháp chưng cất hơi nước, chưa nêu tên tinh dầu hoặc phần cất có nước cụ thể"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm thu được bằng chưng cất hơi nước là tinh dầu của loài cây nào (bạc hà, sả, quế, đinh hương...) hay nước cất tinh dầu (33019010/33019090)?", "thieu": "Tên sản phẩm tinh dầu/nước cất cụ thể và nguồn thực vật"},
+  {"stt": 3, "id": "nhom:3302:ct:2#các hỗn hợp của các tinh dầu", "ketQua": "DUNG_HOI", "ma": "3302", "vet": [
+   {"bac": 4, "chon": "3302", "trich": "(1) Các hỗn hợp của các tinh dầu", "daLoai": "Thuộc nhóm 33.02 dùng làm nguyên liệu thô công nghiệp; chưa rõ dùng trong công nghiệp thực phẩm/đồ uống (330210) hay ngành khác như nước hoa/xà phòng (330290)"}
+  ], "giaDinh": [], "cauHoi": "Hỗn hợp tinh dầu này dùng trong công nghiệp thực phẩm hoặc đồ uống (330210, có chứa cồn không) hay dùng cho ngành nước hoa, mỹ phẩm, xà phòng (33029000)?", "thieu": "Ngành công nghiệp sử dụng và thành phần cồn"},
+  {"stt": 4, "id": "nhom:3302:ct:3#các hỗn hợp của các chất tựa nhựa", "ketQua": "DUNG_HOI", "ma": "3302", "vet": [
+   {"bac": 4, "chon": "3302", "trich": "(2) Các hỗn hợp của các chất tựa nhựa.", "daLoai": "Thuộc nhóm 33.02 nhưng chưa rõ ngành công nghiệp sử dụng (thực phẩm/đồ uống 330210 vs nước hoa/khác 330290)"}
+  ], "giaDinh": [], "cauHoi": "Hỗn hợp chất tựa nhựa này dùng trong công nghiệp thực phẩm/đồ uống (330210) hay dùng trong ngành công nghiệp nước hoa, mỹ phẩm, xà phòng (33029000)?", "thieu": "Ngành công nghiệp sử dụng và có chứa cồn hay không"},
+  {"stt": 5, "id": "nhom:3302:ct:4#các hỗn hợp của các nhựa dầu đã được chi", "ketQua": "DUNG_HOI", "ma": "3302", "vet": [
+   {"bac": 4, "chon": "3302", "trich": "(3) Các hỗn hợp của các nhựa dầu đã được chiết xuất.", "daLoai": "Thuộc nhóm 33.02 nhưng cần biết mục đích sử dụng cho thực phẩm/đồ uống (330210) hay ngành khác (330290) và hàm lượng cồn"}
+  ], "giaDinh": [], "cauHoi": "Hỗn hợp nhựa dầu đã chiết xuất này dùng trong công nghiệp thực phẩm/đồ uống (330210, có chứa cồn hay không) hay ngành công nghiệp khác (33029000)?", "thieu": "Ngành công nghiệp sử dụng và thành phần cồn"},
+  {"stt": 6, "id": "nhom:3302:ct:5#các hỗn hợp của các chất thơm tổng hợp", "ketQua": "DUNG_HOI", "ma": "3302", "vet": [
+   {"bac": 4, "chon": "3302", "trich": "(4) Các hỗn hợp của các chất thơm tổng hợp.", "daLoai": "Thuộc nhóm 33.02 nhưng chưa rõ dùng trong công nghiệp thực phẩm/đồ uống (330210) hay ngành nước hoa/mỹ phẩm/khác (33029000)"}
+  ], "giaDinh": [], "cauHoi": "Hỗn hợp chất thơm tổng hợp này dùng trong công nghiệp thực phẩm/đồ uống (330210, có cồn hay không, sản xuất đồ uống có cồn không) hay ngành khác (33029000)?", "thieu": "Ngành công nghiệp sử dụng và thành phần cồn"},
+  {"stt": 7, "id": "nhom:3304:ct:3#các loại son môi và các chế phẩm khác dù", "ketQua": "CHOT_8", "ma": "33041000", "vet": [
+   {"bac": 4, "chon": "3304", "trich": "(1) Các loại son môi và các chế phẩm khác dùng để trang điểm môi.", "daLoai": "Thuộc 33.04 (loại trừ dược phẩm Chương 30)"},
+   {"bac": 6, "chon": "330410", "trich": "- Chế phẩm trang điểm môi", "daLoai": "330420 (mắt), 330430 (móng tay/chân), 33049 (Loại khác)"},
+   {"bac": 8, "chon": "33041000", "trich": "- Chế phẩm trang điểm môi", "daLoai": "Chỉ có một mã 8 số dưới 330410"}
+  ], "giaDinh": ["phù hợp để bán lẻ dùng trang điểm môi (Chú giải 3 Chương 33)"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:3305:ct:4#các chế phẩm uốn tóc hoặc duỗi tóc", "ketQua": "CHOT_8", "ma": "33052000", "vet": [
+   {"bac": 4, "chon": "3305", "trich": "(2) Các chế phẩm uốn tóc hoặc duỗi tóc.", "daLoai": "Thuộc nhóm 33.05 Chế phẩm dùng cho tóc"},
+   {"bac": 6, "chon": "330520", "trich": "- Chế phẩm uốn tóc hoặc làm duỗi tóc", "daLoai": "330510 (Dầu gội đầu), 330530 (Keo xịt tóc), 330590 (Loại khác)"},
+   {"bac": 8, "chon": "33052000", "trich": "- Chế phẩm uốn tóc hoặc làm duỗi tóc", "daLoai": "Chỉ có một mã 8 số dưới 330520"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng cho tóc (Chú giải 3 Chương 33)"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:3305:ct:5#keo xịt tóc (đôi khi gọi là “keo vuốt tó", "ketQua": "CHOT_8", "ma": "33053000", "vet": [
+   {"bac": 4, "chon": "3305", "trich": "(3) Keo xịt tóc (đôi khi gọi là “keo vuốt tóc”).", "daLoai": "Thuộc nhóm 33.05 Chế phẩm dùng cho tóc"},
+   {"bac": 6, "chon": "330530", "trich": "- Keo xịt tóc (hair lacquers)", "daLoai": "330510 (Dầu gội đầu), 330520 (Uốn/duỗi tóc), 330590 (Loại khác)"},
+   {"bac": 8, "chon": "33053000", "trich": "- Keo xịt tóc (hair lacquers)", "daLoai": "Chỉ có một mã 8 số dưới 330530"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng cho tóc"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:3305:ct:6#các chế phẩm dùng cho tóc khác, như là c", "ketQua": "CHOT_8", "ma": "33059000", "vet": [
+   {"bac": 4, "chon": "3305", "trich": "(4) Các chế phẩm dùng cho tóc khác, như là các sáp chải tóc;", "daLoai": "Thuộc 33.05 (loại chế phẩm cho lông phần khác cơ thể thuộc 33.07)"},
+   {"bac": 6, "chon": "330590", "trich": "- Loại khác", "daLoai": "330510 (Dầu gội đầu), 330520 (Uốn/duỗi tóc), 330530 (Keo xịt tóc)"},
+   {"bac": 8, "chon": "33059000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 330590"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng cho tóc"], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:3305:ct:6#các loại dầu, các loại kem (pomades) và ", "ketQua": "CHOT_8", "ma": "33059000", "vet": [
+   {"bac": 4, "chon": "3305", "trich": "các loại dầu, các loại kem (pomades) và các chất định hình;", "daLoai": "Loại sáp thơm bôi tóc từ hoa là tinh dầu cô đặc trong chất béo thuộc 33.01 (theo 3301:ct:22)"},
+   {"bac": 6, "chon": "330590", "trich": "- Loại khác", "daLoai": "330510, 330520, 330530"},
+   {"bac": 8, "chon": "33059000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 330590"}
+  ], "giaDinh": ["chế phẩm dùng cho tóc đóng gói bán lẻ (không phải tinh dầu cô đặc trong chất béo 33.01)"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:3305:ct:6#các loại thuốc nhuộm tóc và các chế phẩm", "ketQua": "CHOT_8", "ma": "33059000", "vet": [
+   {"bac": 4, "chon": "3305", "trich": "các loại thuốc nhuộm tóc và các chế phẩm tẩy màu tóc;", "daLoai": "Loại thuốc nhuộm gia dụng 32.12 (theo 3212:ct:23)"},
+   {"bac": 6, "chon": "330590", "trich": "- Loại khác", "daLoai": "330510, 330520, 330530"},
+   {"bac": 8, "chon": "33059000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 330590"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng cho tóc"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:3305:ct:6#kem nhuộm tóc", "ketQua": "CHOT_8", "ma": "33059000", "vet": [
+   {"bac": 4, "chon": "3305", "trich": "kem nhuộm tóc.", "daLoai": "Thuộc nhóm 33.05"},
+   {"bac": 6, "chon": "330590", "trich": "- Loại khác", "daLoai": "330510, 330520, 330530"},
+   {"bac": 8, "chon": "33059000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 330590"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng cho tóc"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:3306:ct:3#các loại kem đánh răng và các chế phẩm d", "ketQua": "DUNG_HOI", "ma": "330610", "vet": [
+   {"bac": 4, "chon": "3306", "trich": "(1) Các loại kem đánh răng và các chế phẩm dùng cho răng khác.", "daLoai": "Thuộc nhóm 33.06"},
+   {"bac": 6, "chon": "330610", "trich": "- Sản phẩm đánh răng:", "daLoai": "330620 (Chỉ tơ nha khoa), 330690 (Loại khác); ở bậc 8 chưa rõ là bột/bột nhão dùng ngừa bệnh cho răng (33061010) hay loại khác (33061090)"}
+  ], "giaDinh": ["đóng gói để bán lẻ"], "cauHoi": "Sản phẩm đánh răng này có phải là bột hoặc bột nhão dùng ngừa bệnh cho răng (33061010) hay kem/sản phẩm đánh răng thông thường khác (33061090)?", "thieu": "Dạng bào chế (bột/bột nhão) và công dụng ngừa bệnh cho răng"},
+  {"stt": 15, "id": "nhom:3307:ct:14#các loại thuốc làm rụng lông", "ketQua": "CHOT_8", "ma": "33079040", "vet": [
+   {"bac": 4, "chon": "3307", "trich": "(1) Các loại thuốc làm rụng lông.", "daLoai": "Thuộc nhóm 33.07 (Chú giải 33.05 loại trừ chế phẩm dùng cho lông trên các phần khác của cơ thể)"},
+   {"bac": 6, "chon": "330790", "trich": "- Loại khác:", "daLoai": "330710 (cạo râu), 330720 (khử mùi cơ thể), 330730 (tắm), 33074 (thơm/khử mùi phòng)"},
+   {"bac": 8, "chon": "33079040", "trich": "- - Nước hoa hoặc mỹ phẩm khác, kể cả chế phẩm làm rụng lông", "daLoai": "33079010 (động vật), 33079030 (khăn giấy), 33079050 (dung dịch kính áp tròng), 33079090 (Loại khác)"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng cho người"], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:3307:ct:15#các loại túi thơm chứa hương liệu thơm t", "ketQua": "CHOT_8", "ma": "33079090", "vet": [
+   {"bac": 4, "chon": "3307", "trich": "(2) Các loại túi thơm chứa hương liệu thơm từ thực vật được sử dụng làm thơm tủ đựng quần áo.", "daLoai": "Nêu đích danh trong Chú giải 4 Chương 33 và mục (V)(2) Các sản phẩm khác của nhóm 33.07"},
+   {"bac": 6, "chon": "330790", "trich": "- Loại khác:", "daLoai": "330710, 330720, 330730, 33074 (làm thơm/khử mùi phòng)"},
+   {"bac": 8, "chon": "33079090", "trich": "- - Loại khác", "daLoai": "33079010 (động vật), 33079030 (khăn/giấy), 33079040 (nước hoa/mỹ phẩm/rụng lông), 33079050 (kính áp tròng)"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng làm thơm tủ đựng quần áo"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:3307:ct:16#các loại giấy thơm và giấy đã thấm tẩm h", "ketQua": "CHOT_8", "ma": "33079030", "vet": [
+   {"bac": 4, "chon": "3307", "trich": "(3) Các loại giấy thơm và giấy đã thấm tẩm hoặc được phủ mỹ phẩm.", "daLoai": "Loại giấy thấm xà phòng/chất tẩy (34.01)"},
+   {"bac": 6, "chon": "330790", "trich": "- Loại khác:", "daLoai": "330710, 330720, 330730, 33074"},
+   {"bac": 8, "chon": "33079030", "trich": "- - Khăn và giấy, đã được thấm hoặc phủ nước hoa hoặc mỹ phẩm", "daLoai": "33079010, 33079040, 33079050, 33079090"}
+  ], "giaDinh": ["không thấm xà phòng/chất tẩy (34.01), đóng gói để bán lẻ"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:3307:ct:17#các loại dung dịch dùng cho mắt nhân tạo", "ketQua": "CHOT_8", "ma": "33079050", "vet": [
+   {"bac": 4, "chon": "3307", "trich": "(4) Các loại dung dịch dùng cho mắt nhân tạo hoặc kính áp tròng.", "daLoai": "Nêu đích danh trong Chú giải 4 Chương 33 và mục (V)(4) của nhóm 33.07"},
+   {"bac": 6, "chon": "330790", "trich": "- Loại khác:", "daLoai": "330710, 330720, 330730, 33074"},
+   {"bac": 8, "chon": "33079050", "trich": "- - Dung dịch dùng cho kính áp tròng hoặc mắt nhân tạo (SEN)", "daLoai": "33079010, 33079030, 33079040, 33079090"}
+  ], "giaDinh": ["đóng gói để bán lẻ"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:3307:ct:18#mền xơ, nỉ và các sản phẩm không dệt đã ", "ketQua": "CHOT_8", "ma": "33079090", "vet": [
+   {"bac": 4, "chon": "3307", "trich": "(5) Mền xơ, nỉ và các sản phẩm không dệt đã thấm thấm, tráng hoặc phủ nước hoa hoặc mỹ phẩm.", "daLoai": "Loại thấm xà phòng/chất tẩy (34.01)"},
+   {"bac": 6, "chon": "330790", "trich": "- Loại khác:", "daLoai": "330710, 330720, 330730, 33074"},
+   {"bac": 8, "chon": "33079090", "trich": "- - Loại khác", "daLoai": "33079010 (động vật), 33079030 (khăn và giấy), 33079040 (nước hoa/mỹ phẩm/rụng lông), 33079050 (kính áp tròng)"}
+  ], "giaDinh": ["không phải giấy/khăn (33079030) và không thấm xà phòng/chất tẩy (34.01)"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:3307:ct:19#các chế phẩm vệ sinh dùng cho động vật, ", "ketQua": "CHOT_8", "ma": "33079010", "vet": [
+   {"bac": 4, "chon": "3307", "trich": "(6) Các chế phẩm vệ sinh dùng cho động vật, như dầu gội cho chó, và nước để làm mượt lông chim.", "daLoai": "Loại dược phẩm thú y (Chương 30)"},
+   {"bac": 6, "chon": "330790", "trich": "- Loại khác:", "daLoai": "330710, 330720, 330730, 33074"},
+   {"bac": 8, "chon": "33079010", "trich": "- - Chế phẩm vệ sinh động vật", "daLoai": "33079030, 33079040, 33079050, 33079090"}
+  ], "giaDinh": ["đóng gói để bán lẻ dùng vệ sinh cho động vật"], "cauHoi": "", "thieu": ""}
+ ]
+}

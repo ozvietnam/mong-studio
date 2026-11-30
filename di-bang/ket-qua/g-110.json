@@ -1,0 +1,190 @@
+{
+ "goi": "g-110",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4901:ct:11#sách tranh có gáy (trừ sách tranh cho tr",
+   "ketQua": "DUNG_HOI",
+   "ma": "490199",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4901",
+     "trich": "(2) Sách tranh có gáy (trừ sách tranh cho trẻ em thuộc nhóm 49.03).",
+     "daLoai": "Chú giải chi tiết 49.01 mục (2) gọi đích danh sách tranh có gáy (loại trừ sách tranh trẻ em nhóm 49.03 và ấn phẩm quảng cáo nhóm 49.11)."
+    },
+    {
+     "bac": 6,
+     "chon": "490199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Sách có gáy nên loại 490110 (- Dạng tờ đơn, có hoặc không gấp), vào dòng trung gian 49019 (- Loại khác:); loại 490191 (- - Từ điển và bộ bách khoa toàn thư, và các phụ trương của chúng)."
+    }
+   ],
+   "giaDinh": [
+    "không phải sách tranh trẻ em thuộc nhóm 49.03 và không phải ấn phẩm quảng cáo thương mại thuộc nhóm 49.11"
+   ],
+   "cauHoi": "Sách tranh có gáy này thuộc loại sách giáo dục, kỹ thuật, khoa học, lịch sử hoặc văn hóa (4901.99.10) hay loại khác (4901.99.90)?",
+   "thieu": "lĩnh vực nội dung của sách (giáo dục/kỹ thuật/khoa học/lịch sử/văn hóa hay loại khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4901:ct:12#bộ sưu tập các tái bản đã in của tác phẩ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4901",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4901",
+     "trich": "(3) Bộ sưu tập các tái bản đã in của tác phẩm nghệ thuật, tranh vẽ..., đi kèm theo một văn bản liên quan (ví dụ, tiểu sử của nghệ sỹ), có trang được đánh số và phù hợp để đóng gáy.",
+     "daLoai": "Chú giải 4(a) Chương 49 và Chú giải chi tiết 49.01 mục (3) gọi đích danh; loại trừ tranh ảnh in rời không kèm lời đề mục (49.11)."
+    }
+   ],
+   "giaDinh": [
+    "có kèm văn bản liên quan và đánh số trang phù hợp để đóng gáy (không phải tranh ảnh không kèm lời đề mục nhóm 49.11)"
+   ],
+   "cauHoi": "Bộ sưu tập này được trình bày ở dạng tờ đơn rời chưa đóng gáy (4901.10.00) hay đã đóng tập/quyển (4901.99.10 nếu là sách văn hóa/lịch sử/giáo dục, hoặc 4901.99.90)?",
+   "thieu": "quy cách trình bày (tờ đơn rời hay đóng tập) và phân loại nội dung sách nếu đóng tập"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4909:ct:6#thiếp nô-en, năm mới, sinh nhật, hoặc cá",
+   "ketQua": "CHOT_8",
+   "ma": "49090000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4909",
+     "trich": "(2) Thiếp Nô-en, Năm mới, sinh nhật, hoặc các thiếp tương tự.",
+     "daLoai": "Chú giải chi tiết 49.09 mục (2) gọi đích danh; loại trừ thiếp dưới dạng lịch thuộc nhóm 49.10."
+    },
+    {
+     "bac": 6,
+     "chon": "490900",
+     "trich": "Bưu thiếp in hoặc bưu ảnh; các loại thiếp in sẵn chứa lời chúc, thông điệp hoặc thông báo, có hoặc không có minh họa, có hoặc không có phong bì kèm theo hoặc phụ kiện trang trí",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 49.09."
+    },
+    {
+     "bac": 8,
+     "chon": "49090000",
+     "trich": "Bưu thiếp in hoặc bưu ảnh; các loại thiếp in sẵn chứa lời chúc, thông điệp hoặc thông báo, có hoặc không có minh họa, có hoặc không có phong bì kèm theo hoặc phụ kiện trang trí",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4909.00."
+    }
+   ],
+   "giaDinh": [
+    "là thiếp in sẵn chứa lời chúc/thông điệp/thông báo (không phải dưới dạng lịch thuộc nhóm 49.10)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4911:ct:10#sơ đồ và biểu đồ giảng dạy giải phẫu, th",
+   "ketQua": "DUNG_HOI",
+   "ma": "491191",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4911",
+     "trich": "(5) Sơ đồ và biểu đồ giảng dạy giải phẫu, thực vật…",
+     "daLoai": "Chú giải chi tiết 49.11 mục (5) gọi đích danh; không phải bản đồ/sơ đồ dạng nổi thuộc nhóm 90.23."
+    },
+    {
+     "bac": 6,
+     "chon": "491191",
+     "trich": "- - Tranh, bản thiết kế và ảnh các loại:",
+     "daLoai": "Loại 491110 (- Các ấn phẩm quảng cáo thương mại...); vào dòng trung gian 49119 (- Loại khác:), chọn 491191 (- - Tranh, bản thiết kế và ảnh các loại:) vì biểu thuế có dòng chi tiết giải phẫu học và thực vật học nằm dưới 4911.91 (loại 491199)."
+    }
+   ],
+   "giaDinh": [
+    "dạng phẳng (không phải mô hình/biểu đồ nổi nhóm 90.23)"
+   ],
+   "cauHoi": "Sơ đồ và biểu đồ giảng dạy giải phẫu, thực vật này thuộc loại để gắn/treo dùng cho mục đích hướng dẫn (4911.91.21) hay loại khác (4911.91.91)?",
+   "thieu": "quy cách trình bày (có thuộc loại để gắn dùng cho mục đích hướng dẫn hay không)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4911:ct:12#bản sao thu nhỏ trên nền giấy mờ của các",
+   "ketQua": "DUNG_HOI",
+   "ma": "4911",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4911",
+     "trich": "(7) Bản sao thu nhỏ trên nền giấy mờ của các sản phẩm thuộc Chương này.",
+     "daLoai": "Chú giải chi tiết 49.11 mục (7) gọi đích danh bản sao thu nhỏ trên nền giấy mờ của các sản phẩm thuộc Chương 49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Bản sao thu nhỏ trên nền giấy mờ này là ấn phẩm quảng cáo thương mại/catalog (4911.10), tranh/bản thiết kế/ảnh (4911.91) hay ấn phẩm in loại khác (4911.99)?",
+   "thieu": "nội dung và tính chất của ấn phẩm được sao thu nhỏ"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4911:ct:17#vé số, \"xổ số cào\", phiếu rút thăm trúng",
+   "ketQua": "CHOT_8",
+   "ma": "49119990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4911",
+     "trich": "(11) Vé số, \"xổ số cào\", phiếu rút thăm trúng thưởng (raffle ticket) và vé tombola.",
+     "daLoai": "Chú giải chi tiết 49.11 mục (11) gọi đích danh; loại trừ giấy an ninh/chứng từ sở hữu nhóm 49.07 và tập vé không mang tính chất chủ yếu là ấn phẩm in nhóm 48.20."
+    },
+    {
+     "bac": 6,
+     "chon": "491199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Loại 491110 (- Các ấn phẩm quảng cáo thương mại...); vào dòng trung gian 49119 (- Loại khác:), loại 491191 (- - Tranh, bản thiết kế và ảnh các loại:)."
+    },
+    {
+     "bac": 8,
+     "chon": "49119990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại 49119910 (thẻ trang sức/đồ dùng cá nhân), 49119920 (nhãn báo nguy hiểm dễ nổ), 49119930 (bộ thẻ giáo dục/khoa học/lịch sử/văn hóa) và 49119940 (ấn phẩm cấp quyền truy cập phần mềm/dữ liệu/internet/viễn thông)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4911:ct:8#phần sau của lịch đã in có hoặc không có",
+   "ketQua": "DUNG_HOI",
+   "ma": "4911",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4911",
+     "trich": "(3) Phần sau của lịch đã in có hoặc không có minh hoạ.",
+     "daLoai": "Chú giải chi tiết 49.11 mục (3) gọi đích danh phần sau của lịch không kèm bloc lịch (nếu có kèm bloc lịch thuộc nhóm 49.10)."
+    }
+   ],
+   "giaDinh": [
+    "trình bày riêng không kèm bloc lịch (nếu kèm bloc lịch thuộc nhóm 49.10)"
+   ],
+   "cauHoi": "Phần sau của lịch này mang nội dung chủ yếu là quảng cáo thương mại (4911.10), chủ yếu là tranh/ảnh minh họa (4911.91) hay ấn phẩm in loại khác (4911.99)?",
+   "thieu": "tính chất nội dung in (quảng cáo thương mại, tranh ảnh hay loại khác)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4911:ct:9#lược đồ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4911",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4911",
+     "trich": "(4) Lược đồ.",
+     "daLoai": "Chú giải chi tiết 49.11 mục (4) và Chú giải 49.05(d) xếp lược đồ minh họa hoạt động công nghiệp, du lịch, phác thảo hệ thống đường sắt vào nhóm 49.11 (khác với bản đồ địa lý/thủy văn thuộc nhóm 49.05)."
+    }
+   ],
+   "giaDinh": [
+    "lược đồ minh họa hoạt động hoặc phác thảo hệ thống (không phải bản đồ, biểu đồ địa lý thuộc nhóm 49.05)"
+   ],
+   "cauHoi": "Lược đồ này dùng làm ấn phẩm quảng cáo thương mại/du lịch (4911.10), thuộc loại tranh/bản thiết kế (4911.91) hay ấn phẩm in loại khác (4911.99)?",
+   "thieu": "mục đích sử dụng và hình thức ấn phẩm (quảng cáo thương mại, bản thiết kế/tranh ảnh hay loại khác)"
+  }
+ ]
+}

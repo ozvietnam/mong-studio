@@ -1,0 +1,49 @@
+{
+ "goi": "g-089",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3401:ct:9#xà phòng dùng cho vệ sinh", "ketQua": "DUNG_HOI", "ma": "3401", "vet": [
+   {"bac": 4, "chon": "3401", "trich": "(1) Xà phòng dùng cho vệ sinh: thường được tạo màu và tạo hương, loại này bao gồm: xà phòng bọt và xà phòng khử mùi, cũng như xà phòng glyxêrin, xà phòng dùng để cạo mặt, xà phòng đã tẩm thuốc và một vài loại xà phòng tẩy uế hoặc xà phòng nhám, như được mô tả dưới đây.", "daLoai": "Thuộc 34.01 (trừ kem cạo râu 33.07 và bột/nhão nhám cọ rửa 34.05); cần biết hình dạng (thanh/bánh 340111 hay lỏng/bột 340120) và có tẩm thuốc/sát khuẩn (34011140) hay không"}
+  ], "giaDinh": [], "cauHoi": "Xà phòng vệ sinh này ở dạng thanh/bánh/nén (340111) hay dạng lỏng/kem/bột khác (340120/340130), và có tẩm thuốc/sát khuẩn (34011140) không?", "thieu": "Dạng vật lý (thanh/bánh vs lỏng/kem) và thành phần có tẩm thuốc/sát khuẩn hay không"},
+  {"stt": 2, "id": "nhom:3402:ct:19#xà phòng dạng dung dịch hoặc dạng phân t", "ketQua": "DUNG_HOI", "ma": "3402", "vet": [
+   {"bac": 4, "chon": "3402", "trich": "(4) Xà phòng dạng dung dịch hoặc dạng phân tán trong một dung môi hữu cơ như cyclohexanol.", "daLoai": "Dung dịch xà phòng trong nước thuộc 34.01; chế phẩm hoạt động bề mặt thuộc mục (II)(A) của 34.02, chưa rõ đóng gói bán lẻ (340250) hay không (340290)"}
+  ], "giaDinh": [], "cauHoi": "Chế phẩm này đã đóng gói để bán lẻ (340250) hay chưa (340290), và ở dạng lỏng hay dạng khác?", "thieu": "Quy cách đóng gói (bán lẻ hay công nghiệp) và trạng thái vật lý"},
+  {"stt": 3, "id": "nhom:3402:ct:34#các chất tăng tốc (ví dụ, alkanolamides,", "ketQua": "DUNG_HOI", "ma": "3402", "vet": [
+   {"bac": 4, "chon": "3402", "trich": "(2) Các chất tăng tốc (ví dụ, alkanolamides, amin axit béo, oxit amin béo).", "daLoai": "Là thành phần phụ trợ trong chế phẩm giặt rửa 34.02 (nếu là hợp chất hóa học xác định riêng biệt đứng độc lập thuộc Chương 29 hoặc 38.23); cần rõ bản chất hỗn hợp và đóng gói bán lẻ hay không"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm là chế phẩm giặt rửa/hoạt động bề mặt có chứa chất tăng tốc (đóng gói bán lẻ 340250 hay không 340290, dạng lỏng hay bột, anion hay không) hay là hóa chất đơn chất riêng lẻ (Chương 29)?", "thieu": "Bản chất hóa chất đơn chất hay chế phẩm, dạng ion, trạng thái lỏng/rắn và đóng gói bán lẻ"},
+  {"stt": 4, "id": "nhom:3402:ct:35#chất độn (ví dụ, sulphat natri hoặc clor", "ketQua": "DUNG_HOI", "ma": "3402", "vet": [
+   {"bac": 4, "chon": "3402", "trich": "(3) Chất độn (ví dụ, sulphat natri hoặc clorua).", "daLoai": "Là thành phần phụ trợ trong chế phẩm giặt rửa 34.02 (nếu là sulphat natri/clorua riêng lẻ thuộc Chương 25/28); chưa rõ thành phần chế phẩm đầy đủ và quy cách đóng gói"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm là chế phẩm giặt rửa có chứa chất độn (đóng gói bán lẻ 340250 hay chưa 340290, dạng lỏng hay rắn, dạng anion hay không) hay hóa chất vô cơ riêng lẻ?", "thieu": "Thành phần chế phẩm giặt rửa, tính chất anion/khác, dạng vật lý và quy cách đóng gói"},
+  {"stt": 5, "id": "nhom:3402:ct:9#non-ion, trong trường hợp chúng không tạ", "ketQua": "DUNG_HOI", "ma": "340242", "vet": [
+   {"bac": 4, "chon": "3402", "trich": "(3) Non-ion, trong trường hợp chúng không tạo ra ion trong dung dịch nước.", "daLoai": "Loại hợp chất xác định hóa học riêng biệt (Chương 29) và chất không giảm sức căng bề mặt <= 45 dyne/cm"},
+   {"bac": 6, "chon": "340242", "trich": "- - Dạng không phân ly (non - ionic):", "daLoai": "34023 (anion), 340250 (chế phẩm bán lẻ), 340290 (chế phẩm khác); dưới 34024 loại 340241 (cation), 340249 (loại khác); bậc 8 tách 34024210 (Hydroxyl-terminated polybutadiene) và 34024290 (Loại khác)"}
+  ], "giaDinh": ["đáp ứng Chú giải 3 Chương 34 về sức căng bề mặt"], "cauHoi": "Chất hoạt động bề mặt dạng không phân ly (non-ionic) cụ thể có phải hydroxyl-terminated polybutadiene (34024210) hay chất không phân ly khác (34024290)?", "thieu": "Tên hóa học cụ thể của chất hoạt động bề mặt non-ionic"},
+  {"stt": 6, "id": "nhom:3403:ct:10#hỗn hợp có chứa mỡ hoặc dầu silicon", "ketQua": "DUNG_HOI", "ma": "3403", "vet": [
+   {"bac": 4, "chon": "3403", "trich": "(2) Hỗn hợp có chứa mỡ hoặc dầu silicon.", "daLoai": "Thuộc nhóm 34.03 (loại chứa >= 70% dầu mỏ thuộc 27.10); chưa rõ có chứa dầu mỏ dưới 70% hay không (34031 vs 34039), dạng lỏng hay mỡ và công dụng"}
+  ], "giaDinh": ["nếu chứa dầu mỏ thì tỷ lệ dưới 70% tính theo trọng lượng"], "cauHoi": "Hỗn hợp có chứa dầu có nguồn gốc dầu mỏ (dưới 70%) không (34031 vs 34039), ở dạng lỏng hay dạng mỡ/sệt, và dùng xử lý dệt/da hay bôi trơn/tách khuôn?", "thieu": "Thành phần dầu mỏ, trạng thái lỏng/sệt và công dụng cụ thể"},
+  {"stt": 7, "id": "nhom:3404:ct:21#các loại sáp polyalkylene (ví dụ, sáp po", "ketQua": "CHOT_8", "ma": "34049090", "vet": [
+   {"bac": 4, "chon": "3404", "trich": "(1) Các loại sáp polyalkylene (ví dụ, sáp polyetylene).", "daLoai": "Loại polyethylene không có tính chất của sáp (nhóm 39.01) và sáp Fischer-Tropsch hydrocacbon thuộc 27.12"},
+   {"bac": 6, "chon": "340490", "trich": "- Loại khác:", "daLoai": "340420 (Từ poly(oxyetylen) (polyetylen glycol))"},
+   {"bac": 8, "chon": "34049090", "trich": "- - Loại khác", "daLoai": "34049010 (Của than non đã biến đổi hóa học)"}
+  ], "giaDinh": ["có điểm nhỏ giọt > 40°C và độ nhớt <= 10 Pa.s theo Chú giải 5 và ct:7-9"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:3404:ct:24#các loại sáp glycol polyethylene (poly(o", "ketQua": "CHOT_8", "ma": "34042000", "vet": [
+   {"bac": 4, "chon": "3404", "trich": "(4) Các loại sáp glycol polyethylene (Poly(oxyethylene)).", "daLoai": "Loại không có tính chất của sáp (nhóm 38.24 hoặc 39.07) hoặc có đặc tính hoạt động bề mặt (34.02)"},
+   {"bac": 6, "chon": "340420", "trich": "- Từ poly(oxyetylen) (polyetylen glycol)", "daLoai": "340490 (Loại khác)"},
+   {"bac": 8, "chon": "34042000", "trich": "- Từ poly(oxyetylen) (polyetylen glycol)", "daLoai": "Chỉ có một mã 8 số dưới 340420"}
+  ], "giaDinh": ["có điểm nhỏ giọt > 40°C, độ nhớt <= 10 Pa.s và không có đặc tính hoạt động bề mặt (34.02)"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:3404:ct:8#điểm nhỏ giọt trên 40°c", "ketQua": "DUNG_HOI", "ma": "3404", "vet": [
+   {"bac": 4, "chon": "3404", "trich": "(1) điểm nhỏ giọt trên 40°C; và", "daLoai": "Mô tả chỉ nêu tiêu chí kỹ thuật về điểm nhỏ giọt, chưa nêu tên và thành phần sáp cụ thể"}
+  ], "giaDinh": [], "cauHoi": "Thành phần hóa học của loại sáp này là gì (poly(oxyetylen) 340420, than non biến đổi hóa học 34049010 hay sáp nhân tạo/chế biến khác 34049090)?", "thieu": "Tên và bản chất thành phần của loại sáp"},
+  {"stt": 10, "id": "nhom:3404:ct:9#độ nhớt, khi đo bằng phương pháp roto qu", "ketQua": "DUNG_HOI", "ma": "3404", "vet": [
+   {"bac": 4, "chon": "3404", "trich": "(2) độ nhớt, khi đo bằng phương pháp roto quay, không quá 10 Pa.s (hoặc 10,000 cP) tại nhiệt độ trên điểm nhỏ giọt của chúng 10 °C.", "daLoai": "Mô tả chỉ nêu tiêu chí đo độ nhớt, chưa nêu thành phần loại sáp"}
+  ], "giaDinh": [], "cauHoi": "Loại sáp này có thành phần là gì (poly(oxyetylen) 340420, sáp than non biến đổi 34049010 hay loại khác 34049090)?", "thieu": "Tên và thành phần hóa học của loại sáp"},
+  {"stt": 11, "id": "nhom:3405:ct:6#kim loại, vv", "ketQua": "DUNG_HOI", "ma": "3405", "vet": [
+   {"bac": 4, "chon": "3405", "trich": "(3) Kim loại, vv..., các chất đánh bóng, chất hoàn thiện hoặc các sản phẩm nghiền có chứa bột hoặc bụi kim cương.", "daLoai": "Chú giải gốc ở nhóm 34.05, mô tả tên hàng bị rút gọn chỉ còn 'Kim loại, vv', cần xác định đối tượng đánh bóng (kim loại 34059010, thân xe 340530, kính/đá 34059090 hay bột cọ rửa 340540)"}
+  ], "giaDinh": [], "cauHoi": "Chế phẩm đánh bóng/hoàn thiện này dùng cho kim loại (34059010), kính/vật liệu khác (34059090), thân xe (340530) hay gỗ/da?", "thieu": "Loại vật liệu bề mặt được đánh bóng và thành phần chế phẩm"},
+  {"stt": 12, "id": "nhom:3405:ct:7#bột làm sạch có chứa hỗn hợp của cát ngh", "ketQua": "CHOT_8", "ma": "34054000", "vet": [
+   {"bac": 4, "chon": "3405", "trich": "(4) Bột làm sạch có chứa hỗn hợp của cát nghiền rất mịn với cacbonat natri và xà phòng.", "daLoai": "Loại xà phòng nhám dạng thanh/bánh/miếng thuộc nhóm 34.01 (Chú giải 2 Chương 34)"},
+   {"bac": 6, "chon": "340540", "trich": "- Bột nhão và bột khô để cọ rửa và các chế phẩm cọ rửa khác", "daLoai": "340510 (giày/da), 340520 (đồ gỗ), 340530 (thân xe), 340590 (Loại khác)"},
+   {"bac": 8, "chon": "34054000", "trich": "- Bột nhão và bột khô để cọ rửa và các chế phẩm cọ rửa khác", "daLoai": "Chỉ có một mã 8 số dưới 340540"}
+  ], "giaDinh": ["ở dạng bột hoặc bột nhão (không ở dạng thanh, bánh hoặc miếng ép thuộc 34.01)"], "cauHoi": "", "thieu": ""}
+ ]
+}

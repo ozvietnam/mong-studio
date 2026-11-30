@@ -1,0 +1,737 @@
+{
+ "goi": "g-057",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2912:ct:14#2-butenal (crotonaldehyde) (ch3ch = chch",
+   "ketQua": "CHOT_8",
+   "ma": "29121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(II)(2) gọi đích danh 2-butenal (crotonaldehyde) (CH3CH = CHCHO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291219",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29121 '- Aldehyt mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291211 (Metanal) và 291212 (Etanal)."
+    },
+    {
+     "bac": 8,
+     "chon": "29121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2912:ct:15#citral",
+   "ketQua": "CHOT_8",
+   "ma": "29121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(II)(3) gọi đích danh citral (aldehyt mạch hở chưa no)."
+    },
+    {
+     "bac": 6,
+     "chon": "291219",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29121 '- Aldehyt mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291211 (Metanal), 291212 (Etanal)."
+    },
+    {
+     "bac": 8,
+     "chon": "29121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hóa học xác định riêng biệt hoặc hỗn hợp đồng phân theo Chú giải 1(b) Chương 29 (không phải tinh dầu nhóm 33.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2912:ct:16#citronellaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(II)(4) gọi đích danh citronellaldehyde (aldehyt mạch hở chưa no)."
+    },
+    {
+     "bac": 6,
+     "chon": "291219",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29121 '- Aldehyt mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291211 (Metanal), 291212 (Etanal)."
+    },
+    {
+     "bac": 8,
+     "chon": "29121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hóa học xác định riêng biệt (không phải tinh dầu nhóm 33.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2912:ct:18#phellandral hoặc tetrahydrocuminaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(III)(1) gọi đích danh phellandral hoặc tetrahydrocuminaldehyde (aldehyde cyclenic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:' (loại 29121 mạch hở, 29124 chức oxy khác, 291250 polyme vòng, 291260 paraformaldehyt). Ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2912:ct:19#cyclocitrals a và b",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(III)(2) gọi đích danh cyclocitrals A và B."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2912:ct:20#perillaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(III)(3) gọi đích danh perillaldehyde."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2912:ct:21#safranal",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(III)(4) gọi đích danh safranal."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2912:ct:23#benzaldehyt (c6h5cho)*",
+   "ketQua": "CHOT_8",
+   "ma": "29122100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(IV)(1) gọi đích danh benzaldehyt (C6H5CHO)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291221",
+     "trich": "- - Benzaldehyt",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291221."
+    },
+    {
+     "bac": 8,
+     "chon": "29122100",
+     "trich": "- - Benzaldehyt",
+     "daLoai": "Phân nhóm 2912.21 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2912:ct:24#cinnamaldehyt (c6h5ch = chcho )",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(IV)(2) gọi đích danh cinnamaldehyt (C6H5CH = CHCHO )."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2912:ct:25#α-amylcinnamaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(IV)(3) gọi đích danh α-amylcinnamaldehyde."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2912:ct:26#3-p-cumenyl-2-methylpropionaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(IV)(4) gọi đích danh 3-p-cumenyl-2-methylpropionaldehyde."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2912:ct:27#phenylacetaldehyde (c6h5ch2cho)",
+   "ketQua": "CHOT_8",
+   "ma": "29122900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(IV)(5) gọi đích danh phenylacetaldehyde (C6H5CH2CHO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291229",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29122 '- Aldehyt mạch vòng không có chức oxy khác:'; ở bậc 2 gạch loại 291221 (Benzaldehyt)."
+    },
+    {
+     "bac": 8,
+     "chon": "29122900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2912.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2912:ct:33#aldol (ch3ch(oh)ch2cho)",
+   "ketQua": "CHOT_8",
+   "ma": "29124910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(1) gọi đích danh aldol (CH3CH(OH)CH2CHO) (aldehyt - rượu)."
+    },
+    {
+     "bac": 6,
+     "chon": "291249",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29124 '- Rượu-aldehyt, ete-aldehyt, phenol-aldehyt và aldehyt có chức oxy khác:'. Ở bậc 2 gạch loại 291241 (Vanillin) và 291242 (Ethylvanillin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29124910",
+     "trich": "- - - Aldehyt - rượu khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2912.49 khớp trực tiếp 29124910 (loại 29124990 Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2912:ct:34#hydroxycitronellaldehyde (c10h20o2)",
+   "ketQua": "CHOT_8",
+   "ma": "29124910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(2) gọi đích danh hydroxycitronellaldehyde (C10H20O2) (aldehyt - rượu)."
+    },
+    {
+     "bac": 6,
+     "chon": "291249",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29124 '- Rượu-aldehyt, ete-aldehyt, phenol-aldehyt và aldehyt có chức oxy khác:'; ở bậc 2 gạch loại 291241 (Vanillin), 291242 (Ethylvanillin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29124910",
+     "trich": "- - - Aldehyt - rượu khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2912.49 khớp trực tiếp 29124910 (là hợp chất chứa chức rượu và chức aldehyt)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2912:ct:35#glycollaldehyde (ch2(oh)cho)",
+   "ketQua": "CHOT_8",
+   "ma": "29124910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(3) gọi đích danh glycollaldehyde (CH2(OH)CHO) (aldehyt - rượu)."
+    },
+    {
+     "bac": 6,
+     "chon": "291249",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29124; ở bậc 2 gạch loại 291241 (Vanillin), 291242 (Ethylvanillin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29124910",
+     "trich": "- - - Aldehyt - rượu khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2912.49 khớp trực tiếp 29124910 (chứa chức rượu và chức aldehyt)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2912:ct:36#vanilin (4-hydroxy-3-methoxybenzaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29124100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(4) gọi đích danh vanilin (4-hydroxy-3-methoxybenzaldehyde)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291241",
+     "trich": "- - Vanillin (4- hydroxy- 3- methoxybenzaldehyt)",
+     "daLoai": "Ở bậc 1 gạch chọn 29124; ở bậc 2 gạch khớp trực tiếp 291241."
+    },
+    {
+     "bac": 8,
+     "chon": "29124100",
+     "trich": "- - Vanillin (4- hydroxy- 3- methoxybenzaldehyt)",
+     "daLoai": "Phân nhóm 2912.41 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2912:ct:37#ethylvanillin (3-ethoxy-4-hydroxybenzald",
+   "ketQua": "CHOT_8",
+   "ma": "29124200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(5) gọi đích danh ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde)."
+    },
+    {
+     "bac": 6,
+     "chon": "291242",
+     "trich": "- - Ethylvanillin (3-ethoxy-4-hydroxybenzaldehyt)",
+     "daLoai": "Ở bậc 1 gạch chọn 29124; ở bậc 2 gạch khớp trực tiếp 291242."
+    },
+    {
+     "bac": 8,
+     "chon": "29124200",
+     "trich": "- - Ethylvanillin (3-ethoxy-4-hydroxybenzaldehyt)",
+     "daLoai": "Phân nhóm 2912.42 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2912:ct:38#salicylaldehyde (o-hydroxybenzaldehyde) ",
+   "ketQua": "CHOT_8",
+   "ma": "29124990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(6) gọi đích danh salicylaldehyde (o-hydroxybenzaldehyde) (phenol-aldehyt)."
+    },
+    {
+     "bac": 6,
+     "chon": "291249",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29124; ở bậc 2 gạch loại 291241 (Vanillin), 291242 (Ethylvanillin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29124990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2912.49 loại 29124910 (Aldehyt - rượu khác, vì salicylaldehyde là phenol-aldehyt)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2912:ct:39#3,4-dihydroxybenzaldehyde (protocatechua",
+   "ketQua": "CHOT_8",
+   "ma": "29124990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(7) gọi đích danh 3,4-dihydroxybenzaldehyde (protocatechualdehyde) ((HO)2C6H3CHO) (phenol-aldehyt)."
+    },
+    {
+     "bac": 6,
+     "chon": "291249",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29124; ở bậc 2 gạch loại 291241 (Vanillin), 291242 (Ethylvanillin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29124990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2912.49 loại 29124910 (Aldehyt - rượu khác, vì chất này là phenol-aldehyt)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2912:ct:40#anisaldehyde (ch3oc6h4cho) (p-methoxyben",
+   "ketQua": "CHOT_8",
+   "ma": "29124990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (B)(8) gọi đích danh anisaldehyde (CH3OC6H4CHO) (p-methoxybenzaldehyde) (ete-aldehyt)."
+    },
+    {
+     "bac": 6,
+     "chon": "291249",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29124; ở bậc 2 gạch loại 291241 (Vanillin), 291242 (Ethylvanillin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29124990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2912.49 loại 29124910 (Aldehyt - rượu khác, vì anisaldehyde là ete-aldehyt)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2912:ct:42#trioxan (trioxymetylen)*",
+   "ketQua": "CHOT_8",
+   "ma": "29125000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (C)(1) gọi đích danh trioxan (trioxymetylen)* (polyme vòng của formaldehyt)."
+    },
+    {
+     "bac": 6,
+     "chon": "291250",
+     "trich": "- Polyme mạch vòng của aldehyt",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291250 (loại 29121, 29122, 29124, 291260)."
+    },
+    {
+     "bac": 8,
+     "chon": "29125000",
+     "trich": "- Polyme mạch vòng của aldehyt",
+     "daLoai": "Phân nhóm 2912.50 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2912:ct:43#paraldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29125000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (C)(2) gọi đích danh paraldehyde (polyme vòng của etanal)."
+    },
+    {
+     "bac": 6,
+     "chon": "291250",
+     "trich": "- Polyme mạch vòng của aldehyt",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291250."
+    },
+    {
+     "bac": 8,
+     "chon": "29125000",
+     "trich": "- Polyme mạch vòng của aldehyt",
+     "daLoai": "Phân nhóm 2912.50 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2912:ct:44#metaldehyde",
+   "ketQua": "CHOT_8",
+   "ma": "29125000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (C)(3) gọi đích danh metaldehyde ở dạng bột hoặc tinh thể (polyme vòng của etanal; loại trừ dạng viên/que làm nhiên liệu thuộc nhóm 36.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "291250",
+     "trich": "- Polyme mạch vòng của aldehyt",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291250."
+    },
+    {
+     "bac": 8,
+     "chon": "29125000",
+     "trich": "- Polyme mạch vòng của aldehyt",
+     "daLoai": "Phân nhóm 2912.50 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng bột hoặc tinh thể (nếu làm thành dạng nhất định như viên, que để sử dụng làm nhiên liệu thì bị loại trừ sang nhóm 36.06 theo Chú giải 2(ij) Chương 29)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2912:ct:6#metanal (formaldehyt) (hcho)",
+   "ketQua": "CHOT_8",
+   "ma": "29121100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(I)(1) gọi đích danh metanal (formaldehyt) (HCHO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291211",
+     "trich": "- - Metanal (formaldehyt)",
+     "daLoai": "Ở bậc 1 gạch chọn 29121 '- Aldehyt mạch hở không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291211."
+    },
+    {
+     "bac": 8,
+     "chon": "29121100",
+     "trich": "- - Metanal (formaldehyt)",
+     "daLoai": "Phân nhóm 2912.11 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2912:ct:8#etanal (axetaldehyt) (ch3cho)",
+   "ketQua": "CHOT_8",
+   "ma": "29121200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2912",
+     "trich": "Aldehyt, có hoặc không có chức oxy khác; polyme mạch vòng của aldehyt; paraformaldehyt",
+     "daLoai": "Chú giải chi tiết 29.12 mục (A)(I)(2) gọi đích danh etanal (axetaldehyt) (CH3CHO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291212",
+     "trich": "- - Etanal (axetaldehyt)",
+     "daLoai": "Ở bậc 1 gạch chọn 29121 '- Aldehyt mạch hở không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291212."
+    },
+    {
+     "bac": 8,
+     "chon": "29121200",
+     "trich": "- - Etanal (axetaldehyt)",
+     "daLoai": "Phân nhóm 2912.12 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

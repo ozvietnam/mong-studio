@@ -1,0 +1,156 @@
+{
+ "goi": "g-068",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2927:ct:17#p- amino azo benzen", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (B)(6) gọi đích danh p- amino azo benzen; loại trừ chất màu hữu cơ (Chương 32)."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": ["không phải chất màu hữu cơ thuộc Chương 32"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2927:ct:23#azoxy benzen*", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(1) gọi đích danh azoxy benzen."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2927:ct:24#azoxy toluen", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(2) gọi đích danh azoxy toluen."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2927:ct:25#p-azoxyanisole", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(3) gọi đích danh p-azoxyanisole."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2927:ct:26#p-azoxyphenetole", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(4) gọi đích danh p-azoxyphenetole."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2927:ct:27#azoxy benzoic axit", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(5) gọi đích danh azoxy benzoic axit."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2927:ct:28#azoxy cinamic axit", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(6) gọi đích danh azoxy cinamic axit."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2927:ct:29#azoxy toluidin", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (C)(7) gọi đích danh azoxy toluidin."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2927:ct:4#muối diazo", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (A)(1) gọi đích danh muối diazo; loại trừ chất màu hữu cơ (Chương 32)."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": ["không phải chất màu hữu cơ thuộc Chương 32"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2927:ct:9#các hợp chất có công thức chung rn2 ở đâ", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (A)(2) gọi đích danh các hợp chất diazo có công thức chung RN2 (như diazometan, etyl diazo axetate)."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2928:ct:10#benzylphenylhydrazin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (5) gọi đích danh benzylphenylhydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2928:ct:11#naphthylhydrazin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (6) gọi đích danh naphthylhydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2928:ct:12#phenylhydroxylamin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (7) gọi đích danh phenylhydroxylamin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2928:ct:13#nitrosophenylhydroxylamin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (8) gọi đích danh nitrosophenylhydroxylamin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2928:ct:14#dimethylglyoxim", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (9) gọi đích danh dimethylglyoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2928:ct:15#phenylglucosazon", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (10) gọi đích danh phenylglucosazon."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2928:ct:16#phenylglyoxim*", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (11) gọi đích danh phenylglyoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2928:ct:17#acetaldehyde phenylhydrazon", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (12) gọi đích danh acetaldehyde phenylhydrazon."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2928:ct:18#acetaldoxim", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (13) gọi đích danh acetaldoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2928:ct:19#acetophenoxim", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (14) gọi đích danh acetophenoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2928:ct:20#acetoxim", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (15) gọi đích danh acetoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2928:ct:21#benzaldehyt semicarbazon", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (16) gọi đích danh benzaldehyt semicarbazon."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2928:ct:22#benzaldoxim", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (17) gọi đích danh benzaldoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2928:ct:23#benzylideneacetoxim", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (18) gọi đích danh benzylideneacetoxim."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2928:ct:24#hydroxamic axit", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (19) gọi đích danh hydroxamic axit."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

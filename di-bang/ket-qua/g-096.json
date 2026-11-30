@@ -1,0 +1,58 @@
+{
+ "goi": "g-096",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3825:ct:21#chất thải khác từ ngành công nghiệp hoá ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3825",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3825",
+     "trich": "(4) Chất thải khác từ ngành công nghiệp hoá chất hoặc các ngành công nghiệp có liên quan. Nhóm này bao gồm, không kể những chất khác, chất thải từ việc sản xuất, pha chế và sử dụng các loại mực, thuốc nhuộm, thuốc màu, sơn, dầu bóng và véc ni, trừ rác thải đô thị và chất thải dung môi hữu cơ.",
+     "daLoai": "26.20 (xỉ, tro và cặn dùng thu hồi kim loại), 27.10 (chất thải chứa chủ yếu dầu từ dầu mỏ hoặc khoáng bitum)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa chủ yếu dầu có nguồn gốc từ dầu mỏ hoặc khoáng bitum (nhóm 27.10)",
+    "không dùng để thu hồi kim loại hoặc hợp chất của chúng (nhóm 26.20)",
+    "không phải rác thải đô thị hay dung môi hữu cơ thải"
+   ],
+   "cauHoi": "Chất thải này có thành phần chủ yếu chứa các hợp chất hữu cơ (3825.61) hay chủ yếu là vô cơ/loại khác (3825.69)?",
+   "thieu": "Thành phần hóa học (chủ yếu chứa hợp chất hữu cơ hay loại khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3825:ct:5#oxit đã qua sử dụng",
+   "ketQua": "CHOT_8",
+   "ma": "38259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3825",
+     "trich": "(4) Oxit đã qua sử dụng. Sau khi chiết xuất nước từ phần lớn hơn của thành phần amoniac, khí than được tinh chế về mặt hoá học bằng cách chuyển qua một khối thường bao gồm quặng sắt nâu hoặc gồm oxit sắt (III) đã hydrate hóa, mùn cưa và canxi sulphate.",
+     "daLoai": "38.08 (thuốc trừ côn trùng đóng gói bán lẻ), Chương 31 (phân bón)"
+    },
+    {
+     "bac": 6,
+     "chon": "382590",
+     "trich": "- Loại khác",
+     "daLoai": "382510 (Rác thải đô thị), 382520 (Bùn cặn của nước thải), 382530 (Rác thải bệnh viện), 38254 (Dung môi hữu cơ thải), 382550 (Chất thải từ dung dịch tẩy kim loại...), 38256 (Chất thải khác từ ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan)"
+    },
+    {
+     "bac": 8,
+     "chon": "38259000",
+     "trich": "- Loại khác",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm còn lại từ quá trình tinh chế khí than, chưa đóng gói làm phân bón (Chương 31) hay thuốc trừ côn trùng (38.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

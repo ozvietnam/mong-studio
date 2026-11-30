@@ -1,0 +1,175 @@
+{
+ "goi": "g-111",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5004:ct:6#những sợi này được sử dụng như những sợi",
+   "ketQua": "CHOT_8",
+   "ma": "50040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5004",
+     "trich": "(2) Sợi khổ thu được bằng cách xoắn lỏng hai hay nhiều sợi chỉ tơ thô chưa xe; những sợi này được sử dụng như những sợi dệt ngang.",
+     "daLoai": "Chú giải chi tiết 50.04 mục (2) gọi đích danh; loại trừ sợi tơ thô chưa xe (50.02), sợi đã đóng gói để bán lẻ (50.06), chỉ giả catgut (56.04) và sợi xe/chão bện nhóm 56.07."
+    },
+    {
+     "bac": 6,
+     "chon": "500400",
+     "trich": "Sợi tơ tằm (trừ sợi kéo từ phế liệu tơ tằm) chưa đóng gói để bán lẻ",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 50.04."
+    },
+    {
+     "bac": 8,
+     "chon": "50040000",
+     "trich": "Sợi tơ tằm (trừ sợi kéo từ phế liệu tơ tằm) chưa đóng gói để bán lẻ",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 5004.00."
+    }
+   ],
+   "giaDinh": [
+    "chưa đóng gói để bán lẻ (nếu đóng gói để bán lẻ thuộc nhóm 50.06), không thuộc nhóm 56.04 hay 56.07"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5004:ct:6#sợi khổ thu được bằng cách xoắn lỏng hai",
+   "ketQua": "CHOT_8",
+   "ma": "50040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5004",
+     "trich": "(2) Sợi khổ thu được bằng cách xoắn lỏng hai hay nhiều sợi chỉ tơ thô chưa xe; những sợi này được sử dụng như những sợi dệt ngang.",
+     "daLoai": "Chú giải chi tiết 50.04 mục (2) gọi đích danh sợi khổ xoắn từ hai hay nhiều sợi chỉ tơ thô."
+    },
+    {
+     "bac": 6,
+     "chon": "500400",
+     "trich": "Sợi tơ tằm (trừ sợi kéo từ phế liệu tơ tằm) chưa đóng gói để bán lẻ",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 50.04."
+    },
+    {
+     "bac": 8,
+     "chon": "50040000",
+     "trich": "Sợi tơ tằm (trừ sợi kéo từ phế liệu tơ tằm) chưa đóng gói để bán lẻ",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 5004.00."
+    }
+   ],
+   "giaDinh": [
+    "chưa đóng gói để bán lẻ (nếu đóng gói để bán lẻ thuộc nhóm 50.06), không thuộc nhóm 56.04 hay 56.07"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5004:ct:7#“sợi nhiều xoắn” là sợi khổ được xoắn ch",
+   "ketQua": "CHOT_8",
+   "ma": "50040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5004",
+     "trich": "(3) “Sợi nhiều xoắn” là sợi khổ được xoắn chặt.",
+     "daLoai": "Chú giải chi tiết 50.04 mục (3) gọi đích danh sợi nhiều xoắn thuộc nhóm 50.04."
+    },
+    {
+     "bac": 6,
+     "chon": "500400",
+     "trich": "Sợi tơ tằm (trừ sợi kéo từ phế liệu tơ tằm) chưa đóng gói để bán lẻ",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 50.04."
+    },
+    {
+     "bac": 8,
+     "chon": "50040000",
+     "trich": "Sợi tơ tằm (trừ sợi kéo từ phế liệu tơ tằm) chưa đóng gói để bán lẻ",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 5004.00."
+    }
+   ],
+   "giaDinh": [
+    "chưa đóng gói để bán lẻ (nếu đóng gói để bán lẻ thuộc nhóm 50.06), không thuộc nhóm 56.04 hay 56.07"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5007:ct:3#vải habutai, sơn đông, tuytso và viễn đô",
+   "ketQua": "DUNG_HOI",
+   "ma": "5007",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5007",
+     "trich": "(1) Vải Habutai, Sơn Đông, Tuytso và Viễn Đông khác.",
+     "daLoai": "Chú giải chi tiết 50.07 mục (1) gọi đích danh các loại vải dệt thoi từ tơ tằm/phế liệu tơ tằm này; loại trừ hàng dệt thuộc các Chương 57 đến 59 (như vải rây sàng nhóm 59.11)."
+    }
+   ],
+   "giaDinh": [
+    "là vải dệt thoi từ tơ tằm hoặc phế liệu tơ tằm (không thuộc các Chương 57 đến 59)"
+   ],
+   "cauHoi": "Vải dệt thoi này làm từ tơ vụn (5007.10), làm từ tơ hoặc phế liệu tơ tằm trừ tơ vụn với hàm lượng từ 85% trở lên tính theo khối lượng (5007.20) hay loại khác (5007.90), và tình trạng tẩy trắng/in batik (chưa tẩy/đã tẩy trắng, in batik truyền thống hay nhuộm/in khác)?",
+   "thieu": "thành phần xơ/sợi (tơ vụn, >=85% tơ/phế liệu tơ trừ tơ vụn hay loại khác) và tình trạng hoàn thiện"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5007:ct:4#crếp",
+   "ketQua": "DUNG_HOI",
+   "ma": "5007",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5007",
+     "trich": "(2) Crếp",
+     "daLoai": "Chú giải chi tiết 50.07 mục (2) gọi đích danh vải crếp dệt thoi từ tơ tằm hoặc phế liệu tơ tằm."
+    }
+   ],
+   "giaDinh": [
+    "là vải dệt thoi từ tơ tằm hoặc phế liệu tơ tằm (không thuộc các Chương 57 đến 59)"
+   ],
+   "cauHoi": "Vải crếp này làm từ tơ vụn (5007.10), có hàm lượng tơ/phế liệu tơ tằm trừ tơ vụn từ 85% trở lên (5007.20) hay loại khác (5007.90), và tình trạng hoàn thiện (chưa tẩy/đã tẩy trắng, in batik hay loại khác)?",
+   "thieu": "thành phần sợi và tình trạng tẩy trắng/in"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:5007:ct:5#hàng dệt mỏng như muslin, sa, voan",
+   "ketQua": "DUNG_HOI",
+   "ma": "5007",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5007",
+     "trich": "(3) Hàng dệt mỏng như muslin, sa, voan.",
+     "daLoai": "Chú giải chi tiết 50.07 mục (3) gọi đích danh vải dệt thoi mỏng như muslin, sa, voan từ tơ tằm hoặc phế liệu tơ tằm (trừ vải rây sàng nhóm 59.11)."
+    }
+   ],
+   "giaDinh": [
+    "là vải dệt thoi từ tơ tằm hoặc phế liệu tơ tằm (không phải vải rây sàng thuộc nhóm 59.11)"
+   ],
+   "cauHoi": "Vải dệt mỏng này làm từ tơ vụn (5007.10), có hàm lượng tơ/phế liệu tơ tằm trừ tơ vụn từ 85% trở lên (5007.20) hay loại khác (5007.90), và tình trạng hoàn thiện (chưa tẩy/đã tẩy trắng, in batik hay loại khác)?",
+   "thieu": "thành phần sợi và tình trạng tẩy trắng/in"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:5007:ct:6#hàng dệt dầy như vải taphota, satanh, lụ",
+   "ketQua": "DUNG_HOI",
+   "ma": "5007",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5007",
+     "trich": "(4) Hàng dệt dầy như vải Taphota, satanh, lụa phay, moa rê và hàng dệt Đamat.",
+     "daLoai": "Chú giải chi tiết 50.07 mục (4) gọi đích danh các loại vải dệt thoi dầy từ tơ tằm hoặc phế liệu tơ tằm."
+    }
+   ],
+   "giaDinh": [
+    "là vải dệt thoi từ tơ tằm hoặc phế liệu tơ tằm (không thuộc các Chương 57 đến 59)"
+   ],
+   "cauHoi": "Vải dệt dầy này làm từ tơ vụn (5007.10), có hàm lượng tơ/phế liệu tơ tằm trừ tơ vụn từ 85% trở lên (5007.20) hay loại khác (5007.90), và tình trạng hoàn thiện (chưa tẩy/đã tẩy trắng, in batik hay loại khác)?",
+   "thieu": "thành phần sợi và tình trạng tẩy trắng/in"
+  }
+ ]
+}

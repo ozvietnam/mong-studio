@@ -1,0 +1,735 @@
+{
+ "goi": "g-055",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2908:ct:3#o-chlorophenol",
+   "ketQua": "CHOT_8",
+   "ma": "29081900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2908",
+     "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.08 mục (A)(1) gọi đích danh o-chlorophenol."
+    },
+    {
+     "bac": 6,
+     "chon": "290819",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29081 '- Các dẫn xuất chỉ chứa các nguyên tử halogen thay thế và muối của chúng:' (loại 29089). Ở bậc 2 gạch loại 290811 (Pentachlorophenol (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29081900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2908.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2908:ct:4#m-chlorophenol",
+   "ketQua": "CHOT_8",
+   "ma": "29081900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2908",
+     "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.08 mục (A)(2) gọi đích danh m-chlorophenol."
+    },
+    {
+     "bac": 6,
+     "chon": "290819",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29081; ở bậc 2 gạch loại 290811 (Pentachlorophenol (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29081900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2908.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2908:ct:5#p-chlorophenol",
+   "ketQua": "CHOT_8",
+   "ma": "29081900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2908",
+     "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.08 mục (A)(3) gọi đích danh p-chlorophenol."
+    },
+    {
+     "bac": 6,
+     "chon": "290819",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29081; ở bậc 2 gạch loại 290811 (Pentachlorophenol (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29081900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2908.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2908:ct:7#p-chloro-m-cresol (4-chloro-3-methylphen",
+   "ketQua": "CHOT_8",
+   "ma": "29081900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2908",
+     "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.08 mục (A)(4) gọi đích danh p-chloro-m-cresol (4-chloro-3-methylphenol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290819",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29081; ở bậc 2 gạch loại 290811 (Pentachlorophenol (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29081900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2908.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2908:ct:8#chlorohydroquinone (chloroquinol)",
+   "ketQua": "CHOT_8",
+   "ma": "29081900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2908",
+     "trich": "Dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của phenols hoặc của rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.08 mục (A)(5) gọi đích danh chlorohydroquinone (chloroquinol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290819",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29081; ở bậc 2 gạch loại 290811 (Pentachlorophenol (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29081900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2908.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2909:ct:10#di-isopropyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(I)(3) gọi đích danh di-isopropyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091 '- Ete mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng:'. Ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2909:ct:11#dibutyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(I)(4) gọi đích danh dibutyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091; ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2909:ct:12#dipentyl ete (diamyl ete)",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(I)(5) gọi đích danh dipentyl ete (diamyl ete)."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091; ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2909:ct:14#ethyl methyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(II)(1) gọi đích danh ethyl methyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091; ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2909:ct:15#ethyl isopropyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(II)(2) gọi đích danh ethyl isopropyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091; ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2909:ct:16#butyl ethyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(II)(3) gọi đích danh butyl ethyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091; ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2909:ct:17#pentyl ethyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29091900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(II)(4) gọi đích danh pentyl ethyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290919",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29091; ở bậc 2 gạch loại 290911 (Dietyl ete)."
+    },
+    {
+     "bac": 8,
+     "chon": "29091900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2909.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2909:ct:20#anisole (c6h5och3) (metyl phenyl ete)",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(1) gọi đích danh anisole (C6H5OCH3) (metyl phenyl ete)."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091 (mạch hở), 290920 (cyclanic/cyclenic/cycloterpenic), 29094 (rượu ete), 290950 (phenol-ete), 290960 (peroxit)."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2909:ct:21#phenetole (etyl phenyl ete) (c6h5oc2h5)",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(2) gọi đích danh phenetole (etyl phenyl ete) (C6H5OC2H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2909:ct:22#diphelnyl ete (c6h5oc6h5)",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(3) gọi đích danh diphelnyl ete (C6H5OC6H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2909:ct:23#1,2-diphenoxyethane (ethylene glycol dip",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(4) gọi đích danh 1,2-diphenoxyethane (ethylene glycol diphenyl ete)."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2909:ct:24#anethole, có trong thành phần của dầu hạ",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(5) gọi đích danh anethole."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hóa học xác định riêng biệt (không phải tinh dầu hạt hồi thuộc nhóm 33.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2909:ct:25#dibenzyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(6) gọi đích danh dibenzyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2909:ct:26#nitrophenetoles, là dẫn xuất nitro hóa c",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(7) gọi đích danh nitrophenetoles, là dẫn xuất nitro hóa của phenetole."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2909:ct:27#nitroanisoles, là dẫn xuất nitro của ani",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(8) gọi đích danh nitroanisoles, là dẫn xuất nitro của anisole."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hóa học xác định riêng biệt (không phải hỗn hợp thuốc nổ đã điều chế thuộc Chương 36)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2909:ct:29#β-naphthyl methyl và ethyl ete (tinh dầu",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(10) gọi đích danh β-naphthyl methyl và ethyl ete (tinh dầu neroli nhân tạo)."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2909:ct:30#methyl ete của m-cresol và butyl-m-creso",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(11) gọi đích danh methyl ete của m-cresol và butyl-m-cresols."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2909:ct:31#phenyl tolyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(12) gọi đích danh phenyl tolyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2909:ct:32#ditolyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(13) gọi đích danh ditolyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2909:ct:33#benzyl ethyl ete",
+   "ketQua": "CHOT_8",
+   "ma": "29093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2909",
+     "trich": "Ete, rượu-ete, phenol-ete, phenol-rượu-ete, peroxit rượu, peroxit ete, peroxit axetal và peroxit hemiaxetal, peroxit xeton (đã hoặc chưa xác định về mặt hóa học), và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.09 mục (A)(IV)(14) gọi đích danh benzyl ethyl ete."
+    },
+    {
+     "bac": 6,
+     "chon": "290930",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 29091, 290920, 29094, 290950, 290960."
+    },
+    {
+     "bac": 8,
+     "chon": "29093000",
+     "trich": "- Ete thơm và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Phân nhóm 2909.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

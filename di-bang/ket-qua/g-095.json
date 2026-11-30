@@ -1,0 +1,739 @@
+{
+ "goi": "g-095",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3818:ct:3#các hợp chất hóa học như cadimi selenide",
+   "ketQua": "CHOT_8",
+   "ma": "38180000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3818",
+     "trich": "3818       Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+     "daLoai": "3801–3817, 3819–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "381800",
+     "trich": "381800     Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3818"
+    },
+    {
+     "bac": 8,
+     "chon": "38180000",
+     "trich": "38180000   Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 381800"
+    }
+   ],
+   "giaDinh": [
+    "đã được kích tạp (chứa phụ gia) dùng trong ngành điện tử, chưa gia công toàn diện thành thiết bị bán dẫn thuộc nhóm 85.41"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3818:ct:3#indium arsenide",
+   "ketQua": "CHOT_8",
+   "ma": "38180000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3818",
+     "trich": "3818       Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+     "daLoai": "3801–3817, 3819–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "381800",
+     "trich": "381800     Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3818"
+    },
+    {
+     "bac": 8,
+     "chon": "38180000",
+     "trich": "38180000   Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 381800"
+    }
+   ],
+   "giaDinh": [
+    "đã được kích tạp (chứa phụ gia) dùng trong ngành điện tử, chưa gia công toàn diện thành thiết bị bán dẫn thuộc nhóm 85.41"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3823:ct:22#hỗn hợp các cồn béo bậc nhất thường bao ",
+   "ketQua": "CHOT_8",
+   "ma": "38237090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3823",
+     "trich": "3823       Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+     "daLoai": "3801–3822, 3824–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382370",
+     "trich": "382370     - Cồn béo công nghiệp:",
+     "daLoai": "38231 (- Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc)"
+    },
+    {
+     "bac": 8,
+     "chon": "38237090",
+     "trich": "38237090   - - Loại khác",
+     "daLoai": "38237010 (- - Dạng sáp)"
+    }
+   ],
+   "giaDinh": [
+    "ở trạng thái lỏng (không ở dạng sáp) và là hỗn hợp công nghiệp có độ tinh khiết dưới 90% tính theo trọng lượng sản phẩm khô (không thuộc nhóm 29.05)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3823:ct:4#axit stearic thương phẩm (stearin) là mộ",
+   "ketQua": "CHOT_8",
+   "ma": "38231100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3823",
+     "trich": "3823       Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+     "daLoai": "3801–3822, 3824–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382311",
+     "trich": "382311     - - Axit stearic",
+     "daLoai": "382370 (cồn béo công nghiệp); dưới nhánh 38231 loại trừ 382312 (axit oleic), 382313 (axit béo dầu tall), 382319 (loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "38231100",
+     "trich": "38231100   - - Axit stearic",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 382311"
+    }
+   ],
+   "giaDinh": [
+    "có độ tinh khiết dưới 90% tính theo trọng lượng sản phẩm khô (trường hợp từ 90% trở lên thuộc nhóm 29.15)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3823:ct:6#các axit béo của dầu tall (tofa) bao gồm",
+   "ketQua": "CHOT_8",
+   "ma": "38231300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3823",
+     "trich": "3823       Axit béo monocarboxylic công nghiệp; dầu axit từ quá trình tinh lọc; cồn béo công nghiệp",
+     "daLoai": "3801–3822, 3824–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382313",
+     "trich": "382313     - - Axit béo dầu tall",
+     "daLoai": "382370 (cồn béo công nghiệp); dưới nhánh 38231 loại trừ 382311 (axit stearic), 382312 (axit oleic), 382319 (loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "38231300",
+     "trich": "38231300   - - Axit béo dầu tall",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 382313"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 90% trở lên trọng lượng là axit béo tính theo trọng lượng sản phẩm khô (nếu dưới 90% thuộc nhóm 38.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3824:ct:15#carbua kim loại không kết tụ (vonfam cac",
+   "ketQua": "CHOT_8",
+   "ma": "38243000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382430",
+     "trich": "382430     - Carbua kim loại không kết tụ trộn với nhau hoặc trộn với các chất gắn kim loại",
+     "daLoai": "382410, 382440, 382450, 382460, 38248, 38249"
+    },
+    {
+     "bac": 8,
+     "chon": "38243000",
+     "trich": "38243000   - Carbua kim loại không kết tụ trộn với nhau hoặc trộn với các chất gắn kim loại",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 382430"
+    }
+   ],
+   "giaDinh": [
+    "đã trộn lẫn với nhau hoặc trộn với chất gắn kim loại (không phải một carbua kim loại đơn lẻ chưa trộn thuộc Chương 28)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3824:ct:17#vữa và bê tông không chịu lửa",
+   "ketQua": "CHOT_8",
+   "ma": "38245000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382450",
+     "trich": "382450     - Vữa và bê tông không chịu lửa",
+     "daLoai": "382410, 382430, 382440, 382460, 38248, 38249"
+    },
+    {
+     "bac": 8,
+     "chon": "38245000",
+     "trich": "38245000   - Vữa và bê tông không chịu lửa",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 382450"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3824:ct:18#sorbitol trừ loại thuộc nhóm 29",
+   "ketQua": "CHOT_8",
+   "ma": "38246000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382460",
+     "trich": "382460     - Sorbitol trừ loại thuộc phân nhóm 2905.44",
+     "daLoai": "382410, 382430, 382440, 382450, 38248, 38249"
+    },
+    {
+     "bac": 8,
+     "chon": "38246000",
+     "trich": "38246000   - Sorbitol trừ loại thuộc phân nhóm 2905.44",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 382460"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3824:ct:31#dầu rượu tạp (fusel oil), thu được trong",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3824:ct:34#các hợp chất chống cặn lắng thường dựa t",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa các chất thuộc phân nhóm 3824.81–3824.92 hay 3824.99.91"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3824:ct:36#các phụ gia để làm cứng vecni hoặc keo, ",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa các chất thuộc phân nhóm 3824.81–3824.92 hay 3824.99.91"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3824:ct:37#các sản phẩm hút khí cho các ống chân kh",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3824:ct:38#các chất tẩy mực được đóng gói để bán lẻ",
+   "ketQua": "CHOT_8",
+   "ma": "38249910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249910",
+     "trich": "38249910   - - - Các chất tẩy mực, chất sửa giấy nến (stencil correctors), chất lỏng dùng để xóa và các băng để xóa khác (trừ những hàng hóa thuộc nhóm 96.12), đã đóng gói để bán lẻ",
+     "daLoai": "38249930–38249999"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3824:ct:39#chất sửa bản in từ khuôn tô được đóng gó",
+   "ketQua": "CHOT_8",
+   "ma": "38249910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249910",
+     "trich": "38249910   - - - Các chất tẩy mực, chất sửa giấy nến (stencil correctors), chất lỏng dùng để xóa và các băng để xóa khác (trừ những hàng hóa thuộc nhóm 96.12), đã đóng gói để bán lẻ",
+     "daLoai": "38249930–38249999"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3824:ct:41#các chất sửa xóa dạng lỏng được đóng gói",
+   "ketQua": "CHOT_8",
+   "ma": "38249910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249910",
+     "trich": "38249910   - - - Các chất tẩy mực, chất sửa giấy nến (stencil correctors), chất lỏng dùng để xóa và các băng để xóa khác (trừ những hàng hóa thuộc nhóm 96.12), đã đóng gói để bán lẻ",
+     "daLoai": "38249930–38249999"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3824:ct:43#băng xóa được đóng gói để bán lẻ",
+   "ketQua": "CHOT_8",
+   "ma": "38249910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249910",
+     "trich": "38249910   - - - Các chất tẩy mực, chất sửa giấy nến (stencil correctors), chất lỏng dùng để xóa và các băng để xóa khác (trừ những hàng hóa thuộc nhóm 96.12), đã đóng gói để bán lẻ",
+     "daLoai": "38249930–38249999"
+    }
+   ],
+   "giaDinh": [
+    "không phải băng xóa bằng giấy có lớp bồi dính (Chương 48) hay ruy băng thuộc nhóm 96.12"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3824:ct:47#các chế phẩm sử dụng chủ yếu để gạn lọc ",
+   "ketQua": "DUNG_HOI",
+   "ma": "382499",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    }
+   ],
+   "giaDinh": [
+    "không chứa enzyme (nhóm 35.07) và không phải hỗn hợp có giá trị dinh dưỡng thuộc nhóm 21.06"
+   ],
+   "cauHoi": "Thành phần cụ thể của chế phẩm gạn lọc rượu vang/đồ uống lên men này là gì, có chứa enzyme (nhóm 35.07) hay bột ngọt (3824.99.60) không, và thuộc loại chế phẩm dùng trong chế biến thực phẩm/đồ uống (3824.99.70) hay loại khác (3824.99.99)?",
+   "thieu": "Thành phần hóa học chi tiết và phạm vi phân loại giữa chế phẩm dùng trong chế biến thực phẩm (3824.99.70) với loại khác (3824.99.99)"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3824:ct:48#các chất độn hỗn hợp cho các sản phẩm sơ",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3824:ct:50#các chế phẩm để sản xuất một số sản phẩm",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3824:ct:52#sản phẩm nóng chảy được để thử độ đốt nó",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3824:ct:55#các chế phẩm chống gỉ",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [
+    "là chế phẩm hóa học chống gỉ (ví dụ dựa trên axit phosphoric), không dựa trên chất bôi trơn thuộc nhóm 27.10 hoặc 34.03 và không phải phụ gia dầu khoáng thuộc nhóm 38.11"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3824:ct:66#các chế phẩm chống trượt của băng truyền",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3824:ct:70#bột nhão làm khuôn ở dạng bột (để sử dụn",
+   "ketQua": "CHOT_8",
+   "ma": "38249999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249999",
+     "trich": "38249999   - - - - Loại khác",
+     "daLoai": "38249910–38249970; dưới nhánh 3824999 loại trừ 38249991 (naphthenic axit, muối và este)"
+    }
+   ],
+   "giaDinh": [
+    "không phải bột nhão làm khuôn thuộc nhóm 34.07 hay chất gắn khuôn đúc thuộc phân nhóm 3824.10"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:3824:ct:75#các loại axit béo, công nghiệp",
+   "ketQua": "DUNG_HOI",
+   "ma": "3824",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Axit béo công nghiệp này đã được đime hóa, trime hóa, hoặc ester hóa với rượu amyl và epoxy hóa (thuộc 3824.99.99) hay là axit béo monocarboxylic công nghiệp thông thường (thuộc nhóm 38.23)?",
+   "thieu": "Trạng thái biến tính hóa học (đime hóa, trime hóa, este hóa-epoxy hóa hay chưa) để phân biệt nhóm 38.24 với nhóm 38.23"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:3824:ct:89#các loại bột nhão dùng để sao chép với t",
+   "ketQua": "CHOT_8",
+   "ma": "38249930",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3824",
+     "trich": "3824       Chất gắn đã điều chế dùng cho các loại khuôn đúc hoặc lõi đúc; các sản phẩm và chế phẩm hóa học của ngành công nghiệp hóa chất hoặc các ngành công nghiệp có liên quan (kể cả các sản phẩm và chế phẩm chứa hỗn hợp các sản phẩm tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3823, 3825–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "382499",
+     "trich": "382499     - - Loại khác:",
+     "daLoai": "382410–382489; dưới nhánh 38249 loại trừ 382491, 382492"
+    },
+    {
+     "bac": 8,
+     "chon": "38249930",
+     "trich": "38249930   - - - Bột nhão để sao in với thành phần cơ bản là gelatin, ở dạng rời hoặc dùng ngay (ví dụ, bồi trên giấy hoặc trên vật liệu dệt)",
+     "daLoai": "38249910, 38249940–38249999"
+    }
+   ],
+   "giaDinh": [
+    "chưa phủ lên trục lăn mực của máy in (thuộc nhóm 84.43)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "goi": "g-045",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2843:ct:15#hợp chất bạc",
+   "ketQua": "DUNG_HOI",
+   "ma": "2843",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(1) nêu hợp chất bạc (loại trừ quặng/khoáng bạc tự nhiên nhóm 26.16 và thỏi bạc nitrat pha chế làm thuốc ăn da thuộc Chương 30). Dưới nhánh 28432 (- Hợp chất bạc:), bậc 6 tách 284321 (Nitrat bạc) và 284329 (Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất bạc nhân tạo (không phải khoáng tự nhiên nhóm 26.16 và không phải chế phẩm y tế Chương 30)"
+   ],
+   "cauHoi": "Hợp chất bạc này là nitrat bạc (AgNO3, 28432100) hay là hợp chất bạc khác như bạc oxit, clorua, bromua, iodua, sulphua, cyanua, muối hữu cơ của bạc (28432900)?",
+   "thieu": "tên hợp chất bạc cụ thể (nitrat bạc hay hợp chất bạc khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2843:ct:39#các hợp chất của vàng",
+   "ketQua": "CHOT_8",
+   "ma": "28433000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(2) gọi đích danh các hợp chất của vàng (loại trừ màu tím Cassin thuộc Chương 32)."
+    },
+    {
+     "bac": 6,
+     "chon": "284330",
+     "trich": "- Hợp chất vàng",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), chọn '- Hợp chất vàng'."
+    },
+    {
+     "bac": 8,
+     "chon": "28433000",
+     "trich": "- Hợp chất vàng",
+     "daLoai": "Phân nhóm 2843.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất của vàng (không phải màu tím Cassin thuộc Chương 32)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2843:ct:48#hợp chất ruteni",
+   "ketQua": "CHOT_8",
+   "ma": "28439000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(3) gọi đích danh hợp chất ruteni."
+    },
+    {
+     "bac": 6,
+     "chon": "284390",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), 284330 (Hợp chất vàng)."
+    },
+    {
+     "bac": 8,
+     "chon": "28439000",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Phân nhóm 2843.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2843:ct:49#hợp chất rodi",
+   "ketQua": "CHOT_8",
+   "ma": "28439000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(4) gọi đích danh hợp chất rodi."
+    },
+    {
+     "bac": 6,
+     "chon": "284390",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), 284330 (Hợp chất vàng)."
+    },
+    {
+     "bac": 8,
+     "chon": "28439000",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Phân nhóm 2843.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2843:ct:50#hợp chất paladi",
+   "ketQua": "CHOT_8",
+   "ma": "28439000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(5) gọi đích danh hợp chất paladi."
+    },
+    {
+     "bac": 6,
+     "chon": "284390",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), 284330 (Hợp chất vàng)."
+    },
+    {
+     "bac": 8,
+     "chon": "28439000",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Phân nhóm 2843.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2843:ct:53#hợp chất osimi",
+   "ketQua": "CHOT_8",
+   "ma": "28439000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(6) gọi đích danh hợp chất osimi."
+    },
+    {
+     "bac": 6,
+     "chon": "284390",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), 284330 (Hợp chất vàng)."
+    },
+    {
+     "bac": 8,
+     "chon": "28439000",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Phân nhóm 2843.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2843:ct:55#hợp chất iridi",
+   "ketQua": "CHOT_8",
+   "ma": "28439000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(7) gọi đích danh hợp chất iridi."
+    },
+    {
+     "bac": 6,
+     "chon": "284390",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), 284330 (Hợp chất vàng)."
+    },
+    {
+     "bac": 8,
+     "chon": "28439000",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Phân nhóm 2843.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2843:ct:56#các hợp chất của platin",
+   "ketQua": "CHOT_8",
+   "ma": "28439000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2843",
+     "trich": "Kim loại quý dạng keo; hợp chất hữu cơ hoặc vô cơ của kim loại quý, đã hoặc chưa xác định về mặt hóa học; hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.43 mục (B)(8) gọi đích danh các hợp chất của platin."
+    },
+    {
+     "bac": 6,
+     "chon": "284390",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Ở bậc 1 gạch loại 284310 (Kim loại quý dạng keo), 28432 (Hợp chất bạc), 284330 (Hợp chất vàng)."
+    },
+    {
+     "bac": 8,
+     "chon": "28439000",
+     "trich": "- Hợp chất khác; hỗn hống",
+     "daLoai": "Phân nhóm 2843.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

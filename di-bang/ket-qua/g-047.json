@@ -1,0 +1,753 @@
+{
+ "goi": "g-047",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2849:ct:4#cacbua canxi (cac2)",
+   "ketQua": "CHOT_8",
+   "ma": "28491000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(1) gọi đích danh cacbua canxi (CaC2)."
+    },
+    {
+     "bac": 6,
+     "chon": "284910",
+     "trich": "- Của canxi",
+     "daLoai": "Ở bậc 1 gạch chọn đúng '- Của canxi'."
+    },
+    {
+     "bac": 8,
+     "chon": "28491000",
+     "trich": "- Của canxi",
+     "daLoai": "Phân nhóm 2849.10 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2849:ct:5#cacbua silic (sic) (carbon silicidc)",
+   "ketQua": "CHOT_8",
+   "ma": "28492000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(2) gọi đích danh cacbua silic (SiC) (loại trừ dạng bồi trên giấy/vải nhóm 68.05 hoặc bánh mài/đá mài nhóm 68.04)."
+    },
+    {
+     "bac": 6,
+     "chon": "284920",
+     "trich": "- Của silic",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi), chọn đúng '- Của silic'."
+    },
+    {
+     "bac": 8,
+     "chon": "28492000",
+     "trich": "- Của silic",
+     "daLoai": "Phân nhóm 2849.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "dạng tinh thể, tảng, khối hoặc hạt rời (không bồi trên nền giấy/vải nhóm 68.05 và chưa tạo hình đá mài nhóm 68.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2849:ct:6#cacbua bo (borocacbon)",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(3) gọi đích danh cacbua bo (Borocacbon)."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2849:ct:7#cacbua nhôm (al4c3) thu được từ lò nung ",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(4) gọi đích danh cacbua nhôm (Al4C3)."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2849:ct:7#dạng tinh thể hoặc phiến màu vàng trong ",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Mục chú giải dẫn chiếu gọi đích danh cacbua nhôm (Al4C3) ở dạng tinh thể hoặc phiến màu vàng trong suốt."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2849:ct:8#cacbua zirconi (zrc)",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(5) gọi đích danh cacbua zirconi (ZrC)."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2849:ct:9#cacbua bari (bac2)",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(6) gọi đích danh cacbua bari (BaC2)."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2850:ct:12#natri azit (nan3)",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (C)(1) gọi đích danh natri azit (NaN3)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2850:ct:13#chì azit (pbn6)",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (C)(2) gọi đích danh chì azit (PbN6)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2850:ct:15#canxi silicua",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (D)(1) gọi đích danh canxi silicua."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2850:ct:16#crom silicua",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (D)(2) gọi đích danh crom silicua."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2850:ct:17#đồng silicua (trừ hợp kim đồng silic chủ",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (D)(3) gọi đích danh đồng silicua (loại trừ hợp kim chủ đồng silic thuộc nhóm 74.05)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải hợp kim chủ đồng silic của nhóm 74.05"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2850:ct:18#magic hoặc mangan silicua",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (D)(4) gọi đích danh magie hoặc mangan silicua (loại trừ hợp kim sắt chứa silic nhóm 72.02)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải hợp kim sắt (ferro-silico-manganese) thuộc nhóm 72.02"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2850:ct:21#canxi borua (cab6)",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (E)(1) gọi đích danh canxi borua (CaB6)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2850:ct:22#nhôm borua",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (E)(2) gọi đích danh nhôm borua."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2850:ct:24#magie, antimon, mangan và sắt borua ,…",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (E)(4) gọi đích danh magie, antimon, mangan và sắt borua."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2850:ct:7#nitrua á kim",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (B)(1) gọi đích danh nitrua á kim (bo nitrua BN, silic nitrua Si3N4)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "bo nitrua hoặc silic nitrua (không phải hợp chất của nitơ với oxy 28.11, halogen 28.12, lưu huỳnh 28.13, cacbon 28.53)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2850:ct:8#nitrua kim loại",
+   "ketQua": "CHOT_8",
+   "ma": "28500000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2850",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Chú giải chi tiết 28.50 mục (B)(2) gọi đích danh nitrua kim loại (nhôm, titan, zircon, hafni, vanadi, tantan, niobi)."
+    },
+    {
+     "bac": 6,
+     "chon": "285000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Nhóm 28.50 chỉ có một phân nhóm 6 số duy nhất."
+    },
+    {
+     "bac": 8,
+     "chon": "28500000",
+     "trich": "Hydrua, nitrua, azit, silicua và borua, đã hoặc chưa xác định về mặt hóa học, trừ các hợp chất carbua của nhóm 28.49",
+     "daLoai": "Phân nhóm 2850.00 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "nitrua kim loại cơ bản (không phải nitrua kim loại quý nhóm 28.43 hay thori/urani nitrua nhóm 28.44)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2852:ct:10#thủy ngân sunphua",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (4) gọi đích danh thủy ngân sunphua nhân tạo (HgS) (loại trừ thần sa tự nhiên thuộc nhóm 26.17)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:' vì có công thức hóa học xác định HgS, loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (dùng như chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "thủy ngân sulphua nhân tạo HgS xác định về mặt hóa học (không phải thần sa tự nhiên nhóm 26.17 và không dùng làm chất phát quang)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2852:ct:12#thủy ngân sunphat",
+   "ketQua": "CHOT_8",
+   "ma": "28521010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (5) gọi đích danh thủy ngân sunphat."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521010",
+     "trich": "- - Thủy ngân sulphat",
+     "daLoai": "Dưới 285210 chọn đúng '- - Thủy ngân sulphat'."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2852:ct:16#thủy ngân nitrat",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (6) gọi đích danh thủy ngân nitrat."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2852:ct:20#thủy ngân xyanua",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (7) gọi đích danh thủy ngân xyanua."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2852:ct:23#cyanomercuarates của bazơ vô cơ",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (8) gọi đích danh cyanomercuarates của bazơ vô cơ."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất xác định về mặt hóa học, không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2852:ct:24#thủy ngân fulminat (có thể có công thức ",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (9) gọi đích danh thủy ngân fulminat (Hg(ONC)2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2852:ct:25#thủy ngân (ii) thiocyanat (hg(scn)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (10) gọi đích danh thủy ngân (II) thiocyanat (Hg(SCN)2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

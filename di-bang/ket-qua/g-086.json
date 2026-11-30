@@ -1,0 +1,96 @@
+{
+ "goi": "g-086",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3202:ct:7#các polysulphonamide và các polyhydroxy-", "ketQua": "CHOT_8", "ma": "32021000", "vet": [
+   {"bac": 4, "chon": "3202", "trich": "các polysulphonamide và các polyhydroxy-polyaryl sulphone-sulphonic axit.", "daLoai": "Với điều kiện không phải hợp chất xác định hóa học riêng biệt thuộc Chương 28 hoặc 29 (ct:3)"},
+   {"bac": 6, "chon": "320210", "trich": "- Chất thuộc da hữu cơ tổng hợp", "daLoai": "320290 (Loại khác: chất thuộc da vô cơ, chế phẩm chứa enzym tiền thuộc da)"},
+   {"bac": 8, "chon": "32021000", "trich": "- Chất thuộc da hữu cơ tổng hợp", "daLoai": "Chỉ có một mã 8 số dưới 320210"}
+  ], "giaDinh": ["không phải hợp chất hữu cơ xác định hóa học riêng biệt thuộc Chương 29"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:3202:ct:7#các sản phẩm sulphonat hoá của hydrocacb", "ketQua": "CHOT_8", "ma": "32021000", "vet": [
+   {"bac": 4, "chon": "3202", "trich": "các sản phẩm sulphonat hoá của hydrocacbon thơm có trọng lượng phân tử lượng cao;", "daLoai": "Loại hợp chất hóa học xác định riêng biệt Chương 29"},
+   {"bac": 6, "chon": "320210", "trich": "- Chất thuộc da hữu cơ tổng hợp", "daLoai": "320290 (Loại khác)"},
+   {"bac": 8, "chon": "32021000", "trich": "- Chất thuộc da hữu cơ tổng hợp", "daLoai": "Chỉ có một mã 8 số dưới 320210"}
+  ], "giaDinh": ["không phải hợp chất hữu cơ xác định hóa học riêng biệt thuộc Chương 29"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:3202:ct:8#các alkylsulphonylclorua (có khi được gọ", "ketQua": "CHOT_8", "ma": "32021000", "vet": [
+   {"bac": 4, "chon": "3202", "trich": "(2) Các alkylsulphonylclorua (có khi được gọi dưới tên “chất thuộc da hữu cơ tổng hợp từ dầu”).", "daLoai": "Loại hợp chất hóa học xác định riêng biệt Chương 29"},
+   {"bac": 6, "chon": "320210", "trich": "- Chất thuộc da hữu cơ tổng hợp", "daLoai": "320290 (Loại khác)"},
+   {"bac": 8, "chon": "32021000", "trich": "- Chất thuộc da hữu cơ tổng hợp", "daLoai": "Chỉ có một mã 8 số dưới 320210"}
+  ], "giaDinh": ["không phải hợp chất xác định hóa học riêng biệt thuộc Chương 29"], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:3203:ct:4#kermes, một chiết xuất màu đỏ từ sâu kem", "ketQua": "DUNG_HOI", "ma": "320300", "vet": [
+   {"bac": 4, "chon": "3203", "trich": "kermes, một chiết xuất màu đỏ từ sâu kemes;", "daLoai": "Loại chất màu nền (32.05) và thuốc nhuộm đóng gói bán lẻ (32.12)"},
+   {"bac": 6, "chon": "320300", "trich": "Các chất màu có nguồn gốc từ thực vật hoặc động vật (kể cả các chất chiết xuất nhuộm nhưng trừ muội than động vật), đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu có nguồn gốc từ thực vật hoặc động vật", "daLoai": "Nhóm 32.03 chỉ có một phân nhóm 6 số; bậc 8 tách theo mục đích sử dụng thực phẩm/đồ uống (32030010) hay loại khác (32030090)"}
+  ], "giaDinh": ["chưa đóng gói để bán lẻ làm thuốc nhuộm (32.12) và chưa cố định thành chất màu nền (32.05)"], "cauHoi": "Chất màu kermes này có phải loại dùng trong công nghiệp thực phẩm hoặc đồ uống (32030010) hay dùng trong ngành khác (32030090)?", "thieu": "Ngành/mục đích sử dụng của chất màu"},
+  {"stt": 5, "id": "nhom:3203:ct:4#sepia, một màu nâu đỏ thu được từ túi mự", "ketQua": "DUNG_HOI", "ma": "320300", "vet": [
+   {"bac": 4, "chon": "3203", "trich": "sepia, một màu nâu đỏ thu được từ túi mực của một số loài mực nang;", "daLoai": "Loại chất màu nền (32.05), màu vẽ (32.13) và mực (32.15)"},
+   {"bac": 6, "chon": "320300", "trich": "Các chất màu có nguồn gốc từ thực vật hoặc động vật (kể cả các chất chiết xuất nhuộm nhưng trừ muội than động vật), đã hoặc chưa xác định về mặt hóa học; các chế phẩm đã được ghi trong Chú giải 3 của Chương này dựa trên chất màu có nguồn gốc từ thực vật hoặc động vật", "daLoai": "Bậc 8 cần phân biệt loại dùng trong công nghiệp thực phẩm/đồ uống (32030010) và loại khác (32030090)"}
+  ], "giaDinh": ["chưa pha chế thành màu vẽ (32.13) hoặc mực (32.15)"], "cauHoi": "Chất màu sepia này dùng trong công nghiệp thực phẩm/đồ uống (32030010) hay dùng làm nguyên liệu cho ngành khác (32030090)?", "thieu": "Mục đích sử dụng của chất màu"},
+  {"stt": 6, "id": "nhom:3204:ct:11#các hợp chất nitroso hoặc nitro", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(1) Các hợp chất nitroso hoặc nitro.", "daLoai": "Chỉ xác định là hợp chất tạo màu hữu cơ tổng hợp thuộc 32.04 (loại trừ hợp chất không dùng nhuộm thuộc Chương 29), chưa rõ loại thuốc nhuộm/thuốc màu cụ thể"}
+  ], "giaDinh": [], "cauHoi": "Đây là thuốc nhuộm phân tán, thuốc nhuộm axit, thuốc màu (pigment) hay loại chất màu hữu cơ tổng hợp nào, và dạng trình bày ra sao?", "thieu": "Phân loại chức năng thuốc nhuộm/thuốc màu để chọn phân nhóm 3204.11-3204.19"},
+  {"stt": 7, "id": "nhom:3204:ct:12#các hợp chất mono- hoặc polyazo", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(2) Các hợp chất Mono- hoặc polyazo.", "daLoai": "Thuộc nhóm 32.04 nhưng hợp chất azo trải rộng qua các phân nhóm 3204.11 đến 3204.17 và 3204.19"}
+  ], "giaDinh": [], "cauHoi": "Hợp chất azo này là thuốc nhuộm phân tán, axit, cầm màu, bazơ, trực tiếp, hoạt tính hay thuốc màu (pigment)?", "thieu": "Phân loại thuốc nhuộm/thuốc màu cụ thể trong các phân nhóm 3204.11-3204.19"},
+  {"stt": 8, "id": "nhom:3204:ct:13#các stillbene", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(3) Các stillbene.", "daLoai": "Thuộc nhóm 32.04 nhưng các dẫn xuất stilbene có thể là thuốc nhuộm trực tiếp (3204.14) hoặc tác nhân tăng sáng huỳnh quang (3204.20)"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm stilbene này được sử dụng như thuốc nhuộm trực tiếp (320414), loại thuốc nhuộm/thuốc màu khác hay tác nhân tăng sáng huỳnh quang (320420)?", "thieu": "Cơ chế sử dụng (thuốc nhuộm loại nào hay tác nhân tăng sáng huỳnh quang)"},
+  {"stt": 9, "id": "nhom:3204:ct:14#các thiazole (ví dụ, thioflavine)", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(4) Các thiazole (ví dụ, thioflavine).", "daLoai": "Thuộc nhóm 32.04 nhưng thuốc nhuộm thiazole có thể thuộc loại bazơ (320413) hoặc trực tiếp (320414) hay loại khác"}
+  ], "giaDinh": [], "cauHoi": "Thuốc nhuộm thiazole này thuộc loại thuốc nhuộm bazơ (320413), trực tiếp (320414) hay phân nhóm nào khác?", "thieu": "Loại thuốc nhuộm cụ thể theo phân nhóm 3204.11-3204.19"},
+  {"stt": 10, "id": "nhom:3204:ct:15#các carbazole", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(5) Các carbazole.", "daLoai": "Thuộc nhóm 32.04 nhưng carbazole có thể là thuốc nhuộm chàm (320415), thuốc màu (320417) hoặc loại khác"}
+  ], "giaDinh": [], "cauHoi": "Chất màu gốc carbazole này thuộc loại thuốc nhuộm nào (thuốc nhuộm chàm 320415, thuốc màu 320417 hay loại khác)?", "thieu": "Loại thuốc nhuộm/thuốc màu cụ thể trong 3204.11-3204.19"},
+  {"stt": 11, "id": "nhom:3204:ct:16#các quinoneimine, ví dụ, các azine (indu", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(6) Các quinoneimine, ví dụ, các azine (indulines, nigrosines, eurhodines, safranines,...), các oxazine (gallocyanines,...) và các thiazine (xanh metylen,...); indophenols hoặc indaminies.", "daLoai": "Thuộc nhóm 32.04 nhưng bao gồm nhiều loại từ thuốc nhuộm bazơ, axit, cầm màu đến thuốc nhuộm dung môi/loại khác"}
+  ], "giaDinh": [], "cauHoi": "Chất màu quinoneimine cụ thể là loại nào (thuốc nhuộm bazơ, axit, cầm màu, thuốc nhuộm dung môi 320419 hay thuốc màu 320417)?", "thieu": "Chủng loại thuốc nhuộm/thuốc màu cụ thể theo phân nhóm 3204"},
+  {"stt": 12, "id": "nhom:3204:ct:17#các xanthene (pyronine, rhodanines, eosi", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(7) Các xanthene (pyronine, rhodanines, eosins, fluorescein,...).", "daLoai": "Thuộc nhóm 32.04 nhưng xanthene gồm thuốc nhuộm axit (eosin), bazơ (rhodamine) hoặc chất phát quang (320490)"}
+  ], "giaDinh": [], "cauHoi": "Chất màu xanthene này là thuốc nhuộm axit (320412), bazơ (320413), thuốc màu (320417) hay chất phát quang (320490)?", "thieu": "Phân loại chức năng thuốc nhuộm/thuốc màu hoặc chất phát quang"},
+  {"stt": 13, "id": "nhom:3204:ct:18#các acridine, quinoline (ví dụ, cyanines", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(8) Các acridine, quinoline (ví dụ, cyanines, isocyanines, cryptocyanines).", "daLoai": "Thuộc nhóm 32.04 nhưng có thể là thuốc nhuộm bazơ (320413), axit (320412), thuốc nhuộm khác (320419) hoặc chất phát quang (320490)"}
+  ], "giaDinh": [], "cauHoi": "Thuốc nhuộm acridine/quinoline này thuộc loại thuốc nhuộm bazơ, axit, thuốc nhuộm khác hay chất phát quang?", "thieu": "Phân loại chức năng thuốc nhuộm cụ thể theo phân nhóm 3204"},
+  {"stt": 14, "id": "nhom:3204:ct:19#các di- hoặc triphenylmethane, ví dụ, au", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(9) Các di- hoặc triphenylmethane, ví dụ, auramine và fuchsine.", "daLoai": "Thuộc nhóm 32.04 nhưng gồm cả thuốc nhuộm bazơ (320413), axit (320412) và thuốc màu (320417)"}
+  ], "giaDinh": [], "cauHoi": "Chất màu di-/triphenylmethane này thuộc thuốc nhuộm axit (320412), thuốc nhuộm bazơ (320413) hay thuốc màu (320417)?", "thieu": "Loại thuốc nhuộm hoặc thuốc màu cụ thể"},
+  {"stt": 15, "id": "nhom:3204:ct:20#các hydroxyquinone và anthraquinone, ví ", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(10) Các hydroxyquinone và anthraquinone, ví dụ, alizarin.", "daLoai": "Thuộc nhóm 32.04 nhưng có thể là thuốc nhuộm phân tán (320411), axit/cầm màu (320412), chàm/vat (320415) hoặc hoạt tính (320416)"}
+  ], "giaDinh": [], "cauHoi": "Thuốc nhuộm hydroxyquinone/anthraquinone này là thuốc nhuộm phân tán, axit, cầm màu, chàm hay hoạt tính?", "thieu": "Loại thuốc nhuộm cụ thể theo phân nhóm 3204.11-3204.19"},
+  {"stt": 16, "id": "nhom:3204:ct:21#sulphonated indigoids", "ketQua": "DUNG_HOI", "ma": "3204", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(11) Sulphonated indigoids.", "daLoai": "Thuộc nhóm 32.04 nhưng chưa rõ được phân loại như thuốc nhuộm axit (320412) hay thuốc nhuộm chàm (320415) hoặc thuốc màu thực phẩm"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm sulphonated indigoids này là thuốc nhuộm axit (320412), thuốc nhuộm chàm (320415) hay chế phẩm khác?", "thieu": "Loại thuốc nhuộm cụ thể theo cơ chế nhuộm (axit vs chàm)"},
+  {"stt": 17, "id": "nhom:3204:ct:23#phosphotungstic greens", "ketQua": "DUNG_HOI", "ma": "320417", "vet": [
+   {"bac": 4, "chon": "3204", "trich": "(13) Phosphotungstic greens,... (xem đoạn 3 trong Chú giải Chi tiết nhóm 32.05).", "daLoai": "Theo 3205:ct:6, muối của thuốc nhuộm bazơ với axit phức phosphorus, molybden, tungsten thuộc 32.04 (loại trừ 32.05)"},
+   {"bac": 6, "chon": "320417", "trich": "- - Thuốc màu và các chế phẩm từ chúng:", "daLoai": "320420, 320490; dưới 32041 loại 320411..320416, 320418, 320419 (đây là thuốc màu hữu cơ không tan dạng muối kim loại phức); ở bậc 8 chưa rõ dạng bột (32041710) hay dạng khác (32041790)"}
+  ], "giaDinh": [], "cauHoi": "Thuốc màu phosphotungstic greens này ở dạng bột (32041710) hay dạng khác (nhão, phân tán - 32041790)?", "thieu": "Dạng vật lý (dạng bột hay dạng nhão/phân tán)"},
+  {"stt": 18, "id": "nhom:3205:ct:4#quá trình nhuộm chất nền với một dung dị", "ketQua": "DUNG_HOI", "ma": "3205", "vet": [
+   {"bac": 4, "chon": "3205", "trich": "(2) Quá trình nhuộm chất nền với một dung dịch của chất màu.", "daLoai": "Mô tả chỉ nêu quy trình điều chế chất màu nền (colour lakes), chưa nêu rõ tên hàng hóa cụ thể và dạng trình bày"}
+  ], "giaDinh": [], "cauHoi": "Hàng hóa cụ thể thu được từ quá trình này là chất màu nền nào (thành phần chất màu và chất nền), dạng bột/miếng hay phân tán?", "thieu": "Tên và thành phần hàng hóa cụ thể (mô tả chỉ nêu quy trình)"},
+  {"stt": 19, "id": "nhom:3205:ct:5#quá trình trộn lẫn bằng hóa học các chất", "ketQua": "DUNG_HOI", "ma": "3205", "vet": [
+   {"bac": 4, "chon": "3205", "trich": "(3) Quá trình trộn lẫn bằng hóa học các chất màu không tan với chất nền trơ", "daLoai": "Mô tả chỉ nêu quy trình trộn lẫn chất màu với chất nền trơ, chưa nêu rõ tên sản phẩm cụ thể"}
+  ], "giaDinh": [], "cauHoi": "Sản phẩm cụ thể là chất màu nền (colour lake) nào, thành phần chất màu và chất nền là gì?", "thieu": "Tên và thành phần sản phẩm cụ thể"},
+  {"stt": 20, "id": "nhom:3206:ct:10#ultramarine", "ketQua": "DUNG_HOI", "ma": "320641", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(3) Ultramarine. Ultramarine xanh dương trước đây là hợp chất phức được điều chế từ đá da trời lazuli, nhưng hiện nay được điều chế theo phương pháp nhân tạo bằng cách xử lý hỗn hợp của silicat, aluminat, lưu huỳnh, cacbonat natri,...", "daLoai": "Loại cromat không trộn lẫn thuộc 28.41 (màu vàng ultramarine)"},
+   {"bac": 6, "chon": "320641", "trich": "- - Chất màu xanh nước biển và các chế phẩm từ chúng:", "daLoai": "32061, 320620, 320650; dưới 32064 loại 320642, 320649; ở bậc 8 cần phân biệt dạng chế phẩm (32064110) và chất màu (32064190)"}
+  ], "giaDinh": [], "cauHoi": "Ultramarine này là chất màu chưa pha chế (32064190) hay là các chế phẩm dựa trên chất màu xanh nước biển (32064110)?", "thieu": "Trạng thái là chất màu đơn thuần hay chế phẩm phân tán"},
+  {"stt": 21, "id": "nhom:3206:ct:14#muội khoáng (trừ các loại muội trong nhó", "ketQua": "DUNG_HOI", "ma": "320649", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(7) Muội khoáng (trừ các loại muội trong nhóm 25.30 hay 28.03), ví dụ:", "daLoai": "Loại muội thuộc nhóm 25.30 và 28.03"},
+   {"bac": 6, "chon": "320649", "trich": "- - Loại khác:", "daLoai": "32061, 320620, 320650; dưới 32064 loại 320641 (xanh nước biển), 320642 (litopon/kẽm sulphua); ở bậc 8 chưa rõ là chất màu hay chế phẩm (32064919 vs 32064990)"}
+  ], "giaDinh": [], "cauHoi": "Muội khoáng này là chất màu dạng bột thô (32064990) hay đã chế biến thành chế phẩm phân tán/hỗn hợp chất hoạt động bề mặt (32064919)?", "thieu": "Trạng thái là thuốc màu hay chế phẩm theo Chú giải 3 Chương 32"},
+  {"stt": 22, "id": "nhom:3206:ct:20#thuốc màu dựa trên các hợp chất coban, v", "ketQua": "DUNG_HOI", "ma": "320649", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(10) Thuốc màu dựa trên các hợp chất coban, ví dụ màu xanh dương cerulean", "daLoai": "Loại hợp chất hóa học xác định riêng biệt Chương 28"},
+   {"bac": 6, "chon": "320649", "trich": "- - Loại khác:", "daLoai": "32061, 320620, 320650; dưới 32064 loại 320641, 320642; bậc 8 tách chế phẩm (32064919) và loại khác (32064990)"}
+  ], "giaDinh": [], "cauHoi": "Thuốc màu hợp chất coban này ở dạng thuốc màu thuần túy (32064990) hay đã làm thành chế phẩm phân tán trong plastic/chất kết dính (32064919)?", "thieu": "Là thuốc màu hay chế phẩm theo Chú giải 3 Chương 32"},
+  {"stt": 23, "id": "nhom:3206:ct:21#các thuốc màu có chứa quặng đã được nghi", "ketQua": "DUNG_HOI", "ma": "320649", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(11) Các thuốc màu có chứa quặng đã được nghiền mịn, ví dụ ilmenite.", "daLoai": "Thuộc nhóm 32.06 nếu được dùng như thuốc màu (trừ quặng chưa chế biến làm thuốc màu Chương 26)"},
+   {"bac": 6, "chon": "320649", "trich": "- - Loại khác:", "daLoai": "32061, 320620, 320650; dưới 32064 loại 320641, 320642; bậc 8 cần phân biệt chế phẩm (32064919) và loại khác (32064990)"}
+  ], "giaDinh": [], "cauHoi": "Thuốc màu từ quặng nghiền mịn này là thuốc màu (32064990) hay chế phẩm phân tán (32064919)?", "thieu": "Dạng thuốc màu hay chế phẩm"},
+  {"stt": 24, "id": "nhom:3206:ct:22#màu xám của kẽm (ôxy kẽm không tinh khiế", "ketQua": "CHOT_8", "ma": "32064990", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(12) Màu xám của kẽm (ôxy kẽm không tinh khiết).", "daLoai": "Loại oxit kẽm xác định riêng biệt Chương 28"},
+   {"bac": 6, "chon": "320649", "trich": "- - Loại khác:", "daLoai": "32061 (TiO2), 320620 (crom), 320650 (phát quang); dưới 32064 loại 320641 (xanh nước biển), 320642 (litopon/kẽm sulphua)"},
+   {"bac": 8, "chon": "32064990", "trich": "- - - Loại khác", "daLoai": "3206491 (Các chế phẩm: 32064911, 32064919)"}
+  ], "giaDinh": ["thuốc màu chưa pha chế thành chế phẩm phân tán trong nhựa/cao su/chất kết dính (3206491)"], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:3206:ct:23#các thuốc màu tổng hợp có ánh xà cừ (ngọ", "ketQua": "DUNG_HOI", "ma": "3206", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(13) Các thuốc màu tổng hợp có ánh xà cừ (ngọc trai) các chất mầu có ánh xà cừ vô cơ như:", "daLoai": "Loại ánh xà cừ tự nhiên (32.03) và tinh chất ngọc trai phân tán trong môi trường không nước để làm sơn (32.12); trong 32.06 chưa rõ gốc TiO2 (3206.11/3206.19) hay BiOCl (3206.49)"}
+  ], "giaDinh": [], "cauHoi": "Thuốc màu ánh xà cừ vô cơ cụ thể làm từ bismut chloride oxide (320649) hay mica phủ titan dioxide (320611/320619, với hàm lượng TiO2 bao nhiêu %)?", "thieu": "Thành phần hóa học (bismut oxiclorua hay phủ TiO2 và % TiO2) và dạng chế phẩm"}
+ ]
+}

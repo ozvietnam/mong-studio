@@ -1,0 +1,154 @@
+{
+ "goi": "g-067",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2925:ct:3#sacarin hoặc 1,2-benzisothiazolin-3-one ", "ketQua": "CHOT_8", "ma": "29251100",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (A)(1) gọi đích danh sacarin và muối của nó; loại trừ chế phẩm ăn kiêng pha thực phẩm (21.06) hoặc pha natri bicarbonat/axit tartaric (38.24)."},
+    {"bac": 6, "chon": "292511", "trich": "- - Saccharin và muối của nó", "daLoai": "Qua dòng một gạch '- Imit và các dẫn xuất của chúng; muối của chúng:', khớp đích danh 292511."},
+    {"bac": 8, "chon": "29251100", "trich": "- - Saccharin và muối của nó", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.11."}
+   ], "giaDinh": ["không trộn với thực phẩm (nhóm 21.06) hoặc chất khác như natri bicarbonat, axit tartaric (nhóm 38.24)"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2925:ct:5#sunccinimit, được sử dụng trong tổng hợp", "ketQua": "CHOT_8", "ma": "29251900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (A)(2) gọi đích danh sunccinimit."},
+    {"bac": 6, "chon": "292519", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imit và các dẫn xuất của chúng; muối của chúng:', loại saccharin (292511) và glutethimide (292512)."},
+    {"bac": 8, "chon": "29251900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.19."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2925:ct:6#phthalimit, được sử dụng trong tổng hợp ", "ketQua": "CHOT_8", "ma": "29251900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (A)(3) gọi đích danh phthalimit."},
+    {"bac": 6, "chon": "292519", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imit và các dẫn xuất của chúng; muối của chúng:', loại saccharin (292511) và glutethimide (292512)."},
+    {"bac": 8, "chon": "29251900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.19."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2925:ct:7#glutethimit", "ketQua": "CHOT_8", "ma": "29251200",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (A)(4) gọi đích danh glutethimit."},
+    {"bac": 6, "chon": "292512", "trich": "- - Glutethimide (INN)", "daLoai": "Qua dòng một gạch '- Imit và các dẫn xuất của chúng; muối của chúng:', loại saccharin (292511)."},
+    {"bac": 8, "chon": "29251200", "trich": "- - Glutethimide (INN)", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.12."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2926:ct:10#benzonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (7) gọi đích danh benzonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Không phải acrylonitril (292610), 1-cyanoguanidine (292620), fenproporex/methadone intermediate (292630), alpha-phenylacetoacetonitrile (292640)."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2926:ct:11#acetone cyanohydrin", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (8) gọi đích danh acetone cyanohydrin."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2926:ct:12#cyanoacetamide", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (9) gọi đích danh cyanoacetamide."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2926:ct:13#cyanopinacoline", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (10) gọi đích danh cyanopinacoline."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2926:ct:14#hydroxyphenylacetonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (11) gọi đích danh hydroxyphenylacetonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2926:ct:15#iminodiacetonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (12) gọi đích danh iminodiacetonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2926:ct:16#nitrobenzonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (13) gọi đích danh nitrobenzonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2926:ct:17#naphthonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (14) gọi đích danh naphthonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2926:ct:18#nitrophenylacetonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (15) gọi đích danh nitrophenylacetonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2926:ct:19#phenylcyanamide", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (16) gọi đích danh phenylcyanamide."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2926:ct:20#tricyanotrimethylamine", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (17) gọi đích danh tricyanotrimethylamine."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2926:ct:21#methadone-intermediate (inn) - xem danh ", "ketQua": "CHOT_8", "ma": "29263000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (18) gọi đích danh methadone-intermediate (INN)."},
+    {"bac": 6, "chon": "292630", "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)", "daLoai": "Loại acrylonitril (292610), 1-cyanoguanidine (292620)."},
+    {"bac": 8, "chon": "29263000", "trich": "- Fenproporex (INN) và muối của nó; methadone (INN) intermediate   (4-cyano-2-dimethylamino-4,               4-diphenylbutane)", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.30."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2926:ct:22#alpha-phenylacetoacetonitrile (apaan)*", "ketQua": "CHOT_8", "ma": "29264000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (19) gọi đích danh alpha-phenylacetoacetonitrile (APAAN)."},
+    {"bac": 6, "chon": "292640", "trich": "- alpha-Phenylacetoacetonitrile", "daLoai": "Loại 292610, 292620, 292630."},
+    {"bac": 8, "chon": "29264000", "trich": "- alpha-Phenylacetoacetonitrile", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.40."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2926:ct:3#acrylonitril*", "ketQua": "CHOT_8", "ma": "29261000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (1) gọi đích danh acrylonitril; loại trừ polyme và copolyme của acrylonitril (Chương 39 hoặc 40)."},
+    {"bac": 6, "chon": "292610", "trich": "- Acrylonitril", "daLoai": "Khớp đích danh 292610."},
+    {"bac": 8, "chon": "29261000", "trich": "- Acrylonitril", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.10."}
+   ], "giaDinh": ["dạng monome, chưa polyme hóa hay copolyme hóa (Chương 39 hoặc Chương 40)"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2926:ct:5#1-cyanoguanidine (dicyandiamide)*", "ketQua": "CHOT_8", "ma": "29262000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (2) gọi đích danh 1-cyanoguanidine (dicyandiamide)."},
+    {"bac": 6, "chon": "292620", "trich": "- 1-Cyanoguanidine (dicyandiamide)", "daLoai": "Loại acrylonitril (292610)."},
+    {"bac": 8, "chon": "29262000", "trich": "- 1-Cyanoguanidine (dicyandiamide)", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.20."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2926:ct:6#acetaldehyde cyanohydrin", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (3) gọi đích danh acetaldehyde cyanohydrin."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2926:ct:7#acetonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (4) gọi đích danh acetonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2926:ct:8#adiponitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (5) gọi đích danh adiponitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2926:ct:9#aminophenylacetonitrile", "ketQua": "CHOT_8", "ma": "29269000",
+   "vet": [
+    {"bac": 4, "chon": "2926", "trich": "Hợp chất chức nitril", "daLoai": "Chú giải chi tiết 29.26 (6) gọi đích danh aminophenylacetonitrile."},
+    {"bac": 6, "chon": "292690", "trich": "- Loại khác", "daLoai": "Loại 292610 đến 292640."},
+    {"bac": 8, "chon": "29269000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2926.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2927:ct:12#các hợp chất có công thức chung", "ketQua": "DUNG_HOI", "ma": "2927",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Thuộc nhóm 29.27 theo nguồn chú giải, nhưng tên hàng 'Các hợp chất có công thức chung' bị thiếu công thức và tên hóa chất cụ thể nên không đủ cơ sở phân định vào mã chi tiết."}
+   ], "giaDinh": [], "cauHoi": "Hợp chất cụ thể này có tên hóa học và công thức cấu tạo (thuộc loại diazo, azo hay azoxy, có phải azodicarbonamide hay loại khác) là gì?", "thieu": "tên hóa chất và công thức cấu tạo"},
+  {"stt": 25, "id": "nhom:2927:ct:16#amino azo benzen sulphonic axit", "ketQua": "CHOT_8", "ma": "29270090",
+   "vet": [
+    {"bac": 4, "chon": "2927", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Chú giải chi tiết 29.27 (B)(5) gọi đích danh amino azo benzen sulphonic axit; loại trừ chất màu hữu cơ (Chương 32)."},
+    {"bac": 6, "chon": "292700", "trich": "Hợp chất diazo-, azo- hoặc azoxy", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.27."},
+    {"bac": 8, "chon": "29270090", "trich": "- Loại khác", "daLoai": "Không phải azodicarbonamide (29270010)."}
+   ], "giaDinh": ["không phải chất màu hữu cơ thuộc Chương 32"], "cauHoi": "", "thieu": ""}
+ ]
+}

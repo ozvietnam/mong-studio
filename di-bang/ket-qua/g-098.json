@@ -1,0 +1,162 @@
+{
+ "goi": "g-098",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3926:ct:16#móng tay nhân tạo",
+   "ketQua": "CHOT_8",
+   "ma": "39269099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(13) Móng tay nhân tạo.",
+     "daLoai": "33.04 (chế phẩm trang điểm và dưỡng móng)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269099",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926903 (Sản phẩm vệ sinh/y tế), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày); trong 3926909: 39269091 (Chứa ngũ cốc), 39269092 (Vỏ viên nhộng thuốc), 39269093 (Khóa/nút chặn dây)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3926:ct:4#phụ kiện lắp vào đồ nội thất, thân xe (c",
+   "ketQua": "CHOT_8",
+   "ma": "39263000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(2) Phụ kiện lắp vào đồ nội thất, thân xe (coachwork) và các loại tương tự.",
+     "daLoai": "39.25 (phụ kiện lắp cố định trên cửa/tường/cầu thang tòa nhà), Phần XVII (bộ phận xe có tính chất riêng)"
+    },
+    {
+     "bac": 6,
+     "chon": "392630",
+     "trich": "- Phụ kiện lắp vào đồ nội thất, trên thân xe (coachwork) hoặc các loại tương tự",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392640 (Tượng nhỏ và đồ trang trí khác), 392690 (Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39263000",
+     "trich": "- Phụ kiện lắp vào đồ nội thất, trên thân xe (coachwork) hoặc các loại tương tự",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic, không phải phụ kiện xây lắp tòa nhà thuộc nhóm 39.25"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3926:ct:5#tượng nhỏ và các đồ trang trí khác",
+   "ketQua": "CHOT_8",
+   "ma": "39264000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(3) Tượng nhỏ và các đồ trang trí khác.",
+     "daLoai": "71.17 (đồ trang sức làm bằng chất liệu khác), Chương 95 (đồ chơi, đồ trang trí lễ hội)"
+    },
+    {
+     "bac": 6,
+     "chon": "392640",
+     "trich": "- Tượng nhỏ và các đồ trang trí khác",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392690 (Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39264000",
+     "trich": "- Tượng nhỏ và các đồ trang trí khác",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic, không phải đồ chơi hay vật phẩm lễ hội thuộc Chương 95"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3926:ct:7#các chặn giấy, dao dọc giấy, tập miếng t",
+   "ketQua": "CHOT_8",
+   "ma": "39261000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(5) Các chặn giấy, dao dọc giấy, tập miếng thấm, thân bút, đánh dấu sách,...",
+     "daLoai": "96.08 (bút, bút chì bấm và bộ phận của bút)"
+    },
+    {
+     "bac": 6,
+     "chon": "392610",
+     "trich": "- Đồ dùng trong văn phòng hoặc trường học",
+     "daLoai": "392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác), 392690 (Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39261000",
+     "trich": "- Đồ dùng trong văn phòng hoặc trường học",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic dùng trong văn phòng hoặc trường học, không bao gồm bút hay bộ phận của bút thuộc nhóm 96.08"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3926:ct:8#các loại đinh vít, bu-lông, vòng đệm và ",
+   "ketQua": "CHOT_8",
+   "ma": "39269099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(6) Các loại đinh vít, bu-lông, vòng đệm và các phụ tùng tương tự có nhiều công dụng.",
+     "daLoai": "Phần XVI-XVIII (bộ phận chuyên dùng cho máy móc, xe cộ, thiết bị)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269099",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926903 (Sản phẩm vệ sinh/y tế), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày); trong 3926909: 39269091 (Chứa ngũ cốc), 39269092 (Vỏ viên nhộng thuốc), 39269093 (Khóa/nút chặn dây)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic",
+    "loại đa dụng thông thường, không chuyên dùng riêng cho thiết bị công nghiệp (3926.90.59)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "goi": "g-103",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4302:ct:10#các loại vật phẩm ghép nối có hình dạng ",
+   "ketQua": "CHOT_8",
+   "ma": "43023000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4302",
+     "trich": "(2) Các loại vật phẩm ghép nối có hình dạng chữ thập.",
+     "daLoai": "Chú giải chi tiết 43.02 mục (2) gọi đích danh bán thành phẩm ghép nối bằng da lông đã thuộc hoặc chuội hình chữ thập; không phải sản phẩm đã cắt thành dạng quần áo/phụ trợ hoặc có thêm vật liệu phụ trợ tạo thành mặt hàng nhóm 43.03."
+    },
+    {
+     "bac": 6,
+     "chon": "430230",
+     "trich": "- Loại da nguyên con và các mẩu hoặc các mảnh cắt của chúng, đã ghép nối",
+     "daLoai": "Khớp trực tiếp 430230; loại 43021 (- Loại da nguyên con... chưa ghép nối:) và 430220 (- Đầu, đuôi, bàn chân và các mẩu hoặc các mảnh cắt, chưa ghép nối)."
+    },
+    {
+     "bac": 8,
+     "chon": "43023000",
+     "trich": "- Loại da nguyên con và các mẩu hoặc các mảnh cắt của chúng, đã ghép nối",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4302.30."
+    }
+   ],
+   "giaDinh": [
+    "bằng da lông đã thuộc hoặc chuội, ghép nối không có thêm các vật liệu phụ trợ khác, là bán thành phẩm chưa cắt hoặc hoàn thiện thành sản phẩm thuộc nhóm 43.03"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4302:ct:9#các loại vật phẩm ghép nối ở dạng tấm, t",
+   "ketQua": "CHOT_8",
+   "ma": "43023000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4302",
+     "trich": "(1) Các loại vật phẩm ghép nối ở dạng tấm, tấm lót và dải - hình chữ nhật (kể cả hình vuông).",
+     "daLoai": "Chú giải chi tiết 43.02 mục (1) gọi đích danh vật phẩm ghép nối bằng da lông đã thuộc hoặc chuội dạng tấm, tấm lót và dải hình chữ nhật (kể cả vuông); không thuộc nhóm 43.03."
+    },
+    {
+     "bac": 6,
+     "chon": "430230",
+     "trich": "- Loại da nguyên con và các mẩu hoặc các mảnh cắt của chúng, đã ghép nối",
+     "daLoai": "Khớp trực tiếp 430230; loại 43021 (- Loại da nguyên con... chưa ghép nối:) và 430220 (- Đầu, đuôi, bàn chân và các mẩu hoặc các mảnh cắt, chưa ghép nối)."
+    },
+    {
+     "bac": 8,
+     "chon": "43023000",
+     "trich": "- Loại da nguyên con và các mẩu hoặc các mảnh cắt của chúng, đã ghép nối",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4302.30."
+    }
+   ],
+   "giaDinh": [
+    "bằng da lông đã thuộc hoặc chuội, ghép nối không có thêm các vật liệu phụ trợ khác, là bán thành phẩm chưa cắt hoặc hoàn thiện thành sản phẩm thuộc nhóm 43.03"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

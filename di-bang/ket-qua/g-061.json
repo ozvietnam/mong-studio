@@ -1,0 +1,739 @@
+{
+ "goi": "g-061",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2915:ct:60#kẽm stearat, dùng trong y học, trong côn",
+   "ketQua": "CHOT_8",
+   "ma": "29157030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 (VIII)(b)(3) gọi đích danh kẽm stearat; loại trừ mục (b) nhóm 34.01, 34.04 hoặc 38.24 nếu là muối của axit stearic thô."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Không phải axit formic và dẫn xuất (29151), axit axetic/anhydrit axetic (29152), este axetic (29153), cloaxetic (291540), propionic (291550), butanoic/pentanoic (291560)."
+    },
+    {
+     "bac": 8,
+     "chon": "29157030",
+     "trich": "- - Muối và este của axit stearic",
+     "daLoai": "Không phải axit palmitic, muối và este (29157010), không phải axit stearic tự do (29157020)."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học, không phải muối của axit stearic thô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2915:ct:61#nhôm stearat, dùng với mục đích giống nh",
+   "ketQua": "CHOT_8",
+   "ma": "29157030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 (VIII)(b)(4) gọi đích danh nhôm stearat; loại trừ muối của axit stearic thô (34.01, 34.04 hoặc 38.24)."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Không phải axit formic (29151), axetic (29152), este axetic (29153), cloaxetic (291540), propionic (291550), butanoic/pentanoic (291560)."
+    },
+    {
+     "bac": 8,
+     "chon": "29157030",
+     "trich": "- - Muối và este của axit stearic",
+     "daLoai": "Không phải axit palmitic, muối và este (29157010), không phải axit stearic (29157020)."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học, không phải muối của axit stearic thô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2915:ct:62#đồng stearat, dùng phủ đồng và như chất ",
+   "ketQua": "CHOT_8",
+   "ma": "29157030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 (VIII)(b)(5) gọi đích danh đồng stearat; loại trừ muối của axit stearic thô (34.01, 34.04 hoặc 38.24)."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Không phải axit formic (29151), axetic (29152), este axetic (29153), cloaxetic (291540), propionic (291550), butanoic/pentanoic (291560)."
+    },
+    {
+     "bac": 8,
+     "chon": "29157030",
+     "trich": "- - Muối và este của axit stearic",
+     "daLoai": "Không phải axit palmitic, muối và este (29157010), không phải axit stearic (29157020)."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học, không phải muối của axit stearic thô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2915:ct:63#chì stearat, dùng như chất làm khô",
+   "ketQua": "CHOT_8",
+   "ma": "29157030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 (VIII)(b)(6) gọi đích danh chì stearat; loại trừ muối của axit stearic thô (34.01, 34.04 hoặc 38.24)."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Không phải axit formic (29151), axetic (29152), este axetic (29153), cloaxetic (291540), propionic (291550), butanoic/pentanoic (291560)."
+    },
+    {
+     "bac": 8,
+     "chon": "29157030",
+     "trich": "- - Muối và este của axit stearic",
+     "daLoai": "Không phải axit palmitic, muối và este (29157010), không phải axit stearic (29157020)."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học, không phải muối của axit stearic thô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2915:ct:7#nhôm format (hcoo)3al)",
+   "ketQua": "CHOT_8",
+   "ma": "29151200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 (I)(b)(3) gọi đích danh nhôm format (HCOO)3Al; không bị loại trừ khỏi Chương 29."
+    },
+    {
+     "bac": 6,
+     "chon": "291512",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Qua dòng một gạch '- Axit formic, muối và este của nó:', không phải axit formic (291511) hay este của axit formic (291513)."
+    },
+    {
+     "bac": 8,
+     "chon": "29151200",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2915.12."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học hoặc dung dịch nước đơn thuần theo Chú giải 1(a), 1(d) Chương 29"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2915:ct:8#nickel format ((hcoo)2ni)",
+   "ketQua": "CHOT_8",
+   "ma": "29151200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 (I)(b)(4) gọi đích danh nickel format ((HCOO)2Ni); không bị loại trừ khỏi Chương 29."
+    },
+    {
+     "bac": 6,
+     "chon": "291512",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Qua dòng một gạch '- Axit formic, muối và este của nó:', không phải axit formic (291511) hay este của axit formic (291513)."
+    },
+    {
+     "bac": 8,
+     "chon": "29151200",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2915.12."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học riêng biệt"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2916:ct:11#axit cyclohexanecarboxylic",
+   "ketQua": "CHOT_8",
+   "ma": "29162000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (B)(1) gọi đích danh axit cyclohexanecarboxylic (axit carboxylic đơn chức cyclanic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291620",
+     "trich": "- Axit carboxylic đơn chức của cyclanic, cyclenic hoặc cycloterpenic, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Không phải axit carboxylic đơn chức mạch hở chưa no (29161), không phải axit carboxylic thơm đơn chức (29163)."
+    },
+    {
+     "bac": 8,
+     "chon": "29162000",
+     "trich": "- Axit carboxylic đơn chức của cyclanic, cyclenic hoặc cycloterpenic, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2916:ct:12#axit cyclopentenylacetic",
+   "ketQua": "CHOT_8",
+   "ma": "29162000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (B)(2) gọi đích danh axit cyclopentenylacetic (axit carboxylic đơn chức cyclenic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291620",
+     "trich": "- Axit carboxylic đơn chức của cyclanic, cyclenic hoặc cycloterpenic, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Không phải axit đơn chức mạch hở chưa no (29161), không phải axit thơm đơn chức (29163)."
+    },
+    {
+     "bac": 8,
+     "chon": "29162000",
+     "trich": "- Axit carboxylic đơn chức của cyclanic, cyclenic hoặc cycloterpenic, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2916:ct:14#axit benzoic (c6h5cooh)*",
+   "ketQua": "CHOT_8",
+   "ma": "29163100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (C)(1) gọi đích danh axit benzoic; không bị loại trừ khỏi Chương 29."
+    },
+    {
+     "bac": 6,
+     "chon": "291631",
+     "trich": "- - Axit benzoic, muối và este của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic thơm đơn chức, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên:', khớp đích danh 291631."
+    },
+    {
+     "bac": 8,
+     "chon": "29163100",
+     "trich": "- - Axit benzoic, muối và este của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.31."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2916:ct:24#axit phenylaxetic (c6h5ch2cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29163400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (C)(2) gọi đích danh axit phenylaxetic."
+    },
+    {
+     "bac": 6,
+     "chon": "291634",
+     "trich": "- - Axit phenylaxetic và muối của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic thơm đơn chức...', loại axit benzoic (291631), benzoyl peroxit và benzoyl clorua (291632)."
+    },
+    {
+     "bac": 8,
+     "chon": "29163400",
+     "trich": "- - Axit phenylaxetic và muối của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.34."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2916:ct:26#các axit phenylpropioic, naphtloic",
+   "ketQua": "CHOT_8",
+   "ma": "29163990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (C)(3) gọi đích danh các axit phenylpropioic, naphtloic."
+    },
+    {
+     "bac": 6,
+     "chon": "291639",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic thơm đơn chức...', loại axit benzoic (291631), benzoyl peroxit và clorua (291632), axit phenylaxetic và muối (291634)."
+    },
+    {
+     "bac": 8,
+     "chon": "29163990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải axit axetic 2,4-diclorophenyl (29163910), không phải este của axit phenylaxetic (29163920)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2916:ct:3#axit acrylic (ch2 = chcooh)*",
+   "ketQua": "CHOT_8",
+   "ma": "29161100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (A)(1) gọi đích danh axit acrylic; chưa polyme hóa thành Chương 39."
+    },
+    {
+     "bac": 6,
+     "chon": "291611",
+     "trich": "- - Axit acrylic và muối của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đơn chức mạch hở chưa no...', khớp đích danh 291611."
+    },
+    {
+     "bac": 8,
+     "chon": "29161100",
+     "trich": "- - Axit acrylic và muối của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.11."
+    }
+   ],
+   "giaDinh": [
+    "monome chưa polyme hóa"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2916:ct:4#methacrylic axit",
+   "ketQua": "CHOT_8",
+   "ma": "29161300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (A)(2) gọi đích danh methacrylic axit; chưa polyme hóa thành plastic Chương 39."
+    },
+    {
+     "bac": 6,
+     "chon": "291613",
+     "trich": "- - Axit metacrylic và muối của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đơn chức mạch hở chưa no...', loại axit acrylic (291611) và este của nó (291612)."
+    },
+    {
+     "bac": 8,
+     "chon": "29161300",
+     "trich": "- - Axit metacrylic và muối của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.13."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2916:ct:5#axit oleic (c18h34o2)",
+   "ketQua": "CHOT_8",
+   "ma": "29161500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (A)(3) gọi đích danh axit oleic; loại trừ nhóm 38.23 nếu độ tinh khiết dưới 85%."
+    },
+    {
+     "bac": 6,
+     "chon": "291615",
+     "trich": "- - Axit oleic, axit linoleic hoặc axit linolenic, muối và este của chúng",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đơn chức mạch hở chưa no...', loại axit/este acrylic (291611, 291612) và axit/este metacrylic (291613, 291614)."
+    },
+    {
+     "bac": 8,
+     "chon": "29161500",
+     "trich": "- - Axit oleic, axit linoleic hoặc axit linolenic, muối và este của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.15."
+    }
+   ],
+   "giaDinh": [
+    "độ tinh khiết từ 85% trở lên tính theo trọng lượng của sản phẩm khô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2916:ct:7#axit linoleic (c18h32o2)",
+   "ketQua": "CHOT_8",
+   "ma": "29161500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (A)(4) gọi đích danh axit linoleic; loại trừ nhóm 38.23 nếu là axit béo có độ tinh khiết dưới 90%."
+    },
+    {
+     "bac": 6,
+     "chon": "291615",
+     "trich": "- - Axit oleic, axit linoleic hoặc axit linolenic, muối và este của chúng",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đơn chức mạch hở chưa no...', loại axit/este acrylic và metacrylic (291611–291614)."
+    },
+    {
+     "bac": 8,
+     "chon": "29161500",
+     "trich": "- - Axit oleic, axit linoleic hoặc axit linolenic, muối và este của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.15."
+    }
+   ],
+   "giaDinh": [
+    "độ tinh khiết từ 90% trở lên tính theo trọng lượng của sản phẩm khô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2916:ct:8#axit linolenic (c18h30o2)",
+   "ketQua": "CHOT_8",
+   "ma": "29161500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (A)(5) gọi đích danh axit linolenic; loại trừ nhóm 38.23 nếu là axit béo có độ tinh khiết dưới 90%."
+    },
+    {
+     "bac": 6,
+     "chon": "291615",
+     "trich": "- - Axit oleic, axit linoleic hoặc axit linolenic, muối và este của chúng",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đơn chức mạch hở chưa no...', loại axit/este acrylic và metacrylic (291611–291614)."
+    },
+    {
+     "bac": 8,
+     "chon": "29161500",
+     "trich": "- - Axit oleic, axit linoleic hoặc axit linolenic, muối và este của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.15."
+    }
+   ],
+   "giaDinh": [
+    "độ tinh khiết từ 90% trở lên tính theo trọng lượng của sản phẩm khô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2916:ct:9#các axit heptonoic và octynoic",
+   "ketQua": "CHOT_8",
+   "ma": "29161900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2916",
+     "trich": "Axit carboxylic đơn chức mạch hở chưa no, axit carboxylic đơn chức mạch vòng, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.16 (A)(6) gọi đích danh các axit heptonoic và octynoic (axit carboxylic đơn chức mạch hở chưa no)."
+    },
+    {
+     "bac": 6,
+     "chon": "291619",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đơn chức mạch hở chưa no...', loại axit/este acrylic (291611, 291612), metacrylic (291613, 291614), oleic/linoleic/linolenic (291615), binapacryl (291616)."
+    },
+    {
+     "bac": 8,
+     "chon": "29161900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2916.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2917:ct:10#axit maleic (hoocch=chcooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29171900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(6) gọi đích danh axit maleic."
+    },
+    {
+     "bac": 6,
+     "chon": "291719",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711), adipic (291712), azelaic/sebacic (291713), anhydrit maleic (291714 — đây là axit maleic, không phải anhydrit)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2917:ct:11#axit malonic (hoocch2cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29171900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(7) gọi đích danh axit malonic."
+    },
+    {
+     "bac": 6,
+     "chon": "291719",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711), adipic (291712), azelaic/sebacic (291713), anhydrit maleic (291714)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2917:ct:13#axit succinic (hoocc(ch2)2cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29171900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(8) gọi đích danh axit succinic."
+    },
+    {
+     "bac": 6,
+     "chon": "291719",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711), adipic (291712), azelaic/sebacic (291713), anhydrit maleic (291714)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2917:ct:16#anhydrit phthalic (c6h4(co)2o)*",
+   "ketQua": "CHOT_8",
+   "ma": "29173500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (C)(1) gọi đích danh anhydrit phthalic."
+    },
+    {
+     "bac": 6,
+     "chon": "291735",
+     "trich": "- - \u00a0Phthalic anhydrit",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic thơm đa chức...', loại các este orthophthalates (291732, 291733, 291734)."
+    },
+    {
+     "bac": 8,
+     "chon": "29173500",
+     "trich": "- - \u00a0Phthalic anhydrit",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.35."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2917:ct:17#các axit benzenedicarboxylic (o-, m-, p-",
+   "ketQua": "DUNG_HOI",
+   "ma": "2917",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (C)(2) gọi đích danh các axit benzenedicarboxylic (o-, m-, p-). Thuộc nhánh một gạch '- Axit carboxylic thơm đa chức...' (29173), nhưng đồng phân p- (axit terephthalic) vào 291736 còn đồng phân o- (axit phthalic) và m- (axit isophthalic) vào 291739."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng cụ thể là đồng phân nào: axit o-benzenedicarboxylic (axit phthalic), axit m-benzenedicarboxylic (axit isophthalic) hay axit p-benzenedicarboxylic (axit terephthalic)?",
+   "thieu": "vị trí đồng phân (o-, m- hay p-benzenedicarboxylic)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2917:ct:19#axit diclorophthalic và tetraclorophthal",
+   "ketQua": "CHOT_8",
+   "ma": "29173990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (C)(3) gọi đích danh axit diclorophthalic và tetraclorophthalic và anhydrit của chúng."
+    },
+    {
+     "bac": 6,
+     "chon": "291739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic thơm đa chức...', loại các este orthophthalates (291732–291734), phthalic anhydrit không thế (291735), axit terephthalic (291736), dimetyl terephthalat (291737)."
+    },
+    {
+     "bac": 8,
+     "chon": "29173990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải trioctyltrimellitate (29173910), không phải hợp chất phthalic dùng làm chất hóa dẻo hay este của anhydrit phthalic (29173920)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2917:ct:3#axit oxalic (hooccooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29171100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(1) gọi đích danh axit oxalic."
+    },
+    {
+     "bac": 6,
+     "chon": "291711",
+     "trich": "- - Axit oxalic, muối và este của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', khớp đích danh 291711."
+    },
+    {
+     "bac": 8,
+     "chon": "29171100",
+     "trich": "- - Axit oxalic, muối và este của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.11."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2917:ct:6#axit adipic (hooc(ch2)4cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29171290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(2) gọi đích danh axit adipic."
+    },
+    {
+     "bac": 6,
+     "chon": "291712",
+     "trich": "- - Axit adipic, muối và este của nó:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171290",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải dioctyl adipat (29171210)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

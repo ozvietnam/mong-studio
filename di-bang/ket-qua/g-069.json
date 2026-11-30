@@ -1,0 +1,153 @@
+{
+ "goi": "g-069",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2928:ct:25#diphenylcarbazide", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (20) gọi đích danh diphenylcarbazide."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2928:ct:26#semicarbazide (carbamylhydrazine)", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (21) gọi đích danh semicarbazide (carbamylhydrazine)."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2928:ct:27#phenylsemicarbazide (1-carbamyl-2-phenyl", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (22) gọi đích danh phenylsemicarbazide."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2928:ct:28#muối và bazơ của quaternary hydrazin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (23) gọi đích danh muối và bazơ của quaternary hydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2928:ct:29#hydrazides của axit carboxylic", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (24) gọi đích danh hydrazides của axit carboxylic."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2928:ct:30#hydrazidin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (25) gọi đích danh hydrazidin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2928:ct:6#phenylhydrazin*", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (1) gọi đích danh phenylhydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2928:ct:7#tolylhydrazin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (2) gọi đích danh tolylhydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2928:ct:8#methylphenylhydrazin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (3) gọi đích danh methylphenylhydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2928:ct:9#bromophenylhydrazin", "ketQua": "CHOT_8", "ma": "29280090",
+   "vet": [
+    {"bac": 4, "chon": "2928", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Chú giải chi tiết 29.28 (4) gọi đích danh bromophenylhydrazin."},
+    {"bac": 6, "chon": "292800", "trich": "Dẫn xuất hữu cơ của hydrazin hoặc của hydroxylamin", "daLoai": "Phân nhóm duy nhất thuộc nhóm 29.28."},
+    {"bac": 8, "chon": "29280090", "trich": "- Loại khác", "daLoai": "Không phải linuron (29280010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2929:ct:10#dimethylnitrosamine", "ketQua": "CHOT_8", "ma": "29299090",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (7) gọi đích danh dimethylnitrosamine."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299090", "trich": "- - Loại khác", "daLoai": "Không phải natri xyclamat (29299010) hay các xyclamat khác (29299020)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2929:ct:11#methyltrinitrophenylnitramine (tetryl),…", "ketQua": "CHOT_8", "ma": "29299090",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (8) gọi đích danh methyltrinitrophenylnitramine (tetryl)."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299090", "trich": "- - Loại khác", "daLoai": "Không phải natri xyclamat (29299010) hay các xyclamat khác (29299020)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2929:ct:12#nitroguanidine", "ketQua": "CHOT_8", "ma": "29299090",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (9) gọi đích danh nitroguanidine."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299090", "trich": "- - Loại khác", "daLoai": "Không phải natri xyclamat (29299010) hay các xyclamat khác (29299020)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2929:ct:2#isoxyanat*", "ketQua": "DUNG_HOI", "ma": "292910",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (1) gọi đích danh isoxyanat (loại trừ MDI thô/polyme MDI sang nhóm 39.09)."},
+    {"bac": 6, "chon": "292910", "trich": "- \u00a0Isocyanates:", "daLoai": "Khớp dòng 292910; ở bậc 8 tách thành diphenylmetan diisoxyanat (MDI) (29291010), toluen diisoxyanat (29291020) và loại khác (29291090)."}
+   ], "giaDinh": [], "cauHoi": "Hợp chất isoxyanat này cụ thể là diphenylmetan diisoxyanat (MDI), toluen diisoxyanat (TDI) hay loại đơn phân tử khác (không phải MDI polyme thuộc nhóm 39.09)?", "thieu": "tên hóa chất isoxyanat cụ thể (MDI, TDI hay loại khác)"},
+  {"stt": 15, "id": "nhom:2929:ct:5#isoxyanit (carbylamine)", "ketQua": "CHOT_8", "ma": "29299090",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (2) gọi đích danh isoxyanit (carbylamine)."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299090", "trich": "- - Loại khác", "daLoai": "Không phải natri xyclamat (29299010) hay các xyclamat khác (29299020)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2929:ct:6#azít của axit carboxylic", "ketQua": "CHOT_8", "ma": "29299090",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (3) gọi đích danh azít của axit carboxylic."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299090", "trich": "- - Loại khác", "daLoai": "Không phải natri xyclamat (29299010) hay các xyclamat khác (29299020)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2929:ct:8#canxixyclamat (canxicyclohexylsulphanat)", "ketQua": "CHOT_8", "ma": "29299020",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (5) gọi đích danh canxixyclamat (canxicyclohexylsulphanat)."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299020", "trich": "- - Các xyclamat khác", "daLoai": "Không phải natri xyclamat (29299010); khớp dòng các xyclamat khác."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2929:ct:9#octamethylpyrophosphoramide (ompa)", "ketQua": "CHOT_8", "ma": "29299090",
+   "vet": [
+    {"bac": 4, "chon": "2929", "trich": "Hợp chất chức nitơ khác", "daLoai": "Chú giải chi tiết 29.29 (6) gọi đích danh octamethylpyrophosphoramide (OMPA)."},
+    {"bac": 6, "chon": "292990", "trich": "- Loại khác:", "daLoai": "Không phải isocyanates (292910)."},
+    {"bac": 8, "chon": "29299090", "trich": "- - Loại khác", "daLoai": "Không phải natri xyclamat (29299010) hay các xyclamat khác (29299020)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2930:ct:10#thiuram mono-, di- hoặc tetrasulphua", "ketQua": "CHOT_8", "ma": "29303000",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (B)(3) gọi đích danh thiuram mono-, di- hoặc tetrasulphua."},
+    {"bac": 6, "chon": "293030", "trich": "- Thiuram mono-, di- hoặc tetrasulphua", "daLoai": "Loại 2-(N,N-Dimethylamino) ethanethiol (293010) và thiocarbamates/dithiocarbamates (293020)."},
+    {"bac": 8, "chon": "29303000", "trich": "- Thiuram mono-, di- hoặc tetrasulphua", "daLoai": "Mã duy nhất thuộc phân nhóm 2930.30."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2930:ct:15#methionin*", "ketQua": "CHOT_8", "ma": "29304000",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (C)(1) gọi đích danh methionin."},
+    {"bac": 6, "chon": "293040", "trich": "- Methionin", "daLoai": "Loại 293010, thiocarbamates/dithiocarbamates (293020), thiuram sulphua (293030)."},
+    {"bac": 8, "chon": "29304000", "trich": "- Methionin", "daLoai": "Mã duy nhất thuộc phân nhóm 2930.40."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2930:ct:16#dimetyl sulphua, diphenyl sulphua", "ketQua": "CHOT_8", "ma": "29309090",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (C)(2) gọi đích danh dimetyl sulphua, diphenyl sulphua."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309090", "trich": "- - Loại khác", "daLoai": "Không phải dithiocarbonates (29309010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2930:ct:17#bis(2-hydroxyethyl)sulfide hoặc thiodigl", "ketQua": "CHOT_8", "ma": "29307000",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (C)(3) gọi đích danh bis(2-hydroxyethyl)sulfide hoặc thiodiglycol (INN)."},
+    {"bac": 6, "chon": "293070", "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))", "daLoai": "Loại 293010 đến 293060."},
+    {"bac": 8, "chon": "29307000", "trich": "- Bis(2-hydroxyethyl)sulfide (thiodiglycol (INN))", "daLoai": "Mã duy nhất thuộc phân nhóm 2930.70."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2930:ct:17#dung dịch được sử dụng như dung môi cho ", "ketQua": "DUNG_HOI", "ma": "2930",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Thuộc nhóm 29.30 theo nguồn chú giải, nhưng tên hàng chỉ mô tả công dụng 'dung dịch được sử dụng như dung môi cho thuốc nhuộm trong in vải', thiếu tên hóa chất cụ thể và thành phần dung môi để đi tiếp bậc 6."}
+   ], "giaDinh": [], "cauHoi": "Hóa chất lưu huỳnh-hữu cơ cụ thể trong dung dịch này là chất gì và dung dịch có pha dung môi nào khác ngoài nước không?", "thieu": "tên hóa chất và thành phần dung dịch"},
+  {"stt": 24, "id": "nhom:2930:ct:18#thioanilin hoặc 4,4’ - diaminodiphenyl s", "ketQua": "CHOT_8", "ma": "29309090",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (C)(4) gọi đích danh thioanilin hoặc 4,4’ - diaminodiphenyl sulphua."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309090", "trich": "- - Loại khác", "daLoai": "Không phải dithiocarbonates (29309010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2930:ct:20#thioure (h2ncsnh2) là diamit của axit th", "ketQua": "CHOT_8", "ma": "29309090",
+   "vet": [
+    {"bac": 4, "chon": "2930", "trich": "Hợp chất lưu huỳnh-hữu cơ", "daLoai": "Chú giải chi tiết 29.30 (D)(1) gọi đích danh thioure (H2NCSNH2)."},
+    {"bac": 6, "chon": "293090", "trich": "- Loại khác:", "daLoai": "Loại 293010 đến 293080."},
+    {"bac": 8, "chon": "29309090", "trich": "- - Loại khác", "daLoai": "Không phải dithiocarbonates (29309010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

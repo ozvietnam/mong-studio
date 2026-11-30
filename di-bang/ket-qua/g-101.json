@@ -1,0 +1,192 @@
+{
+ "goi": "g-101",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4103:ct:4#dê và dê non (trừ dê và dê non thuộc loạ",
+   "ketQua": "CHOT_8",
+   "ma": "41039000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4103",
+     "trich": "(1) Dê và dê non (trừ dê và dê non thuộc loại Yemen, Mông Cổ hoặc Tây Tạng).",
+     "daLoai": "Chú giải 1(c) Chương 41 và Chú giải chi tiết 41.03 mục (B)(1) xếp da sống còn lông của dê và dê non (trừ loại Yemen, Mông Cổ hoặc Tây Tạng) vào nhóm 41.03; không thuộc 41.01 (trâu bò/ngựa), 41.02 (cừu) hay Chương 43 (da lông)."
+    },
+    {
+     "bac": 6,
+     "chon": "410390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 410320 (- Của loài bò sát) và 410330 (- Của lợn)."
+    },
+    {
+     "bac": 8,
+     "chon": "41039000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4103.90."
+    }
+   ],
+   "giaDinh": [
+    "da sống chưa thuộc (đã hoặc chưa khử lông hoặc lạng xẻ), không phải da vụn phế liệu thuộc nhóm 05.11"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4103:ct:5#lợn, kể cả lợn lòi pecari",
+   "ketQua": "CHOT_8",
+   "ma": "41033000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4103",
+     "trich": "(2) Lợn, kể cả lợn lòi Pecari.",
+     "daLoai": "Chú giải 1(c) Chương 41 và Chú giải chi tiết 41.03 mục (B)(2) gọi đích danh da sống còn lông của lợn, kể cả lợn lòi Pecari; không phải da ăn được Chương 2/16 hay da vụn nhóm 05.11."
+    },
+    {
+     "bac": 6,
+     "chon": "410330",
+     "trich": "- Của lợn",
+     "daLoai": "Khớp trực tiếp 410330 (- Của lợn); loại 410320 (- Của loài bò sát) và 410390 (- Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "41033000",
+     "trich": "- Của lợn",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4103.30."
+    }
+   ],
+   "giaDinh": [
+    "da sống chưa thuộc (đã hoặc chưa khử lông hoặc lạng xẻ), không phải da ăn được thuộc Chương 2 hoặc 16 hay da vụn nhóm 05.11"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4103:ct:6#sơn dương, linh dương và lạc đà (kể cả l",
+   "ketQua": "CHOT_8",
+   "ma": "41039000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4103",
+     "trich": "(3) Sơn dương, linh dương và lạc đà (kể cả lạc đà một bướu).",
+     "daLoai": "Chú giải 1(c) Chương 41 và Chú giải chi tiết 41.03 mục (B)(3) gọi đích danh sơn dương, linh dương và lạc đà; không thuộc 41.01, 41.02 hay Chương 43."
+    },
+    {
+     "bac": 6,
+     "chon": "410390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 410320 (- Của loài bò sát) và 410330 (- Của lợn)."
+    },
+    {
+     "bac": 8,
+     "chon": "41039000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4103.90."
+    }
+   ],
+   "giaDinh": [
+    "da sống chưa thuộc (đã hoặc chưa khử lông hoặc lạng xẻ), không phải da vụn phế liệu thuộc nhóm 05.11"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4103:ct:7#giống nai sừng tấm ở bắc âu và bắc mỹ, t",
+   "ketQua": "CHOT_8",
+   "ma": "41039000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4103",
+     "trich": "(4) Giống nai sừng tấm ở Bắc Âu và Bắc Mỹ, tuần lộc, hoẵng đực và các loại hươu nai khác.",
+     "daLoai": "Chú giải 1(c) Chương 41 và Chú giải chi tiết 41.03 mục (B)(4) gọi đích danh các loài hươu nai này; không thuộc 41.01, 41.02 hay Chương 43."
+    },
+    {
+     "bac": 6,
+     "chon": "410390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 410320 (- Của loài bò sát) và 410330 (- Của lợn)."
+    },
+    {
+     "bac": 8,
+     "chon": "41039000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4103.90."
+    }
+   ],
+   "giaDinh": [
+    "da sống chưa thuộc (đã hoặc chưa khử lông hoặc lạng xẻ), không phải da vụn phế liệu thuộc nhóm 05.11"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4103:ct:8#chó",
+   "ketQua": "CHOT_8",
+   "ma": "41039000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4103",
+     "trich": "(5) Chó.",
+     "daLoai": "Chú giải 1(c) Chương 41 và Chú giải chi tiết 41.03 mục (B)(5) xếp da sống còn lông của chó vào nhóm 41.03; không thuộc 41.01, 41.02 hay Chương 43."
+    },
+    {
+     "bac": 6,
+     "chon": "410390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 410320 (- Của loài bò sát) và 410330 (- Của lợn)."
+    },
+    {
+     "bac": 8,
+     "chon": "41039000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4103.90."
+    }
+   ],
+   "giaDinh": [
+    "da sống chưa thuộc (đã hoặc chưa khử lông hoặc lạng xẻ), không phải da vụn phế liệu thuộc nhóm 05.11"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4115:ct:6#do đó, bột thu được tạo thành tấm bằng c",
+   "ketQua": "CHOT_8",
+   "ma": "41151000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4115",
+     "trich": "Phân nhỏ những mẩu vụn và mẩu thừa thành sợi mỏng bằng cách đun trong nước nóng (không cần chất kết dính, như giấy); do đó, bột thu được tạo thành tấm bằng cách sàng, cuộn và cán láng.",
+     "daLoai": "Chú giải chi tiết 41.15 mục (I)(3) mô tả phương pháp sản xuất da thuộc tổng hợp dạng tấm từ sợi da thuộc; không phải da thuộc giả không dựa trên da thuộc tự nhiên (Chương 39, 40, 48, 59)."
+    },
+    {
+     "bac": 6,
+     "chon": "411510",
+     "trich": "- Da thuộc tổng hợp với thành phần cơ bản là da thuộc hoặc sợi da thuộc, dạng tấm, tấm mỏng hoặc dạng dải, có hoặc không ở dạng cuộn",
+     "daLoai": "Khớp trực tiếp 411510; loại 411520 (- Da vụn và phế liệu khác... bụi da, các loại bột da) vì đã được tạo thành tấm."
+    },
+    {
+     "bac": 8,
+     "chon": "41151000",
+     "trich": "- Da thuộc tổng hợp với thành phần cơ bản là da thuộc hoặc sợi da thuộc, dạng tấm, tấm mỏng hoặc dạng dải, có hoặc không ở dạng cuộn",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4115.10."
+    }
+   ],
+   "giaDinh": [
+    "thành phần cơ bản là da thuộc tự nhiên hoặc sợi da thuộc, ở dạng tấm/miếng/dải hình vuông hoặc chữ nhật (nếu cắt thành hình khác thì thuộc Chương khác, đặc biệt Chương 42)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

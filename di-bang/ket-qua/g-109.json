@@ -1,0 +1,683 @@
+{
+ "goi": "g-109",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4816:ct:6#giấy than và các loại giấy dùng để sao c",
+   "ketQua": "DUNG_HOI",
+   "ma": "481690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4816",
+     "trich": "(1) Giấy than và các loại giấy dùng để sao chụp tương tự.",
+     "daLoai": "Chú giải chi tiết 48.16 mục (A)(1) gọi đích danh; áp dụng với cuộn rộng không quá 36 cm hoặc tờ chữ nhật/vuông mọi chiều không quá 36 cm chưa gấp (lớn hơn thuộc nhóm 48.09)."
+    },
+    {
+     "bac": 6,
+     "chon": "481690",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 481620 (- Giấy tự nhân bản:)."
+    }
+   ],
+   "giaDinh": [
+    "cuộn rộng không quá 36 cm hoặc tờ mọi chiều không quá 36 cm chưa gấp (hoặc cắt hình khác)"
+   ],
+   "cauHoi": "Mặt hàng cụ thể là giấy than (4816.90.10) hay loại giấy dùng để sao chụp tương tự khác (4816.90.20)?",
+   "thieu": "loại cụ thể (giấy than hay giấy sao chụp tương tự khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4818:ct:2#ở dạng dải hoặc cuộn có chiều rộng không",
+   "ketQua": "DUNG_HOI",
+   "ma": "4818",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4818",
+     "trich": "(1) ở dạng dải hoặc cuộn có chiều rộng không quá 36cm;",
+     "daLoai": "Chú giải chi tiết 48.18 mục (1) quy định giấy vệ sinh/giấy tương tự, tấm xenlulo hoặc màng xơ sợi xenlulo dùng trong gia đình hoặc vệ sinh dạng dải/cuộn rộng không quá 36 cm thuộc 48.18."
+    }
+   ],
+   "giaDinh": [
+    "dùng trong gia đình hoặc vệ sinh, chưa thấm tẩm dược phẩm (30.05), mỹ phẩm (Chương 33), xà phòng/chất tẩy (34.01)"
+   ],
+   "cauHoi": "Sản phẩm dạng dải hoặc cuộn rộng không quá 36 cm này là giấy vệ sinh (4818.10), khăn tay/giấy lụa lau/khăn lau (4818.20), khăn trải bàn/khăn ăn (4818.30), hay loại khác (4818.90)?",
+   "thieu": "tên và công dụng sản phẩm cụ thể"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4818:ct:4#được cắt theo hình dạng trừ hình chữ nhậ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4818",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4818",
+     "trich": "(3) được cắt theo hình dạng trừ hình chữ nhật (kể cả hình vuông).",
+     "daLoai": "Chú giải chi tiết 48.18 mục (3) xếp giấy vệ sinh, tấm xenlulo hoặc màng xơ sợi xenlulo dùng trong gia đình/vệ sinh cắt hình khác hình chữ nhật/vuông vào nhóm 48.18."
+    }
+   ],
+   "giaDinh": [
+    "dùng trong gia đình hoặc vệ sinh, không phải băng/tã lót vệ sinh thuộc nhóm 96.19"
+   ],
+   "cauHoi": "Sản phẩm đã cắt hình này là khăn lau/giấy lụa lau (4818.20), khăn trải bàn/khăn ăn (4818.30), vật phẩm trang trí/phụ kiện may mặc (4818.50) hay loại khác (4818.90)?",
+   "thieu": "tên và công dụng sản phẩm cụ thể"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4820:ct:10#các mặt hàng văn phòng phẩm khác như tập",
+   "ketQua": "CHOT_8",
+   "ma": "48209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4820",
+     "trich": "(7) Các mặt hàng văn phòng phẩm khác như tập giấy thấm (gấp hoặc không).",
+     "daLoai": "Chú giải chi tiết 48.20 mục (7) gọi đích danh các mặt hàng văn phòng phẩm khác như tập giấy thấm bằng giấy hoặc bìa."
+    },
+    {
+     "bac": 6,
+     "chon": "482090",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 482010 (sổ đăng ký, sổ kế toán, vở ghi chép...), 482020 (vở bài tập), 482030 (bìa đóng/kẹp hồ sơ), 482040 (biểu mẫu thương mại/tập chèn giấy than) và 482050 (album)."
+    },
+    {
+     "bac": 8,
+     "chon": "48209000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4820.90."
+    }
+   ],
+   "giaDinh": [
+    "chế tạo chủ yếu từ giấy hoặc bìa (không phải loại đế chủ yếu bằng gỗ/đá hoa hay tờ giấy rời nhóm 48.05)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4820:ct:4#vở bài tập",
+   "ketQua": "CHOT_8",
+   "ma": "48202000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4820",
+     "trich": "(2) Vở bài tập. Vở có thể chứa giản đơn là các tờ giấy có kẻ hàng nhưng cũng có thể có các mẫu viết tay in sẵn để sao chép lại bằng tay.",
+     "daLoai": "Chú giải chi tiết 48.20 mục (2) gọi đích danh vở bài tập; loại trừ sách bài tập giáo dục có câu hỏi in sẵn thuộc nhóm 49.01 và sách bài tập tranh ảnh cho trẻ em thuộc nhóm 49.03."
+    },
+    {
+     "bac": 6,
+     "chon": "482020",
+     "trich": "- Vở bài tập",
+     "daLoai": "Khớp trực tiếp 482020; loại 482010, 482030, 482040, 482050 và 482090."
+    },
+    {
+     "bac": 8,
+     "chon": "48202000",
+     "trich": "- Vở bài tập",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4820.20."
+    }
+   ],
+   "giaDinh": [
+    "chứa các tờ giấy kẻ hàng hoặc mẫu chữ sao chép bằng tay (không phải sách bài tập có câu hỏi in sẵn nhóm 49.01 hay sách tranh tô vẽ trẻ em nhóm 49.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4820:ct:7#biểu mẫu thương mại nhiều liên",
+   "ketQua": "CHOT_8",
+   "ma": "48204000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4820",
+     "trich": "(4) Biểu mẫu thương mại nhiều liên: đây là một tập hợp mẫu nhiều phần hoặc được in trên giấy tự nhân bản hoặc được chèn ở giữa bằng giấy than.",
+     "daLoai": "Chú giải chi tiết 48.20 mục (4) gọi đích danh biểu mẫu thương mại nhiều liên; loại trừ giấy tờ rời của nhóm 48.09/48.16 hoặc quyển séc nhóm 49.07."
+    },
+    {
+     "bac": 6,
+     "chon": "482040",
+     "trich": "- Biểu mẫu thương mại và tập giấy ghi chép có chèn giấy than",
+     "daLoai": "Khớp trực tiếp 482040; loại 482010, 482020, 482030, 482050 và 482090."
+    },
+    {
+     "bac": 8,
+     "chon": "48204000",
+     "trich": "- Biểu mẫu thương mại và tập giấy ghi chép có chèn giấy than",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4820.40."
+    }
+   ],
+   "giaDinh": [
+    "nội dung in mang tính chất phụ trợ để điền thêm thông tin hoàn thành bằng tay hoặc bằng máy"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4820:ct:8#tập giấy ghi chép có chèn giấy than",
+   "ketQua": "CHOT_8",
+   "ma": "48204000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4820",
+     "trich": "(5) Tập giấy ghi chép có chèn giấy than:",
+     "daLoai": "Chú giải chi tiết 48.20 mục (5) gọi đích danh tập giấy ghi chép có chèn giấy than."
+    },
+    {
+     "bac": 6,
+     "chon": "482040",
+     "trich": "- Biểu mẫu thương mại và tập giấy ghi chép có chèn giấy than",
+     "daLoai": "Khớp trực tiếp 482040; loại 482010, 482020, 482030, 482050 và 482090."
+    },
+    {
+     "bac": 8,
+     "chon": "48204000",
+     "trich": "- Biểu mẫu thương mại và tập giấy ghi chép có chèn giấy than",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4820.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4820:ct:9#album để mẫu hay để các bộ sưu tập khác ",
+   "ketQua": "CHOT_8",
+   "ma": "48205000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4820",
+     "trich": "(6) Album để mẫu hay để các bộ sưu tập khác (ví dụ, tem, ảnh).",
+     "daLoai": "Chú giải chi tiết 48.20 mục (6) gọi đích danh album để mẫu hoặc bộ sưu tập bằng giấy hoặc bìa."
+    },
+    {
+     "bac": 6,
+     "chon": "482050",
+     "trich": "- Album để mẫu hoặc để bộ sưu tập",
+     "daLoai": "Khớp trực tiếp 482050; loại 482010, 482020, 482030, 482040 và 482090."
+    },
+    {
+     "bac": 8,
+     "chon": "48205000",
+     "trich": "- Album để mẫu hoặc để bộ sưu tập",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4820.50."
+    }
+   ],
+   "giaDinh": [
+    "dạng album hoàn chỉnh bằng giấy hoặc bìa (không phải các tờ rời của album)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4823:ct:10#đĩa số đã được in, trừ dạng hình chữ nhậ",
+   "ketQua": "DUNG_HOI",
+   "ma": "482340",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(2) Đĩa số đã được in, trừ dạng hình chữ nhật (kể cả hình vuông), cho thiết bị tự ghi.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(2) gọi đích danh; loại trừ đĩa số dùng cho thiết bị khoa học thuộc Chương 90."
+    },
+    {
+     "bac": 6,
+     "chon": "482340",
+     "trich": "- Dạng cuộn, tờ và đĩa, đã in dùng cho máy ghi tự động:",
+     "daLoai": "Khớp trực tiếp 482340; loại 482320, 48236, 482370 và 482390."
+    }
+   ],
+   "giaDinh": [
+    "dùng cho máy ghi tự động bằng giấy hoặc bìa (không phải phụ kiện dụng cụ đo thuộc Chương 90)"
+   ],
+   "cauHoi": "Đĩa số đã in này dùng cho máy điện ghi trong ngành y (4823.40.21 nếu là giấy ghi điện tâm đồ, hoặc 4823.40.29) hay cho loại máy ghi tự động khác (4823.40.90)?",
+   "thieu": "lĩnh vực sử dụng của máy ghi (máy điện ghi y tế hay máy ghi khác)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4823:ct:12#khay, bát, đĩa, cốc, chén và các vật phẩ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4823",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(4) Khay, bát, đĩa, cốc, chén và các vật phẩm tương tự bằng giấy hoặc bìa.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(4) gọi đích danh các vật phẩm này bằng giấy hoặc bìa."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Các sản phẩm khay, bát, đĩa, cốc, chén bằng giấy hoặc bìa này làm từ tre (4823.61.00) hay từ bột gỗ/nguyên liệu khác không phải tre (4823.69.00)?",
+   "thieu": "nguyên liệu cấu tạo giấy/bìa (từ tre hay từ nguyên liệu khác)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4823:ct:13#các sản phẩm bằng bột giấy được đúc khuô",
+   "ketQua": "CHOT_8",
+   "ma": "48237000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(5) Các sản phẩm bằng bột giấy được đúc khuôn hoặc nén.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(5) gọi đích danh; loại trừ tấm lọc bột giấy nhóm 48.12 và ống lõi/suốt đúc bằng bột giấy nhóm 48.22."
+    },
+    {
+     "bac": 6,
+     "chon": "482370",
+     "trich": "- Các sản phẩm đúc hoặc nén bằng bột giấy",
+     "daLoai": "Khớp trực tiếp 482370; loại 482320, 482340, 48236 và 482390."
+    },
+    {
+     "bac": 8,
+     "chon": "48237000",
+     "trich": "- Các sản phẩm đúc hoặc nén bằng bột giấy",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4823.70."
+    }
+   ],
+   "giaDinh": [
+    "không phải tấm lọc nhóm 48.12, ống lõi nhóm 48.22 hay khay/bát/đĩa/cốc bằng giấy/bìa thuộc phân nhóm 4823.6"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4823:ct:15#len giấy (tức là, các dải hẹp ở dạng khố",
+   "ketQua": "CHOT_8",
+   "ma": "48239099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(7) Len giấy (tức là, các dải hẹp ở dạng khối rối, được dùng để bao gói).",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(7) gọi đích danh len giấy dùng để bao gói."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320 (giấy/bìa lọc), 482340 (cho máy ghi tự động), 48236 (khay, bát, đĩa, cốc) và 482370 (đúc hoặc nén bằng bột giấy)."
+    },
+    {
+     "bac": 8,
+     "chon": "48239099",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091 (giấy silicon), 48239092 (giấy vàng mã), 48239094 (tấm/màng xenlulo), 48239095 (tấm phủ sàn) và 48239096 (đã cắt hình trừ chữ nhật/vuông) vì đây là dải hẹp chữ nhật rối lại để bao gói."
+    }
+   ],
+   "giaDinh": [
+    "làm từ các dải giấy hẹp không phải giấy silicon"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4823:ct:16#giấy gói mứt, kẹo, giấy gói trái cây và ",
+   "ketQua": "DUNG_HOI",
+   "ma": "482390",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(8) Giấy gói mứt, kẹo, giấy gói trái cây và giấy bao gói khác đã cắt theo kích thước.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(8) gọi đích danh; áp dụng khi không thuộc các nhóm 48.02, 48.10 hoặc 48.11 (ví dụ cắt hình khác chữ nhật/vuông hoặc thuộc nhóm 48.04/48.05/48.06 đã cắt nhỏ hơn ngưỡng Chú giải 8 Chương 48)."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    }
+   ],
+   "giaDinh": [
+    "không phải giấy dạng dải/cuộn hoặc tờ hình chữ nhật/vuông thuộc nhóm 48.10 hoặc 48.11"
+   ],
+   "cauHoi": "Giấy bao gói đã cắt theo kích thước này có phải là giấy silicon (4823.90.91) hay không, và được cắt thành hình dạng khác với hình chữ nhật hoặc hình vuông (4823.90.96) hay hình chữ nhật/vuông kích thước nhỏ (4823.90.99)?",
+   "thieu": "tính chất giấy (có phải giấy silicon không) và hình dạng cắt (chữ nhật/vuông hay hình khác)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4823:ct:17#giấy đã tạo hình làm túi",
+   "ketQua": "CHOT_8",
+   "ma": "48239096",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "giấy đã tạo hình làm túi.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(9) gọi đích danh giấy đã tạo hình làm túi (chưa dán/lắp thành túi hoàn chỉnh của nhóm 48.19)."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    },
+    {
+     "bac": 8,
+     "chon": "48239096",
+     "trich": "- - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239095, khớp 48239096 vì giấy đã được cắt tạo hình khác hình chữ nhật/vuông để làm túi."
+    }
+   ],
+   "giaDinh": [
+    "đã cắt tạo hình khác hình chữ nhật/vuông để làm túi nhưng chưa dán thành túi hoàn chỉnh thuộc nhóm 48.19, không phải giấy silicon"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4823:ct:17#nắp lọ mứt",
+   "ketQua": "DUNG_HOI",
+   "ma": "482390",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "nắp lọ mứt;",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(9) gọi đích danh nắp lọ mứt bằng giấy."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    }
+   ],
+   "giaDinh": [
+    "không phải giấy thuộc nhóm 48.10/48.11 ở dạng tờ hình chữ nhật hoặc vuông"
+   ],
+   "cauHoi": "Nắp lọ mứt bằng giấy này đã được cắt thành hình tròn hoặc hình khác với hình chữ nhật/vuông (4823.90.96) hay cắt hình vuông/chữ nhật kích thước nhỏ (4823.90.99)?",
+   "thieu": "hình dạng của nắp lọ mứt (hình tròn/khác hay hình chữ nhật/vuông)"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4823:ct:17#tấm đế và giấy để đặt bánh",
+   "ketQua": "DUNG_HOI",
+   "ma": "482390",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(9) Tấm đế và giấy để đặt bánh;",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(9) gọi đích danh tấm đế và giấy để đặt bánh (không phải khay/đĩa thuộc 4823.6)."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 (khay, bát, đĩa, cốc) và 482370 (đúc/nén bột giấy)."
+    }
+   ],
+   "giaDinh": [
+    "không phải khay/đĩa thuộc phân nhóm 4823.6 và không phải sản phẩm bột giấy đúc/nén 4823.70"
+   ],
+   "cauHoi": "Tấm đế và giấy đặt bánh này có phải giấy silicon (4823.90.91) không, và được cắt thành hình tròn/hoa văn khác hình chữ nhật/vuông (4823.90.96) hay hình chữ nhật/vuông kích thước nhỏ (4823.90.99)?",
+   "thieu": "chất liệu giấy (giấy silicon hay không) và hình dạng cắt (chữ nhật/vuông hay hình khác)"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4823:ct:19#diềm cho kệ, giá",
+   "ketQua": "CHOT_8",
+   "ma": "48239096",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(11) Đăng ten và đồ thêu giấy; diềm cho kệ, giá.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(11) gọi đích danh diềm cho kệ, giá bằng giấy."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    },
+    {
+     "bac": 8,
+     "chon": "48239096",
+     "trich": "- - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239095, chọn 48239096 vì diềm giấy cho kệ, giá có mép cắt tạo hình lượn sóng/hoa văn khác hình chữ nhật hay hình vuông."
+    }
+   ],
+   "giaDinh": [
+    "được cắt tạo hình lượn sóng/răng cưa/hoa văn khác hình chữ nhật hoặc hình vuông (nếu chỉ là giấy dải chữ nhật đục lỗ kích thước Chú giải 8 thì thuộc nhóm 48.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4823:ct:19#đăng ten và đồ thêu giấy",
+   "ketQua": "DUNG_HOI",
+   "ma": "482390",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(11) Đăng ten và đồ thêu giấy; diềm cho kệ, giá.",
+     "daLoai": "Chú giải 11 Chương 48 và Chú giải chi tiết 48.23 mục (B)(11) gọi đích danh đăng ten (ren) và đồ thêu giấy thuộc nhóm 48.23."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Đăng ten và đồ thêu giấy này được cắt thành hình tròn/bầu dục/hoa văn khác hình chữ nhật hoặc hình vuông (4823.90.96) hay ở dạng hình chữ nhật/hình vuông (4823.90.99)?",
+   "thieu": "hình dạng cắt (hình khác chữ nhật/vuông hay hình chữ nhật/vuông)"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4823:ct:20#miếng đệm và vòng đệm bằng giấy",
+   "ketQua": "CHOT_8",
+   "ma": "48239096",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(12) Miếng đệm và vòng đệm bằng giấy.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(12) gọi đích danh miếng đệm và vòng đệm bằng giấy; không thuộc bộ hỗn hợp nhóm 84.84."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    },
+    {
+     "bac": 8,
+     "chon": "48239096",
+     "trich": "- - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239095, chọn 48239096 vì miếng đệm/vòng đệm được cắt dập thành hình định hình khác hình chữ nhật hoặc vuông."
+    }
+   ],
+   "giaDinh": [
+    "không nằm trong bộ hỗn hợp nhóm 84.84, được cắt dập thành hình tròn/vành khuyên hoặc hình khác hình chữ nhật/vuông"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4823:ct:21#khung con dấu, góc khung ảnh và khung ản",
+   "ketQua": "CHOT_8",
+   "ma": "48239096",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(13) Khung con dấu, góc khung ảnh và khung ảnh, góc gia cố cho valy.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(13) gọi đích danh các mặt hàng bằng giấy hoặc bìa này."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    },
+    {
+     "bac": 8,
+     "chon": "48239096",
+     "trich": "- - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239095, chọn 48239096 vì đều là các chi tiết cắt dập định hình khác hình chữ nhật hoặc hình vuông."
+    }
+   ],
+   "giaDinh": [
+    "bằng giấy hoặc bìa được cắt dập định hình (hình khung, góc tam giác, góc bo... khác hình chữ nhật/vuông)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4823:ct:22#các bình, can bằng sợi dệt xe",
+   "ketQua": "CHOT_8",
+   "ma": "48239099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(14) Các bình, can bằng sợi dệt xe;",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(14) gọi đích danh các bình, can bằng sợi dệt xe (bằng giấy/bột giấy)."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370 (không phải đúc khuôn bằng bột giấy)."
+    },
+    {
+     "bac": 8,
+     "chon": "48239099",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239096 (không phải tấm giấy cắt hình), chọn 48239099."
+    }
+   ],
+   "giaDinh": [
+    "không phải sản phẩm đúc/nén bột giấy thuộc phân nhóm 4823.70 và không phải bao bì bằng giấy/bìa thuộc nhóm 48.19"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4823:ct:22#thẻ phẳng được tạo hình cho việc quấn sợ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4823",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "thẻ phẳng được tạo hình cho việc quấn sợi, ruy băng…, các tờ đã tạo khuôn để đựng trứng.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(14) gọi đích danh thẻ phẳng quấn sợi/ruy băng (loại trừ lõi hình ống thuộc 48.22) và các tờ tạo khuôn đựng trứng."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng cụ thể là thẻ phẳng tạo hình để quấn sợi/ruy băng (4823.90.96) hay các tờ/khay tạo khuôn bằng bột giấy đúc/nén để đựng trứng (4823.70.00)?",
+   "thieu": "chủng loại mặt hàng (thẻ phẳng quấn sợi hay khay tạo khuôn đựng trứng)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4823:ct:23#vỏ xúc xích",
+   "ketQua": "CHOT_8",
+   "ma": "48239099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(15) Vỏ xúc xích.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(15) gọi đích danh vỏ xúc xích bằng giấy, tấm xenlulo hoặc màng xơ sợi xenlulo (khác với bằng plastic Chương 39 hay ruột động vật nhóm 05.04/42.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    },
+    {
+     "bac": 8,
+     "chon": "48239099",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239096, chọn 48239099 cho thành phẩm vỏ xúc xích dạng ống."
+    }
+   ],
+   "giaDinh": [
+    "làm từ giấy hoặc màng xơ sợi xenlulo dạng ống (không phải bằng plastic thuộc Chương 39 hay ruột động vật)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4823:ct:24#mẫu hình cho quần áo, mẫu khuôn, đã hoặc",
+   "ketQua": "CHOT_8",
+   "ma": "48239096",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(16) Mẫu hình cho quần áo, mẫu khuôn, đã hoặc chưa lắp ráp.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(16) gọi đích danh mẫu hình cho quần áo, mẫu khuôn bằng giấy hoặc bìa."
+    },
+    {
+     "bac": 6,
+     "chon": "482390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 482320, 482340, 48236 và 482370."
+    },
+    {
+     "bac": 8,
+     "chon": "48239096",
+     "trich": "- - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+     "daLoai": "Loại các dòng 2 gạch cụ thể từ 48239010 đến 48239070; vào dòng trung gian 4823909 (- - Loại khác:), loại 48239091..48239095, chọn 48239096 vì mẫu rập/khuôn được cắt theo hình chi tiết khác hình chữ nhật hoặc vuông."
+    }
+   ],
+   "giaDinh": [
+    "đã cắt tạo thành các hình chi tiết rập/mẫu khuôn khác hình chữ nhật hoặc hình vuông"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4823:ct:9#giấy và bìa lọc (gấp hoặc không)",
+   "ketQua": "DUNG_HOI",
+   "ma": "482320",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4823",
+     "trich": "(1) Giấy và bìa lọc (gấp hoặc không). Thông thường, các sản phẩm này có hình khác với hình chữ nhật (kể cả hình vuông), chẳng hạn trong trường hợp giấy lọc và tấm lọc hình tròn.",
+     "daLoai": "Chú giải chi tiết 48.23 mục (B)(1) gọi đích danh; áp dụng với kích thước nhỏ hơn phạm vi nhóm 48.05 hoặc cắt hình khác chữ nhật/vuông."
+    },
+    {
+     "bac": 6,
+     "chon": "482320",
+     "trich": "- Giấy lọc và bìa lọc:",
+     "daLoai": "Khớp trực tiếp 482320; loại 482340, 48236, 482370 và 482390."
+    }
+   ],
+   "giaDinh": [
+    "kích thước nhỏ hơn ngưỡng Chú giải 8 Chương 48 hoặc đã cắt hình khác chữ nhật/vuông (nếu là cuộn/tờ lớn thuộc 48.05)"
+   ],
+   "cauHoi": "Giấy và bìa lọc này ở dạng dải, cuộn hoặc tờ (4823.20.10) hay đã cắt thành hình tròn, gấp thành phễu/túi lọc hoặc dạng khác (4823.20.90)?",
+   "thieu": "quy cách hình dạng (dải, cuộn, tờ hay hình tròn/đã gấp)"
+  }
+ ]
+}

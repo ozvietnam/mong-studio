@@ -1,0 +1,731 @@
+{
+ "goi": "g-063",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2919:ct:8#axit inositolhexaphosphoric và inositolh",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (2) gọi đích danh axit inositolhexaphosphoric và inositolhexaphosphates."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2919:ct:9#tributyl phosphat*",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (3) gọi đích danh tributyl phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2920:ct:10#methyl hydrogen sulphate (ch3oso2oh)",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (C)(1) gọi đích danh methyl hydrogen sulphate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2920:ct:11#dimethyl sulphate ((ch3o)2so2)*",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (C)(2) gọi đích danh dimethyl sulphate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2920:ct:12#ethyl hydrogen sulphate (c2h5oso2oh)",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (C)(3) gọi đích danh ethyl hydrogen sulphate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2920:ct:13#diethyl sulphate ((c2h5o)2so2)",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (C)(4) gọi đích danh diethyl sulphate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2920:ct:20#diguaiacyl carbonate*",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (E)(1) gọi đích danh diguaiacyl carbonate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2920:ct:21#tetraethyl orthocarbonate (c(oc2h5)4)",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (E)(2) gọi đích danh tetraethyl orthocarbonate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2920:ct:22#diethyl carbonate (c(oc2h5)2)",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (E)(3) gọi đích danh diethyl carbonate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2920:ct:23#bis(4-tert-butylcyclohexyl) peroxodicarb",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (E)(4) gọi đích danh bis(4-tert-butylcyclohexyl) peroxodicarbonate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2920:ct:24#tert-butylperoxy 2-ethylhexyl carbonate",
+   "ketQua": "CHOT_8",
+   "ma": "29209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2920",
+     "trich": "Este của axit vô cơ khác của các phi kim loại (trừ este của hydro halogenua) và muối của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.20 (E)(5) gọi đích danh tert-butylperoxy 2-ethylhexyl carbonate."
+    },
+    {
+     "bac": 6,
+     "chon": "292090",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải este thiophosphoric (29201), không phải phosphite este (29202), không phải endosulfan (292030)."
+    },
+    {
+     "bac": 8,
+     "chon": "29209000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2920.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2921:ct:10#etylamin*",
+   "ketQua": "CHOT_8",
+   "ma": "29211900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (A)(4) gọi đích danh etylamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292119",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Amin đơn chức mạch hở...', loại metylamin/di-/trimetylamin (292111) và các dẫn xuất ethylchloride hydrochloride (292112–292114)."
+    },
+    {
+     "bac": 8,
+     "chon": "29211900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2921:ct:11#dietylamin",
+   "ketQua": "CHOT_8",
+   "ma": "29211900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (A)(5) gọi đích danh dietylamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292119",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Amin đơn chức mạch hở...', loại metylamin/di-/trimetylamin (292111) và các dẫn xuất ethylchloride hydrochloride (292112–292114)."
+    },
+    {
+     "bac": 8,
+     "chon": "29211900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2921:ct:12#allylisopropylamin",
+   "ketQua": "CHOT_8",
+   "ma": "29211900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (A)(6) gọi đích danh allylisopropylamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292119",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Amin đơn chức mạch hở...', loại metylamin/di-/trimetylamin (292111) và các dẫn xuất ethylchloride hydrochloride (292112–292114)."
+    },
+    {
+     "bac": 8,
+     "chon": "29211900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2921:ct:15#etylendiamin (h2nch2ch2nh2)",
+   "ketQua": "CHOT_8",
+   "ma": "29212100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (B)(1) gọi đích danh etylendiamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292121",
+     "trich": "- - Etylendiamin và muối của nó",
+     "daLoai": "Qua dòng một gạch '- Amin đa chức mạch hở...', khớp đích danh 292121."
+    },
+    {
+     "bac": 8,
+     "chon": "29212100",
+     "trich": "- - Etylendiamin và muối của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.21."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2921:ct:16#hexametylenediamin",
+   "ketQua": "CHOT_8",
+   "ma": "29212200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (B)(2) gọi đích danh hexametylenediamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292122",
+     "trich": "- - Hexametylendiamin và muối của nó",
+     "daLoai": "Qua dòng một gạch '- Amin đa chức mạch hở...', loại etylendiamin (292121)."
+    },
+    {
+     "bac": 8,
+     "chon": "29212200",
+     "trich": "- - Hexametylendiamin và muối của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.22."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2921:ct:20#anillin (c6h5nh2) (phenylamin) và muối c",
+   "ketQua": "CHOT_8",
+   "ma": "29214100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(1) gọi đích danh anillin (phenylamin) và muối của nó."
+    },
+    {
+     "bac": 6,
+     "chon": "292141",
+     "trich": "- - Anilin và muối của nó",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', khớp đích danh 292141."
+    },
+    {
+     "bac": 8,
+     "chon": "29214100",
+     "trich": "- - Anilin và muối của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.41."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2921:ct:28#toluidin*",
+   "ketQua": "CHOT_8",
+   "ma": "29214300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(2) gọi đích danh toluidin."
+    },
+    {
+     "bac": 6,
+     "chon": "292143",
+     "trich": "- - Toluidines và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', loại anilin (292141) và dẫn xuất anilin (292142)."
+    },
+    {
+     "bac": 8,
+     "chon": "29214300",
+     "trich": "- - Toluidines và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.43."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2921:ct:29#diphenylamin ((c6h5)2nh) là amin bậc 2",
+   "ketQua": "CHOT_8",
+   "ma": "29214400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(3) gọi đích danh diphenylamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292144",
+     "trich": "- - Diphenylamin và các dẫn xuất của nó; muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', loại anilin (292141), dẫn xuất anilin (292142), toluidines (292143)."
+    },
+    {
+     "bac": 8,
+     "chon": "29214400",
+     "trich": "- - Diphenylamin và các dẫn xuất của nó; muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.44."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2921:ct:30#1 - naphthylamin (α - naphthylamin) (c10",
+   "ketQua": "CHOT_8",
+   "ma": "29214500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(4) gọi đích danh 1 - naphthylamin (α - naphthylamin)."
+    },
+    {
+     "bac": 6,
+     "chon": "292145",
+     "trich": "- - 1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', loại anilin và dẫn xuất (292141, 292142), toluidines (292143), diphenylamin (292144)."
+    },
+    {
+     "bac": 8,
+     "chon": "29214500",
+     "trich": "- - 1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.45."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2921:ct:31#2 - naphthylamin (β - naphthylamin)",
+   "ketQua": "CHOT_8",
+   "ma": "29214500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(5) gọi đích danh 2 - naphthylamin (β - naphthylamin)."
+    },
+    {
+     "bac": 6,
+     "chon": "292145",
+     "trich": "- - 1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', loại anilin và dẫn xuất (292141, 292142), toluidines (292143), diphenylamin (292144)."
+    },
+    {
+     "bac": 8,
+     "chon": "29214500",
+     "trich": "- - 1- Naphthylamine (alpha-naphthylamine), 2-naphthylamine (beta-naphthylamine) và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.45."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2921:ct:32#xylidin",
+   "ketQua": "CHOT_8",
+   "ma": "29214900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(6) gọi đích danh xylidin."
+    },
+    {
+     "bac": 6,
+     "chon": "292149",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', loại anilin (292141, 292142), toluidines (292143), diphenylamin (292144), naphthylamine (292145), amfetamine (292146)."
+    },
+    {
+     "bac": 8,
+     "chon": "29214900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2921:ct:33#amphetamin (inn) (amphetamin)",
+   "ketQua": "CHOT_8",
+   "ma": "29214600",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (D)(7) gọi đích danh amphetamin (INN)."
+    },
+    {
+     "bac": 6,
+     "chon": "292146",
+     "trich": "- - Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) và phentermine (INN); muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đơn chức...', loại anilin (292141, 292142), toluidines (292143), diphenylamin (292144), naphthylamine (292145)."
+    },
+    {
+     "bac": 8,
+     "chon": "29214600",
+     "trich": "- - Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN), etilamfetamine (INN), fencamfamin (INN), lefetamine (INN), levamfetamine (INN), mefenorex (INN) và phentermine (INN); muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.46."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2921:ct:35#o - , m-, p -phenylenediamin (c6h4(nh2)2",
+   "ketQua": "CHOT_8",
+   "ma": "29215100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (E)(1) gọi đích danh o-, m-, p-phenylenediamin."
+    },
+    {
+     "bac": 6,
+     "chon": "292151",
+     "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', khớp đích danh 292151."
+    },
+    {
+     "bac": 8,
+     "chon": "29215100",
+     "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.51."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2921:ct:39#diaminotoluenes (ch3c6h3(nh2)2)",
+   "ketQua": "CHOT_8",
+   "ma": "29215100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2921",
+     "trich": "Hợp chất chức amin",
+     "daLoai": "Chú giải chi tiết 29.21 (E)(2) gọi đích danh diaminotoluenes."
+    },
+    {
+     "bac": 6,
+     "chon": "292151",
+     "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Qua dòng một gạch '- Amin thơm đa chức...', khớp đích danh 292151."
+    },
+    {
+     "bac": 8,
+     "chon": "29215100",
+     "trich": "- - o-, m-, p- Phenylenediamine, diaminotoluenes và các dẫn xuất của chúng; muối của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2921.51."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,737 @@
+{
+ "goi": "g-062",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2917:ct:7#axit azelaic*",
+   "ketQua": "CHOT_8",
+   "ma": "29171300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(3) gọi đích danh axit azelaic."
+    },
+    {
+     "bac": 6,
+     "chon": "291713",
+     "trich": "- - Axit azelaic, axit sebacic, muối và este của chúng",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711), axit adipic (291712)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171300",
+     "trich": "- - Axit azelaic, axit sebacic, muối và este của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.13."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2917:ct:8#axit sebacic",
+   "ketQua": "CHOT_8",
+   "ma": "29171300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(4) gọi đích danh axit sebacic."
+    },
+    {
+     "bac": 6,
+     "chon": "291713",
+     "trich": "- - Axit azelaic, axit sebacic, muối và este của chúng",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711), axit adipic (291712)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171300",
+     "trich": "- - Axit azelaic, axit sebacic, muối và este của chúng",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.13."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2917:ct:9#anhydrit maleic*",
+   "ketQua": "CHOT_8",
+   "ma": "29171400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2917",
+     "trich": "Axit carboxylic đa chức, các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.17 (A)(5) gọi đích danh anhydrit maleic."
+    },
+    {
+     "bac": 6,
+     "chon": "291714",
+     "trich": "- - Anhydrit maleic",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic đa chức mạch hở...', loại axit oxalic (291711), adipic (291712), azelaic/sebacic (291713)."
+    },
+    {
+     "bac": 8,
+     "chon": "29171400",
+     "trich": "- - Anhydrit maleic",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2917.14."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2918:ct:10#axit tartric (hoocch(oh)ch(oh)cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29181200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(2) gọi đích danh axit tartric."
+    },
+    {
+     "bac": 6,
+     "chon": "291812",
+     "trich": "- - Axit tartaric",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu nhưng không có chức oxy khác...', loại axit lactic (291811)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181200",
+     "trich": "- - Axit tartaric",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.12."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2918:ct:23#axit citric*",
+   "ketQua": "CHOT_8",
+   "ma": "29181400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(3) gọi đích danh axit citric."
+    },
+    {
+     "bac": 6,
+     "chon": "291814",
+     "trich": "- - Axit citric",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu nhưng không có chức oxy khác...', loại axit lactic (291811), axit tartaric (291812), muối/este tartaric (291813)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181400",
+     "trich": "- - Axit citric",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.14."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2918:ct:33#axit gluconic và muối của nó",
+   "ketQua": "CHOT_8",
+   "ma": "29181600",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(4) gọi đích danh axit gluconic và muối của nó."
+    },
+    {
+     "bac": 6,
+     "chon": "291816",
+     "trich": "- - Axit gluconic, muối và este của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu...', loại axit lactic (291811), axit/muối/este tartaric (291812, 291813), axit/muối/este citric (291814, 291815)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181600",
+     "trich": "- - Axit gluconic, muối và este của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.16."
+    }
+   ],
+   "giaDinh": [
+    "đã xác định về mặt hóa học hoặc dung dịch nước đơn thuần theo Chú giải 1(a), 1(d) Chương 29"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2918:ct:34#axit glucoheptonic và muối của nó, ví dụ",
+   "ketQua": "CHOT_8",
+   "ma": "29181900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(5) gọi đích danh axit glucoheptonic và muối của nó."
+    },
+    {
+     "bac": 6,
+     "chon": "291819",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu...', loại lactic (291811), tartaric (291812, 291813), citric (291814, 291815), gluconic (291816), benzilic (291817), chlorobenzilate (291818)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2918:ct:35#axit phenylglycolic (axit mandelic)*",
+   "ketQua": "CHOT_8",
+   "ma": "29181900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(6) gọi đích danh axit phenylglycolic (axit mandelic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291819",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu...', loại lactic (291811), tartaric (291812, 291813), citric (291814, 291815), gluconic (291816), benzilic (291817), chlorobenzilate (291818)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2918:ct:36#axit malic (hoocch(oh)ch2cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29181900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(7) gọi đích danh axit malic."
+    },
+    {
+     "bac": 6,
+     "chon": "291819",
+     "trich": "- - Loại khác",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu...', loại lactic (291811), tartaric (291812, 291813), citric (291814, 291815), gluconic (291816), benzilic (291817), chlorobenzilate (291818)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181900",
+     "trich": "- - Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2918:ct:37#2,2-diphenyl-2-hydroxyacetic axit (benzi",
+   "ketQua": "CHOT_8",
+   "ma": "29181700",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(8) gọi đích danh 2,2-diphenyl-2-hydroxyacetic axit (benzilic axit)."
+    },
+    {
+     "bac": 6,
+     "chon": "291817",
+     "trich": "- - Axit 2,2-Diphenyl-2-hydroxyacetic (axit benzilic)",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu...', loại lactic (291811), tartaric (291812, 291813), citric (291814, 291815), gluconic (291816)."
+    },
+    {
+     "bac": 8,
+     "chon": "29181700",
+     "trich": "- - Axit 2,2-Diphenyl-2-hydroxyacetic (axit benzilic)",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.17."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2918:ct:52#methyl p-hydroxybenzoate",
+   "ketQua": "CHOT_8",
+   "ma": "29182990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (B)(IV)(1) gọi đích danh methyl p-hydroxybenzoate."
+    },
+    {
+     "bac": 6,
+     "chon": "291829",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức phenol nhưng không có chức oxy khác...', loại axit salicylic/muối (291821), axit o-axetylsalicylic (291822), este khác của axit salicylic (291823)."
+    },
+    {
+     "bac": 8,
+     "chon": "29182990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải este sulphonic alkyl của phenol (29182910)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2918:ct:53#ethyl p-hydroxybenzoate",
+   "ketQua": "CHOT_8",
+   "ma": "29182990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (B)(IV)(2) gọi đích danh ethyl p-hydroxybenzoate."
+    },
+    {
+     "bac": 6,
+     "chon": "291829",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức phenol nhưng không có chức oxy khác...', loại salicylic/muối/este và o-axetylsalicylic (291821–291823)."
+    },
+    {
+     "bac": 8,
+     "chon": "29182990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải este sulphonic alkyl của phenol (29182910)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2918:ct:54#propyl p-hydroxybenzoate",
+   "ketQua": "CHOT_8",
+   "ma": "29182990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (B)(IV)(3) gọi đích danh propyl p-hydroxybenzoate."
+    },
+    {
+     "bac": 6,
+     "chon": "291829",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức phenol nhưng không có chức oxy khác...', loại salicylic/muối/este và o-axetylsalicylic (291821–291823)."
+    },
+    {
+     "bac": 8,
+     "chon": "29182990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải este sulphonic alkyl của phenol (29182910)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2918:ct:6#axit lactic (ch3ch(oh)cooh)",
+   "ketQua": "CHOT_8",
+   "ma": "29181100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (A)(1) gọi đích danh axit lactic, kể cả dạng công nghiệp, thương phẩm hoặc dược phẩm."
+    },
+    {
+     "bac": 6,
+     "chon": "291811",
+     "trich": "- - Axit lactic, muối và este của nó",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức rượu...', khớp đích danh 291811."
+    },
+    {
+     "bac": 8,
+     "chon": "29181100",
+     "trich": "- - Axit lactic, muối và este của nó",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.11."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2918:ct:60#bismut gallat base",
+   "ketQua": "CHOT_8",
+   "ma": "29182990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (B)(VII)(1) gọi đích danh bismut gallat base (muối của axit gallic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291829",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức phenol nhưng không có chức oxy khác...', loại salicylic và dẫn xuất (291821–291823)."
+    },
+    {
+     "bac": 8,
+     "chon": "29182990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải este sulphonic alkyl của phenol (29182910)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2918:ct:61#metyl gallat, dạng tinh thể",
+   "ketQua": "CHOT_8",
+   "ma": "29182990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (B)(VII)(2) gọi đích danh metyl gallat (este của axit gallic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291829",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức phenol nhưng không có chức oxy khác...', loại salicylic và dẫn xuất (291821–291823)."
+    },
+    {
+     "bac": 8,
+     "chon": "29182990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải este sulphonic alkyl của phenol (29182910)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2918:ct:62#propyl gallat",
+   "ketQua": "CHOT_8",
+   "ma": "29182990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (B)(VII)(3) gọi đích danh propyl gallat (este của axit gallic)."
+    },
+    {
+     "bac": 6,
+     "chon": "291829",
+     "trich": "- - Loại khác:",
+     "daLoai": "Qua dòng một gạch '- Axit carboxylic có chức phenol nhưng không có chức oxy khác...', loại salicylic và dẫn xuất (291821–291823)."
+    },
+    {
+     "bac": 8,
+     "chon": "29182990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải este sulphonic alkyl của phenol (29182910)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2918:ct:66#axit - aldehyt có chứa cả nhóm aldehyt (",
+   "ketQua": "CHOT_8",
+   "ma": "29183000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (C)(1) gọi đích danh axit - aldehyt có chứa cả nhóm aldehyt (-CHO) và nhóm axit (-COOH)."
+    },
+    {
+     "bac": 6,
+     "chon": "291830",
+     "trich": "- Axit carboxylic có chức aldehyt hoặc chức xeton nhưng không có chức oxy khác, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Không phải axit có chức rượu (29181), không phải axit có chức phenol (29182)."
+    },
+    {
+     "bac": 8,
+     "chon": "29183000",
+     "trich": "- Axit carboxylic có chức aldehyt hoặc chức xeton nhưng không có chức oxy khác, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.30."
+    }
+   ],
+   "giaDinh": [
+    "không có thêm chức oxy khác ngoài chức axit và chức aldehyt"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2918:ct:67#axit - xeton có chứa cả nhóm xeton (>c=o",
+   "ketQua": "CHOT_8",
+   "ma": "29183000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2918",
+     "trich": "Axit carboxylic có thêm chức oxy và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.18 (C)(2) gọi đích danh axit - xeton có chứa cả nhóm xeton (>C=O) và nhóm axit (- COOH)."
+    },
+    {
+     "bac": 6,
+     "chon": "291830",
+     "trich": "- Axit carboxylic có chức aldehyt hoặc chức xeton nhưng không có chức oxy khác, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Không phải axit có chức rượu (29181), không phải axit có chức phenol (29182)."
+    },
+    {
+     "bac": 8,
+     "chon": "29183000",
+     "trich": "- Axit carboxylic có chức aldehyt hoặc chức xeton nhưng không có chức oxy khác, các anhydrit, halogenua, peroxit, peroxyaxit của chúng và các dẫn xuất của các chất trên",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2918.30."
+    }
+   ],
+   "giaDinh": [
+    "không có thêm chức oxy khác ngoài chức axit và chức xeton"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2919:ct:10#triphenyl phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (4) gọi đích danh triphenyl phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2919:ct:11#tritolyl phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (5) gọi đích danh tritolyl phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2919:ct:12#trixylyl phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (6) gọi đích danh trixylyl phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2919:ct:13#triguaiacyl phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (7) gọi đích danh triguaiacyl phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2919:ct:14#lactophosphat, ví dụ, canxi lactophospha",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (8) và lời nhóm 29.19 gọi đích danh lactophosphat, đã hoặc chưa xác định về mặt hóa học."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2919:ct:3#axit glycerophosphoric",
+   "ketQua": "CHOT_8",
+   "ma": "29199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2919",
+     "trich": "Este phosphoric và muối của chúng, kể cả lacto phosphat; các dẫn xuất đã halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng.",
+     "daLoai": "Chú giải chi tiết 29.19 (1) gọi đích danh axit glycerophosphoric."
+    },
+    {
+     "bac": 6,
+     "chon": "291990",
+     "trich": "- Loại khác",
+     "daLoai": "Không phải tris(2,3-dibromopropyl) phosphat (291910)."
+    },
+    {
+     "bac": 8,
+     "chon": "29199000",
+     "trich": "- Loại khác",
+     "daLoai": "Mã duy nhất thuộc phân nhóm 2919.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

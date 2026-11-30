@@ -1,0 +1,743 @@
+{
+ "goi": "g-052",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2904:ct:41#trichloronitromethane hoặc chloropicrin",
+   "ketQua": "CHOT_8",
+   "ma": "29049100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(1) gọi đích danh trichloronitromethane hoặc chloropicrin."
+    },
+    {
+     "bac": 6,
+     "chon": "290491",
+     "trich": "- - Trichloronitromethane (chloropicrin)",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch khớp trực tiếp 290491."
+    },
+    {
+     "bac": 8,
+     "chon": "29049100",
+     "trich": "- - Trichloronitromethane (chloropicrin)",
+     "daLoai": "Phân nhóm 2904.91 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2904:ct:42#iodotrinitromethane (iodopicrin)",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(2) gọi đích danh iodotrinitromethane (iodopicrin)."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (dẫn xuất nitrohalogen hóa, loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2904:ct:43#chloronitromethane",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(3) gọi đích danh chloronitromethane."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2904:ct:44#bromonitromethane",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(4) gọi đích danh bromonitromethane."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2904:ct:45#iodonitromethane",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(5) gọi đích danh iodonitromethane."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2904:ct:46#chloronitrobenzene",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(6) gọi đích danh chloronitrobenzene."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2904:ct:47#chloronitrotoluene",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (E)(7) gọi đích danh chloronitrotoluene."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2904:ct:50#các axit nitrobenzenesulphonic và di- và",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (F)(1) gọi đích danh các axit nitrobenzenesulphonic và di- và trinitrobenzenesulphonic."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (dẫn xuất nitrosulphonat hóa, loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2904:ct:51#các axit nitrotoluenesulphonic và di- và",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (F)(2) gọi đích danh các axit nitrotoluenesulphonic và di- và trinitrotoluenesulphonic."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2904:ct:52#các axit nitronaphthalenesulphonic",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (F)(3) gọi đích danh các axit nitronaphthalenesulphonic."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2904:ct:53#các axit dinitrostilbenedisulphonic",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (F)(4) gọi đích danh các axit dinitrostilbenedisulphonic."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2904:ct:6#các dẫn xuất sulphonat hóa của hydrocarb",
+   "ketQua": "CHOT_8",
+   "ma": "29041000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (A)(2) gọi đích danh các dẫn xuất sulphonat hóa của hydrocarbon vòng."
+    },
+    {
+     "bac": 6,
+     "chon": "290410",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm sulpho, muối  và etyl este của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 290420 (chỉ chứa nhóm nitro/nitroso), 29043 (PFOS/muối/PFOSF) và 29049 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "29041000",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm sulpho, muối  và etyl este của chúng",
+     "daLoai": "Phân nhóm 2904.10 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "chỉ chứa nhóm sulpho, muối hoặc etyl este của chúng, không chứa halogen, nitro hay nitroso"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2905:ct:10#các hexanol và heptanol (rượu hexyl và h",
+   "ketQua": "CHOT_8",
+   "ma": "29051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(5) gọi đích danh các hexanol và heptanol (rượu hexyl và heptyl)."
+    },
+    {
+     "bac": 6,
+     "chon": "290519",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29051 '- Rượu no đơn chức:'. Ở bậc 2 gạch loại 290511 (metanol), 290512 (propanol), 290513 (butan-1-ol), 290514 (butanol khác), 290516 (octanol), 290517 (dodecan-1-ol, hexadecan-1-ol, octadecan-1-ol)."
+    },
+    {
+     "bac": 8,
+     "chon": "29051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hóa học xác định riêng biệt (nếu là rượu béo thì độ tinh khiết từ 90% trở lên tính theo trọng lượng sản phẩm khô, không thuộc nhóm 38.23)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2905:ct:11#octanol (rượu octyl) và các đồng phân củ",
+   "ketQua": "CHOT_8",
+   "ma": "29051600",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(6) gọi đích danh octanol (rượu octyl) và các đồng phân của nó."
+    },
+    {
+     "bac": 6,
+     "chon": "290516",
+     "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+     "daLoai": "Ở bậc 1 gạch chọn 29051 '- Rượu no đơn chức:'; ở bậc 2 gạch khớp trực tiếp 290516."
+    },
+    {
+     "bac": 8,
+     "chon": "29051600",
+     "trich": "- - Octanol (rượu octylic) và đồng phân của nó",
+     "daLoai": "Phân nhóm 2905.16 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "nếu là rượu béo thì độ tinh khiết từ 90% trở lên tính theo trọng lượng sản phẩm khô (không thuộc nhóm 38.23)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2905:ct:12#dodecan-1-ol (rượu lauryl), hexadecan-1-",
+   "ketQua": "CHOT_8",
+   "ma": "29051700",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(7) gọi đích danh dodecan-1-ol (rượu lauryl), hexadecan-1-ol (rượu cetyl) và octadecan-1-ol (rượu stearyl)."
+    },
+    {
+     "bac": 6,
+     "chon": "290517",
+     "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+     "daLoai": "Ở bậc 1 gạch chọn 29051 '- Rượu no đơn chức:'; ở bậc 2 gạch khớp trực tiếp 290517."
+    },
+    {
+     "bac": 8,
+     "chon": "29051700",
+     "trich": "- - Dodecan-1-ol (lauryl alcohol), hexadecan-1-ol (cetyl alcohol) và octadecan-1-ol (stearyl alcohol)",
+     "daLoai": "Phân nhóm 2905.17 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "độ tinh khiết từ 90% trở lên tính theo trọng lượng của sản phẩm khô (rượu béo có độ tinh khiết dưới 90% thuộc nhóm 38.23)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2905:ct:15#rượu allyl*",
+   "ketQua": "CHOT_8",
+   "ma": "29052900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (B)(1) gọi đích danh rượu allyl*."
+    },
+    {
+     "bac": 6,
+     "chon": "290529",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29052 '- Rượu đơn chức chưa no:' (loại 29051 rượu no, 29053 rượu hai chức, 29054 rượu đa chức khác, 29055 dẫn xuất). Ở bậc 2 gạch loại 290522 (Rượu tecpen mạch hở)."
+    },
+    {
+     "bac": 8,
+     "chon": "29052900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2905:ct:16#rượu ethylpropylallyl (2-ethyl-2-hexen-1",
+   "ketQua": "CHOT_8",
+   "ma": "29052900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (B)(2) gọi đích danh rượu ethylpropylallyl (2-ethyl-2-hexen-1-ol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290529",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29052 '- Rượu đơn chức chưa no:'; ở bậc 2 gạch loại 290522 (Rượu tecpen mạch hở)."
+    },
+    {
+     "bac": 8,
+     "chon": "29052900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2905:ct:17#rượu oleyl",
+   "ketQua": "CHOT_8",
+   "ma": "29052900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (B)(3) gọi đích danh rượu oleyl."
+    },
+    {
+     "bac": 6,
+     "chon": "290529",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29052 '- Rượu đơn chức chưa no:'; ở bậc 2 gạch loại 290522 (Rượu tecpen mạch hở)."
+    },
+    {
+     "bac": 8,
+     "chon": "29052900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hữu cơ đã xác định về mặt hóa học riêng biệt (không phải rượu béo công nghiệp độ tinh khiết dưới 90% thuộc nhóm 38.23)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2905:ct:18#rượu terpene mạch hở, ví dụ, như phytol",
+   "ketQua": "CHOT_8",
+   "ma": "29052200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (B)(4) gọi đích danh rượu terpene mạch hở, ví dụ, như phytol."
+    },
+    {
+     "bac": 6,
+     "chon": "290522",
+     "trich": "- - Rượu tecpen mạch hở",
+     "daLoai": "Ở bậc 1 gạch chọn 29052 '- Rượu đơn chức chưa no:'; ở bậc 2 gạch khớp trực tiếp 290522."
+    },
+    {
+     "bac": 8,
+     "chon": "29052200",
+     "trich": "- - Rượu tecpen mạch hở",
+     "daLoai": "Phân nhóm 2905.22 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2905:ct:21#etylen glycol (ethanediol)",
+   "ketQua": "CHOT_8",
+   "ma": "29053100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(I)(1) gọi đích danh etylen glycol (ethanediol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290531",
+     "trich": "- - Etylen glycol (ethanediol)",
+     "daLoai": "Ở bậc 1 gạch chọn 29053 '- Rượu hai chức:'; ở bậc 2 gạch khớp trực tiếp 290531."
+    },
+    {
+     "bac": 8,
+     "chon": "29053100",
+     "trich": "- - Etylen glycol (ethanediol)",
+     "daLoai": "Phân nhóm 2905.31 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2905:ct:22#propylen glycol (propane - 1,2 - diol)",
+   "ketQua": "CHOT_8",
+   "ma": "29053200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(I)(2) gọi đích danh propylen glycol (propane - 1,2 - diol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290532",
+     "trich": "- - Propylen glycol (propan-1,2-diol)",
+     "daLoai": "Ở bậc 1 gạch chọn 29053 '- Rượu hai chức:'; ở bậc 2 gạch khớp trực tiếp 290532."
+    },
+    {
+     "bac": 8,
+     "chon": "29053200",
+     "trich": "- - Propylen glycol (propan-1,2-diol)",
+     "daLoai": "Phân nhóm 2905.32 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2905:ct:24#glycerol (propan-1,2,3-triol)",
+   "ketQua": "CHOT_8",
+   "ma": "29054500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(II)(1) gọi đích danh glycerol (propan-1,2,3-triol), thu được bằng cách tinh chế glycerol thô hoặc tổng hợp từ propylen (loại trừ glycerol thô nhóm 15.20)."
+    },
+    {
+     "bac": 6,
+     "chon": "290545",
+     "trich": "- - Glyxerin",
+     "daLoai": "Ở bậc 1 gạch chọn 29054 '- Rượu đa chức khác:'; ở bậc 2 gạch khớp trực tiếp 290545."
+    },
+    {
+     "bac": 8,
+     "chon": "29054500",
+     "trich": "- - Glyxerin",
+     "daLoai": "Phân nhóm 2905.45 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "độ tinh khiết từ 95% trở lên tính theo trọng lượng của sản phẩm khô (glyxerin thô có độ tinh khiết thấp hơn thuộc nhóm 15.20)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2905:ct:27#2-ethyl-2-(hydroxymethyl)propane-1,3-dio",
+   "ketQua": "CHOT_8",
+   "ma": "29054100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(II)(2) gọi đích danh 2-ethyl-2-(hydroxymethyl)propane-1,3-diol (trimethylolpropane)."
+    },
+    {
+     "bac": 6,
+     "chon": "290541",
+     "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+     "daLoai": "Ở bậc 1 gạch chọn 29054 '- Rượu đa chức khác:'; ở bậc 2 gạch khớp trực tiếp 290541."
+    },
+    {
+     "bac": 8,
+     "chon": "29054100",
+     "trich": "- - 2-Ethyl-2-(hydroxymethyl) propane-1,3-diol (trimethylolpropane)",
+     "daLoai": "Phân nhóm 2905.41 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2905:ct:28#pentaerythritol",
+   "ketQua": "CHOT_8",
+   "ma": "29054200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(II)(3) gọi đích danh pentaerythritol."
+    },
+    {
+     "bac": 6,
+     "chon": "290542",
+     "trich": "- - Pentaerythritol",
+     "daLoai": "Ở bậc 1 gạch chọn 29054 '- Rượu đa chức khác:'; ở bậc 2 gạch khớp trực tiếp 290542."
+    },
+    {
+     "bac": 8,
+     "chon": "29054200",
+     "trich": "- - Pentaerythritol",
+     "daLoai": "Phân nhóm 2905.42 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2905:ct:29#mannitol*",
+   "ketQua": "CHOT_8",
+   "ma": "29054300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(II)(4) gọi đích danh mannitol*."
+    },
+    {
+     "bac": 6,
+     "chon": "290543",
+     "trich": "- - Mannitol",
+     "daLoai": "Ở bậc 1 gạch chọn 29054 '- Rượu đa chức khác:'; ở bậc 2 gạch khớp trực tiếp 290543."
+    },
+    {
+     "bac": 8,
+     "chon": "29054300",
+     "trich": "- - Mannitol",
+     "daLoai": "Phân nhóm 2905.43 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

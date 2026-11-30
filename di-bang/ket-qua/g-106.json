@@ -1,0 +1,149 @@
+{
+ "goi": "g-106",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4501:ct:2#lie tự nhiên, thô hoặc đã sơ chế",
+   "ketQua": "CHOT_8",
+   "ma": "45011000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4501",
+     "trich": "(1) Lie tự nhiên, thô hoặc đã sơ chế.",
+     "daLoai": "Chú giải chi tiết 45.01 mục (1) gọi đích danh lie tự nhiên, thô hoặc đã sơ chế; loại trừ lie đã bóc vỏ hoặc đẽo thô thành hình vuông thuộc nhóm 45.02."
+    },
+    {
+     "bac": 6,
+     "chon": "450110",
+     "trich": "- Lie tự nhiên, thô hoặc đã sơ chế",
+     "daLoai": "Khớp trực tiếp 450110; loại 450190 (- Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "45011000",
+     "trich": "- Lie tự nhiên, thô hoặc đã sơ chế",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4501.10."
+    }
+   ],
+   "giaDinh": [
+    "chưa bóc lớp vỏ ngoài cùng và chưa đẽo thô thành hình vuông (nếu đã bóc vỏ hoặc đẽo vuông thuộc nhóm 45.02)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4502:ct:2#hoặc",
+   "ketQua": "CHOT_8",
+   "ma": "45020000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4502",
+     "trich": "(1) Với toàn bộ vỏ ngoài được cưa hoặc được lấy ra theo cách khác từ bề mặt bên ngoài (lie bị bóc vỏ); hoặc",
+     "daLoai": "Chú giải chi tiết 45.02 mục (1) quy định vỏ bóc của lie tự nhiên đã lấy hết vỏ ngoài (lie bị bóc vỏ) thuộc nhóm 45.02; không còn ở dạng thô nhóm 45.01."
+    },
+    {
+     "bac": 6,
+     "chon": "450200",
+     "trich": "Lie tự nhiên, đã bóc vỏ hoặc đã đẽo thô thành hình vuông, hoặc ở dạng khối, tấm, lá, hình chữ nhật (kể cả hình vuông) hoặc dải (kể cả dạng phôi lie đã cắt cạnh dùng làm nút hoặc nắp đậy)",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 45.02."
+    },
+    {
+     "bac": 8,
+     "chon": "45020000",
+     "trich": "Lie tự nhiên, đã bóc vỏ hoặc đã đẽo thô thành hình vuông, hoặc ở dạng khối, tấm, lá, hình chữ nhật (kể cả hình vuông) hoặc dải (kể cả dạng phôi lie đã cắt cạnh dùng làm nút hoặc nắp đậy)",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4502.00."
+    }
+   ],
+   "giaDinh": [
+    "là vỏ bóc lie tự nhiên với toàn bộ vỏ ngoài được cưa hoặc lấy ra khỏi bề mặt bên ngoài (lie bị bóc vỏ)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4503:ct:2#nút và nắp đậy các loại, bằng lie tự nhi",
+   "ketQua": "CHOT_8",
+   "ma": "45031000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4503",
+     "trich": "(1) Nút và nắp đậy các loại, bằng lie tự nhiên, kể cả phôi có các cạnh đã cắt gọt tròn.",
+     "daLoai": "Chú giải chi tiết 45.03 mục (1) gọi đích danh nút và nắp đậy bằng lie tự nhiên (kể cả phôi đã gọt tròn cạnh); loại trừ phôi chưa gọt tròn thuộc 45.02 và nút vương miện kim loại cơ bản có đệm lie thuộc 83.09."
+    },
+    {
+     "bac": 6,
+     "chon": "450310",
+     "trich": "- Nút và nắp đậy",
+     "daLoai": "Khớp trực tiếp 450310; loại 450390 (- Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "45031000",
+     "trich": "- Nút và nắp đậy",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4503.10."
+    }
+   ],
+   "giaDinh": [
+    "bằng lie tự nhiên, nút là thành phần tạo đặc trưng cơ bản (không phải nút vương miện kim loại nhóm 83.09 hay nút kiêm dụng cụ rót/đo lường thuộc nhóm khác)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4503:ct:5#cán cầm tay các loại (chuôi dao",
+   "ketQua": "CHOT_8",
+   "ma": "45039000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4503",
+     "trich": "(4) Cán cầm tay các loại (chuôi dao,...), vòng đệm và miếng đệm (trừ các sản phẩm nằm trong một bộ hỗn hợp thuộc nhóm 84.84).",
+     "daLoai": "Chú giải chi tiết 45.03 mục (4) gọi đích danh cán cầm tay các loại bằng lie tự nhiên."
+    },
+    {
+     "bac": 6,
+     "chon": "450390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 450310 (- Nút và nắp đậy)."
+    },
+    {
+     "bac": 8,
+     "chon": "45039000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4503.90."
+    }
+   ],
+   "giaDinh": [
+    "bằng lie tự nhiên (không phải lie kết dính thuộc nhóm 45.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4504:ct:3#không có chất dính được thêm vào ở nhiệt",
+   "ketQua": "DUNG_HOI",
+   "ma": "4504",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4504",
+     "trich": "(2) Không có chất dính được thêm vào ở nhiệt độ khoảng 300°C. Trong trường hợp này, chất gôm tự nhiên chứa trong lie đóng vai trò như chất dính.",
+     "daLoai": "Chú giải chi tiết 45.04 mục (2) mô tả phương pháp sản xuất lie kết dính thuộc nhóm 45.04."
+    }
+   ],
+   "giaDinh": [
+    "không thuộc các mặt hàng loại trừ như giày dép Chương 64, đồ đội đầu Chương 65 hay sản phẩm thể thao Chương 95"
+   ],
+   "cauHoi": "Lie kết dính này ở dạng khối, tấm, lá, dải, tấm lát hoặc hình trụ đặc kể cả dạng đĩa (4504.10.00) hay đã gia công thành sản phẩm dạng khác (4504.90.00)?",
+   "thieu": "hình dạng sản phẩm (khối, tấm, lá, dải, tấm lát, hình trụ đặc/đĩa hay sản phẩm dạng khác)"
+  }
+ ]
+}

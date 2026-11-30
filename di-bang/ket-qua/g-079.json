@@ -1,0 +1,155 @@
+{
+ "goi": "g-079",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2939:ct:11#dạng tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ mô tả trạng thái ('dạng tinh thể'), chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào (tên hóa chất)?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 2, "id": "nhom:2939:ct:11#là thuốc ngủ và gây mê", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ nêu công dụng ('là thuốc ngủ và gây mê'), chưa nêu tên alkaloit cụ thể và dạng bào chế."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào và đã bào chế thành thuốc (nhóm 30.03/30.04) chưa?", "thieu": "Tên hóa chất cụ thể và dạng nguyên chất hay chế phẩm"},
+  {"stt": 3, "id": "nhom:2939:ct:11#narceine, là alkaloit thứ cấp trong thuố", "ketQua": "CHOT_8", "ma": "29391900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không phải hỗn hợp pha trộn có chủ định hay sáp/chiết xuất thực vật (nhóm 13.02)."},
+    {"bac": 6, "chon": "293919", "trich": "- - Loại khác", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại 293911 (cao thuốc phiện, buprenorphine, codeine, morphine, thebaine,...)."},
+    {"bac": 8, "chon": "29391900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293919."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2939:ct:12#không mạnh như morphine và chỉ hơi độc", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả tính chất, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào (noscapine hay alkaloit khác)?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 5, "id": "nhom:2939:ct:12#noscapine (inn) (narcotine) là alkaloit ", "ketQua": "CHOT_8", "ma": "29391900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293919", "trich": "- - Loại khác", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại 293911."},
+    {"bac": 8, "chon": "29391900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293919."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2939:ct:12#tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'tinh thể', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 7, "id": "nhom:2939:ct:13#cotarnine và hydrocotarnine, lấy từ narc", "ketQua": "CHOT_8", "ma": "29391900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293919", "trich": "- - Loại khác", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại 293911."},
+    {"bac": 8, "chon": "29391900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293919."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2939:ct:14#có tính gây mê và giảm đau, nhưng không ", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ là đoạn mô tả dược tính, chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào (papaverine hay alkaloit khác)?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 9, "id": "nhom:2939:ct:14#papaverine, là alkaloit thứ cấp trong th", "ketQua": "CHOT_8", "ma": "29391900",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293919", "trich": "- - Loại khác", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại 293911."},
+    {"bac": 8, "chon": "29391900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293919."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2939:ct:14#tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'tinh thể', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 11, "id": "nhom:2939:ct:16#dạng tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'dạng tinh thể', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 12, "id": "nhom:2939:ct:16#không mùi", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'không mùi', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 13, "id": "nhom:2939:ct:16#thebaine, là alkaloit thứ cấp trong thuố", "ketQua": "CHOT_8", "ma": "29391190",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293911", "trich": "- - Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng:", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại Loại khác (293919)."},
+    {"bac": 8, "chon": "29391190", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293911 loại Cao thuốc phiện và muối của chúng (29391110)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2939:ct:16#độc", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'độc', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 15, "id": "nhom:2939:ct:17#cao thuốc phiện", "ketQua": "CHOT_8", "ma": "29391110",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không phải sáp khô của thuốc phiện (nhóm 13.02), chứa không ít hơn 50% trọng lượng alkaloit."},
+    {"bac": 6, "chon": "293911", "trich": "- - Cao thuốc phiện; buprenorphine (INN), codeine, dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin, hydrocodone (INN), hydromorphone (INN), morphine, nicomorphine (INN), oxycodone (INN), oxymorphone (INN), pholcodine (INN), thebacon (INN) và thebaine; các muối của chúng:", "daLoai": "Loại 293920-293980; cùng cấp 2 gạch dưới 29391 loại Loại khác (293919)."},
+    {"bac": 8, "chon": "29391110", "trich": "- - - Cao thuốc phiện và muối của chúng", "daLoai": "Cùng cấp 3 gạch dưới 293911 loại Loại khác (29391190)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2939:ct:21#quinidine", "ketQua": "CHOT_8", "ma": "29392090",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293920", "trich": "- Alkaloit của cây canh-ki-na và dẫn xuất của chúng; muối của chúng:", "daLoai": "Cùng cấp 1 gạch loại 29391, 293930-293980."},
+    {"bac": 8, "chon": "29392090", "trich": "- - Loại khác", "daLoai": "Cùng cấp 2 gạch dưới 293920 loại Quinine và các muối của nó (29392010)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2939:ct:22#dạng tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'dạng tinh thể', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 18, "id": "nhom:2939:ct:23#cinchonindine, tìm thấy trong vỏ cây cin", "ketQua": "CHOT_8", "ma": "29392090",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293920", "trich": "- Alkaloit của cây canh-ki-na và dẫn xuất của chúng; muối của chúng:", "daLoai": "Cùng cấp 1 gạch loại 29391, 293930-293980."},
+    {"bac": 8, "chon": "29392090", "trich": "- - Loại khác", "daLoai": "Cùng cấp 2 gạch dưới 293920 loại Quinine và các muối của nó (29392010)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2939:ct:23#dạng tinh thể", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'dạng tinh thể', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 20, "id": "nhom:2939:ct:24#quinine tannate", "ketQua": "CHOT_8", "ma": "29392010",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293920", "trich": "- Alkaloit của cây canh-ki-na và dẫn xuất của chúng; muối của chúng:", "daLoai": "Cùng cấp 1 gạch loại 29391, 293930-293980."},
+    {"bac": 8, "chon": "29392010", "trich": "- - Quinine và các muối của nó", "daLoai": "Cùng cấp 2 gạch dưới 293920 loại Loại khác (29392090)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2939:ct:29#dùng trong y học", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'dùng trong y học', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 22, "id": "nhom:2939:ct:29#ephedrinec*, có trong ephedra vulgaris v", "ketQua": "CHOT_8", "ma": "29394100",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293941", "trich": "- - Ephedrine và muối của nó", "daLoai": "Loại 29391-29393, 29395-29398; cùng cấp 2 gạch dưới 29394 loại 293942-293949."},
+    {"bac": 8, "chon": "29394100", "trich": "- - Ephedrine và muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293941."}
+   ],
+   "giaDinh": ["Ephedrinec là tên viết nhầm của Ephedrine"], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2939:ct:29#tinh thể không màu", "ketQua": "DUNG_HOI", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Tên mặt hàng chỉ ghi 'tinh thể không màu', chưa nêu tên alkaloit cụ thể."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là alkaloit nào?", "thieu": "Tên hóa chất cụ thể của alkaloit"},
+  {"stt": 24, "id": "nhom:2939:ct:30#pseudoephedrin (inn)", "ketQua": "CHOT_8", "ma": "29394200",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293942", "trich": "- - Pseudoephedrine (INN) và muối của nó", "daLoai": "Loại 29391-29393, 29395-29398; cùng cấp 2 gạch dưới 29394 loại 293941, 293943-293949."},
+    {"bac": 8, "chon": "29394200", "trich": "- - Pseudoephedrine (INN) và muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293942."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2939:ct:31#cathine (inn) (norpseudoephedrine)", "ketQua": "CHOT_8", "ma": "29394300",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "2939 Alkaloit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.39."},
+    {"bac": 6, "chon": "293943", "trich": "- - Cathine (INN) và muối của nó", "daLoai": "Loại 29391-29393, 29395-29398; cùng cấp 2 gạch dưới 29394 loại 293941, 293942, 293944-293949."},
+    {"bac": 8, "chon": "29394300", "trich": "- - Cathine (INN) và muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293943."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

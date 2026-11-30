@@ -1,0 +1,216 @@
+{
+ "goi": "g-094",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3809:ct:25#chất kết dính",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chất kết dính này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và dùng cho ngành công nghiệp dệt (3809.91), giấy (3809.92) hay thuộc da (3809.93)?",
+   "thieu": "Thành phần hóa học cơ bản (tinh bột hay protein/nhựa/sáp) và ngành công nghiệp sử dụng"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3809:ct:27#các tác nhân chống thấm nước",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tác nhân chống thấm nước này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và được dùng trong ngành dệt (3809.91), giấy (3809.92) hay thuộc da (3809.93)?",
+   "thieu": "Thành phần cơ bản và ngành công nghiệp sử dụng cụ thể (dệt, giấy hay thuộc da)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3809:ct:5#các chế phẩm làm biến đổi cảm giác về cá",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và có phải là tác nhân làm mềm hóa dùng trong công nghiệp dệt (3809.91.10) hay chế phẩm hoàn tất khác (3809.91.90)?",
+   "thieu": "Thành phần cơ bản (tinh bột hay chất khác), công dụng (làm mềm, hồ cứng, gia trọng hay độn) và ngành sử dụng"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3809:ct:7#các tác nhân để tạo chất hoàn tất không ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tác nhân hoàn tất không trơn và chống xước này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và dùng cho ngành dệt (3809.91.90) hay ngành khác?",
+   "thieu": "Thành phần cơ bản (có chứa tinh bột làm thành phần chính hay không) và ngành công nghiệp sử dụng"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3809:ct:8#các tác nhân để tạo chất hoàn tất chống ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3809",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3809",
+     "trich": "3809       Tác nhân để hoàn tất, các chế phẩm tải thuốc nhuộm để làm tăng tốc độ nhuộm màu hoặc để hãm màu và các sản phẩm và chế phẩm khác (ví dụ, chất xử lý hoàn tất vải và thuốc gắn màu), dùng trong ngành dệt, giấy, thuộc da hoặc các ngành công nghiệp tương tự, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "3801–3808, 3810–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tác nhân hoàn tất chống bụi bẩn này có dựa trên thành phần cơ bản là tinh bột không (3809.10.00), và dùng cho ngành dệt (3809.91.90), giấy (3809.92.00) hay thuộc da (3809.93.00)?",
+   "thieu": "Thành phần cơ bản (có dựa trên tinh bột hay không) và ngành công nghiệp sử dụng"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3810:ct:1#các chế phẩm tẩy sạch bề mặt kim loại",
+   "ketQua": "CHOT_8",
+   "ma": "38101000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3810",
+     "trich": "3810       Chế phẩm tẩy sạch cho bề mặt kim loại; chất giúp chảy và các chế phẩm phụ trợ khác dùng cho hàn thiếc, hàn hơi hoặc hàn điện; bột và bột nhão gồm kim loại và các vật liệu khác dùng để hàn thiếc, hàn hơi hoặc hàn điện; các chế phẩm dùng làm lõi hoặc vỏ cho điện cực hàn hoặc que hàn",
+     "daLoai": "3801–3809, 3811–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "381010",
+     "trich": "381010     - Các chế phẩm tẩy sạch cho bề mặt kim loại; bột và bột nhão gồm kim loại và các vật liệu khác dùng để hàn thiếc, hàn hơi hoặc hàn điện",
+     "daLoai": "381090 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "38101000",
+     "trich": "38101000   - Các chế phẩm tẩy sạch cho bề mặt kim loại; bột và bột nhão gồm kim loại và các vật liệu khác dùng để hàn thiếc, hàn hơi hoặc hàn điện",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 381010"
+    }
+   ],
+   "giaDinh": [
+    "là chế phẩm tẩy gỉ/oxit/cáu bẩn bề mặt kim loại (pickling preparation) thuộc nhóm 38.10, không phải chế phẩm làm sạch kim loại thông thường thuộc nhóm 34.02"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3810:ct:10#các chế phẩm thuộc loại dùng để làm lỗi ",
+   "ketQua": "CHOT_8",
+   "ma": "38109000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3810",
+     "trich": "3810       Chế phẩm tẩy sạch cho bề mặt kim loại; chất giúp chảy và các chế phẩm phụ trợ khác dùng cho hàn thiếc, hàn hơi hoặc hàn điện; bột và bột nhão gồm kim loại và các vật liệu khác dùng để hàn thiếc, hàn hơi hoặc hàn điện; các chế phẩm dùng làm lõi hoặc vỏ cho điện cực hàn hoặc que hàn",
+     "daLoai": "3801–3809, 3811–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "381090",
+     "trich": "381090     - Loại khác",
+     "daLoai": "381010 (- Các chế phẩm tẩy sạch cho bề mặt kim loại; bột và bột nhão gồm kim loại và các vật liệu khác dùng để hàn thiếc, hàn hơi hoặc hàn điện)"
+    },
+    {
+     "bac": 8,
+     "chon": "38109000",
+     "trich": "38109000   - Loại khác",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 381090"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3811:ct:32#dựa trên các silicon",
+   "ketQua": "DUNG_HOI",
+   "ma": "3811",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3811",
+     "trich": "3811       Chế phẩm chống kích nổ, chất ức chế quá trình oxy hóa, chất chống dính, chất làm tăng độ nhớt, chế phẩm chống ăn mòn và các chất phụ gia đã điều chế khác, dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng dùng như dầu khoáng",
+     "daLoai": "3801–3810, 3812–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Hàng hóa cụ thể là chất phụ gia gì (phụ gia cho dầu bôi trơn 3811.2x, chế phẩm chống gỉ/ăn mòn 3811.90.10 hay phụ gia khác 3811.90.90), dùng cho dầu khoáng/chất lỏng tương tự nào, có chứa dầu mỏ không và có đóng gói bán lẻ không?",
+   "thieu": "Tên và công dụng cụ thể của chế phẩm phụ gia, thành phần có chứa dầu mỏ hay không và quy cách đóng gói bán lẻ"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3813:ct:4#các chế phẩm đã mô tả trong phần (a)",
+   "ketQua": "DUNG_HOI",
+   "ma": "3813",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3813",
+     "trich": "3813       Các chế phẩm và các vật liệu nạp cho bình dập lửa; lựu đạn dập lửa đã nạp",
+     "daLoai": "3801–3812, 3814–3827"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Hàng hóa cụ thể là chế phẩm hay vật liệu nạp gì dùng cho bình dập lửa, thành phần và quy cách đóng gói như thế nào?",
+   "thieu": "Tên sản phẩm cụ thể, thành phần hóa học và quy cách đóng gói để xác định chính xác thuộc nhóm 38.13 hay chương/nhóm khác"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3814:ct:4#các chế phẩm tẩy dầu mỡ cho các bộ phận ",
+   "ketQua": "CHOT_8",
+   "ma": "38140000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3814",
+     "trich": "3814       Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+     "daLoai": "3801–3813, 3815–3827"
+    },
+    {
+     "bac": 6,
+     "chon": "381400",
+     "trich": "381400     Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3814"
+    },
+    {
+     "bac": 8,
+     "chon": "38140000",
+     "trich": "38140000   Hỗn hợp dung môi hữu cơ và các chất pha loãng, chưa được chi tiết hoặc ghi ở nơi khác; các chất tẩy sơn hoặc tẩy vecni đã pha chế",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 381400"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp dung môi hữu cơ chưa được chi tiết hoặc ghi ở nơi khác (không phải hợp chất riêng biệt thuộc Chương 29 hay hỗn hợp dung môi vô cơ thuộc nhóm 38.24)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

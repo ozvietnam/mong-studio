@@ -1,0 +1,151 @@
+{
+ "goi": "g-066",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2922:ct:7#dietanolamin (nh(ch2ch2oh)2)", "ketQua": "CHOT_8", "ma": "29221200",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(2) gọi đích danh dietanolamin."},
+    {"bac": 6, "chon": "292212", "trich": "- - Dietanolamin và muối của nó", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại monoetanolamin (292211)."},
+    {"bac": 8, "chon": "29221200", "trich": "- - Dietanolamin và muối của nó", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.12."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2922:ct:8#trietanolamin (n(ch2ch2oh)3)", "ketQua": "CHOT_8", "ma": "29221500",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(3) gọi đích danh trietanolamin."},
+    {"bac": 6, "chon": "292215", "trich": "- - Triethanolamine", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại monoetanolamin (292211), dietanolamin (292212), dextropropoxyphene (292214)."},
+    {"bac": 8, "chon": "29221500", "trich": "- - Triethanolamine", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.15."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2922:ct:9#diethanolammonium perfluorooctane sulpho", "ketQua": "CHOT_8", "ma": "29221600",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(4) gọi đích danh diethanolammonium perfluorooctane sulphonate."},
+    {"bac": 6, "chon": "292216", "trich": "- - Diethanolammonium perfluorooctane sulphonate", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', loại 292211 đến 292215."},
+    {"bac": 8, "chon": "29221600", "trich": "- - Diethanolammonium perfluorooctane sulphonate", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.16."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2923:ct:10#tetramethylammonium iodua ((ch3)4ni)", "ketQua": "CHOT_8", "ma": "29239000",
+   "vet": [
+    {"bac": 4, "chon": "2923", "trich": "Muối và hydroxit amoni bậc 4; lecithins và các phosphoaminolipid khác, đã hoặc chưa xác định về mặt hóa học", "daLoai": "Chú giải chi tiết 29.23 (4) gọi đích danh tetramethylammonium iodua."},
+    {"bac": 6, "chon": "292390", "trich": "- Loại khác", "daLoai": "Không phải cholin (292310), lecithins/phosphoaminolipid (292320), tetraethylammonium PFOS (292330), didecyldimethylammonium PFOS (292340)."},
+    {"bac": 8, "chon": "29239000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2923.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2923:ct:11#tetramethylammonium hydroxide ((ch3)4noh", "ketQua": "CHOT_8", "ma": "29239000",
+   "vet": [
+    {"bac": 4, "chon": "2923", "trich": "Muối và hydroxit amoni bậc 4; lecithins và các phosphoaminolipid khác, đã hoặc chưa xác định về mặt hóa học", "daLoai": "Chú giải chi tiết 29.23 (5) gọi đích danh tetramethylammonium hydroxide."},
+    {"bac": 6, "chon": "292390", "trich": "- Loại khác", "daLoai": "Không phải cholin (292310), lecithins/phosphoaminolipid (292320), các muối PFOS (292330, 292340)."},
+    {"bac": 8, "chon": "29239000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2923.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2923:ct:12#tetramethylammonium formate (hcoon(ch3)4", "ketQua": "CHOT_8", "ma": "29239000",
+   "vet": [
+    {"bac": 4, "chon": "2923", "trich": "Muối và hydroxit amoni bậc 4; lecithins và các phosphoaminolipid khác, đã hoặc chưa xác định về mặt hóa học", "daLoai": "Chú giải chi tiết 29.23 (6) gọi đích danh tetramethylammonium formate."},
+    {"bac": 6, "chon": "292390", "trich": "- Loại khác", "daLoai": "Không phải cholin (292310), lecithins/phosphoaminolipid (292320), các muối PFOS (292330, 292340)."},
+    {"bac": 8, "chon": "29239000", "trich": "- Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2923.90."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2923:ct:5#cholin, muối và dẫn xuất của nó*", "ketQua": "DUNG_HOI", "ma": "2923",
+   "vet": [
+    {"bac": 4, "chon": "2923", "trich": "Muối và hydroxit amoni bậc 4; lecithins và các phosphoaminolipid khác, đã hoặc chưa xác định về mặt hóa học", "daLoai": "Chú giải chi tiết 29.23 (1) gọi đích danh cholin, muối và dẫn xuất của nó. Ở bậc 6, cholin và muối của nó vào 292310, còn dẫn xuất như este của cholin (axetylcholin, metylcholin) vào 292390."}
+   ], "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là cholin hoặc muối của cholin, hay là dẫn xuất của cholin (ví dụ axetylcholin, metylcholin)?", "thieu": "dạng cụ thể (cholin/muối hay dẫn xuất của cholin)"},
+  {"stt": 8, "id": "nhom:2923:ct:6#lecithin and phosphoaminolipids khác*", "ketQua": "DUNG_HOI", "ma": "292320",
+   "vet": [
+    {"bac": 4, "chon": "2923", "trich": "Muối và hydroxit amoni bậc 4; lecithins và các phosphoaminolipid khác, đã hoặc chưa xác định về mặt hóa học", "daLoai": "Chú giải chi tiết 29.23 (2) gọi đích danh lecithin and phosphoaminolipids khác."},
+    {"bac": 6, "chon": "292320", "trich": "- Lecithins và các phosphoaminolipid khác:", "daLoai": "Khớp đích danh 292320; không phải cholin (292310), các muối PFOS (292330, 292340). Ở bậc 8 tách thành lecithins từ thực vật (29232011), lecithins loại khác (29232019) và phosphoaminolipid khác (29232090)."}
+   ], "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là lecithin (và nếu là lecithin thì có nguồn gốc từ thực vật hay từ động vật/nguồn khác) hay là phosphoaminolipid khác?", "thieu": "loại (lecithin hay phosphoaminolipid khác) và nguồn gốc lecithin"},
+  {"stt": 9, "id": "nhom:2924:ct:11#acetamit", "ketQua": "CHOT_8", "ma": "29241990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (A)(1) gọi đích danh acetamit."},
+    {"bac": 6, "chon": "292419", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch hở...', loại meprobamate (292411) và fluoroacetamide, monocrotophos, phosphamidon (292412)."},
+    {"bac": 8, "chon": "29241990", "trich": "- - - Loại khác", "daLoai": "Không phải carisoprodol (29241910)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2924:ct:12#asparagine, dạng mono - amit của axit as", "ketQua": "CHOT_8", "ma": "29241990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (A)(2) gọi đích danh asparagine, dạng mono - amit của axit aspartic."},
+    {"bac": 6, "chon": "292419", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch hở...', loại 292411 và 292412."},
+    {"bac": 8, "chon": "29241990", "trich": "- - - Loại khác", "daLoai": "Không phải carisoprodol (29241910)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2924:ct:13#ureides chuỗi mở", "ketQua": "CHOT_8", "ma": "29241990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (A)(3) gọi đích danh ureides chuỗi mở."},
+    {"bac": 6, "chon": "292419", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch hở...', loại meprobamate (292411), fluoroacetamide/monocrotophos/phosphamidon (292412)."},
+    {"bac": 8, "chon": "29241990", "trich": "- - - Loại khác", "daLoai": "Không phải carisoprodol (29241910)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2924:ct:14#etyl cacbamat (urethan)", "ketQua": "CHOT_8", "ma": "29241990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (A)(4) gọi đích danh etyl cacbamat (urethan)."},
+    {"bac": 6, "chon": "292419", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch hở (kể cả carbamates mạch hở)...', loại 292411 và 292412."},
+    {"bac": 8, "chon": "29241990", "trich": "- - - Loại khác", "daLoai": "Không phải carisoprodol (29241910)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2924:ct:15#glutamin", "ketQua": "CHOT_8", "ma": "29241990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (A)(5) gọi đích danh glutamin."},
+    {"bac": 6, "chon": "292419", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch hở...', loại 292411 và 292412."},
+    {"bac": 8, "chon": "29241990", "trich": "- - - Loại khác", "daLoai": "Không phải carisoprodol (29241910)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2924:ct:18#ureines và ureides", "ketQua": "DUNG_HOI", "ma": "2924",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(1) gọi đích danh ureines và ureides (loại trừ ureides dị vòng sang nhóm 29.33). Trong nhánh amit mạch vòng (29242), ureines vào 292421 (lại tách dulcin, diuron/monuron, loại khác), còn ureides mạch vòng vào 292429."}
+   ], "giaDinh": [], "cauHoi": "Hợp chất cụ thể là ureine (và là dulcin, diuron/monuron hay loại khác) hay là ureide (và có phải ureide dị vòng thuộc nhóm 29.33 hay không)?", "thieu": "tên hóa chất cụ thể (ureine hay ureide, loại trừ dị vòng)"},
+  {"stt": 15, "id": "nhom:2924:ct:23#phenylacetamide", "ketQua": "CHOT_8", "ma": "29242990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(3) gọi đích danh phenylacetamide."},
+    {"bac": 6, "chon": "292429", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch vòng...', loại ureines (292421), axit 2-acetamidobenzoic (292423), ethinamate (292424), alachlor (292425)."},
+    {"bac": 8, "chon": "29242990", "trich": "- - - Loại khác", "daLoai": "Không phải aspartame (29242910), carbamates (29242920), acetaminophen/salicylamide/ethoxybenzamide (29242930)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2924:ct:24#amit của hydroxynaphthoic axít, ví dụ, 3", "ketQua": "CHOT_8", "ma": "29242990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(4) gọi đích danh amit của hydroxynaphthoic axít."},
+    {"bac": 6, "chon": "292429", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch vòng...', loại 292421, 292423, 292424, 292425."},
+    {"bac": 8, "chon": "29242990", "trich": "- - - Loại khác", "daLoai": "Không phải aspartame (29242910), carbamates (29242920), acetaminophen/salicylamide/ethoxybenzamide (29242930)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2924:ct:24#diatrizoic axit và muối của nó, được sử ", "ketQua": "CHOT_8", "ma": "29242990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(4) gọi đích danh diatrizoic axit và muối của nó."},
+    {"bac": 6, "chon": "292429", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch vòng...', loại 292421, 292423, 292424, 292425."},
+    {"bac": 8, "chon": "29242990", "trich": "- - - Loại khác", "daLoai": "Không phải aspartame (29242910), carbamates (29242920), acetaminophen/salicylamide/ethoxybenzamide (29242930)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2924:ct:24#dẫn xuất n-acetoacetyl của amin vòng, ví", "ketQua": "CHOT_8", "ma": "29242990",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(4) gọi đích danh dẫn xuất N-acetoacetyl của amin vòng, ví dụ acetoacetanilide."},
+    {"bac": 6, "chon": "292429", "trich": "- - Loại khác:", "daLoai": "Qua dòng một gạch '- Amit mạch vòng...', loại 292421, 292423, 292424, 292425."},
+    {"bac": 8, "chon": "29242990", "trich": "- - - Loại khác", "daLoai": "Không phải aspartame (29242910), carbamates (29242920), acetaminophen/salicylamide/ethoxybenzamide (29242930)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2924:ct:25#axit 2-acetamidobenzoic", "ketQua": "CHOT_8", "ma": "29242300",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(5) gọi đích danh axit 2-acetamidobenzoic."},
+    {"bac": 6, "chon": "292423", "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó", "daLoai": "Qua dòng một gạch '- Amit mạch vòng...', loại ureines (292421)."},
+    {"bac": 8, "chon": "29242300", "trich": "- - Axit 2-acetamidobenzoic (axit N-acetylanthranilic) và muối của nó", "daLoai": "Mã duy nhất thuộc phân nhóm 2924.23."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2924:ct:26#alachlor (iso)", "ketQua": "CHOT_8", "ma": "29242500",
+   "vet": [
+    {"bac": 4, "chon": "2924", "trich": "Hợp chất chức carboxyamit; hợp chất chức amit của axit carbonic", "daLoai": "Chú giải chi tiết 29.24 (B)(6) gọi đích danh alachlor (ISO)."},
+    {"bac": 6, "chon": "292425", "trich": "- - Alachlor (ISO)", "daLoai": "Qua dòng một gạch '- Amit mạch vòng...', loại ureines (292421), axit 2-acetamidobenzoic (292423), ethinamate (292424)."},
+    {"bac": 8, "chon": "29242500", "trich": "- - Alachlor (ISO)", "daLoai": "Mã duy nhất thuộc phân nhóm 2924.25."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2925:ct:11#guanidin*", "ketQua": "CHOT_8", "ma": "29252900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (B)(1) gọi đích danh guanidin (hợp chất chức imin)."},
+    {"bac": 6, "chon": "292529", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imin và các dẫn xuất của chúng; muối của chúng:', không phải chlordimeform (292521)."},
+    {"bac": 8, "chon": "29252900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2925:ct:19#aldimine", "ketQua": "CHOT_8", "ma": "29252900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (B)(2) gọi đích danh aldimine; loại trừ polyme mạch vòng của aldimin (nhóm 29.33)."},
+    {"bac": 6, "chon": "292529", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imin và các dẫn xuất của chúng; muối của chúng:', không phải chlordimeform (292521)."},
+    {"bac": 8, "chon": "29252900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.29."}
+   ], "giaDinh": ["không phải polyme mạch vòng của aldimin thuộc nhóm 29.33"], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2925:ct:26#imino ete*", "ketQua": "CHOT_8", "ma": "29252900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (B)(3) gọi đích danh imino ete."},
+    {"bac": 6, "chon": "292529", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imin và các dẫn xuất của chúng; muối của chúng:', không phải chlordimeform (292521)."},
+    {"bac": 8, "chon": "29252900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2925:ct:27#amidine", "ketQua": "CHOT_8", "ma": "29252900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (B)(4) gọi đích danh amidine."},
+    {"bac": 6, "chon": "292529", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imin và các dẫn xuất của chúng; muối của chúng:', không phải chlordimeform (292521)."},
+    {"bac": 8, "chon": "29252900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2925:ct:28#2, 6 - dichlorophenillin dophenol", "ketQua": "CHOT_8", "ma": "29252900",
+   "vet": [
+    {"bac": 4, "chon": "2925", "trich": "Hợp chất chức carboxyimit (kể cả saccharin và muối của nó) và các hợp chất chức imin", "daLoai": "Chú giải chi tiết 29.25 (B)(5) gọi đích danh 2, 6 - dichlorophenillin dophenol."},
+    {"bac": 6, "chon": "292529", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Imin và các dẫn xuất của chúng; muối của chúng:', không phải chlordimeform (292521)."},
+    {"bac": 8, "chon": "29252900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2925.29."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "goi": "g-053",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2905:ct:30#d-glucitol (sorbitol)",
+   "ketQua": "CHOT_8",
+   "ma": "29054400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(II)(5) gọi đích danh D-glucitol (sorbitol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290544",
+     "trich": "- - D-glucitol (sorbitol)",
+     "daLoai": "Ở bậc 1 gạch chọn 29054 '- Rượu đa chức khác:'; ở bậc 2 gạch khớp trực tiếp 290544."
+    },
+    {
+     "bac": 8,
+     "chon": "29054400",
+     "trich": "- - D-glucitol (sorbitol)",
+     "daLoai": "Phân nhóm 2905.44 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất đã được xác định về mặt hóa học riêng biệt (không phải hỗn hợp sorbitol thuộc nhóm 38.24)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2905:ct:31#pentanetriol, hexanetriol",
+   "ketQua": "CHOT_8",
+   "ma": "29054900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (C)(II)(6) gọi đích danh pentanetriol, hexanetriol."
+    },
+    {
+     "bac": 6,
+     "chon": "290549",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29054 '- Rượu đa chức khác:'. Ở bậc 2 gạch loại 290541 (trimethylolpropane), 290542 (pentaerythritol), 290543 (mannitol), 290544 (D-glucitol), 290545 (glyxerin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29054900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.49 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2905:ct:34#cloral hydrat (ccl3ch(oh)2) (2,2,2-trich",
+   "ketQua": "CHOT_8",
+   "ma": "29055900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (D)(1) gọi đích danh cloral hydrat (CCl3CH(OH)2) (2,2,2-trichloroethane-1,1-diol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290559",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29055 '- Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của rượu mạch hở:'. Ở bậc 2 gạch loại 290551 (Ethchlorvynol (INN))."
+    },
+    {
+     "bac": 8,
+     "chon": "29055900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.59 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2905:ct:35#rượu trichloro-tertiary-butyl",
+   "ketQua": "CHOT_8",
+   "ma": "29055900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (D)(2) gọi đích danh rượu trichloro-tertiary-butyl."
+    },
+    {
+     "bac": 6,
+     "chon": "290559",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29055 (dẫn xuất halogen hóa... của rượu mạch hở); ở bậc 2 gạch loại 290551 (Ethchlorvynol (INN))."
+    },
+    {
+     "bac": 8,
+     "chon": "29055900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.59 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2905:ct:35#được dùng trong y học",
+   "ketQua": "DUNG_HOI",
+   "ma": "2905",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (D)(2) nhắc tới rượu trichloro-tertiary-butyl được dùng trong y học, nhưng tên hàng chỉ ghi 'được dùng trong y học' mà không nêu tên chất cụ thể."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tên hàng chỉ ghi công dụng 'được dùng trong y học'; sản phẩm cụ thể là hợp chất hóa chất nào (ví dụ rượu trichloro-tertiary-butyl hay rượu mạch hở/dẫn xuất khác của nhóm 29.05, hoặc đã bào chế thành dược phẩm Chương 30)?",
+   "thieu": "tên hợp chất hóa học cụ thể và dạng bào chế"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2905:ct:36#ethehlorvylol",
+   "ketQua": "CHOT_8",
+   "ma": "29055100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (D)(3) gọi đích danh Ethehlorvylol (Ethchlorvynol (INN))."
+    },
+    {
+     "bac": 6,
+     "chon": "290551",
+     "trich": "- - Ethchlorvynol (INN)",
+     "daLoai": "Ở bậc 1 gạch chọn 29055 (dẫn xuất halogen hóa... của rượu mạch hở); ở bậc 2 gạch khớp trực tiếp 290551."
+    },
+    {
+     "bac": 8,
+     "chon": "29055100",
+     "trich": "- - Ethchlorvynol (INN)",
+     "daLoai": "Phân nhóm 2905.51 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2905:ct:6#metanol (rượu metylic)",
+   "ketQua": "CHOT_8",
+   "ma": "29051100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(1) gọi đích danh metanol (rượu metylic) tinh khiết (loại trừ naphta gỗ/rượu metyl thô nhóm 38.07)."
+    },
+    {
+     "bac": 6,
+     "chon": "290511",
+     "trich": "- - Metanol (rượu metylic)",
+     "daLoai": "Ở bậc 1 gạch chọn 29051 '- Rượu no đơn chức:'; ở bậc 2 gạch khớp trực tiếp 290511."
+    },
+    {
+     "bac": 8,
+     "chon": "29051100",
+     "trich": "- - Metanol (rượu metylic)",
+     "daLoai": "Phân nhóm 2905.11 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "metanol tinh khiết (không phải naphta gỗ/rượu metyl thô thu được từ chưng cất khô của gỗ thuộc nhóm 38.07)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2905:ct:7#propan-1-ol (rượu propyl) và propan-2-ol",
+   "ketQua": "CHOT_8",
+   "ma": "29051200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(2) gọi đích danh propan-1-ol (rượu propyl) và propan-2-ol (rượu isopropyl)."
+    },
+    {
+     "bac": 6,
+     "chon": "290512",
+     "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+     "daLoai": "Ở bậc 1 gạch chọn 29051 '- Rượu no đơn chức:'; ở bậc 2 gạch khớp trực tiếp 290512."
+    },
+    {
+     "bac": 8,
+     "chon": "29051200",
+     "trich": "- - Propan-1-ol (rượu propylic) và propan-2-ol (rượu isopropylic)",
+     "daLoai": "Phân nhóm 2905.12 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2905:ct:8#butan-1-ol (rượu n-butyl) và các butanol",
+   "ketQua": "DUNG_HOI",
+   "ma": "2905",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(3) gọi tên butan-1-ol (rượu n-butyl) và các butanol khác (nhánh 29051 '- Rượu no đơn chức:')."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng cụ thể là butan-1-ol (rượu n-butyl) hay một đồng phân butanol khác (như butan-2-ol, isobutanol, tert-butanol)?",
+   "thieu": "đồng phân cụ thể (butan-1-ol thuộc 2905.13 còn các butanol khác thuộc 2905.14)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2905:ct:9#pentanol (rượu amyl) và các đồng phân củ",
+   "ketQua": "CHOT_8",
+   "ma": "29051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2905",
+     "trich": "Rượu mạch hở và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.05 mục (A)(4) gọi đích danh pentanol (rượu amyl) và các đồng phân của nó."
+    },
+    {
+     "bac": 6,
+     "chon": "290519",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29051 '- Rượu no đơn chức:'. Ở bậc 2 gạch loại 290511 (metanol), 290512 (propanol), 290513 (butan-1-ol), 290514 (butanol khác), 290516 (octanol), 290517 (dodecan-1-ol, hexadecan-1-ol, octadecan-1-ol)."
+    },
+    {
+     "bac": 8,
+     "chon": "29051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2905.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất xác định riêng biệt hoặc hỗn hợp đồng phân theo Chú giải 1(b) Chương 29 (không phải dầu tạp thuộc nhóm 38.24)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2906:ct:10#borneol (long não borneo), rượu tương ứn",
+   "ketQua": "CHOT_8",
+   "ma": "29061900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(7) gọi đích danh borneol (long não borneo); Chú giải chi tiết 29.14 cũng loại trừ chất này sang nhóm 29.06 vì là rượu, không phải xeton."
+    },
+    {
+     "bac": 6,
+     "chon": "290619",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29061 '- Cyclanic, cyclenic hoặc cycloterpenic:' (loại 29062 Loại thơm). Ở bậc 2 gạch loại 290611 (Menthol), 290612 (Cyclohexanol, methylcyclohexanols và dimethylcyclohexanols), 290613 (Sterols và inositols)."
+    },
+    {
+     "bac": 8,
+     "chon": "29061900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2906:ct:11#isoborneol, tinh thể dạng lá mỏng",
+   "ketQua": "CHOT_8",
+   "ma": "29061900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(8) gọi đích danh isoborneol, tinh thể dạng lá mỏng."
+    },
+    {
+     "bac": 6,
+     "chon": "290619",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29061 '- Cyclanic, cyclenic hoặc cycloterpenic:'; ở bậc 2 gạch loại 290611 (Menthol), 290612 (Cyclohexanol...), 290613 (Sterols và inositols)."
+    },
+    {
+     "bac": 8,
+     "chon": "29061900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2906:ct:11#là một chất trung gian trong chuyển đổi ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2906",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(8) mô tả isoborneol là chất trung gian trong chuyển đổi alphapinene thành long não, nhưng tên hàng không nêu rõ tên hợp chất cụ thể."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tên hàng chỉ ghi mô tả vai trò trung gian ('là một chất trung gian trong chuyển đổi alphapinene thành long não'); sản phẩm cụ thể có phải là isoborneol hay rượu mạch vòng khác thuộc nhóm 29.06?",
+   "thieu": "tên hợp chất hóa học cụ thể"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2906:ct:12#santalol, thành phần chính của dầu gỗ bạ",
+   "ketQua": "CHOT_8",
+   "ma": "29061900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(9) gọi đích danh santalol, thành phần chính của dầu gỗ bạch đàn."
+    },
+    {
+     "bac": 6,
+     "chon": "290619",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29061 '- Cyclanic, cyclenic hoặc cycloterpenic:'; ở bậc 2 gạch loại 290611 (Menthol), 290612 (Cyclohexanol...), 290613 (Sterols và inositols)."
+    },
+    {
+     "bac": 8,
+     "chon": "29061900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hóa học xác định riêng biệt (không phải tinh dầu thô thuộc nhóm 33.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2906:ct:15#rượu benzyl (phenylmetanol, phenylcarbin",
+   "ketQua": "CHOT_8",
+   "ma": "29062100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (B)(1) gọi đích danh rượu benzyl (phenylmetanol, phenylcarbinol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290621",
+     "trich": "- - Rượu benzyl",
+     "daLoai": "Ở bậc 1 gạch chọn 29062 '- Loại thơm:' (loại 29061); ở bậc 2 gạch khớp trực tiếp 290621."
+    },
+    {
+     "bac": 8,
+     "chon": "29062100",
+     "trich": "- - Rượu benzyl",
+     "daLoai": "Phân nhóm 2906.21 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2906:ct:16#2-phenylethanol (rượu phenylethyl)",
+   "ketQua": "CHOT_8",
+   "ma": "29062900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (B)(2) gọi đích danh 2-phenylethanol (rượu phenylethyl)."
+    },
+    {
+     "bac": 6,
+     "chon": "290629",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29062 '- Loại thơm:'; ở bậc 2 gạch loại 290621 (Rượu benzyl)."
+    },
+    {
+     "bac": 8,
+     "chon": "29062900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2906:ct:17#3-phenylpropanol (rượu phenylpropyl)",
+   "ketQua": "CHOT_8",
+   "ma": "29062900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (B)(3) gọi đích danh 3-phenylpropanol (rượu phenylpropyl)."
+    },
+    {
+     "bac": 6,
+     "chon": "290629",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29062 '- Loại thơm:'; ở bậc 2 gạch loại 290621 (Rượu benzyl)."
+    },
+    {
+     "bac": 8,
+     "chon": "29062900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2906:ct:18#rượu cinnamyl",
+   "ketQua": "CHOT_8",
+   "ma": "29062900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (B)(4) gọi đích danh rượu cinnamyl."
+    },
+    {
+     "bac": 6,
+     "chon": "290629",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29062 '- Loại thơm:'; ở bậc 2 gạch loại 290621 (Rượu benzyl)."
+    },
+    {
+     "bac": 8,
+     "chon": "29062900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2906:ct:19#diphenylmethanol (diphenylcarbinol, benz",
+   "ketQua": "CHOT_8",
+   "ma": "29062900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (B)(5) gọi đích danh diphenylmethanol (diphenylcarbinol, benzhydrol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290629",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29062 '- Loại thơm:'; ở bậc 2 gạch loại 290621 (Rượu benzyl)."
+    },
+    {
+     "bac": 8,
+     "chon": "29062900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2906:ct:2#menthol*, là rượu bậc 2, là thành phần c",
+   "ketQua": "CHOT_8",
+   "ma": "29061100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(1) gọi đích danh menthol*."
+    },
+    {
+     "bac": 6,
+     "chon": "290611",
+     "trich": "- - Menthol",
+     "daLoai": "Ở bậc 1 gạch chọn 29061 '- Cyclanic, cyclenic hoặc cycloterpenic:'; ở bậc 2 gạch khớp trực tiếp 290611."
+    },
+    {
+     "bac": 8,
+     "chon": "29061100",
+     "trich": "- - Menthol",
+     "daLoai": "Phân nhóm 2906.11 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2906:ct:20#triphenylmethanol (triphenylcarbinol)",
+   "ketQua": "CHOT_8",
+   "ma": "29062900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (B)(6) gọi đích danh triphenylmethanol (triphenylcarbinol)."
+    },
+    {
+     "bac": 6,
+     "chon": "290629",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29062 '- Loại thơm:'; ở bậc 2 gạch loại 290621 (Rượu benzyl)."
+    },
+    {
+     "bac": 8,
+     "chon": "29062900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.29 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2906:ct:6#inositols, có trong mô cơ thể",
+   "ketQua": "CHOT_8",
+   "ma": "29061300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(4) gọi đích danh inositols."
+    },
+    {
+     "bac": 6,
+     "chon": "290613",
+     "trich": "- - Sterols và inositols",
+     "daLoai": "Ở bậc 1 gạch chọn 29061 '- Cyclanic, cyclenic hoặc cycloterpenic:'; ở bậc 2 gạch khớp trực tiếp 290613."
+    },
+    {
+     "bac": 8,
+     "chon": "29061300",
+     "trich": "- - Sterols và inositols",
+     "daLoai": "Phân nhóm 2906.13 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2906:ct:9#terpin, thu được từ tổng hợp",
+   "ketQua": "CHOT_8",
+   "ma": "29061900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2906",
+     "trich": "Rượu mạch vòng và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.06 mục (A)(6) gọi đích danh terpin, thu được từ tổng hợp."
+    },
+    {
+     "bac": 6,
+     "chon": "290619",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29061 '- Cyclanic, cyclenic hoặc cycloterpenic:'; ở bậc 2 gạch loại 290611 (Menthol), 290612 (Cyclohexanol...), 290613 (Sterols và inositols)."
+    },
+    {
+     "bac": 8,
+     "chon": "29061900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2906.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2907:ct:12#octylphenol, nonylphenol và các đồng phâ",
+   "ketQua": "CHOT_8",
+   "ma": "29071300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2907",
+     "trich": "Phenols; rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.07 mục (A)(3) gọi đích danh octylphenol, nonylphenol và các đồng phân của chúng."
+    },
+    {
+     "bac": 6,
+     "chon": "290713",
+     "trich": "- - Octylphenol, nonylphenol và các đồng phân của chúng; muối của chúng",
+     "daLoai": "Ở bậc 1 gạch chọn 29071 '- Monophenols:' (loại 29072 Polyphenols; rượu-phenol); ở bậc 2 gạch khớp trực tiếp 290713."
+    },
+    {
+     "bac": 8,
+     "chon": "29071300",
+     "trich": "- - Octylphenol, nonylphenol và các đồng phân của chúng; muối của chúng",
+     "daLoai": "Phân nhóm 2907.13 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2907:ct:13#xylenols ((ch3)2c6h3oh)",
+   "ketQua": "CHOT_8",
+   "ma": "29071900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2907",
+     "trich": "Phenols; rượu-phenol",
+     "daLoai": "Chú giải chi tiết 29.07 mục (A)(4) gọi đích danh xylenols ((CH3)2C6H3OH)."
+    },
+    {
+     "bac": 6,
+     "chon": "290719",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29071 '- Monophenols:'. Ở bậc 2 gạch loại 290711 (Phenol), 290712 (Cresols), 290713 (Octylphenol, nonylphenol), 290715 (Naphthols)."
+    },
+    {
+     "bac": 8,
+     "chon": "29071900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2907.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "xylenol đơn chất hoặc hỗn hợp chứa xylenol từ 95% trở lên tính theo trọng lượng (độ tinh khiết thấp hơn thuộc nhóm 27.07)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

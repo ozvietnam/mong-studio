@@ -1,0 +1,68 @@
+{
+ "goi": "g-102",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4206:ct:5#các mặt hàng làm từ bong bóng, như bao t",
+   "ketQua": "CHOT_8",
+   "ma": "42060000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4206",
+     "trich": "(3) Các mặt hàng làm từ bong bóng, như bao thuốc lá dạng sợi",
+     "daLoai": "Chú giải chi tiết 42.06 mục (3) gọi đích danh các mặt hàng làm từ bong bóng động vật; không thuộc chỉ khâu phẫu thuật (30.06) hay dây nhạc cụ (92.09)."
+    },
+    {
+     "bac": 6,
+     "chon": "420600",
+     "trich": "Sản phẩm làm bằng ruột động vật (trừ ruột con tằm), bằng màng ruột già (dùng trong kỹ thuật dát vàng), bằng bong bóng hoặc bằng gân",
+     "daLoai": "Chỉ có một phân nhóm duy nhất dưới nhóm 42.06."
+    },
+    {
+     "bac": 8,
+     "chon": "42060000",
+     "trich": "Sản phẩm làm bằng ruột động vật (trừ ruột con tằm), bằng màng ruột già (dùng trong kỹ thuật dát vàng), bằng bong bóng hoặc bằng gân",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4206.00."
+    }
+   ],
+   "giaDinh": [
+    "làm từ bong bóng động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4206:ct:5#gân làm thành dây đai của máy móc, dải b",
+   "ketQua": "CHOT_8",
+   "ma": "42060000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4206",
+     "trich": "gân làm thành dây đai của máy móc, dải buộc cho dây đai của máy...",
+     "daLoai": "Chú giải chi tiết 42.06 mục (3) gọi đích danh sản phẩm làm bằng gân; không phải dây đai bằng da thuộc hoặc da thuộc tổng hợp (42.05)."
+    },
+    {
+     "bac": 6,
+     "chon": "420600",
+     "trich": "Sản phẩm làm bằng ruột động vật (trừ ruột con tằm), bằng màng ruột già (dùng trong kỹ thuật dát vàng), bằng bong bóng hoặc bằng gân",
+     "daLoai": "Chỉ có một phân nhóm duy nhất dưới nhóm 42.06."
+    },
+    {
+     "bac": 8,
+     "chon": "42060000",
+     "trich": "Sản phẩm làm bằng ruột động vật (trừ ruột con tằm), bằng màng ruột già (dùng trong kỹ thuật dát vàng), bằng bong bóng hoặc bằng gân",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4206.00."
+    }
+   ],
+   "giaDinh": [
+    "làm bằng gân động vật, trình bày riêng không đi kèm máy móc thiết bị"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

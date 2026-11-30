@@ -1,0 +1,697 @@
+{
+ "goi": "g-048",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2852:ct:26#thủy ngân asenat",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (11) gọi đích danh thủy ngân asenat (Hg3(AsO4)2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2852:ct:3#oxit thủy ngân",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (1) gọi đích danh oxit thủy ngân (HgO)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2852:ct:30#amoni thủy ngân (ii) clorua (hgnh2ci)",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (13) gọi đích danh amoni thủy ngân (II) clorua (HgNH2CI)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2852:ct:31#thủy ngân lactat, muối của axit lactic",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (14) gọi đích danh thủy ngân lactat, muối của axit lactic."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2852:ct:32#hợp chất hữu cơ - vô cơ của thủy ngân",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (15) gọi đích danh hợp chất hữu cơ - vô cơ của thủy ngân (dạng -Hg.X như dimetyl thủy ngân, diphenyl thủy ngân, axetat phenyl thủy ngân)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hữu cơ - vô cơ xác định về mặt hóa học (không dùng làm chất phát quang)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2852:ct:36#hydromecuridihromoflurescein",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (16) gọi đích danh hydromecuridihromoflurescein."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2852:ct:4#thủy ngân clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (2) gọi đích danh thủy ngân clorua (Hg2Cl2 và HgCl2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2852:ct:7#thủy ngân iôtdua",
+   "ketQua": "CHOT_8",
+   "ma": "28521090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2852",
+     "trich": "Các hợp chất vô cơ hoặc hữu cơ của thủy ngân, đã hoặc chưa xác định về mặt hóa học, trừ hỗn hống",
+     "daLoai": "Chú giải chi tiết 28.52 mục (3) gọi đích danh thủy ngân iôtdua (Hg2I2 và HgI2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285210",
+     "trich": "- Được xác định về mặt hóa học:",
+     "daLoai": "Ở bậc 1 gạch chọn '- Được xác định về mặt hóa học:', loại 285290 (Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28521090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285210 loại 28521010 (Thủy ngân sulphat) và 28521020 (chất phát quang)."
+    }
+   ],
+   "giaDinh": [
+    "không dùng làm chất phát quang"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2853:ct:21#kiềm amit",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (C)(3) gọi đích danh kiềm amit (như natri amit NaNH2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2853:ct:23#phospho iodua",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (C)(4) gọi đích danh phospho iodua."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2853:ct:24#trielorosilane (sihci3)",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (C)(5) gọi đích danh trielorosilane (SiHCI3)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2853:ct:28#không khí lỏng đã loại bỏ khí hiếm",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (D)(1) gọi đích danh không khí lỏng đã loại bỏ khí hiếm."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2853:ct:29#không khí nén",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (D)(2) gọi đích danh không khí nén."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2853:ct:34#hỗn hống của kim loại kiềm phân hủy nước",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (E)(1) gọi đích danh hỗn hống của kim loại kiềm (loại trừ hỗn hống kim loại quý thuộc nhóm 28.43)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [
+    "không chứa kim loại quý (thuộc nhóm 28.43)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2853:ct:34#vì vậy chúng là tác nhân khử có hoạt độn",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Mục chú giải dẫn chiếu gọi đích danh hỗn hống của kim loại kiềm (như natri hỗn hống)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [
+    "hỗn hống của kim loại kiềm, không chứa kim loại quý (nhóm 28.43)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2853:ct:35#hỗn hống nhôm được sử dụng làm tác nhân ",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (E)(2) gọi đích danh hỗn hống nhôm."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2853:ct:36#hỗn hống đồng có chứa một lượng nhỏ thêm",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (E)(3) gọi đích danh hỗn hống đồng có chứa lượng nhỏ thiếc."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [
+    "không chứa kim loại quý (nếu có thuộc nhóm 28.43)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2853:ct:37#hỗn hống kẽm được sử dụng trong ắc quy đ",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (E)(4) gọi đích danh hỗn hống kẽm."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2853:ct:39#hỗn hống antimon - thiếc được sử dụng là",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (E)(6) gọi đích danh hỗn hống antimon - thiếc."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2853:ct:4#đồng phosphua (cuprophospho, phospho đồn",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải 7 Chương 28 và chú giải chi tiết 28.53 mục (A)(1) gọi đích danh đồng phosphua có hàm lượng phospho trên 15% tính theo trọng lượng (từ 15% trở xuống thuộc Chương 74)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [
+    "hàm lượng phospho trên 15% tính theo trọng lượng (nếu từ 15% trở xuống thuộc Chương 74)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2853:ct:5#phosphua canxi (ca3p2)",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (A)(2) gọi đích danh phosphua canxi (Ca3P2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2853:ct:6#phosphua kẽm (zn3p2)",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (A)(3) gọi đích danh phosphua kẽm (Zn3P2)."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2853:ct:7#phosphua thiếc",
+   "ketQua": "CHOT_8",
+   "ma": "28539090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2853",
+     "trich": "Phosphua, đã hoặc chưa xác định về mặt hóa học, trừ phosphua sắt; các hợp chất vô cơ khác (bao gồm nước cất hoặc nước khử độ dẫn hoặc các loại nước tinh khiết tương tự); khí hóa lỏng (đã hoặc chưa loại bỏ khí hiếm); khí nén; hỗn hống, trừ hỗn hống của kim loại quý",
+     "daLoai": "Chú giải chi tiết 28.53 mục (A)(4) gọi đích danh phosphua thiếc."
+    },
+    {
+     "bac": 6,
+     "chon": "285390",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 285310 (Cyanogen chloride)."
+    },
+    {
+     "bac": 8,
+     "chon": "28539090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 285390 loại 28539010 (Nước khử khoáng)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

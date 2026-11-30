@@ -1,0 +1,155 @@
+{
+ "goi": "g-065",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2922:ct:37#tetramethyl- và tetraethyldiaminobenzoph", "ketQua": "CHOT_8", "ma": "29223900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (C)(2) gọi đích danh tetramethyl- và tetraethyldiaminobenzophenones."},
+    {"bac": 6, "chon": "292239", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino - aldehyt, amino-xeton và amino-quinon...', loại amfepramone, methadone và normethadone (292231)."},
+    {"bac": 8, "chon": "29223900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.39."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2922:ct:38#amino- và diaminoanthraquinones", "ketQua": "CHOT_8", "ma": "29223900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (C)(3) gọi đích danh amino- và diaminoanthraquinones."},
+    {"bac": 6, "chon": "292239", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino - aldehyt, amino-xeton và amino-quinon...', loại amfepramone, methadone và normethadone (292231)."},
+    {"bac": 8, "chon": "29223900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.39."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2922:ct:39#anthrimides", "ketQua": "CHOT_8", "ma": "29223900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (C)(4) gọi đích danh anthrimides (amino-quinon)."},
+    {"bac": 6, "chon": "292239", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Amino - aldehyt, amino-xeton và amino-quinon...', loại amfepramone, methadone và normethadone (292231)."},
+    {"bac": 8, "chon": "29223900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.39."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2922:ct:44#lysin (diamino-n-hexanoic axit)*", "ketQua": "CHOT_8", "ma": "29224100",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(1) gọi đích danh lysin (diamino-n-hexanoic axit)."},
+    {"bac": 6, "chon": "292241", "trich": "- - Lysin và este của nó; muối của chúng", "daLoai": "Qua dòng một gạch '- Axit - amino, trừ loại chứa 2 chức oxy trở lên...', khớp đích danh 292241."},
+    {"bac": 8, "chon": "29224100", "trich": "- - Lysin và este của nó; muối của chúng", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.41."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2922:ct:45#axit glutamic", "ketQua": "CHOT_8", "ma": "29224210",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(2) gọi đích danh axit glutamic."},
+    {"bac": 6, "chon": "292242", "trich": "- - Axit glutamic và muối của nó:", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại lysin (292241)."},
+    {"bac": 8, "chon": "29224210", "trich": "- - - Axit glutamic", "daLoai": "Khớp đích danh axit glutamic; không phải MSG (29224220) hay muối khác (29224290)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2922:ct:46#glycin (axit aminoaxetic", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(3) gọi đích danh glycin (axit aminoaxetic)."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại lysin (292241), axit glutamic (292242), axit anthranilic (292243), tilidine (292244)."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2922:ct:46#glycocoll) (h2nch2cooh)", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(3) gọi đích danh glycocoll (glycin, H2NCH2COOH)."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại lysin (292241), axit glutamic (292242), axit anthranilic (292243), tilidine (292244)."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2922:ct:47#sarcosin (ch3nhch2cooh)", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(4) gọi đích danh sarcosin."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2922:ct:48#alanin (2 - aminopropionic axit)", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(5) gọi đích danh alanin (2 - aminopropionic axit)."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2922:ct:49#β-alanin (3 - aminopropinonic axit)", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(6) gọi đích danh β-alanin."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2922:ct:50#phenylalanin", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(7) gọi đích danh phenylalanin."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2922:ct:51#valin (α - aminoisovaleric axit)", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(8) gọi đích danh valin."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2922:ct:52#leucin (α -aminoisocaproic axit)", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(9) gọi đích danh leucin."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2922:ct:53#axit aspactic", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(10) gọi đích danh axit aspactic."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2922:ct:54#axit o- aminobenzoic (axit anthranilic)", "ketQua": "CHOT_8", "ma": "29224300",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(11) gọi đích danh axit o- aminobenzoic (axit anthranilic)."},
+    {"bac": 6, "chon": "292243", "trich": "- - Axit anthranilic và muối của nó", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại lysin (292241) và axit glutamic (292242)."},
+    {"bac": 8, "chon": "29224300", "trich": "- - Axit anthranilic và muối của nó", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.43."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2922:ct:55#axit m - aminobenzoic", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(12) gọi đích danh axit m - aminobenzoic."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại lysin (292241), glutamic (292242), anthranilic/o-aminobenzoic (292243), tilidine (292244)."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2922:ct:56#axit p-aminobenzoic", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(13) gọi đích danh axit p-aminobenzoic."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại lysin (292241), glutamic (292242), anthranilic (292243), tilidine (292244)."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2922:ct:57#phenylglycin", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(14) gọi đích danh phenylglycin."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2922:ct:58#lisadimat", "ketQua": "CHOT_8", "ma": "29224900",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (D)(15) gọi đích danh lisadimat."},
+    {"bac": 6, "chon": "292249", "trich": "- - Loại khác", "daLoai": "Qua dòng một gạch '- Axit - amino...', loại 292241 đến 292244."},
+    {"bac": 8, "chon": "29224900", "trich": "- - Loại khác", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.49."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2922:ct:6#monoetanolamin (nh2(ch2ch2oh))*", "ketQua": "CHOT_8", "ma": "29221100",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (A)(1) gọi đích danh monoetanolamin."},
+    {"bac": 6, "chon": "292211", "trich": "- - Monoetanolamin và muối của nó", "daLoai": "Qua dòng một gạch '- Rượu - amino, trừ loại chứa 2 chức oxy trở lên...', khớp đích danh 292211."},
+    {"bac": 8, "chon": "29221100", "trich": "- - Monoetanolamin và muối của nó", "daLoai": "Mã duy nhất thuộc phân nhóm 2922.11."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2922:ct:61#tyrosin (p - hydroxyphenylalanin)", "ketQua": "CHOT_8", "ma": "29225090",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (E)(1) gọi đích danh tyrosin (p - hydroxyphenylalanin)."},
+    {"bac": 6, "chon": "292250", "trich": "- Phenol-rượu-amino, phenol-axit-amino và các hợp chất amino khác có chức oxy:", "daLoai": "Có cả chức phenol và chức axit (2 chức oxy trở lên), loại các phân nhóm 29221 đến 29224."},
+    {"bac": 8, "chon": "29225090", "trich": "- - Loại khác", "daLoai": "Không phải p-aminosalicylic axit và dẫn xuất của nó (29225010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2922:ct:62#serin (a-amino-b-hydroxypropionic axit)", "ketQua": "CHOT_8", "ma": "29225090",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (E)(2) gọi đích danh serin (a-amino-b-hydroxypropionic axit)."},
+    {"bac": 6, "chon": "292250", "trich": "- Phenol-rượu-amino, phenol-axit-amino và các hợp chất amino khác có chức oxy:", "daLoai": "Có cả chức rượu và chức axit (2 chức oxy trở lên), loại các phân nhóm 29221 đến 29224."},
+    {"bac": 8, "chon": "29225090", "trich": "- - Loại khác", "daLoai": "Không phải p-aminosalicylic axit và dẫn xuất của nó (29225010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2922:ct:63#axit aminosalycylic, bao gồm 5-aminosali", "ketQua": "DUNG_HOI", "ma": "292250",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (E)(3) gọi đích danh axit aminosalycylic (chứa chức phenol và axit)."},
+    {"bac": 6, "chon": "292250", "trich": "- Phenol-rượu-amino, phenol-axit-amino và các hợp chất amino khác có chức oxy:", "daLoai": "Loại các phân nhóm trừ loại chứa 2 chức oxy trở lên (29221 đến 29224); ở bậc 8 tách 4-aminosalicylic (p-aminosalicylic) vào 29225010 còn 5-aminosalicylic vào 29225090."}
+   ], "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là axit 4-aminosalicylic (p-aminosalicylic) hay axit 5-aminosalicylic (hoặc đồng phân khác)?", "thieu": "vị trí nhóm amino (4-/p-aminosalicylic hay 5-aminosalicylic)"},
+  {"stt": 24, "id": "nhom:2922:ct:64#medifoxamin (n,n-dimethyl-2,2-diphenoxye", "ketQua": "CHOT_8", "ma": "29225090",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (E)(4) gọi đích danh medifoxamin, hợp chất amin với chức axetal."},
+    {"bac": 6, "chon": "292250", "trich": "- Phenol-rượu-amino, phenol-axit-amino và các hợp chất amino khác có chức oxy:", "daLoai": "Hợp chất amin với chức axetal, loại các phân nhóm 29221 đến 29224."},
+    {"bac": 8, "chon": "29225090", "trich": "- - Loại khác", "daLoai": "Không phải p-aminosalicylic axit và dẫn xuất của nó (29225010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2922:ct:65#propoxycain", "ketQua": "CHOT_8", "ma": "29225090",
+   "vet": [
+    {"bac": 4, "chon": "2922", "trich": "Hợp chất amino chức oxy", "daLoai": "Chú giải chi tiết 29.22 (E)(5) gọi đích danh propoxycain."},
+    {"bac": 6, "chon": "292250", "trich": "- Phenol-rượu-amino, phenol-axit-amino và các hợp chất amino khác có chức oxy:", "daLoai": "Thuộc mục (E) các hợp chất amino khác có chức oxy, loại các phân nhóm 29221 đến 29224."},
+    {"bac": 8, "chon": "29225090", "trich": "- - Loại khác", "daLoai": "Không phải p-aminosalicylic axit và dẫn xuất của nó (29225010)."}
+   ], "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

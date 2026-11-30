@@ -1,0 +1,249 @@
+{
+ "goi": "g-092",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3701:ct:5#các tấm, phim cắt và phim nguyên gói dùn",
+   "ketQua": "DUNG_HOI",
+   "ma": "3701",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3701",
+     "trich": "3701       Các tấm và phim để tạo ảnh ở dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, đã hoặc chưa đóng gói",
+     "daLoai": "3702 (dạng cuộn), 3703 (giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tấm và phim phẳng này có chiều nào trên 255 mm không; nếu không quá 255 mm thì dùng cho ảnh màu (đa màu) hay đơn sắc, và có phù hợp dùng cho công nghiệp in không?",
+   "thieu": "Kích thước các chiều (trên hay không quá 255 mm), loại ảnh (màu hay đơn sắc) và công dụng chuyên biệt (công nghiệp in hay loại khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3701:ct:6#các tấm dùng chụp x quang và phim ở dạng",
+   "ketQua": "CHOT_8",
+   "ma": "37011000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3701",
+     "trich": "3701       Các tấm và phim để tạo ảnh ở dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, đã hoặc chưa đóng gói",
+     "daLoai": "3702 (dạng cuộn), 3703 (giấy/bìa/vật liệu dệt), 3704–3707"
+    },
+    {
+     "bac": 6,
+     "chon": "370110",
+     "trich": "370110     - Dùng cho chụp X quang",
+     "daLoai": "370120 (phim in ngay), 370130, 37019 (tấm và phim loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "37011000",
+     "trich": "37011000   - Dùng cho chụp X quang",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 370110"
+    }
+   ],
+   "giaDinh": [
+    "đã phủ lớp chất nhạy, chưa phơi sáng, không làm bằng giấy, bìa hoặc vật liệu dệt"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3701:ct:7#các tấm xử lý máy ảnh dùng để in bản khắ",
+   "ketQua": "DUNG_HOI",
+   "ma": "3701",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3701",
+     "trich": "3701       Các tấm và phim để tạo ảnh ở dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay dạng phẳng, có phủ lớp chất nhạy, chưa phơi sáng, đã hoặc chưa đóng gói",
+     "daLoai": "3702 (dạng cuộn), 3703 (giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Các tấm này có một chiều bất kỳ trên 255 mm không, và dùng cho ảnh màu (đa màu) hay đơn sắc?",
+   "thieu": "Kích thước (có chiều nào trên 255 mm không) và tính chất màu (ảnh màu đa màu hay không màu)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3702:ct:6#phim dùng trong điện ảnh, với chiều rộng",
+   "ketQua": "DUNG_HOI",
+   "ma": "3702",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3702",
+     "trich": "3702       Phim để tạo ảnh ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng",
+     "daLoai": "3701 (dạng phẳng), 3703 (giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Phim điện ảnh dạng cuộn này có dãy lỗ kéo phim không, là phim ảnh màu hay không màu, và chiều rộng (không quá 16 mm, trên 16 đến 35 mm hay trên 35 mm) cùng chiều dài (không quá 30 m hay trên 30 m) là bao nhiêu?",
+   "thieu": "Tình trạng dãy lỗ kéo phim, loại màu (đa màu hay đơn sắc), lớp phủ (nếu không lỗ kéo) và kích thước chính xác (chiều rộng, chiều dài)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3702:ct:7#phim camera \"tĩnh\" dạng cuộn",
+   "ketQua": "DUNG_HOI",
+   "ma": "3702",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3702",
+     "trich": "3702       Phim để tạo ảnh ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng, bằng vật liệu bất kỳ trừ giấy, bìa hoặc vật liệu dệt; phim in ngay ở dạng cuộn, có phủ lớp chất nhạy, chưa phơi sáng",
+     "daLoai": "3701 (dạng phẳng), 3703 (giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Phim cuộn này có dãy lỗ kéo phim không, dùng cho ảnh màu hay đơn sắc (có tráng nhũ tương bạc halogenua không), chiều rộng và chiều dài bao nhiêu?",
+   "thieu": "Dãy lỗ kéo phim, tính chất màu, loại nhũ tương tráng, chiều rộng và chiều dài của cuộn phim"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3703:ct:3#giấy và vật liệu dệt để tạo ra ảnh dương",
+   "ketQua": "DUNG_HOI",
+   "ma": "3703",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3703",
+     "trich": "3703       Giấy, bìa và vật liệu dệt để tạo ảnh, có phủ lớp chất nhạy, chưa phơi sáng",
+     "daLoai": "3701–3702 (vật liệu khác trừ giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Giấy hoặc vật liệu dệt này có ở dạng cuộn chiều rộng trên 610 mm không (nếu có thì rộng quá 1.000 mm hay không), và có dùng cho ảnh màu (đa màu) không?",
+   "thieu": "Quy cách đóng gói (dạng cuộn rộng trên 610 mm hay dạng khác) và công dụng màu (ảnh màu đa màu hay không màu)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3703:ct:4#giấy kiểu \"tấm\" và \"phim\" được dùng để t",
+   "ketQua": "DUNG_HOI",
+   "ma": "3703",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3703",
+     "trich": "3703       Giấy, bìa và vật liệu dệt để tạo ảnh, có phủ lớp chất nhạy, chưa phơi sáng",
+     "daLoai": "3701–3702 (vật liệu khác trừ giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Giấy này có ở dạng cuộn chiều rộng trên 610 mm không, và dùng cho ảnh màu (đa màu) hay đơn sắc?",
+   "thieu": "Quy cách (dạng cuộn rộng trên 610 mm hay dạng tấm/cuộn nhỏ hơn) và loại ảnh (đa màu hay đơn sắc)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3703:ct:5#giấy ferricyanide, fero-gallate, vv",
+   "ketQua": "DUNG_HOI",
+   "ma": "3703",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3703",
+     "trich": "3703       Giấy, bìa và vật liệu dệt để tạo ảnh, có phủ lớp chất nhạy, chưa phơi sáng",
+     "daLoai": "3701–3702 (vật liệu khác trừ giấy/bìa/vật liệu dệt), 3704–3707"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Giấy ferricyanide/fero-gallate này có ở dạng cuộn chiều rộng trên 610 mm không (trên hay không quá 1.000 mm), và có dùng cho ảnh màu (đa màu) không?",
+   "thieu": "Kích thước/quy cách dạng cuộn (chiều rộng trên 610 mm hay không) và tính chất ảnh (màu hay đơn sắc)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3707:ct:3#nhũ tương (xem phần chú giải tổng quát c",
+   "ketQua": "CHOT_8",
+   "ma": "37071000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3707",
+     "trich": "3707       Chế phẩm hóa chất để tạo ảnh (trừ vecni, keo, chất kết dính và các chế phẩm tương tự); các sản phẩm chưa pha trộn dùng để tạo ảnh, đã đóng gói theo định lượng hoặc đóng gói để bán lẻ ở dạng sử dụng được ngay",
+     "daLoai": "3701–3706 (tấm, phim, giấy tạo ảnh)"
+    },
+    {
+     "bac": 6,
+     "chon": "370710",
+     "trich": "370710     - Dạng nhũ tương nhạy",
+     "daLoai": "370790 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "37071000",
+     "trich": "37071000   - Dạng nhũ tương nhạy",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 370710"
+    }
+   ],
+   "giaDinh": [
+    "là nhũ tương nhạy sáng để tạo ảnh, đáp ứng điều kiện đóng gói theo định lượng/bán lẻ hoặc ở dạng hỗn hợp pha chế của nhóm 37.07"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3707:ct:8#toner dùng để thay đổi màu sắc của hình ",
+   "ketQua": "CHOT_8",
+   "ma": "37079090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3707",
+     "trich": "3707       Chế phẩm hóa chất để tạo ảnh (trừ vecni, keo, chất kết dính và các chế phẩm tương tự); các sản phẩm chưa pha trộn dùng để tạo ảnh, đã đóng gói theo định lượng hoặc đóng gói để bán lẻ ở dạng sử dụng được ngay",
+     "daLoai": "3701–3706 (tấm, phim, giấy tạo ảnh)"
+    },
+    {
+     "bac": 6,
+     "chon": "370790",
+     "trich": "370790     - Loại khác:",
+     "daLoai": "370710 (- Dạng nhũ tương nhạy)"
+    },
+    {
+     "bac": 8,
+     "chon": "37079090",
+     "trich": "37079090   - - Loại khác",
+     "daLoai": "37079010 (- - Vật liệu phát sáng)"
+    }
+   ],
+   "giaDinh": [
+    "là chế phẩm pha trộn hoặc chất đơn lẻ đóng gói theo định lượng hoặc bán lẻ để dùng ngay trong tạo ảnh theo Chú giải nhóm 37.07 (không thuộc nhóm 28.43–28.46, 28.52)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3707:ct:9#chất tẩy dùng để tẩy những vết ố tạo ra ",
+   "ketQua": "CHOT_8",
+   "ma": "37079090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3707",
+     "trich": "3707       Chế phẩm hóa chất để tạo ảnh (trừ vecni, keo, chất kết dính và các chế phẩm tương tự); các sản phẩm chưa pha trộn dùng để tạo ảnh, đã đóng gói theo định lượng hoặc đóng gói để bán lẻ ở dạng sử dụng được ngay",
+     "daLoai": "3701–3706 (tấm, phim, giấy tạo ảnh)"
+    },
+    {
+     "bac": 6,
+     "chon": "370790",
+     "trich": "370790     - Loại khác:",
+     "daLoai": "370710 (- Dạng nhũ tương nhạy)"
+    },
+    {
+     "bac": 8,
+     "chon": "37079090",
+     "trich": "37079090   - - Loại khác",
+     "daLoai": "37079010 (- - Vật liệu phát sáng)"
+    }
+   ],
+   "giaDinh": [
+    "là chế phẩm pha trộn hoặc chất đơn lẻ đóng gói theo định lượng hoặc bán lẻ để dùng ngay trong tạo ảnh theo Chú giải nhóm 37.07 (không thuộc nhóm 28.43–28.46, 28.52)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

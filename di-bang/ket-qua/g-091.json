@@ -1,0 +1,156 @@
+{
+ "goi": "g-091",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3601:ct:16#bột nổ đẩy dùng cho tên lửa",
+   "ketQua": "CHOT_8",
+   "ma": "36010000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3601",
+     "trich": "3601       Bột nổ đẩy",
+     "daLoai": "3602 (thuốc nổ khác), 3603–3606"
+    },
+    {
+     "bac": 6,
+     "chon": "360100",
+     "trich": "360100     Bột nổ đẩy",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3601"
+    },
+    {
+     "bac": 8,
+     "chon": "36010000",
+     "trich": "36010000   Bột nổ đẩy",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 360100"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp bột nổ đẩy dùng cho tên lửa, không phải hợp chất hóa học xác định riêng biệt (Chương 28/29) hay nitrocellulose chưa pha trộn (39.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3601:ct:6#bột đen (thuốc súng)",
+   "ketQua": "CHOT_8",
+   "ma": "36010000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3601",
+     "trich": "3601       Bột nổ đẩy",
+     "daLoai": "3602 (thuốc nổ khác), 3603–3606"
+    },
+    {
+     "bac": 6,
+     "chon": "360100",
+     "trich": "360100     Bột nổ đẩy",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3601"
+    },
+    {
+     "bac": 8,
+     "chon": "36010000",
+     "trich": "36010000   Bột nổ đẩy",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 360100"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3601:ct:9#bột nổ đẩy dùng cho súng cầm tay (trừ th",
+   "ketQua": "CHOT_8",
+   "ma": "36010000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3601",
+     "trich": "3601       Bột nổ đẩy",
+     "daLoai": "3602 (thuốc nổ khác), 3603–3606"
+    },
+    {
+     "bac": 6,
+     "chon": "360100",
+     "trich": "360100     Bột nổ đẩy",
+     "daLoai": "Không có phân nhóm 6 số khác trong nhóm 3601"
+    },
+    {
+     "bac": 8,
+     "chon": "36010000",
+     "trich": "36010000   Bột nổ đẩy",
+     "daLoai": "Không có dòng 8 số khác trong phân nhóm 360100"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp bột nổ đẩy, không phải nitrocellulose đơn thuần (39.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3603:ct:8#lượng hỗn hợp chất nổ này thường có trọn",
+   "ketQua": "DUNG_HOI",
+   "ma": "3603",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3603",
+     "trich": "3603       Dây cháy chậm; dây nổ; nụ xòe hoặc kíp nổ; bộ phận đánh lửa; kíp nổ điện",
+     "daLoai": "3601–3602, 3604–3606"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Hàng hóa cụ thể là sản phẩm gì (nụ xòe gắn trong vỏ kim loại, kíp nổ, bộ phận đánh lửa hay kíp nổ điện), cơ cấu kích nổ và công dụng ra sao?",
+   "thieu": "Tên sản phẩm cụ thể, cấu tạo (vỏ chứa, dây dẫn/mạch điện) và loại kích nổ để phân biệt giữa các phân nhóm 3603.10–3603.60"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3604:ct:2#các sản phẩm pháo dùng để giải trí",
+   "ketQua": "DUNG_HOI",
+   "ma": "3604",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3604",
+     "trich": "3604       Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+     "daLoai": "3601–3603, 3605–3606"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm pháo dùng để giải trí này là pháo hoa thông thường (3604.10) hay là pháo hoa nhỏ và kíp nổ dùng làm đồ chơi (3604.90.20)?",
+   "thieu": "Loại pháo cụ thể (pháo hoa hay đồ chơi pháo hiệu ứng giới hạn như đạn súng đồ chơi, nến ảo thuật, pháo ống)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3604:ct:5#thiết bị kỹ thuật",
+   "ketQua": "DUNG_HOI",
+   "ma": "360490",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3604",
+     "trich": "3604       Pháo hoa, pháo hiệu, pháo mưa, pháo hiệu sương mù và các sản phẩm pháo khác",
+     "daLoai": "3601–3603, 3605–3606"
+    },
+    {
+     "bac": 6,
+     "chon": "360490",
+     "trich": "360490     - Loại khác:",
+     "daLoai": "360410 (- Pháo hoa dùng cho giải trí)"
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm pháo kỹ thuật thuộc nhóm 36.04, không phải pháo hoa giải trí"
+   ],
+   "cauHoi": "Thiết bị pháo kỹ thuật này cụ thể là pháo hiệu (3604.90.40), pháo thăng thiên (3604.90.50), hay loại khác như thiết bị tạo khói, pháo chống mưa đá, pháo cứu đắm (3604.90.90)?",
+   "thieu": "Chủng loại và công dụng cụ thể của thiết bị pháo kỹ thuật (pháo hiệu, pháo thăng thiên, pháo chống mưa đá, thiết bị tạo khói...)"
+  }
+ ]
+}

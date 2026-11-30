@@ -1,0 +1,625 @@
+{
+ "goi": "g-108",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4802:ct:10#giấy và bìa làm nền để chuyển thành giấy",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(4) Giấy và bìa làm nền để chuyển thành giấy và bìa tráng cao lanh của nhóm 48.10.",
+     "daLoai": "Chú giải chi tiết 48.02 mục (A)(4) gọi đích danh giấy và bìa nền này (chưa tráng cao lanh của nhóm 48.10)."
+    }
+   ],
+   "giaDinh": [
+    "chưa tráng cao lanh, ở dạng dải, cuộn hoặc tờ hình chữ nhật (kể cả hình vuông) hoặc sản xuất thủ công chưa xén cạnh"
+   ],
+   "cauHoi": "Giấy và bìa làm nền này sản xuất thủ công (4802.10) hay bằng máy; nếu bằng máy thì hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, và ở dạng cuộn hay dạng tờ (kích thước cụ thể)?",
+   "thieu": "phương pháp sản xuất, hàm lượng bột cơ/hóa-cơ, định lượng, quy cách cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4802:ct:12#giấy in tạp chí và giấy in sách (kể cả g",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(1) Giấy in tạp chí và giấy in sách (kể cả giấy in khổ lớn và mỏng);",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(1) gọi đích danh; không phải giấy in báo thuộc nhóm 48.01."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng thỏa mãn Chú giải 5 Chương 48, ở dạng cuộn hoặc tờ hình chữ nhật/vuông (không phải giấy in báo thuộc nhóm 48.01)"
+   ],
+   "cauHoi": "Giấy in này sản xuất thủ công (4802.10) hay bằng máy; hàm lượng bột giấy cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, ở dạng cuộn hay dạng tờ và kích thước cụ thể là bao nhiêu?",
+   "thieu": "hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4802:ct:13#giấy để in offset",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(2) Giấy để in offset;",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(2) gọi đích danh giấy không tráng để in offset."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng thỏa mãn Chú giải 5 Chương 48, ở dạng cuộn hoặc tờ hình chữ nhật/vuông"
+   ],
+   "cauHoi": "Giấy in offset này có hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, ở dạng cuộn hay dạng tờ và kích thước cụ thể?",
+   "thieu": "hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4802:ct:15#giấy cho áp-phích, giấy để vẽ, giấy làm ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(4) Giấy cho áp-phích, giấy để vẽ, giấy làm vở hoặc sổ tay, giấy viết thư và giấy học trò;",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(4) gọi đích danh các loại giấy không tráng này."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng thỏa mãn Chú giải 5 Chương 48, ở dạng cuộn hoặc tờ hình chữ nhật/vuông (hoặc sản xuất thủ công chưa xén cạnh)"
+   ],
+   "cauHoi": "Giấy này sản xuất thủ công (4802.10) hay bằng máy; hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, và ở dạng cuộn hay dạng tờ kích thước bao nhiêu?",
+   "thieu": "phương pháp sản xuất (thủ công hay máy), hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4802:ct:17#giấy cho sổ kế toán, giấy cuộn cho máy c",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(6) Giấy cho sổ kế toán, giấy cuộn cho máy cộng;",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(6) gọi đích danh; không phải sổ kế toán thành phẩm thuộc nhóm 48.20."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng ở dạng cuộn hoặc tờ hình chữ nhật/vuông (không phải sổ kế toán thành phẩm nhóm 48.20)"
+   ],
+   "cauHoi": "Giấy này có hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, ở dạng cuộn hay dạng tờ và kích thước (chiều rộng cuộn trên hay không quá 15 cm, kích thước tờ)?",
+   "thieu": "hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4802:ct:18#giấy làm phong bì và hồ sơ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(7) Giấy làm phong bì và hồ sơ;",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(7) gọi đích danh giấy không tráng làm phong bì và hồ sơ; không phải phong bì thành phẩm nhóm 48.17 hoặc bìa hồ sơ nhóm 48.20."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng ở dạng cuộn hoặc tờ hình chữ nhật/vuông"
+   ],
+   "cauHoi": "Giấy làm phong bì và hồ sơ này có hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, dạng cuộn hay dạng tờ và kích thước cụ thể?",
+   "thieu": "hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4802:ct:19#giấy ghi, giấy in mẫu sẵn (form bond pap",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(8) Giấy ghi, giấy in mẫu sẵn (form bond paper) và giấy văn phòng phẩm liên tục;",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(8) gọi đích danh; không phải biểu mẫu đã in thuộc nhóm 48.20 hoặc 49.11."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng ở dạng cuộn hoặc tờ hình chữ nhật/vuông"
+   ],
+   "cauHoi": "Giấy này có hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, dạng cuộn hay dạng tờ và kích thước cụ thể?",
+   "thieu": "hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4802:ct:20#giấy bảo mật như giấy làm tờ séc, tem, t",
+   "ketQua": "DUNG_HOI",
+   "ma": "4802",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(9) Giấy bảo mật như giấy làm tờ séc, tem, tiền hoặc giấy tương tự.",
+     "daLoai": "Chú giải chi tiết 48.02 mục (B)(9) gọi đích danh giấy bảo mật chưa in thành chứng từ nhóm 49.07."
+    }
+   ],
+   "giaDinh": [
+    "giấy không tráng chưa in thành mẫu séc/tiền/tem thuộc nhóm 49.07, dạng cuộn hoặc tờ hình chữ nhật/vuông (hoặc sản xuất thủ công chưa xén cạnh)"
+   ],
+   "cauHoi": "Giấy bảo mật này sản xuất thủ công (4802.10) hay bằng máy; nếu bằng máy thì hàm lượng bột cơ học/hóa-cơ trên hay không quá 10% (4802.5 hay 4802.6), định lượng bao nhiêu g/m2, dạng cuộn hay dạng tờ và kích thước cụ thể?",
+   "thieu": "phương pháp sản xuất, hàm lượng bột cơ/hóa-cơ, định lượng, dạng cuộn/tờ và kích thước"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4802:ct:7#giấy và bìa loại dùng như nền cho giấy h",
+   "ketQua": "DUNG_HOI",
+   "ma": "480220",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(1) Giấy và bìa loại dùng như nền cho giấy hoặc bìa nhạy sáng, nhạy nhiệt hoặc nhạy điện;",
+     "daLoai": "Chú giải chi tiết 48.02 mục (A)(1) gọi đích danh; chưa phủ chất nhạy thuộc Chương 37."
+    },
+    {
+     "bac": 6,
+     "chon": "480220",
+     "trich": "- Giấy và bìa sử dụng làm nền cho sản xuất giấy và bìa nhạy sáng, nhạy nhiệt hoặc nhạy điện:",
+     "daLoai": "Khớp trực tiếp phân nhóm 480220; loại 480210 (thủ công), 480240 (nền giấy dán tường), 48025 và 48026 (giấy và bìa khác)."
+    }
+   ],
+   "giaDinh": [
+    "chưa phủ chất nhạy thuộc Chương 37, ở dạng cuộn hoặc tờ hình chữ nhật/vuông"
+   ],
+   "cauHoi": "Giấy và bìa làm nền này ở dạng cuộn có chiều rộng không quá 15 cm hoặc dạng tờ hình chữ nhật (kể cả vuông) không có chiều nào trên 36 cm ở dạng không gấp (4802.20.10) hay kích thước khác (4802.20.90)?",
+   "thieu": "quy cách dạng cuộn/tờ và kích thước cụ thể (chiều rộng <= 15 cm / chiều dài tờ <= 36 cm hay lớn hơn)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4802:ct:9#giấy làm nền để sản xuất giấy dán tường",
+   "ketQua": "DUNG_HOI",
+   "ma": "480240",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4802",
+     "trich": "(3) Giấy làm nền để sản xuất giấy dán tường.",
+     "daLoai": "Chú giải chi tiết 48.02 mục (A)(3) gọi đích danh; chưa hoàn thiện thành giấy dán tường nhóm 48.14."
+    },
+    {
+     "bac": 6,
+     "chon": "480240",
+     "trich": "- Giấy làm nền sản xuất giấy dán tường:",
+     "daLoai": "Khớp trực tiếp phân nhóm 480240; loại 480210, 480220, 48025 và 48026."
+    }
+   ],
+   "giaDinh": [
+    "chưa trang trí/tráng phủ thành giấy dán tường nhóm 48.14, dạng cuộn hoặc tờ hình chữ nhật/vuông"
+   ],
+   "cauHoi": "Giấy làm nền sản xuất giấy dán tường này ở dạng cuộn có chiều rộng không quá 15 cm hoặc dạng tờ hình chữ nhật (kể cả vuông) không có chiều nào trên 36 cm ở dạng không gấp (4802.40.10) hay kích thước khác (4802.40.90)?",
+   "thieu": "quy cách dạng cuộn/tờ và kích thước cụ thể"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4803:ct:3#tấm xenlulo và màng xơ sợi xenlulo",
+   "ketQua": "CHOT_8",
+   "ma": "48030030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4803",
+     "trich": "(2) Tấm xenlulo và màng xơ sợi xenlulo.",
+     "daLoai": "Chú giải chi tiết 48.03 mục (2) gọi đích danh; loại trừ loại cuộn rộng không quá 36 cm hoặc cắt kích thước/hình dáng ngoài Chú giải 8 Chương 48 (nhóm 48.18, 48.19, 48.23) và loại tẩm dược chất/xà phòng/mỹ phẩm (nhóm 30.05, 34.01, Chương 33)."
+    },
+    {
+     "bac": 6,
+     "chon": "480300",
+     "trich": "Giấy để làm giấy vệ sinh hoặc lau mặt, khăn giấy, khăn ăn và các loại giấy tương tự dùng trong gia đình hoặc vệ sinh, tấm xenlulo và màng xơ sợi xenlulo, đã hoặc chưa làm chun, làm nhăn, rập nổi, đục lỗ, nhuộm màu bề mặt, trang trí hoặc in bề mặt, ở dạng cuộn hoặc tờ",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 48.03."
+    },
+    {
+     "bac": 8,
+     "chon": "48030030",
+     "trich": "- Tấm xenlulo hoặc màng xơ sợi xenlulo",
+     "daLoai": "Khớp trực tiếp 48030030; loại 48030090 (- Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng dải hoặc cuộn chiều rộng trên 36 cm hoặc dạng tờ hình chữ nhật/vuông một chiều trên 36 cm và chiều kia trên 15 cm ở dạng không gấp (theo Chú giải 8 Chương 48), chưa thấm tẩm dược chất/xà phòng/mỹ phẩm"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4805:ct:6#giấy lọc và bìa lọc (kể cả giấy cho túi ",
+   "ketQua": "CHOT_8",
+   "ma": "48054000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4805",
+     "trich": "(4) Giấy lọc và bìa lọc (kể cả giấy cho túi chè).",
+     "daLoai": "Chú giải 5 Chương 48 loại giấy và bìa lọc khỏi 48.02, và Chú giải chi tiết 48.05 mục (4) gọi đích danh thuộc 48.05 (nếu đáp ứng kích thước Chú giải 8 Chương 48; nhỏ hơn thuộc 48.23)."
+    },
+    {
+     "bac": 6,
+     "chon": "480540",
+     "trich": "- Giấy lọc và bìa lọc",
+     "daLoai": "Khớp trực tiếp 480540; loại 48051, 48052, 480530, 480550 và 48059."
+    },
+    {
+     "bac": 8,
+     "chon": "48054000",
+     "trich": "- Giấy lọc và bìa lọc",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4805.40."
+    }
+   ],
+   "giaDinh": [
+    "không tráng, chưa gia công quá mức Chú giải 3 Chương 48, ở dạng dải/cuộn rộng trên 36 cm hoặc tờ chữ nhật/vuông một chiều trên 36 cm và chiều kia trên 15 cm chưa gấp (Chú giải 8 Chương 48)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4805:ct:7#giấy nỉ và bìa nỉ",
+   "ketQua": "CHOT_8",
+   "ma": "48055000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4805",
+     "trich": "(5) Giấy nỉ và bìa nỉ.",
+     "daLoai": "Chú giải 5 Chương 48 loại giấy nỉ và bìa nỉ khỏi 48.02, và Chú giải chi tiết 48.05 mục (5) gọi đích danh thuộc 48.05."
+    },
+    {
+     "bac": 6,
+     "chon": "480550",
+     "trich": "- Giấy nỉ và bìa nỉ",
+     "daLoai": "Khớp trực tiếp 480550; loại 48051, 48052, 480530, 480540 và 48059."
+    },
+    {
+     "bac": 8,
+     "chon": "48055000",
+     "trich": "- Giấy nỉ và bìa nỉ",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4805.50."
+    }
+   ],
+   "giaDinh": [
+    "không tráng, kích thước thỏa mãn Chú giải 8 Chương 48 (dải/cuộn rộng trên 36 cm hoặc tờ chữ nhật/vuông > 36 cm x > 15 cm chưa gấp)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4805:ct:8#giấy thấm",
+   "ketQua": "DUNG_HOI",
+   "ma": "4805",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4805",
+     "trich": "(6) Giấy thấm.",
+     "daLoai": "Chú giải chi tiết 48.05 mục (6) gọi đích danh giấy thấm; loại trừ tập giấy thấm thuộc nhóm 48.20."
+    }
+   ],
+   "giaDinh": [
+    "không tráng, kích thước thỏa mãn Chú giải 8 Chương 48 (cuộn rộng trên 36 cm hoặc tờ > 36 cm x > 15 cm chưa gấp)"
+   ],
+   "cauHoi": "Giấy thấm này có định lượng từ 150 g/m2 trở xuống (4805.91.90), trên 150 g/m2 nhưng dưới 225 g/m2 (4805.92.90) hay từ 225 g/m2 trở lên (4805.93.20)?",
+   "thieu": "định lượng (g/m2)"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4808:ct:10#giấy và bìa được rập nổi",
+   "ketQua": "CHOT_8",
+   "ma": "48089030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4808",
+     "trich": "(3) Giấy và bìa được rập nổi",
+     "daLoai": "Chú giải chi tiết 48.08 mục (3) gọi đích danh giấy và bìa được rập nổi; loại trừ sản phẩm thuộc nhóm 48.03 và 48.18, và giấy có vân nổi tự nhiên thuộc nhóm 48.02 hoặc 48.05."
+    },
+    {
+     "bac": 6,
+     "chon": "480890",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 480810 (- Giấy và bìa sóng, đã hoặc chưa đục lỗ) và 480840 (- Giấy kraft, đã làm chun hoặc làm nhăn, có hoặc không rập nổi hoặc đục lỗ), chọn 480890 (- Loại khác:)."
+    },
+    {
+     "bac": 8,
+     "chon": "48089030",
+     "trich": "- - Đã rập nổi",
+     "daLoai": "Khớp trực tiếp 48089030; loại 48089020 (- - Đã làm chun hoặc làm nhăn) và 48089090 (- - Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "không làm chun/làm nhăn trên nền giấy kraft (4808.40), không dùng cho gia đình/vệ sinh nhóm 48.03/48.18, kích thước thỏa mãn Chú giải 8 Chương 48"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4808:ct:12#giấy và bìa đục lỗ",
+   "ketQua": "CHOT_8",
+   "ma": "48089090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4808",
+     "trich": "(4) Giấy và bìa đục lỗ.",
+     "daLoai": "Chú giải chi tiết 48.08 mục (4) gọi đích danh giấy và bìa đục lỗ; loại trừ nhóm 48.03, 48.18, thẻ Jacquard và ren giấy nhóm 48.23, thẻ/cuộn nhạc cụ nhóm 92.09."
+    },
+    {
+     "bac": 6,
+     "chon": "480890",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 480810 (- Giấy và bìa sóng...) và 480840 (- Giấy kraft, đã làm chun hoặc làm nhăn...)."
+    },
+    {
+     "bac": 8,
+     "chon": "48089090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại 48089020 (- - Đã làm chun hoặc làm nhăn) và 48089030 (- - Đã rập nổi)."
+    }
+   ],
+   "giaDinh": [
+    "không tạo sóng (4808.10), không phải giấy kraft làm chun/nhăn (4808.40), kích thước thỏa mãn Chú giải 8 Chương 48, không phải thẻ Jacquard/ren giấy (48.23) hay cuộn nhạc cụ (92.09)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4808:ct:3#giấy và bìa đã tạo sóng",
+   "ketQua": "CHOT_8",
+   "ma": "48081000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4808",
+     "trich": "(1) Giấy và bìa đã tạo sóng.",
+     "daLoai": "Chú giải chi tiết 48.08 mục (1) gọi đích danh giấy và bìa đã tạo sóng; kích thước thỏa mãn Chú giải 8 Chương 48 (trừ bao bì/thùng thuộc nhóm 48.19)."
+    },
+    {
+     "bac": 6,
+     "chon": "480810",
+     "trich": "- Giấy và bìa sóng, đã hoặc chưa đục lỗ",
+     "daLoai": "Khớp trực tiếp 480810; loại 480840 (kraft làm chun/nhăn) và 480890 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "48081000",
+     "trich": "- Giấy và bìa sóng, đã hoặc chưa đục lỗ",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4808.10."
+    }
+   ],
+   "giaDinh": [
+    "kích thước thỏa mãn Chú giải 8 Chương 48 (cuộn rộng trên 36 cm hoặc tờ chữ nhật/vuông > 36 cm x > 15 cm chưa gấp)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4808:ct:6#giấy đã làm chun hoặc làm nhăn",
+   "ketQua": "DUNG_HOI",
+   "ma": "4808",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4808",
+     "trich": "(2) Giấy đã làm chun hoặc làm nhăn.",
+     "daLoai": "Chú giải chi tiết 48.08 mục (2) gọi đích danh; loại trừ loại dùng trong gia đình/vệ sinh thuộc 48.03/48.18 và giấy Clupak thuộc 48.04/48.05."
+    }
+   ],
+   "giaDinh": [
+    "không dùng cho gia đình/vệ sinh (48.03/48.18), không phải giấy Clupak (48.04/48.05), kích thước thỏa mãn Chú giải 8 Chương 48"
+   ],
+   "cauHoi": "Giấy đã làm chun hoặc làm nhăn này có phải là giấy kraft (hàm lượng bột giấy sulphat hoặc kiềm hóa học từ 80% trở lên, 4808.40.00) hay từ loại bột giấy khác (4808.90.20)?",
+   "thieu": "loại giấy nền (giấy kraft hay không phải giấy kraft)"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4813:ct:4#dạng ống có kích thước của một điếu thuố",
+   "ketQua": "CHOT_8",
+   "ma": "48131000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4813",
+     "trich": "(2) Dạng ống có kích thước của một điếu thuốc.",
+     "daLoai": "Chú giải chi tiết 48.13 mục (2) gọi đích danh giấy cuốn thuốc lá dạng ống có kích thước của một điếu thuốc."
+    },
+    {
+     "bac": 6,
+     "chon": "481310",
+     "trich": "- Dạng tập hoặc cuốn sẵn thành ống",
+     "daLoai": "Khớp trực tiếp 481310; loại 481320 (dạng cuộn rộng <= 5 cm) và 481390 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "48131000",
+     "trich": "- Dạng tập hoặc cuốn sẵn thành ống",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4813.10."
+    }
+   ],
+   "giaDinh": [
+    "giấy cuốn thuốc lá điếu đã cuốn sẵn thành ống"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4813:ct:6#dạng cuộn có chiều rộng trên 5cm",
+   "ketQua": "DUNG_HOI",
+   "ma": "481390",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4813",
+     "trich": "(4) Dạng cuộn có chiều rộng trên 5cm.",
+     "daLoai": "Chú giải chi tiết 48.13 mục (4) gọi đích danh giấy cuốn thuốc lá dạng cuộn có chiều rộng trên 5 cm."
+    },
+    {
+     "bac": 6,
+     "chon": "481390",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 481310 (- Dạng tập hoặc cuốn sẵn thành ống) và 481320 (- Dạng cuộn với chiều rộng không quá 5 cm:)."
+    }
+   ],
+   "giaDinh": [
+    "giấy cuốn thuốc lá điếu dạng cuộn chiều rộng trên 5 cm"
+   ],
+   "cauHoi": "Giấy cuốn thuốc lá dạng cuộn rộng trên 5 cm này đã phủ hay chưa phủ (4813.90.1 vs 4813.90.9), và là loại giấy bọc thuốc lá (4813.90.11 / 4813.90.91), giấy sáp ghép đầu lọc (4813.90.12) hay loại khác (4813.90.19 / 4813.90.99)?",
+   "thieu": "trạng thái tráng phủ (đã phủ hay chưa phủ) và chủng loại/công dụng cụ thể"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4814:ct:6#có bề mặt không bằng phẳng do sự hợp nhấ",
+   "ketQua": "CHOT_8",
+   "ma": "48149000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4814",
+     "trich": "(2) Có bề mặt không bằng phẳng do sự hợp nhất, trong quá trình sản xuất, của các mảnh gỗ, rơm,... Các tấm phủ tường này thường có tên là giấy “ingrain”.",
+     "daLoai": "Chú giải 9(a)(ii) Chương 48 và Chú giải chi tiết 48.14 mục (A)(a)(2) gọi đích danh giấy phủ tường ingrain thuộc nhóm 48.14."
+    },
+    {
+     "bac": 6,
+     "chon": "481490",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 481420 (giấy dán tường tráng/phủ lớp plastic trang trí trên bề mặt), vì giấy ingrain không có lớp plastic phủ bề mặt."
+    },
+    {
+     "bac": 8,
+     "chon": "48149000",
+     "trich": "- Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4814.90."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng cuộn chiều rộng từ 45 cm đến 160 cm (theo Chú giải 9(a) Chương 48), không tráng hoặc phủ lớp plastic trên bề mặt"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4816:ct:12#giấy tự nhân bản",
+   "ketQua": "DUNG_HOI",
+   "ma": "481620",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4816",
+     "trich": "(2) Giấy tự nhân bản.",
+     "daLoai": "Chú giải chi tiết 48.16 mục (A)(2) gọi đích danh; áp dụng với quy cách cuộn rộng không quá 36 cm hoặc tờ chữ nhật/vuông mọi chiều không quá 36 cm chưa gấp (lớn hơn thuộc nhóm 48.09) và chưa đóng thành biểu mẫu nhiều liên (nhóm 48.20)."
+    },
+    {
+     "bac": 6,
+     "chon": "481620",
+     "trich": "- Giấy tự nhân bản:",
+     "daLoai": "Khớp trực tiếp 481620; loại 481690 (- Loại khác:)."
+    }
+   ],
+   "giaDinh": [
+    "cuộn rộng không quá 36 cm hoặc tờ chữ nhật/vuông mọi chiều không quá 36 cm chưa gấp (hoặc cắt hình khác), chưa đóng thành biểu mẫu thương mại nhiều liên nhóm 48.20"
+   ],
+   "cauHoi": "Giấy tự nhân bản này ở dạng cuộn có chiều rộng trên 15 cm nhưng không quá 36 cm (4816.20.10) hay dạng tờ / cuộn chiều rộng từ 15 cm trở xuống (4816.20.90)?",
+   "thieu": "quy cách dạng cuộn/tờ và chiều rộng cuộn"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4816:ct:14#giấy chuyển nhiệt",
+   "ketQua": "CHOT_8",
+   "ma": "48169040",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4816",
+     "trich": "(3) Giấy chuyển nhiệt.",
+     "daLoai": "Chú giải chi tiết 48.16 mục (A)(3) gọi đích danh giấy chuyển nhiệt dùng trong máy sao chép tia hồng ngoại (trừ giấy sao chép nhiệt trực tiếp thuộc 48.11/48.23 và giấy kích thước lớn thuộc 48.09)."
+    },
+    {
+     "bac": 6,
+     "chon": "481690",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 481620 (- Giấy tự nhân bản:)."
+    },
+    {
+     "bac": 8,
+     "chon": "48169040",
+     "trich": "- - Giấy chuyển nhiệt",
+     "daLoai": "Khớp trực tiếp 48169040; loại 48169010 (Giấy than), 48169020 (Giấy sao chụp khác), 48169030 (Tấm in offset), 48169050 và 48169090."
+    }
+   ],
+   "giaDinh": [
+    "cuộn rộng không quá 36 cm hoặc tờ chữ nhật/vuông mọi chiều không quá 36 cm chưa gấp (hoặc cắt hình khác), là loại dùng chuyển chất nhuộm sang tờ khác (không phải giấy nhạy nhiệt sao chép trực tiếp nhóm 48.11/48.23)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4816:ct:18#giấy cho giấy nến nhân bản và giấy nến n",
+   "ketQua": "DUNG_HOI",
+   "ma": "481690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4816",
+     "trich": "(1) Giấy cho giấy nến nhân bản và giấy nến nhân bản.",
+     "daLoai": "Chú giải chi tiết 48.16 mục (B)(1) gọi đích danh; không phải giấy nến bằng màng plastic gắn giấy bồi thuộc Chương 39."
+    },
+    {
+     "bac": 6,
+     "chon": "481690",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 481620 (- Giấy tự nhân bản:)."
+    }
+   ],
+   "giaDinh": [
+    "bằng giấy (không phải màng plastic thuộc Chương 39); nếu là giấy nền chưa thành giấy nến nhân bản thì kích thước thuộc phạm vi nhóm 48.16 (cuộn <= 36 cm hoặc tờ mọi chiều <= 36 cm)"
+   ],
+   "cauHoi": "Mặt hàng cụ thể là giấy cho giấy nến nhân bản (giấy nền sao chụp 4816.90.20) hay giấy nến nhân bản thành phẩm (4816.90.50 nếu dạng cuộn rộng trên 15 cm đến không quá 36 cm, hoặc 4816.90.90)?",
+   "thieu": "mặt hàng cụ thể (giấy nền hay giấy nến nhân bản) và quy cách kích thước cuộn/tờ"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4816:ct:22#giấy cho tấm in ofset và tấm in offset",
+   "ketQua": "DUNG_HOI",
+   "ma": "481690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4816",
+     "trich": "(2) Giấy cho tấm in ofset và tấm in offset",
+     "daLoai": "Chú giải chi tiết 48.16 mục (B)(2) gọi đích danh giấy cho tấm in offset và tấm in offset bằng giấy."
+    },
+    {
+     "bac": 6,
+     "chon": "481690",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 481620 (- Giấy tự nhân bản:)."
+    }
+   ],
+   "giaDinh": [
+    "bằng giấy; nếu là giấy cho tấm in offset thì kích thước thuộc phạm vi nhóm 48.16 (không vượt ngưỡng nhóm 48.09)"
+   ],
+   "cauHoi": "Mặt hàng cụ thể là tấm in offset (4816.90.30) hay giấy dùng để làm tấm in offset (4816.90.20 hoặc 4816.90.50/4816.90.90 tùy dạng cuộn/tờ và kích thước)?",
+   "thieu": "mặt hàng cụ thể (tấm in offset hoàn chỉnh hay giấy làm tấm in offset) và kích thước nếu là giấy"
+  }
+ ]
+}

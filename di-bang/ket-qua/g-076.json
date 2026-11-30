@@ -1,0 +1,171 @@
+{
+ "goi": "g-076",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2936:ct:64#pyridoxine hydrochloride", "ketQua": "CHOT_8", "ma": "29362500",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ (1)-(6) của nhóm 29.36."},
+    {"bac": 6, "chon": "293625", "trich": "- - Vitamin B6 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293624 và 293626-293629."},
+    {"bac": 8, "chon": "29362500", "trich": "- - Vitamin B6 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293625."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2936:ct:71#pyrioxine orthophosphoric este và muối n", "ketQua": "CHOT_8", "ma": "29362500",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293625", "trich": "- - Vitamin B6 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293624 và 293626-293629."},
+    {"bac": 8, "chon": "29362500", "trich": "- - Vitamin B6 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293625."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2936:ct:77#axit folinic (innm) (5-formyl-5,6,7,8,-t", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Là dẫn xuất của vitamin B9 (nhóm 29.36), không thuộc các mục loại trừ."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2936:ct:82#vitamin c (l - hoặc dl - ascorbic axit (", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36 (lưu ý axit isoascorbic thuộc 29.32)."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2936:ct:83#natri ascorbate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2936:ct:84#canxi ascorbate và magic ascorbate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2936:ct:86#sarcosine ascorbate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2936:ct:87#l- arginine ascorbate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2936:ct:88#ascorbyl palmitale", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2936:ct:89#canxi hypophosphitoascorbate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2936:ct:90#natri ascorboglutamate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2936:ct:91#canxi ascorboglutamate", "ketQua": "CHOT_8", "ma": "29362700",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293627", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293626, 293628, 293629."},
+    {"bac": 8, "chon": "29362700", "trich": "- - Vitamin C và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293627."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2936:ct:94#vitamin d2 và dẫn chất của chúng với hoạ", "ketQua": "CHOT_8", "ma": "29362900",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293629", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 đến 293628."},
+    {"bac": 8, "chon": "29362900", "trich": "- - Vitamin khác và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293629."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2937:ct:105#các chất tự nhiên với tác dụng hormon nh", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(3) Các chất tự nhiên với tác dụng hormon nhưng không tiết ra trong cơ thể người hoặc động vật: [nhom:2937:ct:106] (a) Zearalenon, tác nhân đồng hóa (nhóm 29.32). [nhom:2937:ct:107] (b) Asperlicin, chất đối kháng cholecistoquinin (nhóm 29.33).", "daLoai": "Bị loại trừ khỏi nhóm 29.37 (ví dụ zearalenon sang 29.32, asperlicin sang 29.33)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2937:ct:108#các sản phẩm sau đôi khi được coi như ho", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(4) Các sản phẩm sau đôi khi được coi như hormon nhưng không có hoạt tính hormon: [nhom:2937:ct:109] (a) Cystin, cystein (INN) và hydroclorua của chúng (nhóm 29.30).", "daLoai": "Bị loại trừ khỏi nhóm 29.37 sang các nhóm tương ứng (29.30, 29.22, 29.23, 29.33, 30.01, 30.02...)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2937:ct:123#đối kháng của yếu tố hoại tử khối u, chẳ", "ketQua": "LOAI_TRU", "ma": "2933",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "(7) Đối kháng của yếu tố hoại tử khối u, chẳng hạn như ataquimast (INN) (nhóm29.33).", "daLoai": "Bị loại trừ khỏi nhóm 29.37 sang nhóm 29.33."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2937:ct:124#sản phẩm miễn dịch thuộc nhóm 30", "ketQua": "LOAI_TRU", "ma": "3002",
+   "vet": [
+    {"bac": 4, "chon": "3002", "trich": "(8) Sản phẩm miễn dịch thuộc nhóm 30.02.", "daLoai": "Bị loại trừ khỏi nhóm 29.37 sang nhóm 30.02."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2937:ct:125#thuốc thuộc nhóm 30", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(9) Thuốc thuộc nhóm 30.03 hoặc 30.04, đặc biệt “Retard Insulin” (insulin-kẽm, insulin kẽm-prrotamin, insulin-globin, insulin globin- kẽm, insulin -histone).", "daLoai": "Bị loại trừ khỏi nhóm 29.37 sang nhóm 30.03 hoặc 30.04."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2937:ct:17#somatotropin, các dẫn xuất và các chất c", "ketQua": "CHOT_8", "ma": "29371100",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ (1)-(9) của nhóm 29.37."},
+    {"bac": 6, "chon": "293711", "trich": "- - Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại Insulin (293712) và Loại khác (293719)."},
+    {"bac": 8, "chon": "29371100", "trich": "- - Somatotropin, các dẫn xuất và các chất có cấu trúc tương tự của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293711."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2937:ct:18#insulin và muối của nó", "ketQua": "CHOT_8", "ma": "29371200",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không phải thuốc Retard Insulin hoặc thuốc đã bào chế thuộc nhóm 30.03/30.04."},
+    {"bac": 6, "chon": "293712", "trich": "- - Insulin và muối của nó", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại Somatotropin (293711) và Loại khác (293719)."},
+    {"bac": 8, "chon": "29371200", "trich": "- - Insulin và muối của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293712."}
+   ],
+   "giaDinh": ["chưa pha chế thành thuốc thuộc nhóm 30.03 hoặc 30.04"], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2937:ct:19#corticotropin (inn) (acth (hormon adreno", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại Somatotropin (293711) và Insulin (293712)."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2937:ct:21#thyrotrophin (inn) (thyrotrophic hormon,", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2937:ct:22#hormon kích thích nang (fsh) glycoprotei", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2937:ct:23#hormon luteinising (lh, icsh (hormon kíc", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2937:ct:24#chorionic gonadotrophin (inn) (hcg (chor", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

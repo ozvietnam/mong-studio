@@ -1,0 +1,181 @@
+{
+ "goi": "g-075",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2936:ct:16#ergosterol không bị chiếu xạ hoặc tiền v", "ketQua": "CHOT_8", "ma": "29369000",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Là tiền vitamin D2 (ergosterol không bị chiếu xạ), không bị loại trừ cùng các sterol khác ở mục loại trừ (3)."},
+    {"bac": 6, "chon": "293690", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Cùng cấp 1 gạch loại 29362 (Vitamin và các dẫn xuất của chúng, chưa pha trộn) vì đây là tiền vitamin chưa có hoạt tính vitamin."},
+    {"bac": 8, "chon": "29369000", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293690."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2936:ct:17#7 - dehydrocholesterol không bị chiếu xạ", "ketQua": "CHOT_8", "ma": "29369000",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Thuộc mục (A) Tiền vitamin D trong nhóm 29.36."},
+    {"bac": 6, "chon": "293690", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Cùng cấp 1 gạch loại 29362 (Vitamin và các dẫn xuất của chúng, chưa pha trộn)."},
+    {"bac": 8, "chon": "29369000", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293690."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2936:ct:18#22,23 - dihydroergosterol không bị chiếu", "ketQua": "CHOT_8", "ma": "29369000",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Thuộc mục (A) Tiền vitamin D trong nhóm 29.36."},
+    {"bac": 6, "chon": "293690", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Cùng cấp 1 gạch loại 29362 (Vitamin và các dẫn xuất của chúng, chưa pha trộn)."},
+    {"bac": 8, "chon": "29369000", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293690."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2936:ct:19#7-dehydro-β-sitosterol không bị chiếu xạ", "ketQua": "CHOT_8", "ma": "29369000",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Thuộc mục (A) Tiền vitamin D trong nhóm 29.36."},
+    {"bac": 6, "chon": "293690", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Cùng cấp 1 gạch loại 29362 (Vitamin và các dẫn xuất của chúng, chưa pha trộn)."},
+    {"bac": 8, "chon": "29369000", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293690."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2936:ct:20#ergosteryl axetat không bị chiếu xạ", "ketQua": "CHOT_8", "ma": "29369000",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Thuộc mục (A) Tiền vitamin D trong nhóm 29.36."},
+    {"bac": 6, "chon": "293690", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Cùng cấp 1 gạch loại 29362 (Vitamin và các dẫn xuất của chúng, chưa pha trộn)."},
+    {"bac": 8, "chon": "29369000", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293690."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2936:ct:21#7 dehydrocholesteryl axetat không bị chi", "ketQua": "CHOT_8", "ma": "29369000",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Thuộc mục (A) Tiền vitamin D trong nhóm 29.36."},
+    {"bac": 6, "chon": "293690", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Cùng cấp 1 gạch loại 29362 (Vitamin và các dẫn xuất của chúng, chưa pha trộn)."},
+    {"bac": 8, "chon": "29369000", "trich": "- Loại khác, kể cả các chất cô đặc tự nhiên", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293690."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2936:ct:25#rượu vitamin a1 (axerophthol, retinol) (", "ketQua": "CHOT_8", "ma": "29362100",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293621", "trich": "- - Vitamin A và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293622 đến 293629."},
+    {"bac": 8, "chon": "29362100", "trich": "- - Vitamin A và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293621."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2936:ct:29#rượu vitamin a2 (3-dehydroaxerophthol, 3", "ketQua": "CHOT_8", "ma": "29362100",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293621", "trich": "- - Vitamin A và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293622 đến 293629."},
+    {"bac": 8, "chon": "29362100", "trich": "- - Vitamin A và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293621."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2936:ct:32#vitamin a axetat, palmitat và dạng este ", "ketQua": "CHOT_8", "ma": "29362100",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293621", "trich": "- - Vitamin A và các dẫn xuất của chúng", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293622 đến 293629."},
+    {"bac": 8, "chon": "29362100", "trich": "- - Vitamin A và các dẫn xuất của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293621."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2936:ct:35#vitamin b1 (thiarnin (inn), aneurine)", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2936:ct:36#thiamine hydrochloride", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2936:ct:37#thiarmin mononitrate", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2936:ct:38#thiamine-1,5-salt (aneurine-1,5-salt, an", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2936:ct:39#thiamine salicylate hydrochloride (aneur", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2936:ct:40#thiamine salicylate hydrobromide (aneuri", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2936:ct:41#lodothiamine", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2936:ct:42#lodothiamine hydrochloride", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2936:ct:43#lodothiamine hydriodide", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2936:ct:45#nicotinic ester của vitamin b1", "ketQua": "CHOT_8", "ma": "29362200",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293622", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621 và 293623 đến 293629."},
+    {"bac": 8, "chon": "29362200", "trich": "- - Vitamin B1 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293622."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2936:ct:48#vitamin b2 (riboflavin (inn), lactoflavi", "ketQua": "CHOT_8", "ma": "29362300",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293623", "trich": "- - Vitamin B2 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621, 293622 và 293624 đến 293629."},
+    {"bac": 8, "chon": "29362300", "trich": "- - Vitamin B2 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293623."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2936:ct:50#(hydroxymethyl)riboflavine hoặc methylol", "ketQua": "CHOT_8", "ma": "29362300",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293623", "trich": "- - Vitamin B2 và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621, 293622 và 293624 đến 293629."},
+    {"bac": 8, "chon": "29362300", "trich": "- - Vitamin B2 và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293623."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2936:ct:53#d - hoặc dl- panthothenic axit (n-(α,γ-d", "ketQua": "CHOT_8", "ma": "29362400",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293624", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293623 và 293625-293629."},
+    {"bac": 8, "chon": "29362400", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293624."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2936:ct:54#natri d - và dl - pantothenate", "ketQua": "CHOT_8", "ma": "29362400",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293624", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293623 và 293625-293629."},
+    {"bac": 8, "chon": "29362400", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293624."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2936:ct:55#canxi d- và dl- pantothenate", "ketQua": "CHOT_8", "ma": "29362400",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293624", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293623 và 293625-293629."},
+    {"bac": 8, "chon": "29362400", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293624."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2936:ct:57#d-pantothenol ethyl ether (d-α,γ-dihydro", "ketQua": "CHOT_8", "ma": "29362400",
+   "vet": [
+    {"bac": 4, "chon": "2936", "trich": "2936 Tiền vitamin và vitamin các loại, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp (kể cả các chất cô đặc tự nhiên), các dẫn xuất của chúng sử dụng chủ yếu như vitamin, và hỗn hợp của các chất trên, có hoặc không có bất kỳ loại dung môi nào", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.36."},
+    {"bac": 6, "chon": "293624", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Loại 293690; cùng cấp 2 gạch dưới 29362 loại 293621-293623 và 293625-293629."},
+    {"bac": 8, "chon": "29362400", "trich": "- - Axit D- hoặc DL-Pantothenic (Vitamin B5) và các dẫn xuất của nó", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293624."}
+   ],
+   "giaDinh": ["dạng chưa pha trộn với các vitamin khác"], "cauHoi": "", "thieu": ""}
+ ]
+}

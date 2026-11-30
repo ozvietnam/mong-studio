@@ -1,0 +1,647 @@
+{
+ "goi": "g-046",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2844:ct:106#của thori",
+   "ketQua": "CHOT_8",
+   "ma": "28443010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(B)(3) nêu các hợp chất của thori (oxit, hydroxit, muối vô cơ, hợp chất hữu cơ)."
+    },
+    {
+     "bac": 6,
+     "chon": "284430",
+     "trich": "- Urani đã được làm nghèo thành U 235 và các hợp chất của nó; thori và các hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), sản phẩm gốm kim loại và các hỗn hợp chứa urani đã được làm nghèo thành U 235, thori hoặc các hợp chất của các sản phẩm trên:",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), 284420 (urani làm giàu U 235, plutoni), chọn đúng 284430."
+    },
+    {
+     "bac": 8,
+     "chon": "28443010",
+     "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; thori và hợp chất của nó",
+     "daLoai": "Dưới 284430 chọn dòng dành cho thori và hợp chất của nó, loại 28443090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất của thori (không phải hỗn hợp, hợp kim hay gốm kim loại)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2844:ct:118#gốm kim loại bao gồm các kim loại khác n",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(C)(3) nêu gốm kim loại chứa UO2, PuO2, UC hoặc PuC (có thể trộn thori oxit/cacbua). Chưa rõ thành phần đồng vị urani (tự nhiên -> 28441090; làm giàu U 235 hoặc có plutoni -> 28442090; làm nghèo U 235 hoặc chỉ thori -> 28443090)."
+    }
+   ],
+   "giaDinh": [
+    "không phải hộp nhiên liệu hoàn chỉnh thuộc nhóm 84.01"
+   ],
+   "cauHoi": "Gốm kim loại này chứa plutoni hay urani (và nếu chứa urani thì là urani tự nhiên, urani làm giàu U 235 hay urani làm nghèo U 235)?",
+   "thieu": "thành phần hạt nhân phóng xạ cụ thể (plutoni, urani tự nhiên, urani làm giàu U 235 hay urani làm nghèo U 235)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2844:ct:15#ion hóa khí",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (II)(1) nêu ion hóa khí là một hiệu ứng của tia phóng xạ. Tên hàng chưa nêu nguyên tố, đồng vị hay hợp chất phóng xạ cụ thể để chọn phân nhóm 2844.10 đến 2844.50."
+    }
+   ],
+   "giaDinh": [
+    "chất phóng xạ thuộc phạm vi Chú giải 6 Chương 28"
+   ],
+   "cauHoi": "Chất phóng xạ gây hiệu ứng ion hóa khí này cụ thể là nguyên tố, đồng vị hay hợp chất phóng xạ nào (urani, thori, plutoni, triti, radi-223 hay chất phóng xạ khác)?",
+   "thieu": "tên nguyên tố, đồng vị hoặc hợp chất phóng xạ cụ thể"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2844:ct:16#phát huỳnh quang",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (II)(2) nêu phát huỳnh quang là một hiệu ứng của tia phóng xạ. Tên hàng chưa nêu nguyên tố, đồng vị hay hợp chất phóng xạ cụ thể để chọn phân nhóm 2844.10 đến 2844.50."
+    }
+   ],
+   "giaDinh": [
+    "chất phóng xạ có nồng độ phóng xạ riêng trên 74 Bq/g (nếu là chất phát quang pha chất phóng xạ)"
+   ],
+   "cauHoi": "Chất phóng xạ gây phát huỳnh quang này cụ thể là nguyên tố, đồng vị hay hợp chất phóng xạ nào?",
+   "thieu": "tên nguyên tố, đồng vị hoặc hợp chất phóng xạ cụ thể"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2844:ct:17#làm mờ bản ảnh",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (II)(3) nêu làm mờ bản ảnh là một hiệu ứng của tia phóng xạ. Tên hàng chưa nêu nguyên tố, đồng vị hay hợp chất phóng xạ cụ thể để chọn phân nhóm 2844.10 đến 2844.50."
+    }
+   ],
+   "giaDinh": [
+    "chất phóng xạ thuộc phạm vi Chú giải 6 Chương 28"
+   ],
+   "cauHoi": "Chất phóng xạ gây làm mờ bản ảnh này cụ thể là nguyên tố, đồng vị hay hợp chất phóng xạ nào?",
+   "thieu": "tên nguyên tố, đồng vị hoặc hợp chất phóng xạ cụ thể"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2844:ct:37#muối radi (clorua, bromua, sulphat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (III)(C)(1) gọi đích danh muối radi. Dưới nhánh 28444, biểu tách riêng 284442 (trong đó có radi-223 và các hợp chất của nó) và 284443 (các đồng vị/hợp chất phóng xạ khác như radi-226)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Muối radi này chứa đồng vị radi-223 (28444200) hay đồng vị radi khác như radi-226 (28444300)?",
+   "thieu": "số khối đồng vị radi (radi-223 hay đồng vị radi khác)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2844:ct:38#các hợp chất đồng vị phóng xạ đã đề cập ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Mục (III)(B) liệt kê nhiều đồng vị phóng xạ (U 235, U 238, triti, Po 210, Co 60, C 14, I 131...) thuộc các phân nhóm khác nhau của 28.44 (2844.20, 2844.30, 2844.41, 2844.42, 2844.43)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Hợp chất này chứa đồng vị phóng xạ cụ thể nào (ví dụ triti, poloni-210, U 235, U 238, coban-60, iod-131 hay đồng vị khác)?",
+   "thieu": "tên đồng vị phóng xạ cụ thể"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2844:ct:51#nước nặng đã được chiếu xạ hoặc triti hó",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (III)(C)(1) về chất thải phóng xạ nêu nước nặng đã được chiếu xạ hoặc triti hóa. Trong biểu thuế, 284441 gồm triti và hỗn hợp chứa triti/hợp chất triti, còn 284444 là phế liệu phóng xạ."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Nước nặng đã chiếu xạ hoặc triti hóa này là phế liệu phóng xạ (28444400) hay hợp chất/hỗn hợp chứa triti còn sử dụng làm nguồn triti (28444100)?",
+   "thieu": "tình trạng hàng hóa (là phế liệu phóng xạ hay hỗn hợp/hợp chất chứa triti)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2844:ct:52#khối nhiên liệu đã qua sử dụng (bức xạ) ",
+   "ketQua": "CHOT_8",
+   "ma": "28445000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (III)(C)(2) gọi đích danh khối nhiên liệu đã qua sử dụng (bức xạ) (Cartidge)."
+    },
+    {
+     "bac": 6,
+     "chon": "284450",
+     "trich": "- Hộp (cartridges) nhiên liệu đã bức xạ của lò phản ứng hạt nhân",
+     "daLoai": "Ở bậc 1 gạch loại 284410..28444, chọn đúng 284450."
+    },
+    {
+     "bac": 8,
+     "chon": "28445000",
+     "trich": "- Hộp (cartridges) nhiên liệu đã bức xạ của lò phản ứng hạt nhân",
+     "daLoai": "Phân nhóm 2844.50 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2844:ct:66#urani tự nhiên",
+   "ketQua": "CHOT_8",
+   "ma": "28441010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(A)(1) gọi đích danh urani tự nhiên."
+    },
+    {
+     "bac": 6,
+     "chon": "284410",
+     "trich": "- Urani tự nhiên và các hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), sản phẩm gốm và hỗn hợp có chứa urani tự nhiên hoặc các hợp chất urani tự nhiên:",
+     "daLoai": "Ở bậc 1 gạch chọn đúng 284410."
+    },
+    {
+     "bac": 8,
+     "chon": "28441010",
+     "trich": "- - Urani tự nhiên và các hợp chất của nó",
+     "daLoai": "Dưới 284410 chọn đúng '- - Urani tự nhiên và các hợp chất của nó', loại 28441090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2844:ct:71#thori",
+   "ketQua": "CHOT_8",
+   "ma": "28443010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(A)(2) gọi đích danh thori (loại trừ sản phẩm/bộ phận thuộc Phần XVI đến XIX)."
+    },
+    {
+     "bac": 6,
+     "chon": "284430",
+     "trich": "- Urani đã được làm nghèo thành U 235 và các hợp chất của nó; thori và các hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), sản phẩm gốm kim loại và các hỗn hợp chứa urani đã được làm nghèo thành U 235, thori hoặc các hợp chất của các sản phẩm trên:",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), 284420 (urani làm giàu U 235, plutoni), chọn đúng 284430."
+    },
+    {
+     "bac": 8,
+     "chon": "28443010",
+     "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; thori và hợp chất của nó",
+     "daLoai": "Dưới 284430 chọn dòng dành cho thori và hợp chất của nó, loại 28443090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "thori chưa gia công thành sản phẩm/bộ phận thuộc Phần XVI đến XIX"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2844:ct:77#plutoni",
+   "ketQua": "CHOT_8",
+   "ma": "28442010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(A)(3) gọi đích danh plutoni."
+    },
+    {
+     "bac": 6,
+     "chon": "284420",
+     "trich": "- Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp có chứa urani đã được làm giàu thành U 235, plutoni hoặc hợp chất của các sản phẩm này:",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), chọn đúng 284420."
+    },
+    {
+     "bac": 8,
+     "chon": "28442010",
+     "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó",
+     "daLoai": "Dưới 284420 chọn đúng '- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó', loại 28442090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2844:ct:82#urani 233",
+   "ketQua": "CHOT_8",
+   "ma": "28444300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(A) gọi đích danh urani 233."
+    },
+    {
+     "bac": 6,
+     "chon": "284443",
+     "trich": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), 284420 (chỉ gồm urani làm giàu U 235 và plutoni), 284430 (chỉ gồm urani làm nghèo U 235 và thori), 284450 (hộp nhiên liệu), vào 28444; ở bậc 2 gạch loại 284441 (triti), 284442 (chỉ gồm U-230, U-232 và các đồng vị liệt kê) và 284444 (phế liệu)."
+    },
+    {
+     "bac": 8,
+     "chon": "28444300",
+     "trich": "- - Các nguyên tố, đồng vị và hợp chất phóng xạ khác; hợp kim khác, chất phân tán khác (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp khác chứa các nguyên tố, đồng vị hoặc hợp chất này",
+     "daLoai": "Phân nhóm 2844.43 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2844:ct:83#urani 235",
+   "ketQua": "CHOT_8",
+   "ma": "28442010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(A) gọi đích danh urani 235 (urani làm giàu U 235)."
+    },
+    {
+     "bac": 6,
+     "chon": "284420",
+     "trich": "- Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp có chứa urani đã được làm giàu thành U 235, plutoni hoặc hợp chất của các sản phẩm này:",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), chọn đúng 284420."
+    },
+    {
+     "bac": 8,
+     "chon": "28442010",
+     "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó",
+     "daLoai": "Dưới 284420 chọn đúng '- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó', loại 28442090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "urani 235 tách riêng hoặc urani đã làm giàu U 235 (không phải urani tự nhiên tỷ lệ 0,71% thuộc 2844.10)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2844:ct:85#plutoni 239",
+   "ketQua": "CHOT_8",
+   "ma": "28442010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(A) gọi đích danh plutoni 239."
+    },
+    {
+     "bac": 6,
+     "chon": "284420",
+     "trich": "- Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp có chứa urani đã được làm giàu thành U 235, plutoni hoặc hợp chất của các sản phẩm này:",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), chọn đúng 284420."
+    },
+    {
+     "bac": 8,
+     "chon": "28442010",
+     "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó",
+     "daLoai": "Dưới 284420 chọn đúng '- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó', loại 28442090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2844:ct:91#của urani",
+   "ketQua": "DUNG_HOI",
+   "ma": "2844",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(B)(1) nêu các hợp chất của urani (oxit, florua, cacbua, uranat, nitrat, sulphat). Không xác định được thành phần đồng vị để chọn 2844.10 (urani tự nhiên), 2844.20 (làm giàu U 235), 2844.30 (làm nghèo U 235), 2844.42 (U-230, U-232) hay 2844.43 (U-233)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Hợp chất urani này được tạo từ urani tự nhiên (28441010), urani làm giàu U 235 (28442010), urani làm nghèo U 235 (28443010), U-230/U-232 (28444200) hay U-233 (28444300)?",
+   "thieu": "thành phần đồng vị urani trong hợp chất"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2844:ct:98#của plutoni",
+   "ketQua": "CHOT_8",
+   "ma": "28442010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2844",
+     "trich": "Các nguyên tố hóa học phóng xạ và các đồng vị phóng xạ (kể cả các nguyên tố hóa học và các đồng vị có khả năng phân hạch hoặc làm giầu) và các hợp chất của chúng; hỗn hợp và các phế liệu có chứa các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 28.44 mục (IV)(B)(2) nêu các hợp chất của plutoni (PuF4, PuO2, nitrat, cacbua, nitrua)."
+    },
+    {
+     "bac": 6,
+     "chon": "284420",
+     "trich": "- Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó; hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và các hỗn hợp có chứa urani đã được làm giàu thành U 235, plutoni hoặc hợp chất của các sản phẩm này:",
+     "daLoai": "Ở bậc 1 gạch loại 284410 (urani tự nhiên), chọn đúng 284420."
+    },
+    {
+     "bac": 8,
+     "chon": "28442010",
+     "trich": "- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó",
+     "daLoai": "Dưới 284420 chọn đúng '- - Urani đã làm giàu thành U 235 và hợp chất của nó; plutoni và hợp chất của nó', loại 28442090 (Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2845:ct:4#hydro hoặc deuteri nặng",
+   "ketQua": "CHOT_8",
+   "ma": "28459000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2845",
+     "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.45 mục (1) gọi đích danh hydro hoặc deuteri nặng (đồng vị bền của hydro)."
+    },
+    {
+     "bac": 6,
+     "chon": "284590",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284510 (Nước nặng), 284520 (Bo-10), 284530 (Liti-6), 284540 (Heli-3)."
+    },
+    {
+     "bac": 8,
+     "chon": "28459000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2845.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2845:ct:5#nước nặng, là deuteri oxit",
+   "ketQua": "CHOT_8",
+   "ma": "28451000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2845",
+     "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.45 mục (2) gọi đích danh nước nặng, là deuteri oxit."
+    },
+    {
+     "bac": 6,
+     "chon": "284510",
+     "trich": "- Nước nặng (deuterium oxide)",
+     "daLoai": "Ở bậc 1 gạch chọn đúng '- Nước nặng (deuterium oxide)'."
+    },
+    {
+     "bac": 8,
+     "chon": "28451000",
+     "trich": "- Nước nặng (deuterium oxide)",
+     "daLoai": "Phân nhóm 2845.10 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "chưa bị chiếu xạ hoặc triti hóa thành chất phóng xạ thuộc nhóm 28.44"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2845:ct:7#các đồng vị của lithi được coi là lithi ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2845",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2845",
+     "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.45 mục (4) nêu các đồng vị của lithi được coi là lithi 6 hoặc 7, và các hợp chất của chúng. Ở bậc 6, biểu tách 284530 (Liti được làm giàu liti-6 và các hợp chất của nó) và 284590 (Loại khác, gồm liti-7)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Đồng vị liti hoặc hợp chất này là loại làm giàu liti-6 (28453000) hay là liti-7 (28459000)?",
+   "thieu": "đồng vị liti cụ thể (liti-6 hay liti-7)"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2845:ct:8#các đồng vị của cacbon được hiểu là cacb",
+   "ketQua": "CHOT_8",
+   "ma": "28459000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2845",
+     "trich": "Chất đồng vị trừ các đồng vị thuộc nhóm 28.44; các hợp chất, vô cơ hoặc hữu cơ, của các đồng vị này, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.45 mục (5) gọi đích danh cacbon 13 và hợp chất của nó."
+    },
+    {
+     "bac": 6,
+     "chon": "284590",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284510 (Nước nặng), 284520 (Bo-10), 284530 (Liti-6), 284540 (Heli-3)."
+    },
+    {
+     "bac": 8,
+     "chon": "28459000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2845.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2846:ct:10#các hợp chất kim loại đất hiếm khác",
+   "ketQua": "CHOT_8",
+   "ma": "28469000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2846",
+     "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+     "daLoai": "Chú giải chi tiết 28.46 mục (2) gọi đích danh các hợp chất kim loại đất hiếm khác (ytri, tecbi, ytebi, europi, samari...; loại trừ khoáng tự nhiên nhóm 25.30/26.12 và prometi nhóm 28.44)."
+    },
+    {
+     "bac": 6,
+     "chon": "284690",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284610 (Hợp chất xeri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28469000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2846.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải hợp chất tự nhiên (25.30/26.12), không phải prometi (28.44) và không phải hỗn hợp muối khác anion cố ý pha trộn (38.24)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2846:ct:4#các hợp chất của xeri",
+   "ketQua": "CHOT_8",
+   "ma": "28461000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2846",
+     "trich": "Các hợp chất, vô cơ hoặc hữu cơ, của kim loại đất hiếm, của ytri hoặc của scandi hoặc của hỗn hợp các kim loại này",
+     "daLoai": "Chú giải chi tiết 28.46 mục (1) gọi đích danh các hợp chất của xeri."
+    },
+    {
+     "bac": 6,
+     "chon": "284610",
+     "trich": "- Hợp chất xeri",
+     "daLoai": "Ở bậc 1 gạch chọn đúng '- Hợp chất xeri', loại 284690."
+    },
+    {
+     "bac": 8,
+     "chon": "28461000",
+     "trich": "- Hợp chất xeri",
+     "daLoai": "Phân nhóm 2846.10 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải khoáng tự nhiên nhóm 25.30/26.12 và không phải hỗn hợp muối khác anion thuộc nhóm 38.24"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2849:ct:10#cachua tungsten",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(7) gọi đích danh cachua tungsten (loại trừ hỗn hợp chưa ngưng tụ nhóm 38.24 và đã ngưng tụ tạo tấm/chóp/que dụng cụ nhóm 82.09)."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "cacbua tungsten riêng biệt (không phải hỗn hợp với chất gắn coban/niken nhóm 38.24 hay đã thiêu kết nhóm 82.09)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2849:ct:11#các loại cacbua khác",
+   "ketQua": "CHOT_8",
+   "ma": "28499000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2849",
+     "trich": "Carbua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.49 mục (A)(8) gọi đích danh các loại cacbua khác (molypden, vanadi, titan, tantal, niobi, mangan, crom)."
+    },
+    {
+     "bac": 6,
+     "chon": "284990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284910 (Của canxi) và 284920 (Của silic)."
+    },
+    {
+     "bac": 8,
+     "chon": "28499000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2849.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "cacbua kim loại riêng biệt (không phải hỗn hợp cơ học, chế phẩm nhóm 38.24/82.09 hay hợp kim sắt Chương 72)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

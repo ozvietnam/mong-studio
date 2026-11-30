@@ -1,0 +1,555 @@
+{
+ "goi": "g-104",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4401:ct:3#các khúc ngắn, thường còn vỏ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4401",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4401",
+     "trich": "(1) Các khúc ngắn, thường còn vỏ.",
+     "daLoai": "Chú giải chi tiết 44.01 mục (A)(1) xếp gỗ nhiên liệu dạng khúc ngắn thường còn vỏ vào nhóm 44.01; không phải gỗ làm bột giấy hay que diêm thuộc nhóm 44.03 hoặc gỗ phủ nhựa mồi lửa (36.06)."
+    }
+   ],
+   "giaDinh": [
+    "dùng làm gỗ nhiên liệu (không phải gỗ làm bột giấy hay chế tạo que diêm thuộc nhóm 44.03)"
+   ],
+   "cauHoi": "Gỗ nhiên liệu dạng khúc ngắn này từ cây lá kim (4401.11) hay từ cây không thuộc loài lá kim (4401.12)?",
+   "thieu": "loài cây (cây lá kim hay cây không thuộc loài lá kim)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4401:ct:4#gỗ chẻ hay thanh củi",
+   "ketQua": "DUNG_HOI",
+   "ma": "4401",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4401",
+     "trich": "(2) Gỗ chẻ hay thanh củi.",
+     "daLoai": "Chú giải chi tiết 44.01 mục (A)(2) xếp gỗ chẻ hay thanh củi dùng làm nhiên liệu vào nhóm 44.01; không phải gỗ làm bột giấy chẻ làm tư thuộc nhóm 44.03 hoặc vật mồi lửa (36.06)."
+    }
+   ],
+   "giaDinh": [
+    "dùng làm gỗ nhiên liệu"
+   ],
+   "cauHoi": "Gỗ chẻ hay thanh củi này từ cây lá kim (4401.11) hay từ cây không thuộc loài lá kim (4401.12)?",
+   "thieu": "loài cây (cây lá kim hay cây không thuộc loài lá kim)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4401:ct:5#cành con, bó, que thô, thân dây leo, gốc",
+   "ketQua": "DUNG_HOI",
+   "ma": "4401",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4401",
+     "trich": "(3) Cành con, bó, que thô, thân dây leo, gốc và rễ cây.",
+     "daLoai": "Chú giải chi tiết 44.01 mục (A)(3) xếp cành con, bó, que thô, thân dây leo, gốc và rễ cây dùng làm nhiên liệu vào nhóm 44.01; không phải gốc/rễ đặc biệt làm lớp mặt hay tẩu hút thuốc (44.03)."
+    }
+   ],
+   "giaDinh": [
+    "dùng làm gỗ nhiên liệu"
+   ],
+   "cauHoi": "Các loại cành con, bó, gốc và rễ cây dùng làm nhiên liệu này từ cây lá kim (4401.11) hay từ cây không thuộc loài lá kim (4401.12)?",
+   "thieu": "loài cây (cây lá kim hay cây không thuộc loài lá kim)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4404:ct:2#gỗ đai thùng, gồm gỗ chẻ cây liễu, phi, ",
+   "ketQua": "CHOT_8",
+   "ma": "44042090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4404",
+     "trich": "(1) Gỗ đai thùng, gồm gỗ chẻ cây liễu, phi, bạch dương... Có thể có vỏ hoặc bào thô, và được sử dụng để sản xuất đai thùng tròn, rào chắn... Gỗ đai thùng thường được cuộn hoặc bó lại.",
+     "daLoai": "Chú giải chi tiết 44.04 mục (1) gọi đích danh gỗ đai thùng; loại trừ loại đã cắt thành từng đoạn và khía chữ V ở các đầu để ghép thành thùng thuộc nhóm 44.16."
+    },
+    {
+     "bac": 6,
+     "chon": "440420",
+     "trich": "- Từ cây không thuộc loài lá kim:",
+     "daLoai": "Loại 440410 (- Từ cây lá kim) vì các loài nêu trong tên hàng (cây liễu, phỉ, bạch dương) đều là cây không thuộc loài lá kim."
+    },
+    {
+     "bac": 8,
+     "chon": "44042090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại 44042010 (- - Nan gỗ (Chipwood)) vì đây là gỗ đai thùng (mục (1) chú giải 44.04), không phải nan gỗ (mục (5))."
+    }
+   ],
+   "giaDinh": [
+    "toàn bộ từ cây không thuộc loài lá kim (liễu, phỉ, bạch dương...), chưa cắt thành từng đoạn và khía chữ V ở hai đầu để ghép thùng (thuộc nhóm 44.16)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4404:ct:4#cọc chẻ, bao gồm thân hay cành cây của g",
+   "ketQua": "DUNG_HOI",
+   "ma": "4404",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4404",
+     "trich": "(2) Cọc chẻ, bao gồm thân hay cành cây của gỗ chẻ dọc.",
+     "daLoai": "Chú giải chi tiết 44.04 mục (2) gọi đích danh cọc chẻ bằng gỗ; không phải sào/cọc dạng thô nhóm 44.03 hay gỗ xẻ quy chuẩn nhóm 44.07."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cọc chẻ này làm từ cây lá kim (4404.10) hay từ cây không thuộc loài lá kim (4404.20)?",
+   "thieu": "loài cây (cây lá kim hay cây không thuộc loài lá kim)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4409:ct:6#ván có rìa hoặc đầu tròn",
+   "ketQua": "DUNG_HOI",
+   "ma": "4409",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4409",
+     "trich": "(1) Ván có rìa hoặc đầu tròn.",
+     "daLoai": "Chú giải chi tiết 44.09 mục (1) gọi đích danh ván được tạo dáng liên tục có rìa hoặc đầu tròn; không phải ván chỉ bào nhẹ nhóm 44.07 hay bộ ván đóng hộp nhóm 44.15."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Ván có rìa hoặc đầu tròn này làm từ cây lá kim (4409.10), tre (4409.21), gỗ nhiệt đới (4409.22) hay loại gỗ không thuộc loài lá kim khác (4409.29)?",
+   "thieu": "loài gỗ hoặc vật liệu có chất gỗ (lá kim, tre, gỗ nhiệt đới hay gỗ không lá kim khác)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4410:ct:10#một vài loại ván dăm đã hoặc chưa bọc mộ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4410",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4410",
+     "trich": "(2) một vài loại ván dăm đã hoặc chưa bọc một hoặc cả hai mặt bằng ván sợi;",
+     "daLoai": "Chú giải chi tiết 44.10 xếp các tấm panel ghép từ vài loại ván dăm đã hoặc chưa bọc ván sợi vào nhóm 44.10; không phải panel ván gỗ xốp lõi thưa có hai mặt ván dăm thuộc nhóm 44.18 hay ván dăm liên kết xi măng nhóm 68.08."
+    }
+   ],
+   "giaDinh": [
+    "liên kết bằng keo hoặc chất kết dính hữu cơ (không phải chất liên kết khoáng vật nhóm 68.08), không phải panel gỗ xốp nhóm 44.18"
+   ],
+   "cauHoi": "Ván dăm ghép này làm bằng gỗ (thuộc phân nhóm 4410.11/4410.12/4410.19 tùy loại ván dăm hay ván tương tự) hay bằng các vật liệu có chất gỗ khác ngoài gỗ như tre, rơm, bã mía (4410.90)?",
+   "thieu": "chất liệu cốt ván (bằng gỗ hay bằng vật liệu có chất gỗ khác) và chủng loại cụ thể nếu bằng gỗ"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4410:ct:11#một vài loại ván dăm và vài loại ván sợi",
+   "ketQua": "DUNG_HOI",
+   "ma": "4410",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4410",
+     "trich": "(3) một vài loại ván dăm và vài loại ván sợi được lắp ghép theo bất cứ trật tự nào.",
+     "daLoai": "Chú giải chi tiết 44.10 xếp tấm panel lắp ghép giữa vài loại ván dăm và vài loại ván sợi vào nhóm 44.10; không phải gỗ ghép lõi ván dăm/ván sợi phủ lớp veneer nhóm 44.12 hay panel gỗ xốp nhóm 44.18."
+    }
+   ],
+   "giaDinh": [
+    "liên kết bằng chất kết dính hữu cơ, không phủ lớp mặt veneer thuộc nhóm 44.12 và không phải panel gỗ xốp nhóm 44.18"
+   ],
+   "cauHoi": "Tấm ván ghép giữa ván dăm và ván sợi này làm bằng gỗ (nhánh 4410.1: ván dăm, OSB hay loại khác) hay bằng các vật liệu có chất gỗ khác ngoài gỗ (4410.90)?",
+   "thieu": "chất liệu ván (bằng gỗ hay bằng vật liệu có chất gỗ khác) và chủng loại ván gỗ cụ thể"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4410:ct:5#ván xốp, được sản xuất từ sợi gỗ mỏng có",
+   "ketQua": "CHOT_8",
+   "ma": "44101900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4410",
+     "trich": "(2) Ván xốp, được sản xuất từ sợi gỗ mỏng có chiều dài ít hơn hai lần chiều rộng.",
+     "daLoai": "Mô tả nhóm 44.10 và Chú giải chi tiết 44.10 mục (2) gọi đích danh ván xốp; không thuộc nhóm 44.12 (nếu làm lớp mặt) hay 68.08 (liên kết khoáng vật)."
+    },
+    {
+     "bac": 6,
+     "chon": "441019",
+     "trich": "- - Loại khác",
+     "daLoai": "Sản xuất từ sợi gỗ mỏng nên vào dòng trung gian 44101 (- Bằng gỗ:), loại 441090 (- Loại khác). Trong nhánh 44101, loại 441011 (- - Ván dăm) và 441012 (- - Ván dăm định hướng (OSB), đòi hỏi sợi gỗ dài tối thiểu 2 lần chiều rộng), nên chọn 441019 (- - Loại khác) cho ván xốp."
+    },
+    {
+     "bac": 8,
+     "chon": "44101900",
+     "trich": "- - Loại khác",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4410.19."
+    }
+   ],
+   "giaDinh": [
+    "chưa gia công thành các mặt hàng hoặc bộ phận thuộc nhóm khác (như đồ nội thất Chương 94 hoặc tấm ván làm lớp mặt nhóm 44.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4410:ct:9#ván dăm được phủ một hay hai mặt bằng vá",
+   "ketQua": "DUNG_HOI",
+   "ma": "4410",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4410",
+     "trich": "(1) ván dăm được phủ một hay hai mặt bằng ván sợi;",
+     "daLoai": "Chú giải chi tiết 44.10 xếp ván dăm được phủ một hay hai mặt bằng ván sợi vào nhóm 44.10; loại trừ tấm panel gỗ xốp có cả hai mặt là ván dăm/ván sợi thuộc nhóm 44.18."
+    }
+   ],
+   "giaDinh": [
+    "không phải panel gỗ xốp nhóm 44.18 hay gỗ dán phủ veneer nhóm 44.12"
+   ],
+   "cauHoi": "Ván dăm phủ ván sợi này làm bằng gỗ (nhánh 4410.1: ván dăm, OSB hay loại khác) hay bằng vật liệu có chất gỗ khác ngoài gỗ như tre, rơm, bã mía (4410.90)?",
+   "thieu": "chất liệu ván (bằng gỗ hay vật liệu có chất gỗ khác) và loại ván dăm cụ thể"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4411:ct:10#ván mềm (softboard)",
+   "ketQua": "CHOT_8",
+   "ma": "44119400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4411",
+     "trich": "(3) Ván mềm (Softboard). Loại ván sợi này không được ép như các loại ván sợi khác làm từ quy trình sản xuất ướt. Nó thường có tỷ trọng 0,35 g/cm3 hoặc thấp hơn.",
+     "daLoai": "Chú giải chi tiết 44.11 mục (B)(3) gọi đích danh ván mềm (Softboard); không phải panel ván sợi lõi xốp nhóm 44.18 hay tấm bìa Chương 48."
+    },
+    {
+     "bac": 6,
+     "chon": "441194",
+     "trich": "- - Có tỷ trọng không quá 0,5 g/cm³",
+     "daLoai": "Vào dòng trung gian 44119 (- Loại khác:), loại 44111 (- Ván sợi có tỷ trọng trung bình (MDF): - quy trình khô) vì ván mềm sản xuất theo quy trình ướt. Dưới 44119, loại 441192 (> 0,8 g/cm3) và 441193 (> 0,5 đến 0,8 g/cm3) vì chú giải nêu tỷ trọng thường từ 0,35 g/cm3 trở xuống."
+    },
+    {
+     "bac": 8,
+     "chon": "44119400",
+     "trich": "- - Có tỷ trọng không quá 0,5 g/cm³",
+     "daLoai": "Chỉ có một dòng 8 số dưới phân nhóm 4411.94."
+    }
+   ],
+   "giaDinh": [
+    "tỷ trọng thực tế không quá 0,5 g/cm3 (thường từ 0,35 g/cm3 trở xuống theo quy trình sản xuất ướt), chưa tạo thành bộ phận đồ nội thất thuộc Chương 94"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4412:ct:2#điều này làm cho panel khoẻ hơn và, cân ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4412",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4412",
+     "trich": "(1) Gỗ dán bao gồm ít nhất ba tấm gỗ được dán và ép với nhau và thường được xếp để các vân của các lớp kế tiếp nhau ở một góc; điều này làm cho panel khoẻ hơn và, cân bằng được độ co, giảm độ vênh.",
+     "daLoai": "Chú giải chi tiết 44.12 mục (1) mô tả gỗ dán thuộc nhóm 44.12; không phải gỗ tăng độ rắn nhóm 44.13 hay kết cấu gỗ xây dựng nhóm 44.18."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Gỗ dán này làm từ tre (4412.10), gỗ dán chỉ gồm các lớp gỗ dày không quá 6 mm (4412.3), gỗ veneer nhiều lớp LVL (4412.4), tấm khối/tấm lót (4412.5) hay loại khác (4412.9), và loài gỗ ở lớp mặt ngoài là gỗ nhiệt đới, gỗ không thuộc loài lá kim (loại cụ thể nào) hay gỗ thuộc loài lá kim?",
+   "thieu": "cấu tạo/độ dày các lớp và loài gỗ ở lớp mặt ngoài"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4412:ct:5#gỗ ghép tương tự",
+   "ketQua": "DUNG_HOI",
+   "ma": "4412",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4412",
+     "trich": "(3) Gỗ ghép tương tự. Nhóm này có thể phân thành 2 loại:",
+     "daLoai": "Tên nhóm 44.12 và Chú giải chi tiết 44.12 mục (3) gọi đích danh gỗ ghép tương tự; không phải gỗ đã tăng độ rắn (44.13) hay panel lát sàn đã lắp ghép (44.18)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Gỗ ghép tương tự này làm từ tre (4412.10), gỗ veneer nhiều lớp LVL (4412.4), dạng tấm khối/tấm mỏng/tấm lót (4412.5) hay loại khác (4412.9), và lớp mặt ngoài làm từ gỗ nhiệt đới, gỗ không thuộc loài lá kim hay gỗ thuộc loài lá kim?",
+   "thieu": "cấu tạo cụ thể (tre, LVL, tấm khối/tấm lót hay lõi khác) và loài gỗ lớp mặt ngoài"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4415:ct:4#hòm và hộp có thành, đáy và nắp cứng, đư",
+   "ketQua": "CHOT_8",
+   "ma": "44151000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4415",
+     "trich": "(1) Hòm và hộp có thành, đáy và nắp cứng, được sử dụng phổ biến để đóng gói và vận chuyển.",
+     "daLoai": "Chú giải chi tiết 44.15 mục (I)(1) gọi đích danh hòm và hộp bằng gỗ dùng để đóng gói và vận chuyển; loại trừ đồ chứa nhóm 42.02, tráp/hộp tinh xảo nhóm 44.20 và công-ten-nơ nhóm 86.09."
+    },
+    {
+     "bac": 6,
+     "chon": "441510",
+     "trich": "- Hòm, hộp, thùng thưa, thùng hình trống và các loại bao bì tương tự; tang cuốn cáp",
+     "daLoai": "Khớp trực tiếp 441510; loại 441520 (- Giá kệ để kê hàng, giá kệ để hàng kiểu thùng và các loại giá để hàng khác; kệ có thể tháo lắp linh hoạt (pallet collars))."
+    },
+    {
+     "bac": 8,
+     "chon": "44151000",
+     "trich": "- Hòm, hộp, thùng thưa, thùng hình trống và các loại bao bì tương tự; tang cuốn cáp",
+     "daLoai": "Chỉ có một dòng 8 số duy nhất dưới phân nhóm 4415.10."
+    }
+   ],
+   "giaDinh": [
+    "bằng gỗ (hoặc ván dăm, ván sợi, gỗ ghép, gỗ tăng độ rắn theo Chú giải 3 Chương 44), không thuộc nhóm 42.02, 44.20 hay 86.09"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4416:ct:7#các dải gỗ được tách ra từ một phần thân",
+   "ketQua": "CHOT_8",
+   "ma": "44160010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4416",
+     "trich": "(1) Các dải gỗ được tách ra từ một phần thân cây dọc theo hướng đường tia tâm.",
+     "daLoai": "Chú giải chi tiết 44.16 mục (6)-(7) gọi đích danh các dải gỗ tách dọc theo hướng tia tâm làm thanh ván cong đóng thùng; không phải gỗ xẻ phẳng cả hai mặt chính (44.07 hoặc 44.08)."
+    },
+    {
+     "bac": 6,
+     "chon": "441600",
+     "trich": "Thùng tô nô, thùng tròn, thùng hình trống, hình trụ, có đai, các loại thùng có đai khác và các bộ phận của chúng, bằng gỗ, kể cả các loại tấm ván cong",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 44.16."
+    },
+    {
+     "bac": 8,
+     "chon": "44160010",
+     "trich": "- Tấm ván cong",
+     "daLoai": "Khớp trực tiếp 44160010 (- Tấm ván cong); loại 44160090 (- Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "là ván cong đóng thùng chưa hoàn thiện bằng gỗ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4417:ct:6#thân chổi hoặc thân bàn chải bằng gỗ",
+   "ketQua": "CHOT_8",
+   "ma": "44170090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4417",
+     "trich": "(4) Thân chổi hoặc thân bàn chải bằng gỗ. Chúng là những miếng gỗ, đã hoặc chưa hoàn thiện, được tạo dáng để có thể thành đầu chổi hay bàn chải.",
+     "daLoai": "Chú giải 1(q) Chương 44 loại trừ các mặt hàng Chương 96 trừ thân và tay cầm bằng gỗ dùng cho sản phẩm nhóm 96.03, và Chú giải chi tiết 44.17 mục (4) gọi đích danh mặt hàng này."
+    },
+    {
+     "bac": 6,
+     "chon": "441700",
+     "trich": "Dụng cụ các loại, thân dụng cụ, tay cầm dụng cụ, thân và cán chổi hoặc bàn chải, bằng gỗ; cốt và khuôn giày hoặc ủng, bằng gỗ",
+     "daLoai": "Chỉ có một phân nhóm 6 số duy nhất dưới nhóm 44.17."
+    },
+    {
+     "bac": 8,
+     "chon": "44170090",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 44170010 (- Khuôn (phom) của giày hoặc ủng)."
+    }
+   ],
+   "giaDinh": [
+    "đã được tạo dáng thành phôi hoặc thân chổi/bàn chải (không phải gỗ chỉ mới cưa thành khối thuộc nhóm 44.07)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4420:ct:5#các hộp bằng gỗ sơn mài (theo kiểu trung",
+   "ketQua": "DUNG_HOI",
+   "ma": "442090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4420",
+     "trich": "(1) Các hộp bằng gỗ sơn mài (theo kiểu Trung quốc hay Nhật Bản);",
+     "daLoai": "Chú giải chi tiết 44.20 mục (1) gọi đích danh các hộp bằng gỗ sơn mài kiểu Trung Quốc hay Nhật Bản; loại trừ các hộp đựng gia vị nhà bếp thông thường (44.19) và hộp bọc da/plastic/vải dệt/giấy nhóm 42.02."
+    },
+    {
+     "bac": 6,
+     "chon": "442090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 44201 (- Tượng nhỏ và đồ trang trí khác:) vì đây là các hộp đựng, nên vào 442090 (- Loại khác:)."
+    }
+   ],
+   "giaDinh": [
+    "bằng gỗ sơn mài, không phải hộp đựng gia vị nhà bếp thông thường (44.19) và không bọc toàn bộ hoặc chủ yếu bằng vật liệu thuộc nhóm 42.02"
+   ],
+   "cauHoi": "Hộp gỗ sơn mài này là loại hộp nhỏ thích hợp để mang trong túi, túi xách hoặc bên người (4420.90.20) hay hộp/tráp đặt bàn hoặc kích cỡ khác (4420.90.90)?",
+   "thieu": "kích thước và công dụng mang theo bên người/bỏ túi của hộp"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4420:ct:5#hòm và hộp bằng gỗ, để đựng dao, kéo, th",
+   "ketQua": "CHOT_8",
+   "ma": "44209090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4420",
+     "trich": "hòm và hộp bằng gỗ, để đựng dao, kéo, thiết bị khoa học...",
+     "daLoai": "Tên nhóm 44.20 và Chú giải chi tiết 44.20 mục (1) gọi đích danh hòm và hộp bằng gỗ đựng dao kéo, thiết bị khoa học; loại trừ đồ chứa bằng gỗ được bọc ngoài toàn bộ hoặc chủ yếu bằng da, plastic, vải dệt hay giấy thuộc nhóm 42.02."
+    },
+    {
+     "bac": 6,
+     "chon": "442090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại 44201 (- Tượng nhỏ và đồ trang trí khác:) vì đây là hòm và hộp đựng."
+    },
+    {
+     "bac": 8,
+     "chon": "44209090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại 44209010 (- - Các đồ nội thất bằng gỗ không thuộc Chương 94) và 44209020 (- - Hộp và các vật chứa nhỏ khác dùng và thích hợp để mang trong túi (pocket), trong túi xách hoặc bên người)."
+    }
+   ],
+   "giaDinh": [
+    "bằng gỗ (không bọc ngoài bằng da thuộc, plastic, vải dệt hay giấy thuộc nhóm 42.02) và không phải hộp nhỏ bỏ túi/túi xách"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4420:ct:7#tượng nhỏ, tượng thú, tượng người và các",
+   "ketQua": "DUNG_HOI",
+   "ma": "4420",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4420",
+     "trich": "(3) Tượng nhỏ, tượng thú, tượng người và các đồ trang trí khác.",
+     "daLoai": "Tên nhóm 44.20 và Chú giải chi tiết 44.20 mục (3) gọi đích danh tượng nhỏ và đồ trang trí khác bằng gỗ; không phải tác phẩm nghệ thuật nguyên bản thuộc Chương 97."
+    }
+   ],
+   "giaDinh": [
+    "bằng gỗ, không phải tác phẩm điêu khắc nguyên bản thuộc Chương 97"
+   ],
+   "cauHoi": "Tượng nhỏ và đồ trang trí bằng gỗ này được làm từ gỗ nhiệt đới (4420.11) hay từ loại gỗ khác (4420.19)?",
+   "thieu": "loài gỗ (gỗ nhiệt đới hay loại gỗ khác)"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4421:ct:12#các dụng cụ đo sức chứa loại trừ đồ làm ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "(7) Các dụng cụ đo sức chứa loại trừ đồ làm bếp của nhóm 44.19.",
+     "daLoai": "Chú giải chi tiết 44.21 mục (7) gọi đích danh dụng cụ đo sức chứa bằng gỗ trừ đồ làm bếp thuộc nhóm 44.19 và không thuộc dụng cụ đo lường Chương 90."
+    }
+   ],
+   "giaDinh": [
+    "bằng gỗ hoặc tre (theo Chú giải 6 Chương 44), không phải đồ làm bếp nhóm 44.19 hay thiết bị đo lường Chương 90"
+   ],
+   "cauHoi": "Dụng cụ đo sức chứa này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4421:ct:13#tay cầm bằng gỗ cho dao ăn, thìa và dĩa",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "(8) Tay cầm bằng gỗ cho dao ăn, thìa và dĩa.",
+     "daLoai": "Chú giải chi tiết 44.21 mục (8) gọi đích danh tay cầm bằng gỗ cho dao ăn, thìa và dĩa; loại trừ tay cầm dụng cụ/dao thợ thuộc nhóm 44.17 và bộ đồ ăn hoàn chỉnh nhóm 44.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tay cầm cho dao ăn, thìa và dĩa này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4421:ct:5#lõi cuộn chỉ, ống sợi, suốt sợi, guồng c",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "(1) Lõi cuộn chỉ, ống sợi, suốt sợi, guồng cuốn chỉ may...",
+     "daLoai": "Chú giải chi tiết 44.21 mục (1) gọi đích danh lõi cuộn chỉ, ống sợi, suốt sợi, guồng cuốn chỉ may."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Lõi cuộn chỉ, ống sợi, suốt sợi, guồng cuốn chỉ may này làm từ tre (4421.91.10) hay từ gỗ khác không phải tre (4421.99.10)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4421:ct:6#chuồng thỏ, chuồng gà, tổ ong, chuồng nó",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "(2) Chuồng thỏ, chuồng gà, tổ ong, chuồng nói chung, cũi chó, máng ăn;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (2) gọi đích danh các sản phẩm này; không phải nhà lắp ghép thuộc Chương 94."
+    }
+   ],
+   "giaDinh": [
+    "không phải nhà lắp ghép thuộc nhóm 94.06"
+   ],
+   "cauHoi": "Chuồng thỏ, chuồng gà, tổ ong, cũi chó hoặc máng ăn này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4421:ct:6#ách cho gia súc",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "ách cho gia súc.",
+     "daLoai": "Chú giải chi tiết 44.21 mục (2) gọi đích danh ách cho gia súc."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Ách cho gia súc này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4421:ct:7#bàn thợ mộc",
+   "ketQua": "DUNG_HOI",
+   "ma": "4421",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4421",
+     "trich": "bàn thợ mộc;",
+     "daLoai": "Chú giải chi tiết 44.21 mục (3) gọi đích danh bàn thợ mộc bằng gỗ; không phải bàn đồ nội thất thông thường thuộc Chương 94."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Bàn thợ mộc này làm từ tre (4421.91.90) hay từ gỗ khác không phải tre (4421.99.99)?",
+   "thieu": "loài nguyên liệu (từ tre hay từ gỗ khác)"
+  }
+ ]
+}

@@ -1,0 +1,713 @@
+{
+ "goi": "g-042",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2836:ct:5#amoni carbonat",
+   "ketQua": "DUNG_HOI",
+   "ma": "283699",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(1) gọi đích danh amoni carbonat."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660 (dinatri, natri hydrocarbonat, kali, canxi, bari), vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti carbonat), 283692 (stronti carbonat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Amoni carbonat này là amoni carbonat thương phẩm có chứa amoni carbamat (28369910) hay là amoni carbonat/hydrocarbonat tinh khiết (28369990)?",
+   "thieu": "dạng amoni carbonat (thương phẩm chứa amoni carbamat hay tinh khiết)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2836:ct:8#natri carbonat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2836",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(2) nêu natri carbonat gồm dinatri carbonat và natri hydrocarbonat (loại trừ natri carbonat tự nhiên natron thuộc nhóm 25.30). Ở bậc 6 không phân định được giữa 283620 (Dinatri carbonat) và 283630 (Natri hydrocarbonat)."
+    }
+   ],
+   "giaDinh": [
+    "natri carbonat nhân tạo (không phải natron tự nhiên nhóm 25.30)"
+   ],
+   "cauHoi": "Natri carbonat này là dinatri carbonat trung tính (Na2CO3) hay natri hydrocarbonat/bicarbonat (NaHCO3)?",
+   "thieu": "loại muối cụ thể (dinatri carbonat Na2CO3 hay natri hydrocarbonat NaHCO3)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2837:ct:11#kẽm xyanua zn(cn)2",
+   "ketQua": "CHOT_8",
+   "ma": "28371900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (A)(6) gọi đích danh kẽm xyanua Zn(CN)2."
+    },
+    {
+     "bac": 6,
+     "chon": "283719",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 283720 (xyanua phức), vào '- Xyanua và xyanua oxit:' (28371); ở bậc 2 gạch loại 283711 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28371900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2837.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2837:ct:16#tetraamoni hexacyanoferrate ((nh4)4fe(cn",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (B)(1) gọi đích danh tetraamoni hexacyanoferrate ((NH4)4Fe(CN)6) thuộc các xyanua phức."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2837:ct:17#tetranatri hexacyanoferrate (na4fe(cn)6",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (B)(2) gọi đích danh tetranatri hexacyanoferrate (Na4Fe(CN)6.10H2O)."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2837:ct:18#tetrakali hexacyanoferrate (k4fe(cn)6",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (B)(3) gọi đích danh tetrakali hexacyanoferrate (K4Fe(CN)6.3H2O)."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2837:ct:19#dicopper hexacyanoferrate (cu2fe(cn)6",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (B)(4) gọi đích danh dicopper hexacyanoferrate (Cu2Fe(CN)6.xH2O)."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất riêng biệt chưa pha chế thành chất màu thuộc nhóm 32.06"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2837:ct:20#muối kép hexacyanoferrates (ví dụ, dilit",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (B)(5) gọi đích danh muối kép hexacyanoferrates (loại trừ chất màu nhóm 32.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không chứa thủy ngân (nhóm 28.52) và không phải chất màu nhóm 32.06"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2837:ct:25#trinatri hexacyanoferrate (na3fe(cn)6",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (C)(1) gọi đích danh trinatri hexacyanoferrate (Na3Fe(CN)6.H2O)."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2837:ct:26#trikali hexacyanoferrate (k3fe(cn)6)",
+   "ketQua": "CHOT_8",
+   "ma": "28372000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (C)(2) gọi đích danh trikali hexacyanoferrate (K3Fe(CN)6)."
+    },
+    {
+     "bac": 6,
+     "chon": "283720",
+     "trich": "- Xyanua phức",
+     "daLoai": "Ở bậc 1 gạch loại 28371 (Xyanua và xyanua oxit), chọn '- Xyanua phức'."
+    },
+    {
+     "bac": 8,
+     "chon": "28372000",
+     "trich": "- Xyanua phức",
+     "daLoai": "Phân nhóm 2837.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2837:ct:4#natri xyanua (nacn)",
+   "ketQua": "CHOT_8",
+   "ma": "28371100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (A)(1) gọi đích danh natri xyanua (NaCN)."
+    },
+    {
+     "bac": 6,
+     "chon": "283711",
+     "trich": "- - Của natri",
+     "daLoai": "Ở bậc 1 gạch loại 283720 (xyanua phức), vào '- Xyanua và xyanua oxit:' (28371); ở bậc 2 gạch chọn đúng '- - Của natri'."
+    },
+    {
+     "bac": 8,
+     "chon": "28371100",
+     "trich": "- - Của natri",
+     "daLoai": "Phân nhóm 2837.11 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2837:ct:5#kali xyanua (kcn)",
+   "ketQua": "CHOT_8",
+   "ma": "28371900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (A)(2) gọi đích danh kali xyanua (KCN)."
+    },
+    {
+     "bac": 6,
+     "chon": "283719",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 283720 (xyanua phức), vào '- Xyanua và xyanua oxit:' (28371); ở bậc 2 gạch loại 283711 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28371900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2837.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2837:ct:6#canxi xyanua ca(cn)2",
+   "ketQua": "CHOT_8",
+   "ma": "28371900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (A)(3) gọi đích danh canxi xyanua Ca(CN)2."
+    },
+    {
+     "bac": 6,
+     "chon": "283719",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 283720 (xyanua phức), vào '- Xyanua và xyanua oxit:' (28371); ở bậc 2 gạch loại 283711 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28371900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2837.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2837:ct:7#niken xyanua ni(cn)2",
+   "ketQua": "CHOT_8",
+   "ma": "28371900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (A)(4) gọi đích danh niken xyanua Ni(CN)2."
+    },
+    {
+     "bac": 6,
+     "chon": "283719",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 283720 (xyanua phức), vào '- Xyanua và xyanua oxit:' (28371); ở bậc 2 gạch loại 283711 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28371900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2837.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2837:ct:8#đồng xyanua",
+   "ketQua": "CHOT_8",
+   "ma": "28371900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2837",
+     "trich": "Xyanua, xyanua oxit và xyanua phức",
+     "daLoai": "Chú giải chi tiết 28.37 mục (A)(5) gọi đích danh đồng xyanua (đồng I và đồng II xyanua)."
+    },
+    {
+     "bac": 6,
+     "chon": "283719",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 283720 (xyanua phức), vào '- Xyanua và xyanua oxit:' (28371); ở bậc 2 gạch loại 283711 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28371900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2837.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2839:ct:2#natri silicat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2839",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2839",
+     "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+     "daLoai": "Chú giải chi tiết 28.39 mục (1) gọi đích danh natri silicat (thành phần đa dạng gồm monosilicat, metasilicat, polysilicat...). Dưới nhánh '- Của natri:' (28391), biểu tách 283911 (Natri metasilicat) và 283919 (Loại khác: 28391920 orthosilicat/pyrosilicat, 28391990 loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Natri silicat này là natri metasilicat (28391100), natri orthosilicat/pyrosilicat (28391920) hay natri silicat loại khác như polysilicat (28391990)?",
+   "thieu": "loại natri silicat cụ thể (metasilicat, orthosilicat/pyrosilicat hay loại khác)"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2839:ct:3#kali silicat",
+   "ketQua": "CHOT_8",
+   "ma": "28399000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2839",
+     "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+     "daLoai": "Chú giải chi tiết 28.39 mục (2) gọi đích danh kali silicat."
+    },
+    {
+     "bac": 6,
+     "chon": "283990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 28391 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28399000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2839.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2839:ct:4#mangan silicat (mnsio3)",
+   "ketQua": "CHOT_8",
+   "ma": "28399000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2839",
+     "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+     "daLoai": "Chú giải chi tiết 28.39 mục (3) gọi đích danh mangan silicat (MnSiO3) (loại trừ rhodonite tự nhiên thuộc nhóm 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "283990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 28391 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28399000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2839.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "mangan silicat nhân tạo (không phải rhodonite tự nhiên nhóm 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2839:ct:5#canxi silicat kết tủa",
+   "ketQua": "CHOT_8",
+   "ma": "28399000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2839",
+     "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+     "daLoai": "Chú giải chi tiết 28.39 mục (4) gọi đích danh canxi silicat kết tủa (loại trừ wollastonite tự nhiên nhóm 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "283990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 28391 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28399000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2839.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "canxi silicat kết tủa nhân tạo (không phải wollastonite tự nhiên nhóm 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2839:ct:6#bari silicat",
+   "ketQua": "CHOT_8",
+   "ma": "28399000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2839",
+     "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+     "daLoai": "Chú giải chi tiết 28.39 mục (5) gọi đích danh bari silicat."
+    },
+    {
+     "bac": 6,
+     "chon": "283990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 28391 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28399000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2839.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2839:ct:7#chì silicat",
+   "ketQua": "CHOT_8",
+   "ma": "28399000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2839",
+     "trich": "Silicat; silicat kim loại kiềm thương phẩm",
+     "daLoai": "Chú giải chi tiết 28.39 mục (6) gọi đích danh chì silicat."
+    },
+    {
+     "bac": 6,
+     "chon": "283990",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 28391 (Của natri)."
+    },
+    {
+     "bac": 8,
+     "chon": "28399000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2839.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2840:ct:10#đồng borat",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(6) gọi đích danh đồng borat."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2840:ct:11#chì borat",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(7) gọi đích danh chì borat."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2840:ct:12#các borat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(8) nêu các borat khác như cadimi, coban, kẽm, zircon borat."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải borat tự nhiên của natri/canxi thuộc nhóm 25.28"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2840:ct:18#peroxoborat natri (perborac)",
+   "ketQua": "CHOT_8",
+   "ma": "28403000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (B)(1) gọi đích danh peroxoborat natri (perborac)."
+    },
+    {
+     "bac": 6,
+     "chon": "284030",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284020 (Borat khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28403000",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Phân nhóm 2840.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

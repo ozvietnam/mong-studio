@@ -1,0 +1,715 @@
+{
+ "goi": "g-044",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2842:ct:24#natri asenat (ortho-, meta- và pyroasena",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(6) gọi đích danh natri asenat (ortho-, meta- và pyroasenat)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (chỉ dành cho Natri arsenit, còn đây là natri asenat), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2842:ct:25#kali asenat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(7) gọi đích danh kali asenat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2842:ct:26#canxi asenat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(8) gọi đích danh canxi asenat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2842:ct:27#đồng asenat",
+   "ketQua": "CHOT_8",
+   "ma": "28429020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(9) gọi đích danh đồng asenat (đồng II orthoasenat)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429020",
+     "trich": "- - Muối của đồng hoặc crom",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), chọn đúng '- - Muối của đồng hoặc crom'."
+    }
+   ],
+   "giaDinh": [
+    "không phải acetoarsenite thuộc Chương 29 và chưa pha chế thành thuốc diệt ký sinh trùng bán lẻ Chương 38"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2842:ct:28#chì asenat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(10) gọi đích danh chì asenat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2842:ct:29#các asenat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(11) nêu các asenat khác như asenat của nhôm hoặc coban (loại trừ niken asenat tự nhiên nhóm 25.30, arsenides nhóm 28.53, acetoarsenites Chương 29)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [
+    "asenat của nhôm, coban hoặc kim loại khác không phải đồng, crom và không phải khoáng tự nhiên nhóm 25.30"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2842:ct:35#cadimi selenua",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(C)(1) gọi đích danh cadimi selenua."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2842:ct:36#natri selenit",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(C)(2) gọi đích danh natri selenit."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2842:ct:37#amoni và natri selenat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(C)(3) gọi đích danh amoni và natri selenat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2842:ct:38#kali selenat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(C)(4) gọi đích danh kali selenat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2842:ct:42#bismut telluride",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(D)(1) gọi đích danh bismut telluride."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2842:ct:43#natri hoặc kali tellurates",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(D)(2) gọi đích danh natri hoặc kali tellurates."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2842:ct:48#clorua amoni với",
+   "ketQua": "DUNG_HOI",
+   "ma": "284290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(A)(1) nêu clorua kép của amoni với magie, sắt, niken, đồng, kẽm, thiếc (loại trừ amoni cloromercurat thuộc nhóm 28.52)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    }
+   ],
+   "giaDinh": [
+    "không phải muối kép amoni clorua với thủy ngân (nhóm 28.52)"
+   ],
+   "cauHoi": "Muối kép clorua amoni này kết hợp với kim loại nào (đồng -> 28429020; hay magie, sắt, niken, kẽm, thiếc -> 28429090)?",
+   "thieu": "kim loại kết hợp với clorua amoni (đồng hay magie, sắt, niken, kẽm, thiếc)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2842:ct:5#fulminat",
+   "ketQua": "DUNG_HOI",
+   "ma": "284290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(A)(1) gọi đích danh fulminat (loại trừ thủy ngân fulminat nhóm 28.52 và bạc fulminat nhóm 28.43)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    }
+   ],
+   "giaDinh": [
+    "không phải thủy ngân fulminat (nhóm 28.52) hoặc bạc fulminat (nhóm 28.43)"
+   ],
+   "cauHoi": "Fulminat này là muối của đồng/crom (28429020) hay của kim loại khác (28429030)?",
+   "thieu": "kim loại tạo muối fulminat (đồng/crom hay kim loại khác)"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2842:ct:55#clorua natri với nhôm",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(A)(2) gọi đích danh clorua natri với nhôm."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2842:ct:56#clorua canxi với magie",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(A)(3) gọi đích danh clorua canxi với magie."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2842:ct:6#xyanat",
+   "ketQua": "CHOT_8",
+   "ma": "28429030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(A)(2) gọi đích danh xyanat (amoni, natri, kali và kiềm thổ xyanat)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429030",
+     "trich": "- - Fulminat, xyanat và thioxyanat khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit) và 28429020 (Muối của đồng hoặc crom), chọn đúng '- - Fulminat, xyanat và thioxyanat khác'."
+    }
+   ],
+   "giaDinh": [
+    "xyanat của amoni, natri, kali hoặc kiềm thổ (không phải muối của đồng hoặc crom)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2842:ct:61#bismut natri iodua",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(B)(1) gọi đích danh bismut natri iodua."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2842:ct:62#cadimi kali iodua",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(B)(2) gọi đích danh cadimi kali iodua."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2842:ct:64#sulphat amoni với",
+   "ketQua": "DUNG_HOI",
+   "ma": "284290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(C)(1) nêu sulphat kép của amoni với sắt, coban, niken, đồng."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Muối kép sulphat amoni này kết hợp với kim loại nào (đồng -> 28429020; hay sắt, coban, niken -> 28429090)?",
+   "thieu": "kim loại kết hợp với sulphat amoni (đồng hay sắt, coban, niken)"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2842:ct:69#natri zircon sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(C)(2) gọi đích danh natri zircon sulphat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2842:ct:7#thiocyanat",
+   "ketQua": "DUNG_HOI",
+   "ma": "284290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(A)(3) nêu thiocyanat gồm amoni, natri, kali, canxi và đồng thiocyanat (loại trừ thủy ngân II thiocyanat nhóm 28.52)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    }
+   ],
+   "giaDinh": [
+    "không phải thủy ngân II thiocyanat (nhóm 28.52) hoặc bạc thiocyanat (nhóm 28.43)"
+   ],
+   "cauHoi": "Thiocyanat này là muối của đồng/crom (28429020) hay là amoni, natri, kali, canxi thiocyanat hoặc kim loại khác (28429030)?",
+   "thieu": "kim loại/gốc cation của muối thiocyanat"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2842:ct:70#“muối thio” và các muối kép hoặc phức có",
+   "ketQua": "DUNG_HOI",
+   "ma": "284290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(C)(3) nêu muối thio và các muối kép hoặc phức có chứa lưu huỳnh (như kali trithiocacbonat, kiềm thiomolybdat, amoni reineckat chứa crom, ferro/ferric kali thiocyanat...)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    }
+   ],
+   "giaDinh": [
+    "không phải quặng tự nhiên (cobaltite 26.05, germanit 26.17)"
+   ],
+   "cauHoi": "Muối thio / muối phức chứa lưu huỳnh này cụ thể là chất nào (có phải muối của đồng hoặc crom như amoni reineckat thuộc 28429020 hay muối khác thuộc 28429090)?",
+   "thieu": "tên hóa học cụ thể của muối thio và thành phần kim loại (có đồng/crom hay không)"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2842:ct:84#amoni natri orthophosphat (nanh4hpo4",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(H)(1) gọi đích danh amoni natri orthophosphat (NaNH4HPO4.H2O)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2842:ct:85#amoni magiê orthophosphat",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (II)(H)(2) gọi đích danh amoni magiê orthophosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

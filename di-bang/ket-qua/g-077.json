@@ -1,0 +1,170 @@
+{
+ "goi": "g-077",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2937:ct:25#huyết thanh gonadotrophin inn) (equinech", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ (1)-(9) của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại Somatotropin (293711) và Insulin (293712)."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2937:ct:26#oxytocin (inn) (a-hypophamin)", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2937:ct:27#vasopressins", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2937:ct:28#calcitonin (inn) (tca (thyrocalcitonin))", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2937:ct:29#glucagon (inn) (hgf (nhân tố hyperglycae", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2937:ct:30#thyroliberin (trf, trh)", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2937:ct:31#gonadorelin (inn) (hormon tiết ra gonado", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2937:ct:32#somatostatin (inn) (ss, srih, srif)", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2937:ct:33#hormon atrial natriuretic (anh, anf), ho", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2937:ct:34#endothelin, hormon polypeptit được tiết ", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2937:ct:35#inhibin và activin, các hormon được tìm ", "ketQua": "CHOT_8", "ma": "29371900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293719", "trich": "- - Loại khác", "daLoai": "Loại 29372, 293750, 293790; cùng cấp 2 gạch dưới 29371 loại 293711 và 293712."},
+    {"bac": 8, "chon": "29371900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293719."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2937:ct:47#oestrogen và progestogen", "ketQua": "CHOT_8", "ma": "29372300",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293723", "trich": "- - Oestrogens và progestogens", "daLoai": "Loại 29371, 293750, 293790; cùng cấp 2 gạch dưới 29372 loại 293721, 293722 và 293729."},
+    {"bac": 8, "chon": "29372300", "trich": "- - Oestrogens và progestogens", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293723."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2937:ct:59#các hormon steroit khác", "ketQua": "CHOT_8", "ma": "29372900",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293729", "trich": "- - Loại khác", "daLoai": "Loại 29371, 293750, 293790; cùng cấp 2 gạch dưới 29372 loại Cortisone/hydrocortisone/prednisone/prednisolone (293721), dẫn xuất halogen hóa (293722) và Oestrogens/progestogens (293723)."},
+    {"bac": 8, "chon": "29372900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293729."}
+   ],
+   "giaDinh": ["là hormon steroit có cấu trúc gonane không thuộc 293721, 293722, 293723"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2937:ct:65#prostaglandins", "ketQua": "CHOT_8", "ma": "29375000",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293750", "trich": "- Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng", "daLoai": "Cùng cấp 1 gạch loại 29371 (polypeptit/protein/glycoprotein), 29372 (steroid) và 293790 (Loại khác)."},
+    {"bac": 8, "chon": "29375000", "trich": "- Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293750."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2937:ct:71#thromboxanes và leukotrienes", "ketQua": "CHOT_8", "ma": "29375000",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293750", "trich": "- Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng", "daLoai": "Cùng cấp 1 gạch loại 29371, 29372 và 293790."},
+    {"bac": 8, "chon": "29375000", "trich": "- Prostaglandins, thromboxanes và leukotrienes, các dẫn xuất và các chất có cấu trúc tương tự của chúng", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293750."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2937:ct:78#hormon catecholamine, các dẫn xuất và cấ", "ketQua": "DUNG_HOI", "ma": "293790",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293790", "trich": "- Loại khác:", "daLoai": "Cùng cấp 1 gạch loại 29371, 29372 và 293750. Ở bậc 8 số dưới 293790 có Hợp chất amino chức oxy (29379010), Epinephrine (29379020) và Loại khác (29379090)."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là Epinephrine/racepinephrine (29379020), Norepinephrine hay hợp chất amino chức oxy khác (29379010), hay dẫn xuất khác (29379090)?", "thieu": "Tên hóa chất cụ thể của hormon catecholamine"},
+  {"stt": 17, "id": "nhom:2937:ct:82#các dẫn xuất axit amino", "ketQua": "CHOT_8", "ma": "29379020",
+   "vet": [
+    {"bac": 4, "chon": "2937", "trich": "2937 Các hormon, prostaglandins, thromboxanes và leukotrienes, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp; các dẫn xuất và các chất có cấu trúc tương tự của chúng, kể cả chuỗi polypeptit cải biến, được sử dụng chủ yếu như hormon", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.37."},
+    {"bac": 6, "chon": "293790", "trich": "- Loại khác:", "daLoai": "Cùng cấp 1 gạch loại 29371, 29372 và 293750."},
+    {"bac": 8, "chon": "29379020", "trich": "- - Epinephrine; các dẫn xuất của amino - axit", "daLoai": "Cùng cấp 2 gạch dưới 293790 loại Hợp chất amino chức oxy (29379010) và Loại khác (29379090)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2937:ct:87#các sản phẩm không có tác dụng hormon nh", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(1) Các sản phẩm không có tác dụng hormon nhưng có cấu trúc như hormon: [nhom:2937:ct:88] (a) Androst-5-ene-3a,17a-diol, androst-5-ene-3a,17b-diol (nhóm 29.06) và các diaxetat của chúng (nhóm 29.15).", "daLoai": "Bị loại trừ khỏi nhóm 29.37 sang các nhóm tương ứng (29.06, 29.15, 29.22)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2937:ct:97#các sản phẩm có tác dụng hormon nhưng kh", "ketQua": "LOAI_TRU", "ma": "",
+   "vet": [
+    {"bac": 4, "chon": "", "trich": "(2) Các sản phẩm có tác dụng hormon nhưng không có cấu trúc giống như hormon: [nhom:2937:ct:98] (a) Dienestrol (INN) (3,4-bis(p-hydroxyphenyl)hexa-2,4-diene) (nhóm 29.07).", "daLoai": "Bị loại trừ khỏi nhóm 29.37 sang các nhóm theo cấu tạo hóa học (29.07, 29.09, 29.15, 29.22, 29.24, 29.32, 29.33, 29.34, 29.35)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2938:ct:10#amygdalin, có trong hạnh nhân đắng và nh", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ (1)-(4) của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2938:ct:11#arbutin, có trong lá cây dương mai, dùng", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2938:ct:12#sinigrin, có trong hạt cây cải đen và rễ", "ketQua": "CHOT_8", "ma": "29389000",
+   "vet": [
+    {"bac": 4, "chon": "2938", "trich": "2938 Glycosit, tự nhiên hoặc tái tạo bằng phương pháp tổng hợp, và các muối, ete, este và các dẫn xuất khác của chúng", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.38."},
+    {"bac": 6, "chon": "293890", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại Rutosit (rutin) và các dẫn xuất của nó (293810)."},
+    {"bac": 8, "chon": "29389000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293890."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2938:ct:16#các nucleosit và nucleotides (nhóm 29", "ketQua": "LOAI_TRU", "ma": "2934",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "(1) Các Nucleosit và Nucleotides (nhóm 29.34)", "daLoai": "Bị loại trừ khỏi nhóm 29.38 sang nhóm 29.34."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2938:ct:17#alkaloids (như tomatinc) (nhóm 29", "ketQua": "LOAI_TRU", "ma": "2939",
+   "vet": [
+    {"bac": 4, "chon": "2939", "trich": "(2) Alkaloids (như tomatinc) (nhóm 29.39).", "daLoai": "Bị loại trừ khỏi nhóm 29.38 sang nhóm 29.39."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2938:ct:18#các glucosit không tự nhiên (trừ các sản", "ketQua": "LOAI_TRU", "ma": "2940",
+   "vet": [
+    {"bac": 4, "chon": "2940", "trich": "(3) Các glucosit không tự nhiên (trừ các sản phẩm thuộc nhóm 29.37 hoặc 29.39), trong đó liên kết glycosit là một chức axetat được hình thành bởi ete hóa ở cacbon anomeric (tribenoside (INN)) (nhóm 29.40).", "daLoai": "Bị loại trừ khỏi nhóm 29.38 sang nhóm 29.40."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

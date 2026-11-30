@@ -1,0 +1,684 @@
+{
+ "goi": "g-097",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3907:ct:10#các polyeste",
+   "ketQua": "DUNG_HOI",
+   "ma": "3907",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3907",
+     "trich": "(5) Các polyeste. Các polyme này được đặc trưng bởi sự có mặt của các chức este carboxylic trong mạch polyme và chúng thu được, ví dụ, bởi sự ngưng tụ một polyhydric alcohol và một polycarboxylic axit.",
+     "daLoai": "39.05 (polyvinyl este), 39.06 (polyacrylic este)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39",
+    "chức este carboxylic nằm trong mạch chính polyme"
+   ],
+   "cauHoi": "Đây là loại polyeste cụ thể nào (nhựa alkyd 3907.50, PET 3907.61/69, poly(lactic axit) 3907.70, polyeste chưa no 3907.91 hay polyeste no khác 3907.99), dạng vật lý và chỉ số độ nhớt là gì?",
+   "thieu": "Chủng loại polyeste cụ thể, tính chất no/chưa no, chỉ số độ nhớt và dạng vật lý"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3907:ct:2#các polyaxetal",
+   "ketQua": "CHOT_8",
+   "ma": "39071000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3907",
+     "trich": "(1) Các Polyaxetal. Các polyme thu được từ một aldehyde, thường là formaldehyde, và được đặc trưng bởi sự có mặt của các chức axetal trong mạch polyme. Chúng không lẫn với các polyvinyl acetal của nhóm 39.05, trong đó chức acetal là chức thay thế trong mạch polyme.",
+     "daLoai": "39.05 (polyvinyl acetal)"
+    },
+    {
+     "bac": 6,
+     "chon": "390710",
+     "trich": "- Các polyaxetal",
+     "daLoai": "39072 (Các polyete khác), 390730 (Nhựa epoxit), 390740 (Các polycarbonat), 390750 (Nhựa alkyd), 39076 (Poly (etylen terephthalat)), 390770 (Poly(lactic axit)), 39079 (Các polyeste khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39071000",
+     "trich": "- Các polyaxetal",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39",
+    "chức axetal nằm trong mạch chính polyme"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3907:ct:3#các polyete khác",
+   "ketQua": "DUNG_HOI",
+   "ma": "3907",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3907",
+     "trich": "(2) Các polyete khác. Các polyme thu được từ các epoxide, glycol hoặc các vật liệu tương tự và đặc trưng bởi sự có mặt của chức ete trong mạch polyme. Chúng không bị nhầm lẫn với các polyvinyl ete thuộc nhóm 39.05, trong đó các chức ete là các chức thay thế trên mạch polyme.",
+     "daLoai": "39.05 (polyvinyl ete), 29.36-29.39/29.41/Chương 30 (dẫn xuất pegylat hóa loại trừ)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39",
+    "chức ete nằm trong mạch chính polyme"
+   ],
+   "cauHoi": "Polyete này là Bis(polyoxyethylene) methylphosphonate (3907.21), polytetrametylen ete glycol (3907.29.10) hay loại polyete khác (3907.29.90)?",
+   "thieu": "Tên hóa học cụ thể của polyete"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3907:ct:6#các nhựa epoxide",
+   "ketQua": "DUNG_HOI",
+   "ma": "390730",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3907",
+     "trich": "(3) Các nhựa epoxide. Các polyme được điều chế, ví dụ, bằng cách ngưng tụ epichlorohydrin (1-chloro-2,3-epoxypropane) với bisphenol A (4,4’-isopropylidenediphenol), nhựa novolak (phenolic) hoặc các hợp chất polyhydroxy khác hoặc bằng cách epoxide hóa các polyme chưa no.",
+     "daLoai": "15.18 (dầu thực vật hoặc động vật đã được epoxide hóa)"
+    },
+    {
+     "bac": 6,
+     "chon": "390730",
+     "trich": "- Nhựa epoxit:",
+     "daLoai": "390710 (Các polyaxetal), 39072 (Các polyete khác), 390740 (Các polycarbonat), 390750 (Nhựa alkyd), 39076 (Poly (etylen terephthalat)), 390770 (Poly(lactic axit)), 39079 (Các polyeste khác)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "Nhựa epoxit ở dạng bột dùng để phủ (3907.30.20), dạng lỏng/dạng nhão (3907.30.30) hay dạng nguyên sinh khác (3907.30.90)?",
+   "thieu": "Dạng vật lý và công dụng (bột phủ, lỏng/nhão hay dạng khác)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3907:ct:9#các polycarbonate",
+   "ketQua": "CHOT_8",
+   "ma": "39074000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3907",
+     "trich": "(4) Các polycarbonate. Các polyme thu được, ví dụ, bằng cách ngưng tụ bisphenol A với phosgene phosgene (carbonyl chloride) hoặc diphenyl carbonate và được đặc trưng bởi sự có mặt của các chức carbonic este trong mạch polyme.",
+     "daLoai": "các nhóm khác trong Chương 39"
+    },
+    {
+     "bac": 6,
+     "chon": "390740",
+     "trich": "- Các polycarbonat",
+     "daLoai": "390710 (Các polyaxetal), 39072 (Các polyete khác), 390730 (Nhựa epoxit), 390750 (Nhựa alkyd), 39076 (Poly (etylen terephthalat)), 390770 (Poly(lactic axit)), 39079 (Các polyeste khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39074000",
+     "trich": "- Các polycarbonat",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3909:ct:15#các polyurethane",
+   "ketQua": "CHOT_8",
+   "ma": "39095000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3909",
+     "trich": "Loại này bao gồm tất cả các polyme được điều chế bởi phản ứng của các hợp chất isocyanate đa chức với các hợp chất polyhydroxy, chẳng hạn như dầu thầu dầu, butane-1,4-diol, polyete polyols, polyeste polyol.",
+     "daLoai": "39.11 (polyme với các nhóm isocyanate chưa chi tiết nơi khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "390950",
+     "trich": "- Các polyurethan",
+     "daLoai": "390910 (Nhựa ure; nhựa thioure), 390920 (Nhựa melamin), 39093 (Nhựa amino khác), 390940 (Nhựa phenolic)"
+    },
+    {
+     "bac": 8,
+     "chon": "39095000",
+     "trich": "- Các polyurethan",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3909:ct:2#các nhựa amino",
+   "ketQua": "DUNG_HOI",
+   "ma": "3909",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3909",
+     "trich": "Chúng được tạo bởi quá trình ngưng tụ các hợp chất amine hoặc hợp chất amide với các aldehyde (formaldehyde, furfuraldehyde,…). Quan trọng nhất là các nhựa ure (ví dụ, urea-formaldehyde), nhựa thioure (ví dụ, thiourea-formaldehyde), nhựa melamine (ví dụ, melamine-formaldehyde) và nhựa aniline (ví dụ, aniline-formaldehyde).",
+     "daLoai": "39.11 (nhựa polyamine), 39.14 (chất trao đổi ion)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "Nhựa amino thuộc loại nào (nhựa ure/thioure 3909.10, nhựa melamin 3909.20, MDI thô 3909.31 hay nhựa amino khác 3909.39) và có phải hợp chất dùng để đúc không?",
+   "thieu": "Chủng loại nhựa amino cụ thể và công dụng (dùng để đúc hay không)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3909:ct:7#các nhựa phenolic",
+   "ketQua": "DUNG_HOI",
+   "ma": "390940",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3909",
+     "trich": "Nhóm này bao gồm một lượng lớn các vật liệu nhựa thu được từ quá trình ngưng tụ phenol hoặc đồng đẳng của nó (cresol, xylenol...), hoặc các phenol thay thế, với các aldehyde như formaldehyde, acetalaldehyde, furfuraldehyde...",
+     "daLoai": "39.14 (nhựa trao đổi ion), 39.16-39.26 (resite dạng tấm, phiến, que, ống)"
+    },
+    {
+     "bac": 6,
+     "chon": "390940",
+     "trich": "- Nhựa phenolic:",
+     "daLoai": "390910 (Nhựa ure; nhựa thioure), 390920 (Nhựa melamin), 39093 (Nhựa amino khác), 390950 (Các polyurethan)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "Nhựa phenolic này có phải là hợp chất dùng để đúc trừ phenol formaldehyt (3909.40.10) hay là loại khác (3909.40.90)?",
+   "thieu": "Công dụng (hợp chất dùng để đúc hay không) và thành phần hóa học cụ thể (có phải phenol formaldehyt không)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3911:ct:5#các polyme với các nhóm isocyanate, chưa",
+   "ketQua": "DUNG_HOI",
+   "ma": "3911",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3911",
+     "trich": "(4) Các polyme với các nhóm isocyanate, chưa được chi tiết hay ghi ở nơi khác, chẳng hạn như:",
+     "daLoai": "39.09 (MDI thô thuộc 3909.31 và polyurethan thuộc 3909.50)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh, thỏa mãn Chú giải 3 Chương 39"
+   ],
+   "cauHoi": "Tên và cấu tạo hóa học cụ thể của polyme chứa nhóm isocyanate là gì (ví dụ polyurea hay polyisocyanurate từ HDI, số đơn vị monome trung bình), để xác định thuộc 3911.90.00 hay nhóm 39.09?",
+   "thieu": "Tên polyme cụ thể, cấu tạo hóa học và số đơn vị monome trung bình (mô tả bị cắt ở 'chẳng hạn như')"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3912:ct:12#cellulose acetate butyrate và cellulose ",
+   "ketQua": "DUNG_HOI",
+   "ma": "391290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3912",
+     "trich": "(3) Cellulose acetate butyrate và cellulose propionate. Đây là các este cellulose tạo thành các plastic có đặc tính chung giống nhau như các chất tạo ra bởi cellulose acetate.",
+     "daLoai": "39.16-39.21 (dạng tấm, phiến, thanh, que, ống)"
+    },
+    {
+     "bac": 6,
+     "chon": "391290",
+     "trich": "- Loại khác:",
+     "daLoai": "39121 (Các axetat xenlulo), 391220 (Các nitrat xenlulo), 39123 (Các ete xenlulo)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "Cellulose acetate butyrate hoặc cellulose propionate ở dạng hạt (3912.90.20) hay dạng nguyên sinh khác như bột, vẩy, lỏng (3912.90.90)?",
+   "thieu": "Dạng vật lý (dạng hạt hay dạng nguyên sinh khác)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3912:ct:13#các ete cellulose",
+   "ketQua": "DUNG_HOI",
+   "ma": "3912",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3912",
+     "trich": "(4) Các ete cellulose. Quan trọng nhất là carboxymethyl cellulose, methyl cellulose, và hydroxyethyl cellulose. Chúng tan trong nước và được sử dụng như chất làm đặc hoặc như các loại keo",
+     "daLoai": "35.06 (keo dán đóng gói bán lẻ), 39.16-39.21 (dạng tấm, phiến, thanh, que, ống)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "Đây là loại ete xenlulo nào: carboxymethylcellulose và các muối của nó (3912.31.00) hay ete xenlulo khác như methyl cellulose, hydroxyethyl cellulose, ethyl cellulose (3912.39.00)?",
+   "thieu": "Tên hóa học cụ thể của ete cellulose"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3912:ct:8#các axetat xenlulo",
+   "ketQua": "DUNG_HOI",
+   "ma": "3912",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3912",
+     "trich": "(1) Các axetat xenlulo. Các chất này được điều chế bằng cách xử lý cellulose (thường là các xơ bông cotton hoặc các loại bột giấy gỗ hóa học hòa tan) bằng acetic anhydride và axit acetic với sự có mặt của một chất xúc tác (ví dụ, axit sulphuric).",
+     "daLoai": "39.16, 39.17, 39.20, 39.21 (dạng tấm, màng, que, ống)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "Axetat xenlulo này ở trạng thái chưa hóa dẻo (3912.11.00) hay đã hóa dẻo (3912.12.00)?",
+   "thieu": "Tình trạng hóa dẻo (chưa hóa dẻo hay đã hóa dẻo)"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3912:ct:9#các nitrate xenlulo (nitrocellulose)",
+   "ketQua": "DUNG_HOI",
+   "ma": "391220",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3912",
+     "trich": "(2) Các nitrate xenlulo (nitrocellulose). Các sản phẩm này được điều chế bởi quá trình xử lý cellulose (thường là xơ bông coton) bằng hỗn hợp axit nitric và axit sulphuric.",
+     "daLoai": "39.16, 39.17, 39.20, 39.21 (celluloid dạng tấm, màng, que hoặc ống)"
+    },
+    {
+     "bac": 6,
+     "chon": "391220",
+     "trich": "- Các nitrat xenlulo (bao gồm cả dung dịch dạng keo):",
+     "daLoai": "39121 (Các axetat xenlulo), 39123 (Các ete xenlulo), 391290 (Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh (kể cả dung dịch dạng keo)"
+   ],
+   "cauHoi": "Nitrat xenlulo này đã hóa dẻo (3912.20.20) hay chưa hóa dẻo; nếu chưa hóa dẻo thì có ngâm nước (3912.20.11), ngâm cồn (3912.20.12) hay loại khác (3912.20.19)?",
+   "thieu": "Tình trạng hóa dẻo và dung môi ngâm ẩm (nước, cồn hay không)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3913:ct:10#các chất dẫn xuất hóa học của cao su tự ",
+   "ketQua": "CHOT_8",
+   "ma": "39139020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3913",
+     "trich": "(3) Các chất dẫn xuất hóa học của cao su tự nhiên",
+     "daLoai": "39.16-39.21 (dạng tấm, phiến, thanh, que, ống)"
+    },
+    {
+     "bac": 6,
+     "chon": "391390",
+     "trich": "- Loại khác:",
+     "daLoai": "391310 (Axit alginic, các muối và este của nó)"
+    },
+    {
+     "bac": 8,
+     "chon": "39139020",
+     "trich": "- - Các dẫn xuất hóa học của cao su tự nhiên",
+     "daLoai": "39139010 (Các protein đã làm cứng), 39139030 (Các polyme từ tinh bột), 39139090 (Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3913:ct:17#dextran, glycogen (“tinh bột động vật”) ",
+   "ketQua": "CHOT_8",
+   "ma": "39139090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3913",
+     "trich": "(4) Dextran, glycogen (“tinh bột động vật”) và chitin và các plastic được sản xuất từ lignin",
+     "daLoai": "35.05 (các hợp chất ete và este của tinh bột), 38.06 (colophan và dẫn xuất)"
+    },
+    {
+     "bac": 6,
+     "chon": "391390",
+     "trich": "- Loại khác:",
+     "daLoai": "391310 (Axit alginic, các muối và este của nó)"
+    },
+    {
+     "bac": 8,
+     "chon": "39139090",
+     "trich": "- - Loại khác",
+     "daLoai": "39139010 (Các protein đã làm cứng), 39139020 (Các dẫn xuất hóa học của cao su tự nhiên), 39139030 (Các polyme từ tinh bột)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39",
+    "không phải polyme tách từ tinh bột thực vật (amylopectin, amylose thuộc 3913.90.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3913:ct:2#axit alginic, các muối và este của nó",
+   "ketQua": "CHOT_8",
+   "ma": "39131000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3913",
+     "trich": "(1) Axit alginic, các muối và este của nó",
+     "daLoai": "13.02 (chất nhầy thực vật chưa biến đổi), 38.21 (môi trường nuôi cấy điều chế)"
+    },
+    {
+     "bac": 6,
+     "chon": "391310",
+     "trich": "- Axit alginic, các muối và este của nó",
+     "daLoai": "391390 (Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39131000",
+     "trich": "- Axit alginic, các muối và este của nó",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3913:ct:7#các protein đã làm cứng",
+   "ketQua": "CHOT_8",
+   "ma": "39139010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3913",
+     "trich": "(2) Các protein đã làm cứng",
+     "daLoai": "39.16, 39.17, 39.20, 39.21 (dạng tấm, que hoặc ống)"
+    },
+    {
+     "bac": 6,
+     "chon": "391390",
+     "trich": "- Loại khác:",
+     "daLoai": "391310 (Axit alginic, các muối và este của nó)"
+    },
+    {
+     "bac": 8,
+     "chon": "39139010",
+     "trich": "- - Các protein đã làm cứng",
+     "daLoai": "39139020 (Các dẫn xuất hóa học của cao su tự nhiên), 39139030 (Các polyme từ tinh bột), 39139090 (Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 6 Chương 39"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3926:ct:11#các cột trao đổi ion được nạp bằng polym",
+   "ketQua": "DUNG_HOI",
+   "ma": "392690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(8) Các cột trao đổi ion được nạp bằng polyme thuộc nhóm 39.14.",
+     "daLoai": "39.14 (chất trao đổi ion dạng nguyên sinh chưa nạp vào cột)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    }
+   ],
+   "giaDinh": [
+    "vỏ cột bằng plastic nạp chất trao đổi ion thuộc nhóm 39.14",
+    "không phải bộ phận gắn liền máy lọc công nghiệp thuộc Chương 84"
+   ],
+   "cauHoi": "Cột trao đổi ion bằng plastic này thuộc loại chuyên dùng cho công nghiệp (3926.90.59) hay dùng cho phòng thí nghiệm, y tế hoặc mục đích khác (3926.90.99)?",
+   "thieu": "Mục đích sử dụng cụ thể (dùng cho công nghiệp hay phòng thí nghiệm/y tế/khác)"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3926:ct:14#bao cao su tránh thai (phòng ngừa)",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "40.14 (bao tránh thai bằng cao su lưu hóa)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic (không phải bằng cao su thuộc nhóm 40.14)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3926:ct:14#núm vú giả (hoặc “núm vú của em bé“)",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "39.24 (núm vú của bình trẻ em, miếng bảo vệ đầu ngực, núm trợ ti), 40.14 (núm vú bằng cao su)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic, không phải núm vú của bình cho trẻ em ăn thuộc nhóm 39.24 hay bằng cao su thuộc nhóm 40.14"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3926:ct:14#túi chườm nước đá",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "40.14 (túi chườm đá bằng cao su lưu hóa)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic (không phải bằng cao su thuộc nhóm 40.14)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3926:ct:14#túi thụt, rửa và các phụ kiện cho chúng",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "40.14 (bằng cao su), Chương 90 (dụng cụ y tế thuộc 90.18)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic, không phải sản phẩm vệ sinh bằng cao su (40.14) hay dụng cụ y khoa thuộc nhóm 90.18"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3926:ct:14#vòng tránh thai",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "Chương 30 (chứa dược chất), Chương 90 (dụng cụ y tế thuộc 90.18)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic đơn thuần (như pessary/vòng đặt bằng plastic), không chứa dược chất và không phải dụng cụ y khoa thuộc nhóm 90.18"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:3926:ct:14#đệm điều dưỡng",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "40.14 (đệm điều dưỡng bằng cao su), 94.04 (đệm giường thông thường)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic dùng cho mục đích y tế/điều dưỡng"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:3926:ct:14#ống của ống tiêm",
+   "ketQua": "CHOT_8",
+   "ma": "39269039",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "3926",
+     "trich": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm.",
+     "daLoai": "Chương 90 (ống tiêm hoàn chỉnh thuộc 90.18)"
+    },
+    {
+     "bac": 6,
+     "chon": "392690",
+     "trich": "- Loại khác:",
+     "daLoai": "392610 (Đồ dùng văn phòng/trường học), 392620 (Hàng may mặc và phụ trợ), 392630 (Phụ kiện lắp đồ nội thất/thân xe), 392640 (Tượng nhỏ và đồ trang trí khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "39269039",
+     "trich": "- - - Loại khác",
+     "daLoai": "39269010 (Phao), 39269020 (Quạt/màn che kéo tay), 3926904 (Thiết bị an toàn), 3926905 (Sản phẩm công nghiệp), 39269060 (Dụng cụ gia cầm ăn), 3926908 (Thẻ nữ trang/chuỗi hạt/phom giày), 3926909 (Loại khác); trong 3926903: 39269032 (Khuôn plastic lấy dấu răng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng plastic, là bộ phận vỏ ống tách rời chưa lắp thành ống tiêm thuộc nhóm 90.18"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

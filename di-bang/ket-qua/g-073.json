@@ -1,0 +1,177 @@
+{
+ "goi": "g-073",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2933:ct:78#β-methylindode (skatole)", "ketQua": "CHOT_8", "ma": "29339990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293399", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29337; cùng cấp 2 gạch dưới 29339 loại 293391 và Azinphos-methyl (293392)."},
+    {"bac": 8, "chon": "29339990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293399 loại Mebendazole và parbendazole (29339910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2933:ct:79#mercaptobenziminazole", "ketQua": "CHOT_8", "ma": "29339990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293399", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29337; cùng cấp 2 gạch dưới 29339 loại 293391 và 293392."},
+    {"bac": 8, "chon": "29339990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293399 loại Mebendazole và parbendazole (29339910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2933:ct:80#phthalhydrazide (hydrazide của axit phth", "ketQua": "CHOT_8", "ma": "29339990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293399", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29337; cùng cấp 2 gạch dưới 29339 loại 293391 và 293392."},
+    {"bac": 8, "chon": "29339990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293399 loại Mebendazole và parbendazole (29339910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2933:ct:81#ethyleneimine (aziridine) và dẫn xuất th", "ketQua": "CHOT_8", "ma": "29339990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293399", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29337; cùng cấp 2 gạch dưới 29339 loại 293391 và 293392."},
+    {"bac": 8, "chon": "29339990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293399 loại Mebendazole và parbendazole (29339910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2933:ct:82#porphyrins (dẫn xuất của porphine)", "ketQua": "CHOT_8", "ma": "29339990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không phải porphyrine dạng alkaloid thuộc nhóm 29.39."},
+    {"bac": 6, "chon": "293399", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29337; cùng cấp 2 gạch dưới 29339 loại 293391 và 293392."},
+    {"bac": 8, "chon": "29339990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293399 loại Mebendazole và parbendazole (29339910)."}
+   ],
+   "giaDinh": ["không phải porphyrine dạng alkaloid (nhóm 29.39)"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2934:ct:10#dibenzothiazolyl disulphua", "ketQua": "CHOT_8", "ma": "29342000",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc các mục loại trừ (thủy ngân nucleat 28.52, polymer mạch vòng của thioaldehyt 29.30)."},
+    {"bac": 6, "chon": "293420", "trich": "- Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm", "daLoai": "Cùng cấp 1 gạch loại 293410 (vòng thiazol), 293430 (phenothiazin), 29349 (Loại khác)."},
+    {"bac": 8, "chon": "29342000", "trich": "- Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293420."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2934:ct:12#dehydrothio-p-toluidine (4-(6-methyl-1,3", "ketQua": "CHOT_8", "ma": "29342000",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293420", "trich": "- Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm", "daLoai": "Cùng cấp 1 gạch loại 293410, 293430 và 29349."},
+    {"bac": 8, "chon": "29342000", "trich": "- Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293420."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2934:ct:18#sultones*", "ketQua": "CHOT_8", "ma": "29349920",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349920", "trich": "- - - Sultones; sultams; diltiazem", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910, 29349930, 29349940, 29349950, 29349990."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2934:ct:22#sultams*", "ketQua": "CHOT_8", "ma": "29349920",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349920", "trich": "- - - Sultones; sultams; diltiazem", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910, 29349930, 29349940, 29349950, 29349990."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2934:ct:23#thiophen", "ketQua": "CHOT_8", "ma": "29349990",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910, 29349920, 29349930, 29349940, 29349950."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2934:ct:24#furazolidone (inn) (3-(5-nitrofurfurylid", "ketQua": "CHOT_8", "ma": "29349990",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910, 29349920, 29349930, 29349940, 29349950."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2934:ct:25#adenosine tri- hoặc pyrophosphoric axit", "ketQua": "CHOT_8", "ma": "29349990",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910 (axit nucleic), 29349920, 29349930, 29349940, 29349950."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2934:ct:26#3-methyl-6,7-methylenedioxy-1-(3,4-methy", "ketQua": "CHOT_8", "ma": "29349990",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910-29349950."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2934:ct:27#3-methyl-6,7-methylenedioxy-1-(3,4-methy", "ketQua": "CHOT_8", "ma": "29349990",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293499", "trich": "- - Loại khác:", "daLoai": "Loại 293410, 293420, 293430; cùng cấp 2 gạch dưới 29349 loại 293491 và 293492."},
+    {"bac": 8, "chon": "29349990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293499 loại 29349910-29349950."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2934:ct:28#các dẫn xuất của fentanyl bao gồm", "ketQua": "DUNG_HOI", "ma": "2934",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "Các dẫn xuất của fentanyl chứa trong cấu trúc của chúng các hợp chất dị vòng chỉ có dị tố nitơ, bị loại trừ (nhóm 2933).", "daLoai": "Cần biết tên chất cụ thể để phân biệt sufentanil (INN) (29349100), các fentanyl khác có vòng O/S (29349200), hay loại chỉ có dị tố nitơ thuộc nhóm 29.33."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là sufentanil (INN) (29349100), dẫn xuất fentanyl khác có dị vòng oxy/lưu huỳnh (29349200), hay dẫn xuất chỉ có dị tố nitơ (nhóm 29.33)?", "thieu": "Tên hóa chất cụ thể và cấu trúc dị vòng của dẫn xuất fentanyl"},
+  {"stt": 16, "id": "nhom:2934:ct:9#mercaptobenzothiazol", "ketQua": "CHOT_8", "ma": "29342000",
+   "vet": [
+    {"bac": 4, "chon": "2934", "trich": "2934 Các axit nucleic và muối của chúng, đã hoặc chưa xác định về mặt hóa học; hợp chất dị vòng khác", "daLoai": "Không thuộc mục loại trừ của nhóm 29.34."},
+    {"bac": 6, "chon": "293420", "trich": "- Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm", "daLoai": "Cùng cấp 1 gạch loại 293410, 293430 và 29349."},
+    {"bac": 8, "chon": "29342000", "trich": "- Hợp chất có chứa trong cấu trúc 1 hệ vòng benzothiazol (đã hoặc chưa hydro hóa), chưa ngưng tụ thêm", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293420."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2935:ct:10#sulphapyridine (inn) hoặc p-aminobenzene", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams (liên kết S-N nằm trọn trong vòng) thuộc nhóm 29.34."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510, 293520, 293530, 293540 và 293550 (các perfluorooctane sulphonamide)."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2935:ct:11#sulphadiazine (inn) hoặc p-aminobenzenes", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams thuộc nhóm 29.34."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:2935:ct:12#sulphamerazine (inn) hoặc p- aminobenzen", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams thuộc nhóm 29.34."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:2935:ct:13#sulphathiourea (inn) hoặc p-aminobenzene", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams thuộc nhóm 29.34."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:2935:ct:14#sulphathiazole (inn) hoặc p-aminobenzene", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams thuộc nhóm 29.34."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:2935:ct:15#6- chloro-3,4-dihydro-7-sulphamoylbenzo-", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Có nhóm sulphamoyl ngoài vòng nên không bị loại sang nhóm 29.34 (sultams)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2935:ct:15#“chloro­thiazide” hoặc 6-chloro-7-sulpha", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Có nhóm sulphamoyl ngoài vòng nên không bị loại sang nhóm 29.34 (sultams)."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2935:ct:3#n-alkylperfluorooctane sulphonamides", "ketQua": "DUNG_HOI", "ma": "2935",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Là nhóm chung bao gồm nhiều chất cụ thể ở các phân nhóm 293510, 293520, 293530, 293540 và 293550."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là N-methylperfluorooctane sulphonamide (293510), N-ethylperfluorooctane sulphonamide (293520), N-ethyl-N-(2-hydroxyethyl)... (293530), N-(2-hydroxyethyl)-N-methyl... (293540) hay loại khác (293550)?", "thieu": "Tên hóa chất cụ thể của N-alkylperfluorooctane sulphonamide"},
+  {"stt": 25, "id": "nhom:2935:ct:4#o-toluenesulphonamide", "ketQua": "CHOT_8", "ma": "29359000",
+   "vet": [
+    {"bac": 4, "chon": "2935", "trich": "2935 Sulphonamides", "daLoai": "Không phải sultams thuộc nhóm 29.34."},
+    {"bac": 6, "chon": "293590", "trich": "- Loại khác", "daLoai": "Cùng cấp 1 gạch loại 293510 đến 293550."},
+    {"bac": 8, "chon": "29359000", "trich": "- Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293590."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

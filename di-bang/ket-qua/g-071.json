@@ -1,0 +1,173 @@
+{
+ "goi": "g-071",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:2932:ct:4#tetrahydrofuran", "ketQua": "CHOT_8", "ma": "29321100",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các nhóm loại trừ (a) xeton peroxit (29.09), (b) epoxit vòng 3 cạnh (29.10), (c) polyme vòng aldehyt (29.12)/thioaldehyt (29.30), (d) anhydrit/este vòng axit đa chức (29.17)."},
+    {"bac": 6, "chon": "293211", "trich": "- Hợp chất có chứa một vòng furan chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc: 293211 - - Tetrahydrofuran", "daLoai": "Loại - Lactones: (293220), - Loại khác: (29329); cùng cấp 2 gạch loại 2-Furaldehyde (293212), Furfuryl alcohol (293213), Sucralose (293214), Loại khác (293219)."},
+    {"bac": 8, "chon": "29321100", "trich": "- - Tetrahydrofuran", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293211."}
+   ],
+   "giaDinh": ["hợp chất hữu cơ tinh khiết theo Chú giải 1 Chương 29"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:2932:ct:43#benzofuran (courmarone)", "ketQua": "CHOT_8", "ma": "29329900",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc nhóm loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293299", "trich": "- - Loại khác", "daLoai": "Loại vòng furan chưa ngưng tụ (29321) và lactones (293220); cùng cấp 2 gạch dưới 29329 loại Isosafrole (293291), 1-(1,3-Benzodioxol-5-yl)propan-2-one (293292), Piperonal (293293), Safrole (293294), Tetrahydrocannabinols (293295), Carbofuran (293296)."},
+    {"bac": 8, "chon": "29329900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293299."}
+   ],
+   "giaDinh": ["hợp chất hữu cơ tinh khiết theo Chú giải 1 Chương 29"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:2932:ct:44#1,3-dioxolan", "ketQua": "CHOT_8", "ma": "29329900",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293299", "trich": "- - Loại khác", "daLoai": "Loại vòng furan chưa ngưng tụ (29321) và lactones (293220); cùng cấp 2 gạch loại 293291 đến 293296."},
+    {"bac": 8, "chon": "29329900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293299."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 4, "id": "nhom:2932:ct:45#1,4-dioxan (diethylene dioxide), được dù", "ketQua": "CHOT_8", "ma": "29329900",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293299", "trich": "- - Loại khác", "daLoai": "Loại vòng furan chưa ngưng tụ (29321) và lactones (293220); cùng cấp 2 gạch loại 293291 đến 293296."},
+    {"bac": 8, "chon": "29329900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293299."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:2932:ct:46#1,3-dioxan", "ketQua": "CHOT_8", "ma": "29329900",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293299", "trich": "- - Loại khác", "daLoai": "Loại vòng furan chưa ngưng tụ (29321) và lactones (293220); cùng cấp 2 gạch loại 293291 đến 293296."},
+    {"bac": 8, "chon": "29329900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293299."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:2932:ct:47#safrole*", "ketQua": "CHOT_8", "ma": "29329400",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293294", "trich": "- - Safrole", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại Isosafrole (293291), 293292, Piperonal (293293), Tetrahydrocannabinols (293295), Carbofuran (293296), Loại khác (293299)."},
+    {"bac": 8, "chon": "29329400", "trich": "- - Safrole", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293294."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:2932:ct:48#isosafrole", "ketQua": "CHOT_8", "ma": "29329100",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293291", "trich": "- - Isosafrole", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại 293292 đến 293299."},
+    {"bac": 8, "chon": "29329100", "trich": "- - Isosafrole", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293291."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:2932:ct:49#tetrahydrocannabinols", "ketQua": "CHOT_8", "ma": "29329500",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293295", "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại 293291-293294, Carbofuran (293296), Loại khác (293299)."},
+    {"bac": 8, "chon": "29329500", "trich": "- - Tetrahydrocannabinols (tất cả các đồng phân)", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293295."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:2932:ct:5#2- furaldehyt (furfural)*", "ketQua": "CHOT_8", "ma": "29321200",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293212", "trich": "- - 2-Furaldehyde (furfuraldehyde)", "daLoai": "Loại 293220 và 29329; cùng cấp 2 gạch dưới 29321 loại Tetrahydrofuran (293211), Furfuryl alcohol (293213), Sucralose (293214), Loại khác (293219)."},
+    {"bac": 8, "chon": "29321200", "trich": "- - 2-Furaldehyde (furfuraldehyde)", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293212."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:2932:ct:50#piperonal (pipernonyladehyde hoặc heliot", "ketQua": "CHOT_8", "ma": "29329300",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293293", "trich": "- - Piperonal", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại 293291, 293292, 293294-293299."},
+    {"bac": 8, "chon": "29329300", "trich": "- - Piperonal", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293293."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:2932:ct:51#piperonylic axit", "ketQua": "CHOT_8", "ma": "29329900",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293299", "trich": "- - Loại khác", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại 293291-293296."},
+    {"bac": 8, "chon": "29329900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293299."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:2932:ct:52#1-(1,3-benzodioxol-5-yl)propan-2-one (3,", "ketQua": "CHOT_8", "ma": "29329200",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293292", "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại 293291, 293293-293299."},
+    {"bac": 8, "chon": "29329200", "trich": "- - 1-(1,3-Benzodioxol-5-yl)propan-2-one", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293292."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:2932:ct:53#carbofuran (iso)", "ketQua": "CHOT_8", "ma": "29329600",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293296", "trich": "- - Carbofuran (ISO)", "daLoai": "Loại 29321 và 293220; cùng cấp 2 gạch dưới 29329 loại 293291-293295 và 293299."},
+    {"bac": 8, "chon": "29329600", "trich": "- - Carbofuran (ISO)", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293296."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:2932:ct:6#rượu furfuryl*", "ketQua": "CHOT_8", "ma": "29321300",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293213", "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol", "daLoai": "Loại 293220 và 29329; cùng cấp 2 gạch dưới 29321 loại 293211, 293212, 293214, 293219."},
+    {"bac": 8, "chon": "29321300", "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293213."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:2932:ct:7#tetrahydrofurfuryl alcohol", "ketQua": "CHOT_8", "ma": "29321300",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293213", "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol", "daLoai": "Loại 293220 và 29329; cùng cấp 2 gạch dưới 29321 loại 293211, 293212, 293214, 293219."},
+    {"bac": 8, "chon": "29321300", "trich": "- - Furfuryl alcohol và tetrahydrofurfuryl alcohol", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293213."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:2932:ct:9#furan", "ketQua": "CHOT_8", "ma": "29321900",
+   "vet": [
+    {"bac": 4, "chon": "2932", "trich": "2932 Hợp chất dị vòng chỉ chứa (các) dị tố oxy", "daLoai": "Không thuộc các mục loại trừ (a)-(d) của nhóm 29.32."},
+    {"bac": 6, "chon": "293219", "trich": "- - Loại khác", "daLoai": "Loại 293220 và 29329; cùng cấp 2 gạch dưới 29321 loại Tetrahydrofuran (293211), 2-Furaldehyde (293212), Furfuryl/tetrahydrofurfuryl alcohol (293213), Sucralose (293214)."},
+    {"bac": 8, "chon": "29321900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293219."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:2933:ct:10#lysidine", "ketQua": "CHOT_8", "ma": "29332900",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không phải imit của axit đa chức hay các nhóm loại trừ khác."},
+    {"bac": 6, "chon": "293329", "trich": "- Hợp chất có chứa một vòng imidazol chưa ngưng tụ (đã hoặc chưa hydro hóa) trong cấu trúc: 293321 - - Hydantoin và các dẫn xuất của nó 29332100 - - Hydantoin và các dẫn xuất của nó 293329 - - Loại khác", "daLoai": "Loại 29331, 29333-29339; cùng cấp 2 gạch dưới 29332 loại Hydantoin và các dẫn xuất của nó (293321)."},
+    {"bac": 8, "chon": "29332900", "trich": "- - Loại khác", "daLoai": "Không có phân nhóm 8 số khác cùng cấp dưới 293329."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:2933:ct:13#pyridin", "ketQua": "DUNG_HOI", "ma": "2933",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "Để phân loại vào nhóm này, pyrindin phải có độ tinh khiết từ 95% trở lên tính theo trọng lượng. Pyridin có độ tinh khiết thấp hơn được loại trừ (nhóm 27.07).", "daLoai": "Cần xác định độ tinh khiết theo trọng lượng để loại trừ nhóm 27.07."}
+   ],
+   "giaDinh": [], "cauHoi": "Pyridin có độ tinh khiết từ 95% trở lên tính theo trọng lượng hay thấp hơn 95% (thuộc nhóm 27.07)?", "thieu": "Độ tinh khiết tính theo trọng lượng của pyridin"},
+  {"stt": 19, "id": "nhom:2933:ct:15#ngoài những đề cập khác, dẫn xuất của py", "ketQua": "DUNG_HOI", "ma": "2933",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Đây là dòng dẫn nhập chung; một số dẫn xuất độ tinh khiết <90% thuộc nhóm 27.07 hoặc axit nicotinic thuộc nhóm 29.36."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là dẫn xuất pyridin nào (tên hóa chất, độ tinh khiết và công dụng)?", "thieu": "Tên hóa chất cụ thể và độ tinh khiết của dẫn xuất pyridin"},
+  {"stt": 20, "id": "nhom:2933:ct:23#các dẫn xuất piperidin, bao gồm", "ketQua": "DUNG_HOI", "ma": "2933",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Đây là dòng dẫn nhập chung cho nhiều dẫn xuất piperidin có mã 6 số khác nhau (293333, 293334, 293336, 293337, 293339) hoặc loại trừ sang nhóm 29.34."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể là dẫn xuất piperidin nào (tên hóa chất và cấu trúc vòng dị tố kèm theo)?", "thieu": "Tên hóa chất cụ thể của dẫn xuất piperidin"},
+  {"stt": 21, "id": "nhom:2933:ct:28#fenlanyl (inn)*", "ketQua": "DUNG_HOI", "ma": "2933",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "(4) Fenlanyl (INN)*. Đây là một phenylpiperidine, opioid tổng hợp, có đặc tính giảm đau và gây mê. Nó cũng bị dùng như thuốc gây nghiện.", "daLoai": "Chú giải ghi tên là Fenlanyl (INN)* (khác chính tả với fentanyl (INN) ở 29333300) và chưa rõ có phải dẫn xuất hoặc dạng đã bào chế thuốc gây mê (nhóm 30.03/30.04) hay không."}
+   ],
+   "giaDinh": [], "cauHoi": "Mặt hàng cụ thể có phải là hoạt chất fentanyl (INN) nguyên chất (29333300) hay dẫn xuất khác của fentanyl (29333400 / 29.34), và đã bào chế thành thuốc chưa?", "thieu": "Tên hóa chất chính xác (fentanyl hay dẫn xuất) và dạng nguyên chất hay chế phẩm"},
+  {"stt": 22, "id": "nhom:2933:ct:34#methylquinolin", "ketQua": "CHOT_8", "ma": "29334990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293349", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29333, 29335-29339; cùng cấp 2 gạch dưới 29334 loại Levorphanol (INN) và muối của nó (293341)."},
+    {"bac": 8, "chon": "29334990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293349 loại Dextromethorphan (29334910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:2933:ct:35#isobutylquinolin", "ketQua": "CHOT_8", "ma": "29334990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293349", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29333, 29335-29339; cùng cấp 2 gạch dưới 29334 loại 293341."},
+    {"bac": 8, "chon": "29334990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293349 loại Dextromethorphan (29334910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:2933:ct:36#isopropylquinolin", "ketQua": "CHOT_8", "ma": "29334990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293349", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29333, 29335-29339; cùng cấp 2 gạch dưới 29334 loại 293341."},
+    {"bac": 8, "chon": "29334990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293349 loại Dextromethorphan (29334910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:2933:ct:37#tetrahydromethylquinolin*", "ketQua": "CHOT_8", "ma": "29334990",
+   "vet": [
+    {"bac": 4, "chon": "2933", "trich": "2933 Hợp chất dị vòng chỉ chứa (các) dị tố ni tơ", "daLoai": "Không thuộc các mục loại trừ của nhóm 29.33."},
+    {"bac": 6, "chon": "293349", "trich": "- - Loại khác:", "daLoai": "Loại 29331-29333, 29335-29339; cùng cấp 2 gạch dưới 29334 loại 293341."},
+    {"bac": 8, "chon": "29334990", "trich": "- - - Loại khác", "daLoai": "Cùng cấp 3 gạch dưới 293349 loại Dextromethorphan (29334910)."}
+   ],
+   "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}

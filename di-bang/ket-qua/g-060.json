@@ -1,0 +1,735 @@
+{
+ "goi": "g-060",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2915:ct:10#metyl format (hcooch3)",
+   "ketQua": "CHOT_8",
+   "ma": "29151300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (I)(c)(1) gọi đích danh metyl format (HCOOCH3)."
+    },
+    {
+     "bac": 6,
+     "chon": "291513",
+     "trich": "- - Este của axit formic",
+     "daLoai": "Ở bậc 1 gạch chọn 29151 '- Axit formic, muối và este của nó:'; ở bậc 2 gạch khớp trực tiếp 291513 (loại 291511 axit formic, 291512 muối)."
+    },
+    {
+     "bac": 8,
+     "chon": "29151300",
+     "trich": "- - Este của axit formic",
+     "daLoai": "Phân nhóm 2915.13 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2915:ct:11#etyl format (hcooc2h5)",
+   "ketQua": "CHOT_8",
+   "ma": "29151300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (I)(c)(2) gọi đích danh etyl format (HCOOC2H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "291513",
+     "trich": "- - Este của axit formic",
+     "daLoai": "Ở bậc 1 gạch chọn 29151 '- Axit formic, muối và este của nó:'; ở bậc 2 gạch khớp trực tiếp 291513."
+    },
+    {
+     "bac": 8,
+     "chon": "29151300",
+     "trich": "- - Este của axit formic",
+     "daLoai": "Phân nhóm 2915.13 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2915:ct:17#natri axetat (ch3coona)",
+   "ketQua": "CHOT_8",
+   "ma": "29152910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(1) gọi đích danh natri axetat (CH3COONa)."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152 '- Axit axetic và muối của nó; anhydrit axetic:'; ở bậc 2 gạch loại 291521 (Axit axetic) và 291524 (Anhydrit axetic)."
+    },
+    {
+     "bac": 8,
+     "chon": "29152910",
+     "trich": "- - - Natri axetat; các coban axetat",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 khớp trực tiếp 29152910 (loại 29152990 Loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2915:ct:18#cobalt axetat ((ch3coo)2co)",
+   "ketQua": "CHOT_8",
+   "ma": "29152910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(2) gọi đích danh cobalt axetat ((CH3COO)2Co)."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521 (Axit axetic) và 291524 (Anhydrit axetic)."
+    },
+    {
+     "bac": 8,
+     "chon": "29152910",
+     "trich": "- - - Natri axetat; các coban axetat",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 khớp trực tiếp 29152910."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2915:ct:19#canxi axetat ((ch3coo)2ca)",
+   "ketQua": "CHOT_8",
+   "ma": "29152990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(3) gọi đích danh canxi axetat ((CH3COO)2Ca)."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521 (Axit axetic) và 291524 (Anhydrit axetic)."
+    },
+    {
+     "bac": 8,
+     "chon": "29152990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 loại 29152910 (Natri axetat; các coban axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2915:ct:20#đồng bazơ axetat (ch3coocuoh)",
+   "ketQua": "CHOT_8",
+   "ma": "29152990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(4) gọi đích danh đồng bazơ axetat (CH3COOCuOH)."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521 (Axit axetic), 291524 (Anhydrit axetic)."
+    },
+    {
+     "bac": 8,
+     "chon": "29152990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 loại 29152910 (Natri axetat; các coban axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2915:ct:21#axetat đồng trung tính ((ch3coo)2cu)",
+   "ketQua": "CHOT_8",
+   "ma": "29152990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(5) gọi đích danh axetat đồng trung tính ((CH3COO)2Cu)."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521, 291524."
+    },
+    {
+     "bac": 8,
+     "chon": "29152990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 loại 29152910 (Natri axetat; các coban axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2915:ct:22#axetat chì, dạng trung tính ((ch3",
+   "ketQua": "CHOT_8",
+   "ma": "29152990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(6) gọi đích danh axetat chì, dạng trung tính hoặc dạng bazơ."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521, 291524."
+    },
+    {
+     "bac": 8,
+     "chon": "29152990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 loại 29152910 (Natri axetat; các coban axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2915:ct:23#axetat của crom, nhôm và sắt, dùng như m",
+   "ketQua": "CHOT_8",
+   "ma": "29152990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(7) gọi đích danh axetat của crom, nhôm và sắt."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521, 291524."
+    },
+    {
+     "bac": 8,
+     "chon": "29152990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 loại 29152910 (Natri axetat; các coban axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2915:ct:23#lithi và kali axetat, dùng trong y học",
+   "ketQua": "CHOT_8",
+   "ma": "29152990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(b)(7) gọi đích danh lithi và kali axetat."
+    },
+    {
+     "bac": 6,
+     "chon": "291529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29152; ở bậc 2 gạch loại 291521, 291524."
+    },
+    {
+     "bac": 8,
+     "chon": "29152990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.29 loại 29152910 (Natri axetat; các coban axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2915:ct:25#metyl axetat (ch3cooch3)",
+   "ketQua": "CHOT_8",
+   "ma": "29153990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(1) gọi đích danh metyl axetat (CH3COOCH3)."
+    },
+    {
+     "bac": 6,
+     "chon": "291539",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29153 '- Este của axit axetic:'; ở bậc 2 gạch loại 291531 (Etyl axetat), 291532 (Vinyl axetat), 291533 (n-Butyl axetat), 291536 (Dinoseb(ISO) axetat)."
+    },
+    {
+     "bac": 8,
+     "chon": "29153990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.39 loại 29153910 (Isobutyl axetat) và 29153920 (2- Ethoxyetyl axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2915:ct:26#etyl axetat (ch3cooc2h5)",
+   "ketQua": "CHOT_8",
+   "ma": "29153100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(2) gọi đích danh etyl axetat (CH3COOC2H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "291531",
+     "trich": "- - Etyl axetat",
+     "daLoai": "Ở bậc 1 gạch chọn 29153 '- Este của axit axetic:'; ở bậc 2 gạch khớp trực tiếp 291531."
+    },
+    {
+     "bac": 8,
+     "chon": "29153100",
+     "trich": "- - Etyl axetat",
+     "daLoai": "Phân nhóm 2915.31 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2915:ct:27#vinyl axetat (ch3cooch = ch2)",
+   "ketQua": "CHOT_8",
+   "ma": "29153200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(3) gọi đích danh vinyl axetat (CH3COOCH = CH2)."
+    },
+    {
+     "bac": 6,
+     "chon": "291532",
+     "trich": "- - Vinyl axetat",
+     "daLoai": "Ở bậc 1 gạch chọn 29153 '- Este của axit axetic:'; ở bậc 2 gạch khớp trực tiếp 291532."
+    },
+    {
+     "bac": 8,
+     "chon": "29153200",
+     "trich": "- - Vinyl axetat",
+     "daLoai": "Phân nhóm 2915.32 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2915:ct:28#n -propyl và isopropyl axetat",
+   "ketQua": "CHOT_8",
+   "ma": "29153990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(4) gọi đích danh n -propyl và isopropyl axetat."
+    },
+    {
+     "bac": 6,
+     "chon": "291539",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29153 '- Este của axit axetic:'; ở bậc 2 gạch loại 291531 (Etyl axetat), 291532 (Vinyl axetat), 291533 (n-Butyl axetat), 291536 (Dinoseb(ISO) axetat)."
+    },
+    {
+     "bac": 8,
+     "chon": "29153990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.39 loại 29153910 (Isobutyl axetat) và 29153920 (2- Ethoxyetyl axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2915:ct:29#n -butyl axetat",
+   "ketQua": "CHOT_8",
+   "ma": "29153300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(5) gọi đích danh n -butyl axetat."
+    },
+    {
+     "bac": 6,
+     "chon": "291533",
+     "trich": "- - n-Butyl axetat",
+     "daLoai": "Ở bậc 1 gạch chọn 29153 '- Este của axit axetic:'; ở bậc 2 gạch khớp trực tiếp 291533."
+    },
+    {
+     "bac": 8,
+     "chon": "29153300",
+     "trich": "- - n-Butyl axetat",
+     "daLoai": "Phân nhóm 2915.33 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2915:ct:30#isobutyl axetat",
+   "ketQua": "CHOT_8",
+   "ma": "29153910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(6) gọi đích danh isobutyl axetat."
+    },
+    {
+     "bac": 6,
+     "chon": "291539",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29153 '- Este của axit axetic:'; ở bậc 2 gạch loại 291531, 291532, 291533, 291536."
+    },
+    {
+     "bac": 8,
+     "chon": "29153910",
+     "trich": "- - - Isobutyl axetat",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.39 khớp trực tiếp 29153910."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2915:ct:31#n-pentyl axetat (n-amyl axetat) và 3 - m",
+   "ketQua": "CHOT_8",
+   "ma": "29153990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(7) gọi đích danh n-pentyl axetat (n-amyl axetat) và 3 - metylbutyl axetat (iso-amyl axetat)."
+    },
+    {
+     "bac": 6,
+     "chon": "291539",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29153; ở bậc 2 gạch loại 291531, 291532, 291533, 291536."
+    },
+    {
+     "bac": 8,
+     "chon": "29153990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.39 loại 29153910 (Isobutyl axetat) và 29153920 (2- Ethoxyetyl axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2915:ct:32#2 - ethoxyethyl acetate",
+   "ketQua": "CHOT_8",
+   "ma": "29153920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(8) gọi đích danh 2 - ethoxyethyl acetate."
+    },
+    {
+     "bac": 6,
+     "chon": "291539",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29153; ở bậc 2 gạch loại 291531, 291532, 291533, 291536."
+    },
+    {
+     "bac": 8,
+     "chon": "29153920",
+     "trich": "- - - 2- Ethoxyetyl axetat",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.39 khớp trực tiếp 29153920."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2915:ct:34#glycerol axetat (mono-, di-, triacetin)",
+   "ketQua": "CHOT_8",
+   "ma": "29153990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (II)(c)(10) gọi đích danh glycerol axetat (mono-, di-, triacetin)."
+    },
+    {
+     "bac": 6,
+     "chon": "291539",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn 29153; ở bậc 2 gạch loại 291531, 291532, 291533, 291536."
+    },
+    {
+     "bac": 8,
+     "chon": "29153990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2915.39 loại 29153910 (Isobutyl axetat) và 29153920 (2- Ethoxyetyl axetat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2915:ct:5#natri format (hcoona)",
+   "ketQua": "CHOT_8",
+   "ma": "29151200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (I)(b)(1) gọi đích danh natri format (HCOONa)."
+    },
+    {
+     "bac": 6,
+     "chon": "291512",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Ở bậc 1 gạch chọn 29151 '- Axit formic, muối và este của nó:'; ở bậc 2 gạch khớp trực tiếp 291512 (loại 291511 axit formic, 291513 este)."
+    },
+    {
+     "bac": 8,
+     "chon": "29151200",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Phân nhóm 2915.12 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2915:ct:52#canxi palmitat, được dùng cho sản xuất n",
+   "ketQua": "CHOT_8",
+   "ma": "29157010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (VII)(b)(1) gọi đích danh canxi palmitat."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291570 (loại 29151..29156, 291590)."
+    },
+    {
+     "bac": 8,
+     "chon": "29157010",
+     "trich": "- - Axit palmitic, muối và este của nó",
+     "daLoai": "Ở bậc 2 gạch dưới 2915.70 khớp trực tiếp 29157010 (loại 29157020 Axit stearic, 29157030 Muối và este của axit stearic)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2915:ct:53#nhôm palmitat, dùng sản xuất vải dệt khô",
+   "ketQua": "CHOT_8",
+   "ma": "29157010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (VII)(b)(2) gọi đích danh nhôm palmitat."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291570."
+    },
+    {
+     "bac": 8,
+     "chon": "29157010",
+     "trich": "- - Axit palmitic, muối và este của nó",
+     "daLoai": "Ở bậc 2 gạch dưới 2915.70 khớp trực tiếp 29157010."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2915:ct:58#canxi stearat, dùng cho vải dệt không th",
+   "ketQua": "CHOT_8",
+   "ma": "29157030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (VIII)(b)(1) gọi đích danh canxi stearat."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291570."
+    },
+    {
+     "bac": 8,
+     "chon": "29157030",
+     "trich": "- - Muối và este của axit stearic",
+     "daLoai": "Ở bậc 2 gạch dưới 2915.70 khớp trực tiếp 29157030 (loại 29157010 Axit palmitic..., 29157020 Axit stearic)."
+    }
+   ],
+   "giaDinh": [
+    "muối của axit stearic đã xác định (không phải muối của axit stearic thô thuộc nhóm 34.01, 34.04 hoặc 38.24)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2915:ct:59#magiê stearat, dùng trong sản xuất vecni",
+   "ketQua": "CHOT_8",
+   "ma": "29157030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (VIII)(b)(2) gọi đích danh magiê stearat."
+    },
+    {
+     "bac": 6,
+     "chon": "291570",
+     "trich": "- Axit palmitic, axit stearic, muối và este của chúng:",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291570."
+    },
+    {
+     "bac": 8,
+     "chon": "29157030",
+     "trich": "- - Muối và este của axit stearic",
+     "daLoai": "Ở bậc 2 gạch dưới 2915.70 khớp trực tiếp 29157030."
+    }
+   ],
+   "giaDinh": [
+    "muối của axit stearic đã xác định (không phải muối của axit stearic thô thuộc nhóm 34.01, 34.04 hoặc 38.24)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2915:ct:6#canxi format ((hcooh)2ca)",
+   "ketQua": "CHOT_8",
+   "ma": "29151200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2915",
+     "trich": "Axit carboxylic đơn chức no mạch hở và các anhydrit, halogenua, peroxit và peroxyaxit của chúng; các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của các chất trên",
+     "daLoai": "Chú giải chi tiết 29.15 mục (I)(b)(2) gọi đích danh canxi format ((HCOOH)2Ca)."
+    },
+    {
+     "bac": 6,
+     "chon": "291512",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Ở bậc 1 gạch chọn 29151 '- Axit formic, muối và este của nó:'; ở bậc 2 gạch khớp trực tiếp 291512."
+    },
+    {
+     "bac": 8,
+     "chon": "29151200",
+     "trich": "- - Muối của axit formic",
+     "daLoai": "Phân nhóm 2915.12 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

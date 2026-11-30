@@ -1,0 +1,112 @@
+{
+ "goi": "g-087",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3206:ct:8#các thuốc màu dựa trên dioxit titan", "ketQua": "DUNG_HOI", "ma": "3206", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(1) Các thuốc màu dựa trên dioxit titan.", "daLoai": "Loại dioxit titan không xử lý bề mặt/không trộn (28.23) và loại dùng làm chất xúc tác/khác (38.15, 38.24); trong 32.06 cần biết hàm lượng TiO2 (>=80% thuộc 320611 hay <80% thuộc 320619) và dạng thuốc màu hay chế phẩm"}
+  ], "giaDinh": [], "cauHoi": "Hàm lượng dioxit titan tính theo trọng lượng khô có từ 80% trở lên không (320611 vs 320619), và hàng ở dạng thuốc màu hay chế phẩm phân tán?", "thieu": "Hàm lượng TiO2 (%) và trạng thái thuốc màu vs chế phẩm"},
+  {"stt": 2, "id": "nhom:3206:ct:9#thuốc màu dựa trên hợp chất crôm", "ketQua": "DUNG_HOI", "ma": "320620", "vet": [
+   {"bac": 4, "chon": "3206", "trich": "(2) Thuốc màu dựa trên hợp chất crôm.", "daLoai": "Loại hợp chất crom xác định riêng biệt Chương 28"},
+   {"bac": 6, "chon": "320620", "trich": "- Thuốc màu và các chế phẩm từ hợp chất crom:", "daLoai": "32061, 32064, 320650; ở bậc 8 cần phân biệt màu vàng/xanh crom, da cam/đỏ molybdat (32062010) và loại khác (32062090)"}
+  ], "giaDinh": [], "cauHoi": "Đây có phải màu vàng crom, màu xanh crom, màu da cam molybdat hoặc màu đỏ molybdat từ hợp chất crom (32062010) hay thuốc màu/chế phẩm hợp chất crom khác (32062090)?", "thieu": "Chủng loại màu hợp chất crom cụ thể"},
+  {"stt": 3, "id": "nhom:3208:ct:12#loại vecni được pha loãng tại thời điểm ", "ketQua": "DUNG_HOI", "ma": "3208", "vet": [
+   {"bac": 4, "chon": "3208", "trich": "(1) Loại vecni được pha loãng tại thời điểm sử dụng.", "daLoai": "Loại dung dịch Chú giải 4 thuần túy và vecni móng tay (33.04); trong 32.08 chưa rõ chất nền polyme (polyeste 320810, acrylic/vinyl 320820 hay loại khác 320890)"}
+  ], "giaDinh": [], "cauHoi": "Chất kết dính polyme nền của vecni này là polyeste (320810), polyme acrylic/vinyl (320820) hay loại polyme khác (320890), công dụng nha khoa hay chịu nhiệt >100°C?", "thieu": "Bản chất polyme tạo màng, khả năng chịu nhiệt và công dụng"},
+  {"stt": 4, "id": "nhom:3210:ct:11#các loại vecni lỏng không chứa dung môi,", "ketQua": "CHOT_8", "ma": "32100010", "vet": [
+   {"bac": 4, "chon": "3210", "trich": "(4) Các loại vecni lỏng không chứa dung môi, mà có thể bao gồm:", "daLoai": "Loại vecni polyme tổng hợp/biến tính có dung môi/nước (32.08, 32.09) và nhựa nguyên sinh chưa nhận dạng là vecni (Chương 39, 37.07 theo ct:15)"},
+   {"bac": 6, "chon": "321000", "trich": "Sơn và vecni khác (kể cả các loại men tráng (enamels), dầu bóng và màu keo); các loại thuốc màu nước đã pha chế dùng để hoàn thiện da", "daLoai": "Nhóm 32.10 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "32100010", "trich": "- Vecni (kể cả dầu bóng)", "daLoai": "32100020 (Màu keo), 32100030 (Thuốc màu nước hoàn thiện da), 3210009 (Loại khác)"}
+  ], "giaDinh": ["được nhận dạng rõ ràng để sử dụng hoàn toàn như vecni (ct:15)"], "cauHoi": "", "thieu": ""},
+  {"stt": 5, "id": "nhom:3210:ct:8#các loại vecni dầu mà trong đó tác nhân ", "ketQua": "CHOT_8", "ma": "32100010", "vet": [
+   {"bac": 4, "chon": "3210", "trich": "(1) Các loại vecni dầu mà trong đó tác nhân tạo màng là dầu khô (ví dụ: dầu lanh) hoặc hỗn hợp của dầu khô với nhựa cánh kiến đỏ, gôm tự nhiên hoặc nhựa tự nhiên.", "daLoai": "Loại sơn/vecni làm từ polyme tổng hợp hoặc polyme tự nhiên biến đổi hóa học (32.08, 32.09)"},
+   {"bac": 6, "chon": "321000", "trich": "Sơn và vecni khác (kể cả các loại men tráng (enamels), dầu bóng và màu keo); các loại thuốc màu nước đã pha chế dùng để hoàn thiện da", "daLoai": "Nhóm 32.10 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "32100010", "trich": "- Vecni (kể cả dầu bóng)", "daLoai": "32100020, 32100030, 3210009"}
+  ], "giaDinh": ["tác nhân tạo màng là dầu khô hoặc hỗn hợp dầu khô với nhựa/gôm tự nhiên"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:3214:ct:10#matít từ thủy tinh lỏng", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(4) Matít từ thủy tinh lỏng.", "daLoai": "Loại xi măng chịu lửa (38.16) và chất kết dính khuôn đúc (38.24)"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác: chất phủ bề mặt không chịu nhiệt dùng cho tường, sàn, trần)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": ["không phải vữa/xi măng chịu lửa (38.16)"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:3214:ct:11#matít từ oxy clorua kẽm", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(5) Matít từ oxy clorua kẽm.", "daLoai": "Loại xi măng nha khoa (30.06)"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": ["dùng làm matít bịt lỗ/nứt gỗ, gốm sứ, không phải xi măng nha khoa (30.06)"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:3214:ct:12#matít từ oxyclorua magiê", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(6) Matít từ oxyclorua magiê.", "daLoai": "Thuộc mục (I) Matít của nhóm 32.14"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:3214:ct:13#matít từ lưu huỳnh", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(7) Matít từ lưu huỳnh.", "daLoai": "Thuộc mục (I) Matít của nhóm 32.14"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:3214:ct:14#matít từ vữa (plaster)", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(8) Matít từ vữa (plaster).", "daLoai": "Loại vữa thông thường (25.20)"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:3214:ct:17#matít từ oxit kẽm và glycerol", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(10) Matít từ oxit kẽm và glycerol.", "daLoai": "Thuộc mục (I) Matít của nhóm 32.14"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:3214:ct:18#matít từ cao su", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(11) Matít từ cao su.", "daLoai": "Thuộc mục (I) Matít của nhóm 32.14"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:3214:ct:19#các loại matít dùng cho da", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(12) Các loại matít dùng cho da.", "daLoai": "Nêu đích danh trong mục (I) Matít của 32.14 (không có tác dụng phòng/chữa bệnh thuộc Chương 30)"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": ["không có tác dụng phòng bệnh hoặc chữa bệnh (Chương 30)"], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:3214:ct:20#các loại sáp gắn", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(13) Các loại sáp gắn.", "daLoai": "Loại sáp nhân tạo/chế biến (34.04) và sáp nha khoa (34.07)"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 15, "id": "nhom:3214:ct:29#các chế phẩm bột chứa tỷ lệ bằng nhau củ", "ketQua": "CHOT_8", "ma": "32149000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(1) Các chế phẩm bột chứa tỷ lệ bằng nhau của vữa và cát với các chất hóa dẻo.", "daLoai": "Nêu đích danh trong mục (II)(B) Các chất bả bề mặt không chịu nhiệt của 32.14"},
+   {"bac": 6, "chon": "321490", "trich": "- Loại khác", "daLoai": "321410 (Ma tít các loại và chất bả bề mặt trước khi sơn)"},
+   {"bac": 8, "chon": "32149000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 321490"}
+  ], "giaDinh": ["dùng làm chất phủ bề mặt không chịu nhiệt cho tường, sàn, trần nhà (mục II.B)"], "cauHoi": "", "thieu": ""},
+  {"stt": 16, "id": "nhom:3214:ct:32#các chế phẩm lỏng chứa các chất như", "ketQua": "DUNG_HOI", "ma": "3214", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(4) Các chế phẩm lỏng chứa các chất như: cao su tổng hợp hoặc polyme acrylic, sợi amiang được trộn với một thuốc màu, và nước.", "daLoai": "Mô tả tên hàng bị cắt cụt chưa nêu rõ thành phần và công dụng cụ thể là chất bả trước khi sơn (321410) hay vật liệu phủ bề mặt tường ngoài không chịu nhiệt (321490) hay sơn (32.08-32.10)"}
+  ], "giaDinh": [], "cauHoi": "Thành phần cụ thể (tỷ lệ chất độn so với chất kết dính) và công dụng của chế phẩm lỏng này là dùng để trám/bả trước khi sơn (321410) hay phủ hoàn thiện bề mặt tường/sàn/trần (321490)?", "thieu": "Thành phần chi tiết và công dụng cụ thể"},
+  {"stt": 17, "id": "nhom:3214:ct:7#matít từ dầu", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(1) Matít từ dầu.", "daLoai": "Thuộc mục (I) Matít của nhóm 32.14"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:3214:ct:8#matít từ sáp (sáp lutting)", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(2) Matít từ sáp (sáp lutting).", "daLoai": "Thuộc mục (I) Matít của nhóm 32.14"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:3214:ct:9#matit nhựa và các chất trét nhựa xi măng", "ketQua": "CHOT_8", "ma": "32141000", "vet": [
+   {"bac": 4, "chon": "3214", "trich": "(3) Matit nhựa và các chất trét nhựa xi măng.", "daLoai": "Loại nhựa tự nhiên chưa pha chế (13.01) và matit bitum (27.15)"},
+   {"bac": 6, "chon": "321410", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "321490 (Loại khác)"},
+   {"bac": 8, "chon": "32141000", "trich": "- Ma tít để gắn kính, ma tít để ghép nối, các chất gắn nhựa (resin cements), các hợp chất dùng để trát, gắn và các loại ma tít khác; chất bả bề mặt trước khi sơn", "daLoai": "Chỉ có một mã 8 số dưới 321410"}
+  ], "giaDinh": ["không phải nhựa tự nhiên (13.01) hoặc matit bitum (27.15)"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:3215:ct:5#mực cho bút bi", "ketQua": "DUNG_HOI", "ma": "321590", "vet": [
+   {"bac": 4, "chon": "3215", "trich": "(2) Mực cho bút bi.", "daLoai": "Loại ống mực thay thế cho bút bi có đầu bi (96.08)"},
+   {"bac": 6, "chon": "321590", "trich": "- Loại khác:", "daLoai": "32151 (Mực in); ở bậc 8 chưa rõ xếp vào mực vẽ hoặc mực viết (32159060) hay loại mực khác theo mục (C) của Chú giải (32159090)"}
+  ], "giaDinh": ["không bao gồm đầu bi gắn cùng ống mực (96.08)"], "cauHoi": "Mực cho bút bi này là mực viết thông thường (32159060) hay chế phẩm mực đặc thù khác (32159090), và dạng trình bày (thùng/bình hay ống đơn giản không đầu bi)?", "thieu": "Phân định giữa 32159060 (mực viết) và 32159090 (loại khác)"},
+  {"stt": 21, "id": "nhom:3215:ct:6#mực dùng cho máy sao chụp hoặc cho hộp m", "ketQua": "DUNG_HOI", "ma": "321590", "vet": [
+   {"bac": 4, "chon": "3215", "trich": "(3) Mực dùng cho máy sao chụp hoặc cho hộp mực hoặc băng mực của máy chữ.", "daLoai": "Loại băng mực/hộp mực hoàn chỉnh thuộc nhóm 96.12 và bột mực photocopy thuộc nhóm 37.07"},
+   {"bac": 6, "chon": "321590", "trich": "- Loại khác:", "daLoai": "32151 (Mực in); ở bậc 8 cần phân biệt mực dùng cho máy nhân bản thuộc nhóm 84.72 (32159070) với mực cho hộp mực/băng mực máy chữ hay máy sao chụp khác (32159090)"}
+  ], "giaDinh": ["là mực rời chưa lắp vào băng/hộp mực máy chữ (96.12) và không phải mực khô từ nhựa nhiệt dẻo cho máy photocopy (37.07)"], "cauHoi": "Mực này dùng cho máy nhân bản thuộc nhóm 84.72 (32159070) hay dùng cho hộp mực/băng mực máy chữ hoặc thiết bị khác (32159090)?", "thieu": "Loại máy sử dụng cụ thể"},
+  {"stt": 22, "id": "nhom:3215:ct:7#mực đóng dấu (ví dụ, mực dựa trên nitrat", "ketQua": "CHOT_8", "ma": "32159090", "vet": [
+   {"bac": 4, "chon": "3215", "trich": "(4) Mực đóng dấu (ví dụ, mực dựa trên nitrat bạc).", "daLoai": "Thuộc mục (C) Các loại mực khác của nhóm 32.15"},
+   {"bac": 6, "chon": "321590", "trich": "- Loại khác:", "daLoai": "32151 (Mực in)"},
+   {"bac": 8, "chon": "32159090", "trich": "- - Loại khác", "daLoai": "32159010 (Khối carbon), 32159060 (Mực vẽ hoặc mực viết), 32159070 (Mực cho máy nhân bản 84.72)"}
+  ], "giaDinh": ["dạng mực đóng dấu (không kèm hộp đóng dấu 96.12)"], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:3215:ct:9#mực sympathetic hoặc mực không nhìn thấy", "ketQua": "CHOT_8", "ma": "32159090", "vet": [
+   {"bac": 4, "chon": "3215", "trich": "(6) Mực sympathetic hoặc mực không nhìn thấy đã điều chế (ví dụ, dựa trên clorua coban).", "daLoai": "Thuộc mục (C) Các loại mực khác của nhóm 32.15"},
+   {"bac": 6, "chon": "321590", "trich": "- Loại khác:", "daLoai": "32151 (Mực in)"},
+   {"bac": 8, "chon": "32159090", "trich": "- - Loại khác", "daLoai": "32159010, 32159060 (mực viết/vẽ thông thường), 32159070"}
+  ], "giaDinh": ["mực đặc biệt không nhìn thấy đã điều chế"], "cauHoi": "", "thieu": ""}
+ ]
+}

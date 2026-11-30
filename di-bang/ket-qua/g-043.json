@@ -1,0 +1,719 @@
+{
+ "goi": "g-043",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2840:ct:19#peroxoborat magie",
+   "ketQua": "CHOT_8",
+   "ma": "28403000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (B)(2) gọi đích danh peroxoborat magie."
+    },
+    {
+     "bac": 6,
+     "chon": "284030",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284020 (Borat khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28403000",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Phân nhóm 2840.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2840:ct:20#peroxoborat kali",
+   "ketQua": "CHOT_8",
+   "ma": "28403000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (B)(3) gọi đích danh peroxoborat kali."
+    },
+    {
+     "bac": 6,
+     "chon": "284030",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284020 (Borat khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28403000",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Phân nhóm 2840.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2840:ct:21#các peroxoborat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28403000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (B)(4) gọi đích danh các peroxoborat khác (của amoni, nhôm, canxi hoặc kẽm)."
+    },
+    {
+     "bac": 6,
+     "chon": "284030",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284020 (Borat khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28403000",
+     "trich": "- Peroxoborat (perborat)",
+     "daLoai": "Phân nhóm 2840.30 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2840:ct:4#natri borat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2840",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(1) nêu natri borat gồm dinatri tetraborat (khan hoặc ngậm nước 5H2O/10H2O) và các natri borat khác (metaborat, hydro diborat), loại trừ natri borat tự nhiên (kernite, tincal) nhóm 25.28. Chưa đủ dữ kiện chọn 284011 (khan), 284019 (ngậm nước) hay 284020 (borat khác)."
+    }
+   ],
+   "giaDinh": [
+    "natri borat nhân tạo hoặc thu từ bay hơi (không phải kernite, tincal tự nhiên nhóm 25.28)"
+   ],
+   "cauHoi": "Natri borat này là dinatri tetraborat dạng khan (28401100), dinatri tetraborat dạng ngậm nước (28401900), hay là loại natri borat khác như metaborat/hydro diborat (28402000)?",
+   "thieu": "công thức muối (dinatri tetraborat hay metaborat/hydro diborat) và trạng thái khan hay ngậm nước"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2840:ct:6#amoni borat",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(2) gọi đích danh amoni borat."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2840:ct:7#borat canxi kết tủa",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(3) gọi đích danh borat canxi kết tủa (loại trừ canxi borat tự nhiên pandermite, priceite thuộc nhóm 25.28)."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "borat canxi kết tủa nhân tạo (không phải khoáng pandermite, priceite nhóm 25.28)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2840:ct:8#mangan borat",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(4) gọi đích danh mangan borat."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2840:ct:9#niken borat",
+   "ketQua": "CHOT_8",
+   "ma": "28402000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2840",
+     "trich": "Borat; peroxoborat (perborat)",
+     "daLoai": "Chú giải chi tiết 28.40 mục (A)(5) gọi đích danh niken borat."
+    },
+    {
+     "bac": 6,
+     "chon": "284020",
+     "trich": "- Borat khác",
+     "daLoai": "Ở bậc 1 gạch loại 28401 (Dinatri tetraborat) và 284030 (Peroxoborat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28402000",
+     "trich": "- Borat khác",
+     "daLoai": "Phân nhóm 2840.20 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2841:ct:13#cromat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2841",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (2) nêu cromat (trung tính, axit/dicromat, tri-, tetra- và percromat; loại trừ chì cromat tự nhiên nhóm 25.30 và chất màu chế biến từ cromat nhóm 32.06). Dưới 28.41, bậc 6 tách riêng 284130 (Natri dicromat) và 284150 (Cromat và dicromat khác; peroxocromat)."
+    }
+   ],
+   "giaDinh": [
+    "muối cromat/dicromat tổng hợp riêng biệt (không phải crocoisite nhóm 25.30, chất màu nhóm 32.06, hay hợp chất kim loại quý/phóng xạ/đất hiếm/thủy ngân)"
+   ],
+   "cauHoi": "Mặt hàng này là natri dicromat (28413000) hay là cromat, dicromat khác hoặc peroxocromat (28415000)?",
+   "thieu": "loại muối cromat/dicromat cụ thể (natri dicromat hay cromat/dicromat/peroxocromat khác)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2841:ct:3#aluminat",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (1) gọi đích danh aluminat (loại trừ beri aluminat tự nhiên chrysoberyl thuộc nhóm 25.30, 71.03 hoặc 71.05)."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130 (Natri dicromat), 284150 (Cromat và dicromat khác; peroxocromat), 28416 (Manganit, manganat và permanganat), 284170 (Molipdat), 284180 (Vonframat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "aluminat nhân tạo không phải chrysoberyl tự nhiên (25.30/71.03/71.05) và không chứa kim loại quý/phóng xạ/đất hiếm/thủy ngân"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2841:ct:36#manganat, permanganat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2841",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (3) gọi đích danh manganat, permanganat. Dưới nhánh 28416 (- Manganit, manganat và permanganat:), bậc 6 tách 284161 (Kali permanganat) và 284169 (Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "không phải hợp chất của kim loại quý, phóng xạ, đất hiếm hoặc thủy ngân"
+   ],
+   "cauHoi": "Mặt hàng này là kali permanganat (KMnO4, 28416100) hay là manganat/permanganat khác như natri manganat, natri permanganat, canxi permanganat (28416900)?",
+   "thieu": "loại muối cụ thể (kali permanganat hay manganat/permanganat khác)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2841:ct:43#molybdat",
+   "ketQua": "CHOT_8",
+   "ma": "28417000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (4) gọi đích danh molybdat (loại trừ chì molybdat tự nhiên wulfenite thuộc nhóm 26.13)."
+    },
+    {
+     "bac": 6,
+     "chon": "284170",
+     "trich": "- Molipdat",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150 (cromat/dicromat), 28416 (manganit/manganat/permanganat), chọn '- Molipdat'."
+    },
+    {
+     "bac": 8,
+     "chon": "28417000",
+     "trich": "- Molipdat",
+     "daLoai": "Phân nhóm 2841.70 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "molybdat nhân tạo (không phải wulfenite tự nhiên nhóm 26.13 và không chứa kim loại quý/phóng xạ/đất hiếm/thủy ngân)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2841:ct:50#tungstat (vonframat)",
+   "ketQua": "CHOT_8",
+   "ma": "28418000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (5) gọi đích danh tungstat (vonframat) (loại trừ scheelite, hubnerite, ferberite tự nhiên nhóm 26.11 và chất phát quang nhóm 32.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "284180",
+     "trich": "- Vonframat",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, chọn '- Vonframat'."
+    },
+    {
+     "bac": 8,
+     "chon": "28418000",
+     "trich": "- Vonframat",
+     "daLoai": "Phân nhóm 2841.80 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "vonframat nhân tạo không dùng làm chất phát quang (32.06), không phải quặng tự nhiên (26.11) và không chứa kim loại quý/phóng xạ/đất hiếm/thủy ngân"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2841:ct:64#vanadat",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (7) gọi đích danh vanadat."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không chứa kim loại quý, phóng xạ, đất hiếm hoặc thủy ngân"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2841:ct:67#ferrates and ferrites",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (8) gọi đích danh ferrates và ferrites (loại trừ chất màu gốm nhóm 32.07, oxit sắt từ Fe3O4 nhóm 26.01 và vẩy sắt nhóm 26.19)."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "ferrate/ferrite xác định về hóa học (không phải hỗn hợp oxit màu gốm nhóm 32.07, magnetit nhóm 26.01 hay vẩy sắt nhóm 26.19)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2841:ct:70#zincat",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (9) gọi đích danh zincat."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2841:ct:75#stannat (ortho- và meta-) được chuyển hó",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (10) gọi đích danh stannat (ortho- và meta-)."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2841:ct:81#antimonat",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (11) gọi đích danh antimonat (loại trừ antimonit thuộc nhóm 28.53)."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "antimonat (không phải antimonit thuộc nhóm 28.53)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2841:ct:86#plumbat",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (12) gọi đích danh plumbat."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2841:ct:88#các muối khác của oxometalic axit hoặc a",
+   "ketQua": "CHOT_8",
+   "ma": "28419000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2841",
+     "trich": "Muối của axit oxometalic hoặc axit peroxometalic",
+     "daLoai": "Chú giải chi tiết 28.41 mục (13) gọi đích danh các muối khác như tantalat, niobat, germanat, rhenate, perrhenat, zirconat, bismuthat (loại trừ hợp chất kim loại quý 28.43, phóng xạ 28.44, đất hiếm 28.46, thủy ngân 28.52 và muối flo phức 28.26)."
+    },
+    {
+     "bac": 6,
+     "chon": "284190",
+     "trich": "- Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 284130, 284150, 28416, 284170, 284180."
+    },
+    {
+     "bac": 8,
+     "chon": "28419000",
+     "trich": "- Loại khác",
+     "daLoai": "Phân nhóm 2841.90 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải muối flo phức (28.26) và không chứa kim loại quý (28.43), chất phóng xạ (28.44), đất hiếm (28.46) hay thủy ngân (28.52)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2842:ct:19#natri asenit (naaso2)",
+   "ketQua": "CHOT_8",
+   "ma": "28429010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(1) gọi đích danh natri asenit (NaAsO2)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429010",
+     "trich": "- - Natri arsenit",
+     "daLoai": "Dưới 284290 chọn đúng '- - Natri arsenit'."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2842:ct:20#canxi asenit (cahaso3)",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(2) gọi đích danh canxi asenit (CaHAsO3)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2842:ct:21#đồng asenit (cuaso3)",
+   "ketQua": "CHOT_8",
+   "ma": "28429020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(3) gọi đích danh đồng asenit (CuAsO3)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429020",
+     "trich": "- - Muối của đồng hoặc crom",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), chọn đúng '- - Muối của đồng hoặc crom'."
+    }
+   ],
+   "giaDinh": [
+    "muối đơn chất chưa pha chế thành chất màu thuộc nhóm 32.06"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2842:ct:22#kẽm asenit (zn(aso2)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(4) gọi đích danh kẽm asenit (Zn(AsO2)2)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2842:ct:23#chì asenit (pb(aso2)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28429090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2842",
+     "trich": "Muối khác của axit vô cơ hoặc peroxoaxit (kể cả nhôm silicat đã hoặc chưa xác định về mặt hóa học), trừ các chất azit",
+     "daLoai": "Chú giải chi tiết 28.42 mục (I)(B)(5) gọi đích danh chì asenit (Pb(AsO2)2)."
+    },
+    {
+     "bac": 6,
+     "chon": "284290",
+     "trich": "- Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 284210 (Silicat kép hoặc phức)."
+    },
+    {
+     "bac": 8,
+     "chon": "28429090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 284290 loại 28429010 (Natri arsenit), 28429020 (Muối của đồng hoặc crom), 28429030 (Fulminat, xyanat và thioxyanat khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,727 @@
+{
+ "goi": "g-051",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2903:ct:41#các dẫn xuất halogen hóa của xycloterpen",
+   "ketQua": "CHOT_8",
+   "ma": "29038900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (G)(5) gọi đích danh các dẫn xuất halogen hóa của xycloterpen, như clorocamphene, bornyl clorua."
+    },
+    {
+     "bac": 6,
+     "chon": "290389",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn '- Các dẫn xuất halogen hóa của hydrocarbon cyclanic, cyclenic hoặc cycloterpenic:' (29038), loại các nhánh mạch hở (29031..29037) và thơm (29039). Ở bậc 2 gạch loại 290381 (HCH/lindane), 290382 (aldrin, chlordane, heptachlor) và 290383 (mirex)."
+    },
+    {
+     "bac": 8,
+     "chon": "29038900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2903.89 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất hữu cơ xác định về mặt hóa học riêng biệt (hoặc hỗn hợp đồng phân theo Chú giải 1(b) Chương 29)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2903:ct:43#clorobenzen",
+   "ketQua": "CHOT_8",
+   "ma": "29039100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(1) gọi đích danh clorobenzen."
+    },
+    {
+     "bac": 6,
+     "chon": "290391",
+     "trich": "- - Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene",
+     "daLoai": "Ở bậc 1 gạch chọn '- Các dẫn xuất halogen hóa của hydrocarbon thơm:' (29039), loại các nhánh mạch hở và cyclanic/cyclenic/cycloterpenic (29031..29038). Ở bậc 2 gạch khớp trực tiếp 290391."
+    },
+    {
+     "bac": 8,
+     "chon": "29039100",
+     "trich": "- - Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene",
+     "daLoai": "Phân nhóm 2903.91 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2903:ct:44#o-diclorobenzen",
+   "ketQua": "CHOT_8",
+   "ma": "29039100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(2) gọi đích danh o-diclorobenzen."
+    },
+    {
+     "bac": 6,
+     "chon": "290391",
+     "trich": "- - Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039); ở bậc 2 gạch khớp trực tiếp 290391."
+    },
+    {
+     "bac": 8,
+     "chon": "29039100",
+     "trich": "- - Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene",
+     "daLoai": "Phân nhóm 2903.91 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2903:ct:45#m-diclorobenzen",
+   "ketQua": "CHOT_8",
+   "ma": "29039900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(3) gọi đích danh m-diclorobenzen."
+    },
+    {
+     "bac": 6,
+     "chon": "290399",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039). Ở bậc 2 gạch loại 290391 (chỉ gồm chlorobenzene, o- và p-dichlorobenzene, không gồm m-dichlorobenzene), 290392 (hexachlorobenzene, DDT), 290393 (pentachlorobenzene), 290394 (hexabromobiphenyls)."
+    },
+    {
+     "bac": 8,
+     "chon": "29039900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2903.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2903:ct:46#p-diclorobenzen",
+   "ketQua": "CHOT_8",
+   "ma": "29039100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(4) gọi đích danh p-diclorobenzen."
+    },
+    {
+     "bac": 6,
+     "chon": "290391",
+     "trich": "- - Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039); ở bậc 2 gạch khớp trực tiếp 290391."
+    },
+    {
+     "bac": 8,
+     "chon": "29039100",
+     "trich": "- - Chlorobenzene, o-dichlorobenzene và p-dichlorobenzene",
+     "daLoai": "Phân nhóm 2903.91 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2903:ct:47#hexachlorobenzene (iso) và pentachlorobe",
+   "ketQua": "DUNG_HOI",
+   "ma": "2903",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(5) gọi tên hai hợp chất thuộc nhóm 29.03 (dẫn xuất halogen hóa của hydrocarbon thơm, nhánh 29039)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng cụ thể là hexachlorobenzene (ISO) hay pentachlorobenzene (ISO)?",
+   "thieu": "tên hợp chất cụ thể (hexachlorobenzene (ISO) tách vào 2903.92 còn pentachlorobenzene (ISO) tách vào 2903.93)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2903:ct:49#benzyl clorua",
+   "ketQua": "CHOT_8",
+   "ma": "29039900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(7) gọi đích danh benzyl clorua."
+    },
+    {
+     "bac": 6,
+     "chon": "290399",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039). Ở bậc 2 gạch loại 290391 (chlorobenzene, o-/p-dichlorobenzene), 290392 (hexachlorobenzene, DDT), 290393 (pentachlorobenzene), 290394 (hexabromobiphenyls)."
+    },
+    {
+     "bac": 8,
+     "chon": "29039900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2903.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2903:ct:5#cloroform (tricholoromethane)",
+   "ketQua": "CHOT_8",
+   "ma": "29031300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (A)(3) gọi đích danh cloroform (tricholoromethane)."
+    },
+    {
+     "bac": 6,
+     "chon": "290313",
+     "trich": "- - Cloroform (triclorometan)",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh dẫn xuất clo hóa của hydrocarbon mạch hở, no (29031). Ở bậc 2 gạch khớp trực tiếp 290313."
+    },
+    {
+     "bac": 8,
+     "chon": "29031300",
+     "trich": "- - Cloroform (triclorometan)",
+     "daLoai": "Phân nhóm 2903.13 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2903:ct:50#monocloronaphtalen, dạng α (chất lỏng li",
+   "ketQua": "CHOT_8",
+   "ma": "29039900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(8) gọi đích danh monocloronaphtalen."
+    },
+    {
+     "bac": 6,
+     "chon": "290399",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039). Ở bậc 2 gạch loại 290391..290394 vì không khớp dòng cụ thể nào."
+    },
+    {
+     "bac": 8,
+     "chon": "29039900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2903.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "là hợp chất hóa học xác định riêng biệt (không phải hỗn hợp polychloronaphtalen dạng rắn có tính chất sáp nhân tạo thuộc nhóm 34.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2903:ct:53#bromostyren",
+   "ketQua": "CHOT_8",
+   "ma": "29039900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(10) gọi đích danh bromostyren."
+    },
+    {
+     "bac": 6,
+     "chon": "290399",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039). Ở bậc 2 gạch loại 290391..290394 vì không khớp dòng cụ thể nào."
+    },
+    {
+     "bac": 8,
+     "chon": "29039900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2903.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2903:ct:54#hexabromobiphenyls*",
+   "ketQua": "CHOT_8",
+   "ma": "29039400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (H)(11) gọi đích danh hexabromobiphenyls*."
+    },
+    {
+     "bac": 6,
+     "chon": "290394",
+     "trich": "- - Hexabromobiphenyls",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh hydrocarbon thơm (29039); ở bậc 2 gạch khớp trực tiếp 290394."
+    },
+    {
+     "bac": 8,
+     "chon": "29039400",
+     "trich": "- - Hexabromobiphenyls",
+     "daLoai": "Phân nhóm 2903.94 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "hợp chất đã được xác định về mặt hóa học riêng biệt, không phải hỗn hợp các đồng phân hexabromobiphenyls thuộc nhóm 38.24"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2903:ct:6#carbon tetraclorua",
+   "ketQua": "CHOT_8",
+   "ma": "29031400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (A)(4) gọi đích danh carbon tetraclorua."
+    },
+    {
+     "bac": 6,
+     "chon": "290314",
+     "trich": "- - Carbon tetraclorua",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh dẫn xuất clo hóa của hydrocarbon mạch hở, no (29031); ở bậc 2 gạch khớp trực tiếp 290314."
+    },
+    {
+     "bac": 8,
+     "chon": "29031400",
+     "trich": "- - Carbon tetraclorua",
+     "daLoai": "Phân nhóm 2903.14 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "không phải sản phẩm nạp cho bình chữa cháy hoặc lựu đạn chữa cháy thuộc nhóm 38.13"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2903:ct:7#cloroetan (etyl clorua)",
+   "ketQua": "CHOT_8",
+   "ma": "29031190",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (A)(5) gọi đích danh cloroetan (etyl clorua)."
+    },
+    {
+     "bac": 6,
+     "chon": "290311",
+     "trich": "- - Clorometan (clorua metyl) và cloroetan (clorua etyl):",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh dẫn xuất clo hóa của hydrocarbon mạch hở, no (29031); ở bậc 2 gạch khớp trực tiếp 290311."
+    },
+    {
+     "bac": 8,
+     "chon": "29031190",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2903.11 loại 29031110 (Clorometan (clorua metyl))."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2903:ct:8#etylen diclorua (iso) (1,2 - dichloroeta",
+   "ketQua": "CHOT_8",
+   "ma": "29031500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (A)(6) gọi đích danh etylen diclorua (ISO) (1,2 - dichloroetan)."
+    },
+    {
+     "bac": 6,
+     "chon": "290315",
+     "trich": "- - Etylen diclorua (ISO) (1,2-dicloroetan)",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh dẫn xuất clo hóa của hydrocarbon mạch hở, no (29031); ở bậc 2 gạch khớp trực tiếp 290315."
+    },
+    {
+     "bac": 8,
+     "chon": "29031500",
+     "trich": "- - Etylen diclorua (ISO) (1,2-dicloroetan)",
+     "daLoai": "Phân nhóm 2903.15 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2903:ct:9#1,2-dicloropropan (propylendiclorua)",
+   "ketQua": "CHOT_8",
+   "ma": "29031990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2903",
+     "trich": "Dẫn xuất halogen hóa của hydrocarbon",
+     "daLoai": "Chú giải chi tiết 29.03 mục (A)(7) gọi đích danh 1,2-dicloropropan (propylendiclorua)."
+    },
+    {
+     "bac": 6,
+     "chon": "290319",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch chọn nhánh dẫn xuất clo hóa của hydrocarbon mạch hở, no (29031). Ở bậc 2 gạch loại 290311..290315 vì không khớp dòng cụ thể nào."
+    },
+    {
+     "bac": 8,
+     "chon": "29031990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Ở bậc 3 gạch dưới 2903.19 loại 29031920 (1,1,1-Tricloroetan (metyl cloroform))."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2904:ct:14#dẫn xuất nitro hóa của hydrocarbon mạch ",
+   "ketQua": "CHOT_8",
+   "ma": "29042090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (B)(1) gọi đích danh dẫn xuất nitro hóa của hydrocarbon mạch hở."
+    },
+    {
+     "bac": 6,
+     "chon": "290420",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm nitro hoặc chỉ chứa các nhóm nitroso:",
+     "daLoai": "Ở bậc 1 gạch loại 290410 (chỉ chứa nhóm sulpho), 29043 (PFOS/muối/PFOSF), 29049 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "29042090",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 2 gạch dưới 2904.20 loại 29042010 (Trinitrotoluen, là hydrocarbon vòng)."
+    }
+   ],
+   "giaDinh": [
+    "chỉ chứa nhóm nitro, không chứa đồng thời nhóm halogen, sulpho hay nitroso theo mô tả mục (B)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2904:ct:19#các dẫn xuất nitro hóa của hydrocarbon v",
+   "ketQua": "DUNG_HOI",
+   "ma": "290420",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (B)(2) gọi đích danh các dẫn xuất nitro hóa của hydrocarbon vòng."
+    },
+    {
+     "bac": 6,
+     "chon": "290420",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm nitro hoặc chỉ chứa các nhóm nitroso:",
+     "daLoai": "Ở bậc 1 gạch loại 290410 (chỉ chứa nhóm sulpho), 29043 (PFOS/muối/PFOSF) và 29049 (loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "chỉ chứa nhóm nitro, không phải hỗn hợp nổ đã điều chế thuộc nhóm 36.02"
+   ],
+   "cauHoi": "Hợp chất nitro hóa của hydrocarbon vòng cụ thể là trinitrotoluen hay hợp chất khác (như nitrobenzen, nitrotoluen, dinitrotoluen, nitronaphtalen...)?",
+   "thieu": "tên hợp chất cụ thể (có phải trinitrotoluen thuộc 2904.20.10 hay loại khác thuộc 2904.20.90)"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2904:ct:3#các dẫn xuất sulphonat hóa của hydrocarb",
+   "ketQua": "CHOT_8",
+   "ma": "29041000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (A)(1) gọi đích danh các dẫn xuất sulphonat hóa của hydrocarbon mạch hở."
+    },
+    {
+     "bac": 6,
+     "chon": "290410",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm sulpho, muối  và etyl este của chúng",
+     "daLoai": "Ở bậc 1 gạch loại 290420 (chỉ chứa nhóm nitro/nitroso), 29043 (PFOS, dẫn xuất sulphohalogen hóa chứa flo) và 29049 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "29041000",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm sulpho, muối  và etyl este của chúng",
+     "daLoai": "Phân nhóm 2904.10 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "chỉ chứa nhóm sulpho, muối hoặc etyl este của chúng, không chứa halogen, nitro hay nitroso"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2904:ct:30#nitrosobenzene",
+   "ketQua": "CHOT_8",
+   "ma": "29042090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (C)(1) gọi đích danh nitrosobenzene."
+    },
+    {
+     "bac": 6,
+     "chon": "290420",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm nitro hoặc chỉ chứa các nhóm nitroso:",
+     "daLoai": "Ở bậc 1 gạch loại 290410 (chỉ chứa nhóm sulpho), 29043 (PFOS/muối/PFOSF) và 29049 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "29042090",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 2 gạch dưới 2904.20 loại 29042010 (Trinitrotoluen)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2904:ct:31#nitrosotoluene (o-, m- và p-)*",
+   "ketQua": "CHOT_8",
+   "ma": "29042090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (C)(2) gọi đích danh nitrosotoluene (o-, m- và p-)*."
+    },
+    {
+     "bac": 6,
+     "chon": "290420",
+     "trich": "- Các dẫn xuất chỉ chứa các nhóm nitro hoặc chỉ chứa các nhóm nitroso:",
+     "daLoai": "Ở bậc 1 gạch loại 290410 (chỉ chứa nhóm sulpho), 29043 (PFOS/muối/PFOSF) và 29049 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "29042090",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 2 gạch dưới 2904.20 loại 29042010 (Trinitrotoluen)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2904:ct:34#chloro-, bromo- và iodobenzenesulphonic ",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (D)(1) gọi đích danh chloro-, bromo- và iodobenzenesulphonic acids (o-, m- và p-)* (dẫn xuất sulphohalogen hóa)."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch loại 290410 (chỉ chứa nhóm sulpho), 290420 (chỉ chứa nitro/nitroso), 29043 (PFOS/muối/PFOSF), chọn 29049 '- Loại khác:'. Ở bậc 2 gạch loại 290491 (Trichloronitromethane (chloropicrin))."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2904:ct:35#chloro-, bromo- và các axit iodobenzened",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (D)(2) gọi đích danh chloro-, bromo- và các axit iodobenzenedisulphonic."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2904:ct:36#các axit chloronaphthalenesulphonic",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (D)(3) gọi đích danh các axit chloronaphthalenesulphonic."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2904:ct:37#p-toluenesulphonyl clorua",
+   "ketQua": "CHOT_8",
+   "ma": "29049900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (D)(4) gọi đích danh p-toluenesulphonyl clorua."
+    },
+    {
+     "bac": 6,
+     "chon": "290499",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29049 '- Loại khác:' (loại 290410, 290420, 29043); ở bậc 2 gạch loại 290491 (chloropicrin)."
+    },
+    {
+     "bac": 8,
+     "chon": "29049900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2904.99 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2904:ct:38#perfluorooctane sulphonic axit (pfos)*",
+   "ketQua": "CHOT_8",
+   "ma": "29043100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2904",
+     "trich": "Dẫn xuất sulphonat hóa, nitro hóa hoặc nitroso hóa của hydrocarbon, đã hoặc chưa halogen hóa",
+     "daLoai": "Chú giải chi tiết 29.04 mục (D)(5) gọi đích danh perfluorooctane sulphonic axit (PFOS)*."
+    },
+    {
+     "bac": 6,
+     "chon": "290431",
+     "trich": "- - Perfluorooctane sulphonic axit",
+     "daLoai": "Ở bậc 1 gạch chọn 29043 (PFOS, muối và PFOSF); ở bậc 2 gạch khớp trực tiếp 290431 (loại 290432..290435 muối của nó và 290436 PFOSF)."
+    },
+    {
+     "bac": 8,
+     "chon": "29043100",
+     "trich": "- - Perfluorooctane sulphonic axit",
+     "daLoai": "Phân nhóm 2904.31 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

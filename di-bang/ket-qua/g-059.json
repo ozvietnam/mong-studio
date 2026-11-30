@@ -1,0 +1,644 @@
+{
+ "goi": "g-059",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2914:ct:40#benzanthrone",
+   "ketQua": "CHOT_8",
+   "ma": "29143900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(8) gọi đích danh benzanthrone."
+    },
+    {
+     "bac": 6,
+     "chon": "291439",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch loại 291431 (Phenylaxeton)."
+    },
+    {
+     "bac": 8,
+     "chon": "29143900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.39 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2914:ct:41#phenylacetone (phenylpropan-2-one)",
+   "ketQua": "CHOT_8",
+   "ma": "29143100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(III)(9) gọi đích danh phenylacetone (phenylpropan-2-one)."
+    },
+    {
+     "bac": 6,
+     "chon": "291431",
+     "trich": "- - Phenylaxeton (phenylpropan -2- one)",
+     "daLoai": "Ở bậc 1 gạch chọn 29143 '- Xeton thơm không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291431."
+    },
+    {
+     "bac": 8,
+     "chon": "29143100",
+     "trich": "- - Phenylaxeton (phenylpropan -2- one)",
+     "daLoai": "Phân nhóm 2914.31 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2914:ct:44#4 - hydroxy - 4 - methylpental - 2 - one",
+   "ketQua": "CHOT_8",
+   "ma": "29144000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (B)(1) gọi đích danh 4 - hydroxy - 4 - methylpental - 2 - one (diacetone alcolhol)."
+    },
+    {
+     "bac": 6,
+     "chon": "291440",
+     "trich": "- Rượu-xeton và aldehyt-xeton",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291440 (loại 29141..29143 không chức oxy khác, 291450 phenol-xeton..., 29146 quinones, 29147 dẫn xuất)."
+    },
+    {
+     "bac": 8,
+     "chon": "29144000",
+     "trich": "- Rượu-xeton và aldehyt-xeton",
+     "daLoai": "Phân nhóm 2914.40 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2914:ct:45#acetol (acetylcarbinol) (ch3coch2oh)",
+   "ketQua": "CHOT_8",
+   "ma": "29144000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (B)(2) gọi đích danh acetol (acetylcarbinol) (CH3COCH2OH)."
+    },
+    {
+     "bac": 6,
+     "chon": "291440",
+     "trich": "- Rượu-xeton và aldehyt-xeton",
+     "daLoai": "Ở bậc 1 gạch khớp trực tiếp 291440."
+    },
+    {
+     "bac": 8,
+     "chon": "29144000",
+     "trich": "- Rượu-xeton và aldehyt-xeton",
+     "daLoai": "Phân nhóm 2914.40 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2914:ct:52#anthraquinone (c6h4",
+   "ketQua": "CHOT_8",
+   "ma": "29146100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (E)(1) gọi đích danh anthraquinone (C6H4.(CO)2.C6H4)*."
+    },
+    {
+     "bac": 6,
+     "chon": "291461",
+     "trich": "- - Anthraquinon",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch khớp trực tiếp 291461."
+    },
+    {
+     "bac": 8,
+     "chon": "29146100",
+     "trich": "- - Anthraquinon",
+     "daLoai": "Phân nhóm 2914.61 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2914:ct:53#p-benzoquinone(quinon) (c6h4o2)",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (E)(2) gọi đích danh p-benzoquinone(quinon) (C6H4O2)."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2914:ct:54#1,4-naphthoquinone (c10h6o2)",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (E)(3) gọi đích danh 1,4-naphthoquinone (C10H6O2)."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2914:ct:55#2-methylanthraquinone",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (E)(4) gọi đích danh 2-methylanthraquinone."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (chỉ Anthraquinon, không gồm dẫn xuất thế metyl), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2914:ct:56#acenaphthenequinone",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (E)(5) gọi đích danh acenaphthenequinone."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2914:ct:57#phenanthraquinone",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (E)(6) gọi đích danh phenanthraquinone."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2914:ct:6#axeton (propanone) (ch3coch3)",
+   "ketQua": "CHOT_8",
+   "ma": "29141100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(1) gọi đích danh axeton (propanone) (CH3COCH3)."
+    },
+    {
+     "bac": 6,
+     "chon": "291411",
+     "trich": "- - Axeton",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291411."
+    },
+    {
+     "bac": 8,
+     "chon": "29141100",
+     "trich": "- - Axeton",
+     "daLoai": "Phân nhóm 2914.11 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2914:ct:60#α - hydroxyanthraquinone",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (F)(1) gọi đích danh α - hydroxyanthraquinone (phenol-quinon)."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:' (bao gồm cả quinon có chức oxy khác như 291462 Coenzyme Q10 ở mục (F), loại 291450 phenol-xeton). Ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2914:ct:61#quinizanrin",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (F)(2) gọi đích danh quinizanrin (phenol-quinon)."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2914:ct:62#chrysarin",
+   "ketQua": "CHOT_8",
+   "ma": "29146900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (F)(3) gọi đích danh chrysarin (phenol-quinon)."
+    },
+    {
+     "bac": 6,
+     "chon": "291469",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch loại 291461 (Anthraquinon), 291462 (Coenzyme Q10)."
+    },
+    {
+     "bac": 8,
+     "chon": "29146900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.69 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2914:ct:63#coenzyme q10* (ubidecarenone (inn))",
+   "ketQua": "CHOT_8",
+   "ma": "29146200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (F)(4) gọi đích danh coenzyme Q10* (ubidecarenone (INN))."
+    },
+    {
+     "bac": 6,
+     "chon": "291462",
+     "trich": "- - Coenzyme Q10 (ubidecarenone (INN))",
+     "daLoai": "Ở bậc 1 gạch chọn 29146 '- Quinones:'; ở bậc 2 gạch khớp trực tiếp 291462."
+    },
+    {
+     "bac": 8,
+     "chon": "29146200",
+     "trich": "- - Coenzyme Q10 (ubidecarenone (INN))",
+     "daLoai": "Phân nhóm 2914.62 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2914:ct:65#bromocamphor (c10h15obr)",
+   "ketQua": "CHOT_8",
+   "ma": "29147900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (G)(1) gọi đích danh bromocamphor (C10H15OBr)."
+    },
+    {
+     "bac": 6,
+     "chon": "291479",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29147 '- Các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa:'; ở bậc 2 gạch loại 291471 (Chlordecone (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29147900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.79 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2914:ct:66#4’-tert-butyl-2’,6’-dimethyl-3’,5’-dinit",
+   "ketQua": "CHOT_8",
+   "ma": "29147900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (G)(2) gọi đích danh 4’-tert-butyl-2’,6’-dimethyl-3’,5’-dinitroacetophenone (xeton xạ hương)."
+    },
+    {
+     "bac": 6,
+     "chon": "291479",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29147 (dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa); ở bậc 2 gạch loại 291471 (Chlordecone (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29147900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.79 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2914:ct:67#camphorsulphonic axit",
+   "ketQua": "CHOT_8",
+   "ma": "29147900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (G)(3) gọi đích danh camphorsulphonic axit."
+    },
+    {
+     "bac": 6,
+     "chon": "291479",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29147 (dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa); ở bậc 2 gạch loại 291471 (Chlordecone (ISO))."
+    },
+    {
+     "bac": 8,
+     "chon": "29147900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.79 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2914:ct:68#chlordecone (iso)",
+   "ketQua": "CHOT_8",
+   "ma": "29147100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (G)(4) gọi đích danh chlordecone (ISO)."
+    },
+    {
+     "bac": 6,
+     "chon": "291471",
+     "trich": "- - Chlordecone (ISO)",
+     "daLoai": "Ở bậc 1 gạch chọn 29147; ở bậc 2 gạch khớp trực tiếp 291471."
+    },
+    {
+     "bac": 8,
+     "chon": "29147100",
+     "trich": "- - Chlordecone (ISO)",
+     "daLoai": "Phân nhóm 2914.71 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2914:ct:7#butanone (methyl ethyl ketone) (ch3coc2h",
+   "ketQua": "CHOT_8",
+   "ma": "29141200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(2) gọi đích danh butanone (methyl ethyl ketone) (CH3COC2H5)."
+    },
+    {
+     "bac": 6,
+     "chon": "291412",
+     "trich": "- - Butanon (metyl etyl xeton)",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291412."
+    },
+    {
+     "bac": 8,
+     "chon": "29141200",
+     "trich": "- - Butanon (metyl etyl xeton)",
+     "daLoai": "Phân nhóm 2914.12 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2914:ct:8#4-metylpenta-2-one (methyl isobutyl keto",
+   "ketQua": "CHOT_8",
+   "ma": "29141300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(3) gọi đích danh 4-metylpenta-2-one (methyl isobutyl ketone) ((CH3)2CHCH2COCH3)."
+    },
+    {
+     "bac": 6,
+     "chon": "291413",
+     "trich": "- - 4- Metylpentan-2-one (metyl isobutyl xeton)",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch khớp trực tiếp 291413."
+    },
+    {
+     "bac": 8,
+     "chon": "29141300",
+     "trich": "- - 4- Metylpentan-2-one (metyl isobutyl xeton)",
+     "daLoai": "Phân nhóm 2914.13 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2914:ct:9#mesityl oxide",
+   "ketQua": "CHOT_8",
+   "ma": "29141900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2914",
+     "trich": "Xeton và quinon, có hoặc không có chức oxy khác, và các dẫn xuất halogen hóa, sulphonat hóa, nitro hóa hoặc nitroso hóa của chúng",
+     "daLoai": "Chú giải chi tiết 29.14 mục (A)(I)(4) gọi đích danh mesityl oxide."
+    },
+    {
+     "bac": 6,
+     "chon": "291419",
+     "trich": "- - Loại khác",
+     "daLoai": "Ở bậc 1 gạch chọn 29141 '-  Xeton mạch hở không có chức oxy khác:'; ở bậc 2 gạch loại 291411 (Axeton), 291412 (Butanon), 291413 (4- Metylpentan-2-one)."
+    },
+    {
+     "bac": 8,
+     "chon": "29141900",
+     "trich": "- - Loại khác",
+     "daLoai": "Phân nhóm 2914.19 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

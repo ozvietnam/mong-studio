@@ -1,0 +1,567 @@
+{
+ "goi": "g-099",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4001:ct:10#mủ cao su có điện tích dương",
+   "ketQua": "DUNG_HOI",
+   "ma": "400110",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(3) Mủ cao su có điện tích dương. Cao su này được biết như là \"mủ cao su đổi điện tích\", bởi vì chúng thu được qua quá trình thay đổi điện tích các phần tử của mủ cao su đã được cô đặc bình thường.",
+     "daLoai": "40.02 (mủ cao su tổng hợp), 40.05 (mủ cao su đã pha trộn bị cấm theo Chú giải 5(A))"
+    },
+    {
+     "bac": 6,
+     "chon": "400110",
+     "trich": "- Mủ cao su tự nhiên, đã hoặc chưa tiền lưu hóa:",
+     "daLoai": "40012 (Cao su tự nhiên ở dạng khác), 400130 (Nhựa cây balata, nhựa két, nhựa cây cúc cao su, nhựa chicle và các loại nhựa tự nhiên tương tự)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ chứa lượng rất nhỏ chất hoạt động bề mặt cation theo Chú giải 5(B)(iii) Chương 40"
+   ],
+   "cauHoi": "Mủ cao su tự nhiên này chứa trên 0,5% hay không quá 0,5% hàm lượng amoniac tính theo thể tích, và có phải mủ cô đặc bằng phương pháp ly tâm không?",
+   "thieu": "Hàm lượng amoniac (% thể tích) và phương pháp cô đặc (ly tâm hay phương pháp khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4001:ct:12#mủ cao su tự nhiên tiền lưu hoá",
+   "ketQua": "DUNG_HOI",
+   "ma": "400110",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(4) Mủ cao su tự nhiên tiền lưu hoá. Loại này thu được nhờ phản ứng của các chất lưu hoá với mủ cao su dưới tác dụng của nhiệt thường ở nhiệt độ dưới 100ºC.",
+     "daLoai": "40.05 (mủ cao su hỗn hợp chứa các chất bị cấm khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "400110",
+     "trich": "- Mủ cao su tự nhiên, đã hoặc chưa tiền lưu hóa:",
+     "daLoai": "40012 (Cao su tự nhiên ở dạng khác), 400130 (Nhựa cây balata, nhựa két, nhựa cây cúc cao su, nhựa chicle và các loại nhựa tự nhiên tương tự)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn các chất bị cấm theo Chú giải 5(A) Chương 40 (trừ chất chuẩn bị tiền lưu hóa)"
+   ],
+   "cauHoi": "Mủ cao su tự nhiên tiền lưu hóa chứa trên 0,5% hay không quá 0,5% hàm lượng amoniac tính theo thể tích, và có được cô đặc bằng phương pháp ly tâm không?",
+   "thieu": "Hàm lượng amoniac (% thể tích) và phương pháp cô đặc (ly tâm hay phương pháp khác)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4001:ct:21#cao su ở dạng tờ và dạng crếp",
+   "ketQua": "DUNG_HOI",
+   "ma": "4001",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(1) Cao su ở dạng tờ và dạng crếp.",
+     "daLoai": "40.05 (cao su đã pha trộn theo Chú giải 5(A))"
+    }
+   ],
+   "giaDinh": [
+    "cao su tự nhiên Hevea chưa pha trộn các chất bị cấm theo Chú giải 5(A)"
+   ],
+   "cauHoi": "Đây là tờ cao su xông khói (RSS hạng nào trong 4001.21), tờ làm khô bằng không khí (4001.29.10), hay dạng crếp (crếp từ mủ 4001.29.20, crếp làm đế giày 4001.29.30 hay crếp loại khác 4001.29.50)?",
+   "thieu": "Quy cách tờ/crếp cụ thể (xông khói RSS hạng 1-5/khác, sấy không khí, hay loại crếp)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4001:ct:28#cao su tự nhiên đã định chuẩn về kỹ thuậ",
+   "ketQua": "DUNG_HOI",
+   "ma": "400122",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(2) Cao su tự nhiên đã định chuẩn về kỹ thuật (TSNR).",
+     "daLoai": "40.05 (cao su đã pha trộn theo Chú giải 5(A))"
+    },
+    {
+     "bac": 6,
+     "chon": "400122",
+     "trich": "- - Cao su tự nhiên được định chuẩn về kỹ thuật (TSNR):",
+     "daLoai": "400110 (Mủ cao su tự nhiên), 400130 (Nhựa cây balata...); dưới 40012: 400121 (Tờ cao su xông khói), 400129 (Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "có chứng nhận kiểm nghiệm TSNR theo chú giải nhóm 40.01"
+   ],
+   "cauHoi": "Cao su TSNR này thuộc hạng nào: TSNR 10 (4001.22.10), TSNR 20 (4001.22.20), TSNR L (4001.22.30), TSNR CV (4001.22.40), TSNR GP (4001.22.50), TSNR 5 (4001.22.60) hay hạng khác (4001.22.90)?",
+   "thieu": "Hạng kỹ thuật TSNR cụ thể"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4001:ct:32#cao su dạng hạt đã được tái kết tụ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4001",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(3) Cao su dạng hạt đã được tái kết tụ.",
+     "daLoai": "40.05 (cao su đã pha trộn theo Chú giải 5(A))"
+    }
+   ],
+   "giaDinh": [
+    "cao su tự nhiên dạng hạt tái kết tụ thành bành, chưa pha trộn theo Chú giải 5(A)"
+   ],
+   "cauHoi": "Cao su dạng hạt đã tái kết tụ này có đạt tiêu chuẩn định chuẩn kỹ thuật TSNR (và thuộc hạng nào trong 4001.22) hay thuộc loại khác ở dạng nguyên sinh (4001.29)?",
+   "thieu": "Tình trạng định chuẩn kỹ thuật (TSNR hạng cụ thể hay không phải TSNR)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4001:ct:37#bột không dính (free-flowing) từ cao su ",
+   "ketQua": "DUNG_HOI",
+   "ma": "400129",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(4) Bột không dính (free-flowing) từ cao su tự nhiên.",
+     "daLoai": "40.04 (bột từ phế liệu cao su đã lưu hóa), 40.05 (cao su hỗn hợp)"
+    },
+    {
+     "bac": 6,
+     "chon": "400129",
+     "trich": "- - Loại khác:",
+     "daLoai": "400110 (Mủ cao su tự nhiên), 400130 (Nhựa cây balata...); dưới 40012: 400121 (Tờ cao su xông khói), 400122 (TSNR)"
+    }
+   ],
+   "giaDinh": [
+    "dạng nguyên sinh theo Chú giải 3(b) Chương 40, không phải TSNR"
+   ],
+   "cauHoi": "Bột cao su tự nhiên không dính này có phải là loại đã khử protein (DPNR - 4001.29.94) hay loại nguyên sinh khác (4001.29.96)?",
+   "thieu": "Tình trạng khử protein (DPNR hay loại thường)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4001:ct:41#các loại đặc biệt của cao su tự nhiên",
+   "ketQua": "DUNG_HOI",
+   "ma": "4001",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(5) Các loại đặc biệt của cao su tự nhiên.",
+     "daLoai": "40.02 (cao su tự nhiên ghép/pha trộn với plastic), 40.05 (cao su hỗn hợp)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn chất bị cấm theo Chú giải 5(A)"
+   ],
+   "cauHoi": "Đây là loại cao su tự nhiên đặc biệt nào: cao su chế biến cao cấp SP (4001.29.60), cao su tinh sạch khử protein DPNR (4001.29.94), cao su CV định chuẩn TSNR CV (4001.22.40), cao su bọt hay loại khác?",
+   "thieu": "Chủng loại cao su tự nhiên đặc biệt và dạng vật lý (tờ, crếp, hạt, bột)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4001:ct:5#mủ cao su tự nhiên đã được ổn định hay đ",
+   "ketQua": "DUNG_HOI",
+   "ma": "400110",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(1) Mủ cao su tự nhiên đã được ổn định hay đã được cô đặc. Mủ cao su tự nhiên sẽ tự động đông lại sau khi cạo một vài giờ; do vậy nó phải được làm ổn định để đảm bảo cho bảo quản và để ngăn cản sự thối rữa hay đông tụ.",
+     "daLoai": "40.02 (hỗn hợp với mủ cao su tổng hợp), 40.05 (mủ cao su hỗn hợp)"
+    },
+    {
+     "bac": 6,
+     "chon": "400110",
+     "trich": "- Mủ cao su tự nhiên, đã hoặc chưa tiền lưu hóa:",
+     "daLoai": "40012 (Cao su tự nhiên ở dạng khác), 400130 (Nhựa cây balata, nhựa két, nhựa cây cúc cao su, nhựa chicle và các loại nhựa tự nhiên tương tự)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ dùng chất ổn định/bảo quản trong giới hạn Chú giải 5(B) Chương 40"
+   ],
+   "cauHoi": "Mủ cao su tự nhiên thuộc dạng amoniac đầy đủ FA (>0,5% thể tích) hay amoniac thấp LA (<=0,5% thể tích), và có được cô đặc bằng phương pháp ly tâm không?",
+   "thieu": "Hàm lượng amoniac (% thể tích) và phương pháp cô đặc (ly tâm hay bay hơi/tạo kem)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4001:ct:9#các loại mủ cao tự nhiên nhạy nhiệt (hea",
+   "ketQua": "DUNG_HOI",
+   "ma": "400110",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4001",
+     "trich": "(2) Các loại mủ cao tự nhiên nhạy nhiệt (heat-sensitive). Chúng thu được bởi việc thêm vào các chất nhạy nhiệt.",
+     "daLoai": "40.05 (mủ cao su hỗn hợp chứa chất bị cấm)"
+    },
+    {
+     "bac": 6,
+     "chon": "400110",
+     "trich": "- Mủ cao su tự nhiên, đã hoặc chưa tiền lưu hóa:",
+     "daLoai": "40012 (Cao su tự nhiên ở dạng khác), 400130 (Nhựa cây balata, nhựa két, nhựa cây cúc cao su, nhựa chicle và các loại nhựa tự nhiên tương tự)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ thêm lượng rất nhỏ chất nhạy nhiệt theo Chú giải 5(B)(iii) Chương 40"
+   ],
+   "cauHoi": "Mủ cao su nhạy nhiệt này chứa trên 0,5% hay không quá 0,5% hàm lượng amoniac tính theo thể tích, và có cô đặc bằng phương pháp ly tâm không?",
+   "thieu": "Hàm lượng amoniac (% thể tích) và phương pháp cô đặc (ly tâm hay phương pháp khác)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4002:ct:16#cao su tự nhiên đã được biến đổi, thu đư",
+   "ketQua": "DUNG_HOI",
+   "ma": "4002",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4002",
+     "trich": "(1) Cao su tự nhiên đã được biến đổi, thu được bởi việc ghép hoặc pha trộn cao su với plastic.",
+     "daLoai": "Chương 39 (nếu không thỏa mãn tiêu chuẩn lưu hóa, kéo dãn và phục hồi của Chú giải 4)"
+    }
+   ],
+   "giaDinh": [
+    "đáp ứng các yêu cầu lưu hóa, kéo dãn và phục hồi theo Chú giải 4(c) Chương 40",
+    "ở dạng nguyên sinh hoặc tấm, tờ, dải"
+   ],
+   "cauHoi": "Cao su tự nhiên biến đổi này ở dạng latex (mủ cao su - 4002.91.00) hay dạng nguyên sinh khác/tấm, tờ, dải (4002.99.40 hoặc 4002.99.90)?",
+   "thieu": "Dạng vật lý (dạng latex, dạng nguyên sinh khác, hay dạng tấm/tờ/dải đã/chưa pha trộn)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4002:ct:2#cao su tổng hợp như được định nghĩa tron",
+   "ketQua": "DUNG_HOI",
+   "ma": "4002",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4002",
+     "trich": "(1) Cao su tổng hợp như được định nghĩa trong Chú giải 4 của Chương này (xem bên dưới). Nó bao gồm mủ cao su tổng hợp, đã hoặc chưa được tiền lưu hoá, và cao su tổng hợp ở các dạng nguyên sinh khác hoặc ở dạng tấm, tờ hoặc dải.",
+     "daLoai": "Chương 39 (elastomer không thỏa Chú giải 4), 40.05/40.06 (cao su đã pha trộn chất cấm Chú giải 5(A))"
+    }
+   ],
+   "giaDinh": [
+    "đáp ứng Chú giải 4 Chương 40 và chưa pha trộn chất cấm theo Chú giải 5(A)"
+   ],
+   "cauHoi": "Cao su tổng hợp thuộc loại hóa học nào (SBR/XSBR, BR, IIR/CIIR/BIIR, CR, NBR, IR, EPDM hay loại khác) và ở dạng nào (latex, nguyên sinh hay tấm, tờ, dải)?",
+   "thieu": "Bản chất hóa học của cao su tổng hợp và dạng vật lý"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4002:ct:6#hỗn hợp của bất cứ sản phẩm nào được đề ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4002",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4002",
+     "trich": "(3) Hỗn hợp của bất cứ sản phẩm nào được đề cập ở trên.",
+     "daLoai": "40.05 (nếu pha trộn với các chất bị cấm theo Chú giải 5(A))"
+    }
+   ],
+   "giaDinh": [
+    "hỗn hợp giữa các sản phẩm thuộc nhóm 40.02, ở dạng nguyên sinh hoặc tấm, tờ, dải"
+   ],
+   "cauHoi": "Hỗn hợp gồm những loại cao su tổng hợp hoặc chất thay thế cao su nào, tỷ lệ thành phần ra sao và ở dạng latex hay dạng nguyên sinh/tấm, tờ, dải?",
+   "thieu": "Thành phần các cao su trong hỗn hợp và dạng vật lý"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4002:ct:7#các hỗn hợp của bất kỳ sản phẩm nào thuộ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4002",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4002",
+     "trich": "(4) Các hỗn hợp của bất kỳ sản phẩm nào thuộc nhóm 40.01 với bất kỳ sản phẩm nào thuộc nhóm này.",
+     "daLoai": "40.01 (hỗn hợp chỉ gồm sản phẩm của nhóm 40.01), 40.05 (đã pha trộn chất cấm Chú giải 5(A))"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp của sản phẩm nhóm 40.01 với sản phẩm nhóm 40.02 ở dạng nguyên sinh hoặc tấm, tờ, dải"
+   ],
+   "cauHoi": "Hỗn hợp này là hỗn hợp mủ cao su tự nhiên với mủ cao su tổng hợp (4002.80.10) hay ở dạng cao su khô/tấm/tờ/dải (4002.80.90)?",
+   "thieu": "Dạng vật lý (dạng mủ cao su hay dạng rắn khác) và thành phần chi tiết (mô tả bị cắt ở 'nhóm 40')"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4004:ct:10#bột và hạt thu được từ những mặt hàng củ",
+   "ketQua": "CHOT_8",
+   "ma": "40040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4004",
+     "trich": "(3) Bột và hạt thu được từ những mặt hàng của mục (1) và (2) ở trên.",
+     "daLoai": "40.17 (phế liệu, bột và hạt từ cao su cứng)"
+    },
+    {
+     "bac": 6,
+     "chon": "400400",
+     "trich": "Phế liệu, phế thải và mảnh vụn từ cao su (trừ cao su cứng) và bột và hạt thu được từ chúng",
+     "daLoai": "không có dòng cùng cấp khác"
+    },
+    {
+     "bac": 8,
+     "chon": "40040000",
+     "trich": "Phế liệu, phế thải và mảnh vụn từ cao su (trừ cao su cứng) và bột và hạt thu được từ chúng",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "từ cao su mềm (trừ cao su cứng thuộc nhóm 40.17)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4005:ct:13#tấm, tờ và dải, bao gồm các loại vải dệt",
+   "ketQua": "DUNG_HOI",
+   "ma": "4005",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4005",
+     "trich": "(3) Tấm, tờ và dải, bao gồm các loại vải dệt kết hợp với cao su hỗn hợp, trọng lượng hơn 1.500g/m2 và không chứa quá 50% tính theo trọng lượng là vật liệu dệt.",
+     "daLoai": "59.06 (vải dệt tráng cao su trọng lượng không quá 1.500 g/m2 hoặc vật liệu dệt trên 50%), 40.06 (tấm cắt hình khác chữ nhật)"
+    }
+   ],
+   "giaDinh": [
+    "cao su chưa lưu hóa, trọng lượng trên 1.500 g/m2 và hàm lượng dệt không quá 50% theo trọng lượng",
+    "dạng tấm, tờ, dải chữ nhật/vuông chưa gia công thêm"
+   ],
+   "cauHoi": "Cao su hỗn hợp trong tấm, tờ, dải này có trộn với muội carbon hoặc silica (4005.10) hay không trộn muội carbon/silica (4005.91), và có làm từ nhựa tự nhiên (balata, gutta-percha...) không?",
+   "thieu": "Thành phần cao su hỗn hợp (có trộn muội carbon/silica hay không, nguồn gốc nhựa tự nhiên hay cao su khác)"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4007:ct:4#dây bện (tao dây phức), bất kể độ dày củ",
+   "ketQua": "CHOT_8",
+   "ma": "40070000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4007",
+     "trich": "(2) Dây bện (tao dây phức), bất kể độ dày của các dây mà nó có.",
+     "daLoai": "56.04 (chỉ sợi và dây bện cao su phủ vật liệu dệt)"
+    },
+    {
+     "bac": 6,
+     "chon": "400700",
+     "trich": "Chỉ sợi và dây bện bằng cao su lưu hóa",
+     "daLoai": "không có dòng cùng cấp khác"
+    },
+    {
+     "bac": 8,
+     "chon": "40070000",
+     "trich": "Chỉ sợi và dây bện bằng cao su lưu hóa",
+     "daLoai": "không có dòng cùng cấp khác"
+    }
+   ],
+   "giaDinh": [
+    "hoàn toàn bằng cao su lưu hóa, không kết hợp hoặc phủ vật liệu dệt (Phần XI)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4008:ct:3#các khối có dạng hình học đều",
+   "ketQua": "DUNG_HOI",
+   "ma": "4008",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4008",
+     "trich": "(2) Các khối có dạng hình học đều.",
+     "daLoai": "40.05/40.06 (cao su chưa lưu hóa), 40.14-40.16 (đã cắt vát/gia công thêm), 40.17 (cao su cứng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng, chưa cắt vát hay gia công thêm ngoài bề mặt"
+   ],
+   "cauHoi": "Các khối này làm từ cao su xốp (4008.11) hay cao su không xốp (4008.21), chiều dày có trên 5 mm kèm lót vải dệt một mặt hoặc dùng lát nền, ốp tường, làm đế giày không?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp), kích thước độ dày và công dụng"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4015:ct:3#toàn bộ bằng cao su",
+   "ketQua": "DUNG_HOI",
+   "ma": "4015",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4015",
+     "trich": "(1) Toàn bộ bằng cao su.",
+     "daLoai": "Chương 64 (giày dép), Chương 65 (đồ đội đầu kể cả mũ tắm)"
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm may mặc hoặc đồ phụ trợ may mặc bằng cao su lưu hóa trừ cao su cứng"
+   ],
+   "cauHoi": "Mặt hàng cụ thể là găng tay (4015.12 dùng cho y tế/phẫu thuật/nha khoa/thú y hay 4015.19 loại khác, bằng cao su tự nhiên hay cao su khác) hay quần áo/đồ phụ trợ khác (4015.90: tạp dề chì, đồ thợ lặn hay loại khác)?",
+   "thieu": "Tên sản phẩm may mặc/phụ trợ cụ thể, mục đích sử dụng và loại cao su (tự nhiên hay tổng hợp)"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4016:ct:10#nút và vòng đệm cho lọ",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(8) Nút và vòng đệm cho lọ.",
+     "daLoai": "40.06 (bằng cao su chưa lưu hóa), 40.14 (nút đậy dùng cho dược phẩm), 40.17 (bằng cao su cứng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng, không dùng cho dược phẩm (40.14)"
+   ],
+   "cauHoi": "Nút và vòng đệm cho lọ làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.93 cho vòng đệm hoặc 4016.99 cho nút)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp) và phân tách mặt hàng nút hay vòng đệm"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4016:ct:11#lớp lót cao su cho máy vắt sữa",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(9) Rôto máy bơm và khuôn đúc; lớp lót cao su cho máy vắt sữa; vòi nước, đầu vòi, van và các mặt hàng tương tự; các mặt hàng khác dùng cho mục đích kỹ thuật (kể cả các bộ phận và phụ kiện của máy móc và thiết bị thuộc phần XVI và của các thiết bị và máy móc thuộc Chương 90).",
+     "daLoai": "40.17 (bằng cao su cứng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng"
+   ],
+   "cauHoi": "Lớp lót cao su cho máy vắt sữa làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.99.59)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp)"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4016:ct:11#rôto máy bơm và khuôn đúc",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(9) Rôto máy bơm và khuôn đúc; lớp lót cao su cho máy vắt sữa; vòi nước, đầu vòi, van và các mặt hàng tương tự; các mặt hàng khác dùng cho mục đích kỹ thuật (kể cả các bộ phận và phụ kiện của máy móc và thiết bị thuộc phần XVI và của các thiết bị và máy móc thuộc Chương 90).",
+     "daLoai": "40.17 (bằng cao su cứng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng"
+   ],
+   "cauHoi": "Rôto máy bơm và khuôn đúc làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.99.59)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4016:ct:11#vòi nước, đầu vòi, van và các mặt hàng t",
+   "ketQua": "DUNG_HOI",
+   "ma": "4016",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(9) Rôto máy bơm và khuôn đúc; lớp lót cao su cho máy vắt sữa; vòi nước, đầu vòi, van và các mặt hàng tương tự; các mặt hàng khác dùng cho mục đích kỹ thuật (kể cả các bộ phận và phụ kiện của máy móc và thiết bị thuộc phần XVI và của các thiết bị và máy móc thuộc Chương 90).",
+     "daLoai": "40.17 (bằng cao su cứng)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa trừ cao su cứng"
+   ],
+   "cauHoi": "Các mặt hàng này làm từ cao su xốp (4016.10.90) hay cao su không xốp (4016.99.59)?",
+   "thieu": "Cấu trúc cao su (xốp hay không xốp)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4016:ct:15#búa có đầu bằng cao su",
+   "ketQua": "CHOT_8",
+   "ma": "40169999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(13) Búa có đầu bằng cao su.",
+     "daLoai": "40.17 (bằng cao su cứng)"
+    },
+    {
+     "bac": 6,
+     "chon": "401699",
+     "trich": "- - Loại khác:",
+     "daLoai": "401610 (Từ cao su xốp); dưới 40169: 401691 (Tấm phủ sàn), 401692 (Tẩy), 401693 (Miếng/vòng đệm), 401694 (Đệm chống va tàu thuyền), 401695 (Sản phẩm bơm hơi khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "40169999",
+     "trich": "- - - - Loại khác",
+     "daLoai": "4016991 (Xe Chương 87), 40169920 (Dù xoay), 40169930 (Dải cao su), 40169940 (Tấm ốp tường), 4016995 (Dùng cho máy/kỹ thuật), 40169960 (Lót đường ray), 40169970 (Chịu lực xây dựng), 40169991 (Khăn trải bàn)"
+    }
+   ],
+   "giaDinh": [
+    "đầu búa bằng cao su lưu hóa đặc không xốp, không phải cao su cứng"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4016:ct:3#các mặt hàng bằng cao su xốp",
+   "ketQua": "DUNG_HOI",
+   "ma": "401610",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(1) Các mặt hàng bằng cao su xốp.",
+     "daLoai": "40.08 (dạng tấm, tờ, dải chữ nhật/vuông), 94.04 (đệm, gối, nệm bằng cao su xốp)"
+    },
+    {
+     "bac": 6,
+     "chon": "401610",
+     "trich": "- Từ cao su xốp:",
+     "daLoai": "40169 (Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa xốp trừ cao su cứng, không thuộc 40.08 hay 94.04"
+   ],
+   "cauHoi": "Mặt hàng bằng cao su xốp là lót/đệm cho sản phẩm may mặc (4016.10.10), tấm/miếng ghép lát nền và ốp tường (4016.10.20) hay loại khác (4016.10.90)?",
+   "thieu": "Tên mặt hàng và công dụng cụ thể"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4016:ct:5#tẩy",
+   "ketQua": "DUNG_HOI",
+   "ma": "401692",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "4016",
+     "trich": "(3) Tẩy.",
+     "daLoai": "39.26 (tẩy bằng plastic)"
+    },
+    {
+     "bac": 6,
+     "chon": "401692",
+     "trich": "- - Tẩy:",
+     "daLoai": "401610 (Từ cao su xốp); dưới 40169: 401691 (Tấm phủ sàn), 401693 (Miếng/vòng đệm), 401694 (Đệm chống va tàu thuyền), 401695 (Sản phẩm bơm hơi khác), 401699 (Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "bằng cao su lưu hóa không xốp, trừ cao su cứng"
+   ],
+   "cauHoi": "Tẩy này là loại đầu tẩy gắn đầu bút chì (eraser tips - 4016.92.10) hay tẩy rời thông thường (4016.92.90)?",
+   "thieu": "Loại tẩy (đầu tẩy hay tẩy thông thường)"
+  }
+ ]
+}

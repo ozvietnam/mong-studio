@@ -1,0 +1,123 @@
+{
+ "goi": "g-090",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {"stt": 1, "id": "nhom:3501:ct:2#casein là thành phần protein chính có tr", "ketQua": "CHOT_8", "ma": "35011000", "vet": [
+   {"bac": 4, "chon": "3501", "trich": "(1) Casein là thành phần protein chính có trong sữa.", "daLoai": "Loại casein đã làm cứng (39.13) và 'casein thực vật' (35.04)"},
+   {"bac": 6, "chon": "350110", "trich": "- Casein", "daLoai": "350190 (Loại khác: muối/dẫn xuất casein và keo casein)"},
+   {"bac": 8, "chon": "35011000", "trich": "- Casein", "daLoai": "Chỉ có một mã 8 số dưới 350110"}
+  ], "giaDinh": ["chưa làm cứng thành plastic (39.13) và không phải hỗn hợp keo casein (35019020)"], "cauHoi": "", "thieu": ""},
+  {"stt": 2, "id": "nhom:3501:ct:4#caseinate (muối của casein) bao gồm natr", "ketQua": "CHOT_8", "ma": "35019010", "vet": [
+   {"bac": 4, "chon": "3501", "trich": "(2) Caseinate (muối của casein) bao gồm natri và muối amoni được coi như \"casein hòa tan\";", "daLoai": "Loại muối kim loại quý (28.43) và nhóm 28.44-28.46, 28.52"},
+   {"bac": 6, "chon": "350190", "trich": "- Loại khác:", "daLoai": "350110 (Casein)"},
+   {"bac": 8, "chon": "35019010", "trich": "- - Các muối của casein và các dẫn xuất casein khác", "daLoai": "35019020 (Keo casein)"}
+  ], "giaDinh": ["không phải keo casein đóng gói bán lẻ <= 1kg (35.06)"], "cauHoi": "", "thieu": ""},
+  {"stt": 3, "id": "nhom:3501:ct:4#các loại muối này thường được sử dụng để", "ketQua": "DUNG_HOI", "ma": "3501", "vet": [
+   {"bac": 4, "chon": "3501", "trich": "các loại muối này thường được sử dụng để tạo ra các sản phẩm thực phẩm cô đặc và dược phẩm.", "daLoai": "Mô tả chỉ nêu công dụng, chưa nêu rõ tên muối casein cụ thể (natri/amoni/canxi caseinate) hay chế phẩm keo casein"}
+  ], "giaDinh": [], "cauHoi": "Muối cụ thể là muối casein nào (natri, amoni, canxi caseinate - 35019010) hay là keo casein (35019020) hoặc chế phẩm thực phẩm/dược phẩm?", "thieu": "Tên hợp chất/muối casein cụ thể"},
+  {"stt": 4, "id": "nhom:3502:ct:1#albumin là protein động vật hoặc thực vậ", "ketQua": "DUNG_HOI", "ma": "3502", "vet": [
+   {"bac": 4, "chon": "3502", "trich": "(1) Albumin là protein động vật hoặc thực vật.", "daLoai": "Loại albumin máu đã điều chế làm thuốc/phòng chữa bệnh (Chương 30) và máu khô (05.11); trong 35.02 chưa rõ nguồn gốc là albumin trứng (350211/350219), albumin sữa (350220) hay loại khác (350290)"}
+  ], "giaDinh": [], "cauHoi": "Albumin có nguồn gốc từ trứng (làm khô 350211 hay lỏng/khác 350219), từ sữa (350220) hay từ nguồn khác như cá/thực vật/máu chưa điều chế làm thuốc (350290)?", "thieu": "Nguồn gốc của albumin (trứng, sữa hay loại khác) và trạng thái làm khô"},
+  {"stt": 5, "id": "nhom:3503:ct:10#các loại keo cá (trừ keo bong bóng cá)", "ketQua": "CHOT_8", "ma": "35030061", "vet": [
+   {"bac": 4, "chon": "3503", "trich": "(2) Các loại keo cá (trừ keo bong bóng cá).", "daLoai": "Loại keo đóng gói để bán lẻ trọng lượng tịnh <= 1 kg (nhóm 35.06)"},
+   {"bac": 6, "chon": "350300", "trich": "Gelatin (kể cả gelatin ở dạng tấm hình chữ nhật (kể cả hình vuông), đã hoặc chưa gia công bề mặt hoặc tạo màu) và các dẫn xuất gelatin; keo điều chế từ bong bóng cá; các loại keo khác có nguồn gốc động vật, trừ keo casein thuộc nhóm 35.01", "daLoai": "Nhóm 35.03 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "35030061", "trich": "- - Các loại keo có nguồn gốc từ cá", "daLoai": "3503004 (Gelatin), 35030050 (Loại điều chế từ bong bóng cá); dưới 3503006 loại 35030069 (Loại khác)"}
+  ], "giaDinh": ["không đóng gói để bán lẻ trọng lượng tịnh <= 1 kg (35.06)"], "cauHoi": "", "thieu": ""},
+  {"stt": 6, "id": "nhom:3503:ct:9#keo xương, keo da sống, keo dây thần kin", "ketQua": "CHOT_8", "ma": "35030069", "vet": [
+   {"bac": 4, "chon": "3503", "trich": "(1) Keo xương, keo da sống, keo dây thần kinh, keo gân.", "daLoai": "Loại keo đóng gói bán lẻ <= 1 kg (nhóm 35.06)"},
+   {"bac": 6, "chon": "350300", "trich": "Gelatin (kể cả gelatin ở dạng tấm hình chữ nhật (kể cả hình vuông), đã hoặc chưa gia công bề mặt hoặc tạo màu) và các dẫn xuất gelatin; keo điều chế từ bong bóng cá; các loại keo khác có nguồn gốc động vật, trừ keo casein thuộc nhóm 35.01", "daLoai": "Nhóm 35.03 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "35030069", "trich": "- - Loại khác", "daLoai": "3503004 (Gelatin), 35030050 (Bong bóng cá); dưới 3503006 loại 35030061 (Keo có nguồn gốc từ cá)"}
+  ], "giaDinh": ["không đóng gói để bán lẻ trọng lượng tịnh <= 1 kg (35.06)"], "cauHoi": "", "thieu": ""},
+  {"stt": 7, "id": "nhom:3504:ct:10#keratin thu được từ tóc, móng, sừng, món", "ketQua": "CHOT_8", "ma": "35040000", "vet": [
+   {"bac": 4, "chon": "3504", "trich": "(4) Keratin thu được từ tóc, móng, sừng, móng guốc, lông vũ, vv....", "daLoai": "Loại protein đã làm cứng (39.13) và dược phẩm đóng gói (30.03/30.04)"},
+   {"bac": 6, "chon": "350400", "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa", "daLoai": "Nhóm 35.04 chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "35040000", "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa", "daLoai": "Nhóm 35.04 chỉ có một mã 8 số"}
+  ], "giaDinh": ["chưa làm cứng (39.13) và chưa đóng gói thành thuốc (30.03/30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 8, "id": "nhom:3504:ct:5#peptonate là các dẫn xuất của peptones", "ketQua": "CHOT_8", "ma": "35040000", "vet": [
+   {"bac": 4, "chon": "3504", "trich": "(2) Peptonate là các dẫn xuất của peptones.", "daLoai": "Loại muối kim loại quý (28.43) và nhóm 28.44-28.46, 28.52, dược phẩm (30.03/30.04)"},
+   {"bac": 6, "chon": "350400", "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "35040000", "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["không phải muối kim loại quý/28.43-28.46/28.52 và chưa đóng gói làm thuốc"], "cauHoi": "", "thieu": ""},
+  {"stt": 9, "id": "nhom:3504:ct:9#glycinin, protein từ đậu tương", "ketQua": "CHOT_8", "ma": "35040000", "vet": [
+   {"bac": 4, "chon": "3504", "trich": "(3) Glycinin, protein từ đậu tương.", "daLoai": "Loại protein hydrolysate/cô đặc dùng làm phụ gia thực phẩm thuộc 21.06"},
+   {"bac": 6, "chon": "350400", "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa", "daLoai": "Chỉ có một phân nhóm 6 số"},
+   {"bac": 8, "chon": "35040000", "trich": "Pepton và các dẫn xuất của chúng; protein khác và các dẫn xuất của chúng, chưa được chi tiết hoặc ghi ở nơi khác; bột da sống, đã hoặc chưa crom hóa", "daLoai": "Chỉ có một mã 8 số"}
+  ], "giaDinh": ["protein đậu tương tách biệt glycinin, không phải hydrolysate thuộc 21.06"], "cauHoi": "", "thieu": ""},
+  {"stt": 10, "id": "nhom:3505:ct:10#các tinh bột biến tính khác, ví dụ", "ketQua": "CHOT_8", "ma": "35051090", "vet": [
+   {"bac": 4, "chon": "3505", "trich": "(5) Các tinh bột biến tính khác, ví dụ:", "daLoai": "Loại tinh bột chưa biến tính (11.08), sản phẩm đường khử > 10% (17.02) và chất hoàn tất vải (38.09)"},
+   {"bac": 6, "chon": "350510", "trich": "- Dextrin và các dạng tinh bột biến tính khác:", "daLoai": "350520 (Keo)"},
+   {"bac": 8, "chon": "35051090", "trich": "- - Loại khác", "daLoai": "35051010 (Dextrin; tinh bột tan hoặc tinh bột đã rang)"}
+  ], "giaDinh": ["tinh bột biến tính không phải dextrin, tinh bột tan hay tinh bột đã rang (35051010)"], "cauHoi": "", "thieu": ""},
+  {"stt": 11, "id": "nhom:3505:ct:16#keo tinh bột, thu được bằng việc xử lý t", "ketQua": "CHOT_8", "ma": "35052000", "vet": [
+   {"bac": 4, "chon": "3505", "trich": "(2) Keo tinh bột, thu được bằng việc xử lý tinh bột với kiềm (ví dụ, natri hydroxit).", "daLoai": "Loại keo đóng gói để bán lẻ trọng lượng tịnh <= 1 kg (nhóm 35.06) và chất làm bóng/hoàn tất vải (38.09)"},
+   {"bac": 6, "chon": "350520", "trich": "- Keo", "daLoai": "350510 (Dextrin và các dạng tinh bột biến tính khác)"},
+   {"bac": 8, "chon": "35052000", "trich": "- Keo", "daLoai": "Chỉ có một mã 8 số dưới 350520"}
+  ], "giaDinh": ["không đóng gói để bán lẻ với trọng lượng tịnh <= 1 kg (35.06)"], "cauHoi": "", "thieu": ""},
+  {"stt": 12, "id": "nhom:3505:ct:3#dextrin, thu được", "ketQua": "CHOT_8", "ma": "35051010", "vet": [
+   {"bac": 4, "chon": "3505", "trich": "(1) Dextrin, thu được:", "daLoai": "Loại hàm lượng đường khử > 10% (17.02) và keo bán lẻ <= 1 kg (35.06)"},
+   {"bac": 6, "chon": "350510", "trich": "- Dextrin và các dạng tinh bột biến tính khác:", "daLoai": "350520 (Keo)"},
+   {"bac": 8, "chon": "35051010", "trich": "- - Dextrin; tinh bột tan hoặc tinh bột đã rang", "daLoai": "35051090 (Loại khác)"}
+  ], "giaDinh": ["hàm lượng đường khử tính theo dextrose khô <= 10% (Chú giải 2 Chương 35)"], "cauHoi": "", "thieu": ""},
+  {"stt": 13, "id": "nhom:3505:ct:7#tinh bột tan (amylogen)", "ketQua": "CHOT_8", "ma": "35051010", "vet": [
+   {"bac": 4, "chon": "3505", "trich": "(2) Tinh bột tan (amylogen): là một sản phẩm trung gian thu được trong quá trình chuyển hóa của tinh bột thành dextrin,", "daLoai": "Loại tinh bột chưa biến tính (11.08) và đường khử > 10% (17.02)"},
+   {"bac": 6, "chon": "350510", "trich": "- Dextrin và các dạng tinh bột biến tính khác:", "daLoai": "350520 (Keo)"},
+   {"bac": 8, "chon": "35051010", "trich": "- - Dextrin; tinh bột tan hoặc tinh bột đã rang", "daLoai": "35051090 (Loại khác)"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 14, "id": "nhom:3506:ct:8#keo hoặc chất kết dính khác thu được từ ", "ketQua": "DUNG_HOI", "ma": "3506", "vet": [
+   {"bac": 4, "chon": "3506", "trich": "(2) Keo hoặc chất kết dính khác thu được từ quá trình xử lý hóa học gôm tự nhiên.", "daLoai": "Thuộc nhóm 35.06 nhưng chưa rõ đóng gói bán lẻ <= 1 kg (350610) hay đóng gói công nghiệp > 1 kg (350699)"}
+  ], "giaDinh": [], "cauHoi": "Keo từ gôm tự nhiên này đã đóng gói để bán lẻ với khối lượng tịnh không quá 1 kg (35061000) hay đóng gói khối lượng trên 1 kg / chưa đóng gói bán lẻ (35069900)?", "thieu": "Quy cách đóng gói bán lẻ và khối lượng tịnh (<= 1 kg hay > 1 kg)"},
+  {"stt": 15, "id": "nhom:3506:ct:9#chất kết dính có thành phần cơ bản là si", "ketQua": "DUNG_HOI", "ma": "3506", "vet": [
+   {"bac": 4, "chon": "3506", "trich": "(3) Chất kết dính có thành phần cơ bản là silicat, vv...", "daLoai": "Loại silicat không trộn (28.39); trong 35.06 chưa rõ đóng gói bán lẻ <= 1 kg (350610) hay không (350699)"}
+  ], "giaDinh": [], "cauHoi": "Chất kết dính gốc silicat này có được đóng gói để bán lẻ với khối lượng tịnh không quá 1 kg (35061000) hay không (35069900)?", "thieu": "Quy cách đóng gói bán lẻ và khối lượng tịnh (<= 1 kg hay > 1 kg)"},
+  {"stt": 16, "id": "nhom:3507:ct:27#rennet (chất lên men trong phòng thí ngh", "ketQua": "CHOT_8", "ma": "35071000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(1) Rennet (chất lên men trong phòng thí nghiệm, chymosin, enzyme đông sữa - rennin).", "daLoai": "Loại chế phẩm dùng làm dược phẩm (30.03/30.04) và tiền thuộc da (32.02)"},
+   {"bac": 6, "chon": "350710", "trich": "- Rennet và dạng cô đặc của nó", "daLoai": "350790 (Loại khác)"},
+   {"bac": 8, "chon": "35071000", "trich": "- Rennet và dạng cô đặc của nó", "daLoai": "Chỉ có một mã 8 số dưới 350710"}
+  ], "giaDinh": ["không phải dược phẩm (30.03/30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 17, "id": "nhom:3507:ct:30#enzyme tụy (enzyme pancreatic)", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(2) Enzyme tụy (enzyme pancreatic).", "daLoai": "Loại dược phẩm (30.03/30.04), chế phẩm tiền thuộc da (32.02), chế phẩm giặt rửa (Chương 34) và tuyến tụy khô (30.01)"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": ["enzyme hoặc chế phẩm enzyme không thuộc 30.03/30.04, 32.02 hay Chương 34"], "cauHoi": "", "thieu": ""},
+  {"stt": 18, "id": "nhom:3507:ct:34#pepsin", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(3) Pepsin.", "daLoai": "Loại dược phẩm đóng gói (30.03/30.04)"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": ["chưa đóng gói thành dược phẩm (30.03/30.04)"], "cauHoi": "", "thieu": ""},
+  {"stt": 19, "id": "nhom:3507:ct:37#enzyme mạch nha", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(4) Enzyme mạch nha.", "daLoai": "Loại chiết xuất từ malt (nhóm 19.01)"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": ["là amilaza mạch nha (không phải chiết xuất malt 19.01)"], "cauHoi": "", "thieu": ""},
+  {"stt": 20, "id": "nhom:3507:ct:40#papain, bromelains, ficin", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(5) Papain, bromelains, ficin.", "daLoai": "Loại nhựa khô cây đu đủ chưa tinh chế thuộc 13.02 (ct:43) và dược phẩm (30.03/30.04)"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": ["enzyme papain/bromelains/ficin đã tách hoặc chế biến làm enzyme, không phải nhựa thô 13.02"], "cauHoi": "", "thieu": ""},
+  {"stt": 21, "id": "nhom:3507:ct:46#amylases và proteases thu được từ vi sin", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(6) Amylases và proteases thu được từ vi sinh vật.", "daLoai": "Loại chế phẩm giặt rửa (Chương 34), tiền thuộc da (32.02) và dược phẩm (30.03/30.04)"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": ["enzyme tách biệt, cô đặc hoặc chế biến không thuộc 30.03/30.04, 32.02, Chương 34"], "cauHoi": "", "thieu": ""},
+  {"stt": 22, "id": "nhom:3507:ct:62#β-amylases", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(7) β-Amylases.", "daLoai": "Thuộc nhóm 35.07"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 23, "id": "nhom:3507:ct:64#enzyme pectin", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(8) Enzyme pectin.", "daLoai": "Thuộc nhóm 35.07"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 24, "id": "nhom:3507:ct:66#invertase (β-fructofruanosidase)", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(9) Invertase (β-fructofruanosidase).", "daLoai": "Loại men (nhóm 21.02)"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""},
+  {"stt": 25, "id": "nhom:3507:ct:69#isomerase glucose", "ketQua": "CHOT_8", "ma": "35079000", "vet": [
+   {"bac": 4, "chon": "3507", "trich": "(10) Isomerase glucose.", "daLoai": "Thuộc nhóm 35.07"},
+   {"bac": 6, "chon": "350790", "trich": "- Loại khác", "daLoai": "350710 (Rennet và dạng cô đặc của nó)"},
+   {"bac": 8, "chon": "35079000", "trich": "- Loại khác", "daLoai": "Chỉ có một mã 8 số dưới 350790"}
+  ], "giaDinh": [], "cauHoi": "", "thieu": ""}
+ ]
+}
