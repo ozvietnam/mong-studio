@@ -1,0 +1,209 @@
+{
+ "lo": "lo-030",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8467:ct:21#dụng cụ đào tự động",
+   "ten": "Dụng cụ đào tự động",
+   "nhom": "8467",
+   "maDaChon": "84678900"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8467:ct:25#máy bơm mỡ hoạt động bằng khí nén dùng t",
+   "ten": "Máy bơm mỡ hoạt động bằng khí nén dùng trong garage, v",
+   "nhom": "8467",
+   "maDaChon": "84671900"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8468:ct:22#máy hàn ma sát",
+   "ten": "Máy hàn ma sát",
+   "nhom": "8468",
+   "maDaChon": "84688000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8470:ct:29#những máy này in lên trên phong bì một h",
+   "ten": "những máy này in lên trên phong bì một họa tiết thay thế vào chỗ tem thư",
+   "nhom": "8470",
+   "maDaChon": "84709010"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8470:ct:30#một số loại nhất định cũng dùng để in vé",
+   "ten": "một số loại nhất định cũng dùng để in vé",
+   "nhom": "8470",
+   "maDaChon": "84709010"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8470:ct:31#máy dùng trong các trường đua",
+   "ten": "Máy dùng trong các trường đua",
+   "nhom": "8470",
+   "maDaChon": "84705000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8470:ct:8#bộ phận xuất thể hiện các kết quả dưới d",
+   "ten": "Bộ phận xuất thể hiện các kết quả dưới dạng hiển thị trên màn hình hoặc in ra",
+   "nhom": "8470",
+   "maDaChon": "84709090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8471:ct:46#bộ chuyển đổi tín hiệu",
+   "ten": "Bộ chuyển đổi tín hiệu",
+   "nhom": "8471",
+   "maDaChon": "84716090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8471:ct:59#đầu đọc từ tính",
+   "ten": "Đầu đọc từ tính",
+   "nhom": "8471",
+   "maDaChon": "84719090"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8472:ct:10#máy phân loại hoặc đếm tiền xu kim loại ",
+   "ten": "Máy phân loại hoặc đếm tiền xu kim loại (kể cả máy đếm và rút tiền giấy)",
+   "nhom": "8472",
+   "maDaChon": "84729010"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8472:ct:26#máy mở thư và máy đóng thư hoặc đóng dấu",
+   "ten": "Máy mở thư và máy đóng thư hoặc đóng dấu thư",
+   "nhom": "8472",
+   "maDaChon": "84723000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8472:ct:27#máy đóng dấu hủy tem",
+   "ten": "Máy đóng dấu hủy tem",
+   "nhom": "8472",
+   "maDaChon": "84723000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8472:ct:30#máy dùng để làm ướt giấy hoặc tem tráng ",
+   "ten": "Máy dùng để làm ướt giấy hoặc tem tráng keo (kể cả loại lăn tròn đơn giản )",
+   "nhom": "8472",
+   "maDaChon": "84723000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8472:ct:47#máy xử lý văn bản",
+   "ten": "Máy xử lý văn bản",
+   "nhom": "8472",
+   "maDaChon": "84729010"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8473:ct:11#đĩa mềm dùng để làm sạch ổ đĩa trong máy",
+   "ten": "Đĩa mềm dùng để làm sạch ổ đĩa trong máy xử lý dữ liệu tự động, v",
+   "nhom": "8473",
+   "maDaChon": "84733090"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8473:ct:4#thiết bị cấp giấy để cung cấp liên tục g",
+   "ten": "Thiết bị cấp giấy để cung cấp liên tục giấy cho máy chữ, máy kế toán, v",
+   "nhom": "8473",
+   "maDaChon": "84735090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8473:ct:5#thiết bị giãn cách tự động dùng cho máy ",
+   "ten": "Thiết bị giãn cách tự động dùng cho máy chữ, máy kế toán, v",
+   "nhom": "8473",
+   "maDaChon": "84734000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8473:ct:6#thiết bị lập danh sách để đi kèm với máy",
+   "ten": "Thiết bị lập danh sách để đi kèm với máy in địa chỉ",
+   "nhom": "8473",
+   "maDaChon": "84734000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8473:ct:7#thiết bị in phụ trợ dùng cho máy lập bản",
+   "ten": "Thiết bị in phụ trợ dùng cho máy lập bảng",
+   "nhom": "8473",
+   "maDaChon": "84733090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8473:ct:8#giá đỡ bản sao để gắn với máy chữ",
+   "ten": "Giá đỡ bản sao để gắn với máy chữ",
+   "nhom": "8473",
+   "maDaChon": "84734000"
+  }
+ ],
+ "maHopLe": [
+  "84671100",
+  "84671900",
+  "84672100",
+  "84672200",
+  "84672900",
+  "84678100",
+  "84678900",
+  "84679110",
+  "84679190",
+  "84679200",
+  "84679910",
+  "84679990",
+  "84681000",
+  "84682010",
+  "84682090",
+  "84688000",
+  "84689020",
+  "84689090",
+  "84701000",
+  "84702100",
+  "84702900",
+  "84703000",
+  "84705000",
+  "84709010",
+  "84709090",
+  "84713020",
+  "84713090",
+  "84714110",
+  "84714190",
+  "84714910",
+  "84714990",
+  "84715010",
+  "84715090",
+  "84716030",
+  "84716040",
+  "84716090",
+  "84717020",
+  "84717030",
+  "84717040",
+  "84717090",
+  "84718010",
+  "84718070",
+  "84718090",
+  "84719010",
+  "84719030",
+  "84719040",
+  "84719090",
+  "84721000",
+  "84723000",
+  "84729010",
+  "84729041",
+  "84729049",
+  "84729050",
+  "84729060",
+  "84729090",
+  "84732100",
+  "84732900",
+  "84733010",
+  "84733090",
+  "84734000",
+  "84735010",
+  "84735090"
+ ]
+}

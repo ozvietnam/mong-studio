@@ -1,0 +1,185 @@
+{
+ "lo": "lo-017",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7110:ct:33#hợp kim vàng - bạc - paladi - đồng, - đồ",
+   "ten": "Hợp kim vàng - bạc - paladi - đồng, - đồ trang sức",
+   "nhom": "7110",
+   "maDaChon": "71102900"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7110:ct:33#lò xo công tắc điện",
+   "ten": "lò xo công tắc điện",
+   "nhom": "7110",
+   "maDaChon": "71102900"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7110:ct:34#hợp kim bạc - đồng - paladin, - hợp kim ",
+   "ten": "Hợp kim bạc - đồng - paladin, - hợp kim hàn đồng",
+   "nhom": "7110",
+   "maDaChon": "71102900"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7110:ct:35#osimiridi (iridosmine), một hợp kim thiê",
+   "ten": "Osimiridi (iridosmine), một hợp kim thiên nhiên có chứa osmi, iridi, ruteni và bạch kim",
+   "nhom": "7110",
+   "maDaChon": "71104110"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7301:ct:3#góc cọc cừ hoặc các mẩu góc, là những mặ",
+   "ten": "Góc cọc cừ hoặc các mẩu góc, là những mặt cắt dùng để tạo các góc",
+   "nhom": "7301",
+   "maDaChon": "73012000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7301:ct:4#các mặt cắt cọc cừ lắp ráp với ba hoặc b",
+   "ten": "Các mặt cắt cọc cừ lắp ráp với ba hoặc bốn cạnh để làm các vách ngăn",
+   "nhom": "7301",
+   "maDaChon": "73011000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7302:ct:11#chúng được làm kiên cố bởi các vít đầu v",
+   "ten": "chúng được làm kiên cố bởi các vít đầu vuông hoặc bu lông",
+   "nhom": "7302",
+   "maDaChon": "73029090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:7302:ct:11#gối ray (thường bằng gang đúc) được sử d",
+   "ten": "Gối ray (thường bằng gang đúc) được sử dụng để cố định ray đầu tròn vào tà vẹt",
+   "nhom": "7302",
+   "maDaChon": "73029090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:7302:ct:17#bệ đỡ và tà vẹt (ties) được sử dụng để c",
+   "ten": "Bệ đỡ và tà vẹt (ties) được sử dụng để cố định các ray ở vị trí song song của chúng",
+   "nhom": "7302",
+   "maDaChon": "73029010"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:7302:ct:2#ray cho đường xe lửa hay đường xe điện l",
+   "ten": "Ray cho đường xe lửa hay đường xe điện là những sản phẩm cán nóng",
+   "nhom": "7302",
+   "maDaChon": "73021000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:7302:ct:8#tà vẹt (dầm ngang) bằng sắt hoặc thép đư",
+   "ten": "Tà vẹt (dầm ngang) bằng sắt hoặc thép được sử dụng để đỡ các ray và giữ chúng song song",
+   "nhom": "7302",
+   "maDaChon": "73029010"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:7313:ct:4#dây đai xoắn hoặc dây dẹt đơn",
+   "ten": "Dây đai xoắn hoặc dây dẹt đơn",
+   "nhom": "7313",
+   "maDaChon": "73130000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:7315:ct:4#xích truyền động sử dụng cho xe đạp, ô t",
+   "ten": "Xích truyền động sử dụng cho xe đạp, ô tô hoặc máy móc",
+   "nhom": "7315",
+   "maDaChon": "73151191"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:7315:ct:5#các loại xích nâng, chuyển tải hoặc kéo,",
+   "ten": "các loại xích nâng, chuyển tải hoặc kéo, xích trượt cho ô tô",
+   "nhom": "7315",
+   "maDaChon": "73152000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:7315:ct:6#xích đệm, xích cho các nút chặn ống thải",
+   "ten": "Xích đệm, xích cho các nút chặn ống thải nước, bồn rửa, các bể chứa bồn cầu",
+   "nhom": "7315",
+   "maDaChon": "73158990"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:7317:ct:13#chúng được phân loại trong nhóm này kể c",
+   "ten": "chúng được phân loại trong nhóm này kể cả ở dạng dài (trong dạng dải)",
+   "nhom": "7317",
+   "maDaChon": "73170020"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:7317:ct:14#đinh móc và đinh vành, là những loại có ",
+   "ten": "Đinh móc và đinh vành, là những loại có thể được dập từ kim loại tấm hoặc được rèn",
+   "nhom": "7317",
+   "maDaChon": "73170090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:7317:ct:15#đinh bấm các loại để vẽ, được dùng cho c",
+   "ten": "Đinh bấm các loại để vẽ, được dùng cho các bàn vẽ, phòng vẽ",
+   "nhom": "7317",
+   "maDaChon": "73170020"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:7317:ct:16#đinh mũ chải cho các máy chải các sản ph",
+   "ten": "Đinh mũ chải cho các máy chải các sản phẩm dệt và các loại tương tự",
+   "nhom": "7317",
+   "maDaChon": "73170090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:7317:ct:3#dập nguội từ dây có chiều dầy theo yêu c",
+   "ten": "Dập nguội từ dây có chiều dầy theo yêu cầu",
+   "nhom": "7317",
+   "maDaChon": "73170010"
+  }
+ ],
+ "maHopLe": [
+  "71101110",
+  "71101190",
+  "71101900",
+  "71102110",
+  "71102190",
+  "71102900",
+  "71103110",
+  "71103190",
+  "71103900",
+  "71104110",
+  "71104190",
+  "71104900",
+  "73011000",
+  "73012000",
+  "73021000",
+  "73023000",
+  "73024000",
+  "73029010",
+  "73029090",
+  "73130000",
+  "73151110",
+  "73151191",
+  "73151199",
+  "73151210",
+  "73151290",
+  "73151910",
+  "73151990",
+  "73152000",
+  "73158100",
+  "73158200",
+  "73158910",
+  "73158990",
+  "73159020",
+  "73159090",
+  "73170010",
+  "73170020",
+  "73170030",
+  "73170090"
+ ]
+}

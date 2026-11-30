@@ -1,0 +1,223 @@
+{
+ "lo": "lo-014",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1704:ct:9#chiết xuất từ cam thảo (bánh, khối, que,",
+   "ten": "Chiết xuất từ cam thảo (bánh, khối, que, viên",
+   "nhom": "1704",
+   "maDaChon": "17049020"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1802:ct:3#vỏ cứng, vỏ lụa được tách ra trong quá t",
+   "ten": "Vỏ cứng, vỏ lụa được tách ra trong quá trình rang và xay hạt",
+   "nhom": "1802",
+   "maDaChon": "18020000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1802:ct:4#phôi mầm ca cao, thu được khi cho hạt ca",
+   "ten": "Phôi mầm ca cao, thu được khi cho hạt cacao qua một máy tách mầm",
+   "nhom": "1802",
+   "maDaChon": "18020000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1802:ct:5#bụi cacao",
+   "ten": "Bụi cacao",
+   "nhom": "1802",
+   "maDaChon": "18020000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1802:ct:5#thu được từ việc làm sạch vỏ trong máy p",
+   "ten": "thu được từ việc làm sạch vỏ trong máy phân loại",
+   "nhom": "1802",
+   "maDaChon": "18020000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1802:ct:5#thường tỷ lệ chất béo có trong chúng đủ ",
+   "ten": "thường tỷ lệ chất béo có trong chúng đủ cao phù hợp cho việc chiết xuất một cách hiệu quả",
+   "nhom": "1802",
+   "maDaChon": "18020000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1901:ct:22#các chế phẩm là hỗn hợp của bột trứng, s",
+   "ten": "Các chế phẩm là hỗn hợp của bột trứng, sữa bột, chiết xuất malt và bột cacao",
+   "nhom": "1901",
+   "maDaChon": "19019031"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1901:ct:26#các sản phẩm có tên gọi “knödel”, “klöss",
+   "ten": "Các sản phẩm có tên gọi “Knödel”, “Klösse”, “Nockerln” có chứa các thành phần như",
+   "nhom": "1901",
+   "maDaChon": "19019099"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1905:ct:17#bánh nướng không bột (ví dụ, bánh trứng ",
+   "ten": "Bánh nướng không bột (ví dụ, bánh trứng đường được làm từ lòng trắng trứng với đường)",
+   "nhom": "1905",
+   "maDaChon": "19059050"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1905:ct:18#bánh xèo và bánh crêpe",
+   "ten": "Bánh xèo và bánh crêpe",
+   "nhom": "1905",
+   "maDaChon": "19059030"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1905:ct:4#bánh mì thường, thường chỉ gồm có bột ng",
+   "ten": "Bánh mì thường, thường chỉ gồm có bột ngũ cốc, bột nở và muối",
+   "nhom": "1905",
+   "maDaChon": "19059090"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1905:ct:5#bánh mỳ có thêm gluten, dùng cho người m",
+   "ten": "Bánh mỳ có thêm gluten, dùng cho người mắc bệnh tiểu đường",
+   "nhom": "1905",
+   "maDaChon": "19059090"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1905:ct:6#bánh không men hoặc matzos (không cho bộ",
+   "ten": "Bánh không men hoặc matzos (không cho bột nở)",
+   "nhom": "1905",
+   "maDaChon": "19051000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2004:ct:4#ngô ngọt còn nguyên bắp hoặc dạng hạt, c",
+   "ten": "Ngô ngọt còn nguyên bắp hoặc dạng hạt, cà rốt, đậu hà lan",
+   "nhom": "2004",
+   "maDaChon": "20049090"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2004:ct:5#các sản phẩm “knödel”, “klösse”, “nocker",
+   "ten": "Các sản phẩm “Knödel”, “Klösse”, “Nockerln”, được chế biến từ bột khoai tây, đông lạnh",
+   "nhom": "2004",
+   "maDaChon": "20041000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3404:ct:21#các loại sáp polyalkylene (ví dụ, sáp po",
+   "ten": "Các loại sáp polyalkylene (ví dụ, sáp polyetylene)",
+   "nhom": "3404",
+   "maDaChon": "34049090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3404:ct:24#các loại sáp glycol polyethylene (poly(o",
+   "ten": "Các loại sáp glycol polyethylene (Poly(oxyethylene))",
+   "nhom": "3404",
+   "maDaChon": "34042000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3405:ct:7#bột làm sạch có chứa hỗn hợp của cát ngh",
+   "ten": "Bột làm sạch có chứa hỗn hợp của cát nghiền rất mịn với cacbonat natri và xà phòng",
+   "nhom": "3405",
+   "maDaChon": "34054000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4803:ct:3#tấm xenlulo và màng xơ sợi xenlulo",
+   "ten": "Tấm xenlulo và màng xơ sợi xenlulo",
+   "nhom": "4803",
+   "maDaChon": "48030090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4805:ct:6#giấy lọc và bìa lọc (kể cả giấy cho túi ",
+   "ten": "Giấy lọc và bìa lọc (kể cả giấy cho túi chè)",
+   "nhom": "4805",
+   "maDaChon": "48054000"
+  }
+ ],
+ "maHopLe": [
+  "17041000",
+  "17049010",
+  "17049020",
+  "17049091",
+  "17049099",
+  "18020000",
+  "19011010",
+  "19011020",
+  "19011030",
+  "19011091",
+  "19011092",
+  "19011099",
+  "19012010",
+  "19012020",
+  "19012030",
+  "19012040",
+  "19019011",
+  "19019019",
+  "19019020",
+  "19019031",
+  "19019032",
+  "19019039",
+  "19019041",
+  "19019049",
+  "19019091",
+  "19019099",
+  "19051000",
+  "19052000",
+  "19053110",
+  "19053120",
+  "19053210",
+  "19053220",
+  "19054010",
+  "19054090",
+  "19059010",
+  "19059020",
+  "19059030",
+  "19059040",
+  "19059050",
+  "19059060",
+  "19059070",
+  "19059080",
+  "19059090",
+  "20041000",
+  "20049010",
+  "20049090",
+  "34042000",
+  "34049010",
+  "34049090",
+  "34051000",
+  "34052000",
+  "34053000",
+  "34054000",
+  "34059010",
+  "34059090",
+  "48030030",
+  "48030090",
+  "48051100",
+  "48051200",
+  "48051910",
+  "48051990",
+  "48052400",
+  "48052510",
+  "48052590",
+  "48053010",
+  "48053090",
+  "48054000",
+  "48055000",
+  "48059110",
+  "48059120",
+  "48059190",
+  "48059210",
+  "48059290",
+  "48059310",
+  "48059320",
+  "48059390"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "lo": "lo-045",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9021:ct:15#băng giữ (bẹn, đùi, rốn, v",
+   "ten": "Băng giữ (bẹn, đùi, rốn, v",
+   "nhom": "9021",
+   "maDaChon": "90219000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9021:ct:42#răng giả đặc, thường bằng sứ hay plastic",
+   "ten": "Răng giả đặc, thường bằng sứ hay plastic (cụ thể là nhựa polymer acrylic)",
+   "nhom": "9021",
+   "maDaChon": "90212100"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9021:ct:46#các loại răng khác như",
+   "ten": "Các loại răng khác như",
+   "nhom": "9021",
+   "maDaChon": "90212990"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9021:ct:57#các thiết bị điện tử để dẫn đường cho ng",
+   "ten": "Các thiết bị điện tử để dẫn đường cho người mù",
+   "nhom": "9021",
+   "maDaChon": "90219000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9022:ct:12#thiết bị để kiểm tra bằng phương pháp so",
+   "ten": "Thiết bị để kiểm tra bằng phương pháp soi tia X các loại tiền giấy hay các chứng từ khác",
+   "nhom": "9022",
+   "maDaChon": "90221910"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9022:ct:34#chất gắn thường là chì sợi/sợi chì để gắ",
+   "ten": "Chất gắn thường là chì sợi/sợi chì để gắn vào cửa của ống đèn tia X hay bom phóng xạ",
+   "nhom": "9022",
+   "maDaChon": "90229020"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9022:ct:34#những thiết bị này đôi khi được gọi là \"",
+   "ten": "những thiết bị này đôi khi được gọi là \"thiết bị định vị\"",
+   "nhom": "9022",
+   "maDaChon": "90229020"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9022:ct:35#dụng cụ chỉnh tâm sáng",
+   "ten": "Dụng cụ chỉnh tâm sáng",
+   "nhom": "9022",
+   "maDaChon": "90229090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9022:ct:5#khi mật độ hình ảnh bóng thay đổi sẽ biể",
+   "ten": "khi mật độ hình ảnh bóng thay đổi sẽ biểu thị tình trạng của bộ phận đó",
+   "nhom": "9022",
+   "maDaChon": "90221400"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9023:ct:10#các hình mẫu quy hoạch đô thị, công trìn",
+   "ten": "Các hình mẫu quy hoạch đô thị, công trình kỷ niệm công cộng, nhà cửa",
+   "nhom": "9023",
+   "maDaChon": "90230000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9023:ct:11#các mô hình trưng bày thu nhỏ (máy bay, ",
+   "ten": "Các mô hình trưng bày thu nhỏ (máy bay, tàu thủy, máy móc, v",
+   "nhom": "9023",
+   "maDaChon": "90230000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9023:ct:12#bản đồ nổi (về các tỉnh, thành phố, các ",
+   "ten": "Bản đồ nổi (về các tỉnh, thành phố, các dãy núi, v",
+   "nhom": "9023",
+   "maDaChon": "90230000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9023:ct:6#các mô hình mặt cắt ngang của những con ",
+   "ten": "Các mô hình mặt cắt ngang của những con tàu, động cơ, đầu máy",
+   "nhom": "9023",
+   "maDaChon": "90230000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9023:ct:7#các tủ kính, panel triển lãm, v",
+   "ten": "Các tủ kính, panel triển lãm, v",
+   "nhom": "9023",
+   "maDaChon": "90230000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9023:ct:9#các tiêu bản được chuẩn bị cho nghiên cứ",
+   "ten": "Các tiêu bản được chuẩn bị cho nghiên cứu kính hiển vi",
+   "nhom": "9023",
+   "maDaChon": "90230000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9025:ct:10#nhiệt kế bằng thủy tinh, loại có một ống",
+   "ten": "Nhiệt kế bằng thủy tinh, loại có một ống bằng thủy tinh được chứa đầy chất lỏng",
+   "nhom": "9025",
+   "maDaChon": "90251100"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9025:ct:12#nhiệt kế đo độ giãn nở hoặc áp suất, với",
+   "ten": "Nhiệt kế đo độ giãn nở hoặc áp suất, với các hệ thống bằng kim loại",
+   "nhom": "9025",
+   "maDaChon": "90251920"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9025:ct:14#nhiệt kế và hoả kế điện gồm",
+   "ten": "Nhiệt kế và hoả kế điện gồm",
+   "nhom": "9025",
+   "maDaChon": "90251911"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9025:ct:21#hoả kế lập phương trắc quang",
+   "ten": "Hoả kế lập phương trắc quang",
+   "nhom": "9025",
+   "maDaChon": "90251919"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9025:ct:35#khí áp kế đo độ cao không những dùng để ",
+   "ten": "Khí áp kế đo độ cao không những dùng để chỉ báo áp suất khí quyển mà còn cả độ cao",
+   "nhom": "9025",
+   "maDaChon": "90258000"
+  }
+ ],
+ "maHopLe": [
+  "90211010",
+  "90211090",
+  "90212100",
+  "90212910",
+  "90212920",
+  "90212990",
+  "90213100",
+  "90213900",
+  "90214000",
+  "90215000",
+  "90219000",
+  "90221200",
+  "90221300",
+  "90221400",
+  "90221910",
+  "90221990",
+  "90222100",
+  "90222900",
+  "90223000",
+  "90229010",
+  "90229020",
+  "90229090",
+  "90230000",
+  "90251100",
+  "90251911",
+  "90251919",
+  "90251920",
+  "90258000",
+  "90259000"
+ ]
+}

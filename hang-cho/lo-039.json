@@ -1,0 +1,202 @@
+{
+ "lo": "lo-039",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8712:ct:7#xe đạp hai bánh được lắp bộ đế thăng bằn",
+   "ten": "Xe đạp hai bánh được lắp bộ đế thăng bằng gắn vào moay-ơ (đùm bạc đạn) bánh xe sau",
+   "nhom": "8712",
+   "maDaChon": "87120030"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8712:ct:8#các xe đạp đua",
+   "ten": "Các xe đạp đua",
+   "nhom": "8712",
+   "maDaChon": "87120010"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8714:ct:12#cần đạp khởi động, các cần và khớp điều ",
+   "ten": "Cần đạp khởi động, các cần và khớp điều khiển khác",
+   "nhom": "8714",
+   "maDaChon": "87141090"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8714:ct:21#các bộ phận bảo vệ quần áo, (trừ các lướ",
+   "ten": "Các bộ phận bảo vệ quần áo, (trừ các lưới thuộc nhóm 56",
+   "nhom": "8714",
+   "maDaChon": "87141090"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8714:ct:22#các chân chống xe môtô",
+   "ten": "Các chân chống xe môtô",
+   "nhom": "8714",
+   "maDaChon": "87141090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8714:ct:23#các mui che cho xe scooter, các nắp che ",
+   "ten": "Các mui che cho xe scooter, các nắp che bánh xe dự phòng của xe scooter",
+   "nhom": "8714",
+   "maDaChon": "87141090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8715:ct:8#khung gầm và bộ phận của nó",
+   "ten": "Khung gầm và bộ phận của nó",
+   "nhom": "8715",
+   "maDaChon": "87150000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8715:ct:9#bánh xe (đã hoặc chưa lắp lốp), và bộ ph",
+   "ten": "Bánh xe (đã hoặc chưa lắp lốp), và bộ phận của nó",
+   "nhom": "8715",
+   "maDaChon": "87150000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8716:ct:12#rơmoóc tự dỡ hàng để chở các hàng hóa kh",
+   "ten": "Rơmoóc tự dỡ hàng để chở các hàng hóa khác nhau (rơm cỏ, phân tro, v",
+   "nhom": "8716",
+   "maDaChon": "87162000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8716:ct:13#các xe rơmoóc khác dùng để chở hàng như",
+   "ten": "Các xe rơmoóc khác dùng để chở hàng như",
+   "nhom": "8716",
+   "maDaChon": "87163999"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8716:ct:26#các rơmoóc khác như",
+   "ten": "Các Rơmoóc khác như",
+   "nhom": "8716",
+   "maDaChon": "87164000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8716:ct:35#xe thực phẩm, xe đẩy đồ ăn tự chọn (trừ ",
+   "ten": "Xe thực phẩm, xe đẩy đồ ăn tự chọn (trừ loại thuộc nhóm 94",
+   "nhom": "8716",
+   "maDaChon": "87168010"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8716:ct:36#các xe đẩy tay ví dụ xe đổ rác",
+   "ten": "Các xe đẩy tay ví dụ xe đổ rác",
+   "nhom": "8716",
+   "maDaChon": "87168010"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8716:ct:37#xe kéo tay chở người (rickshaw)",
+   "ten": "Xe kéo tay chở người (Rickshaw)",
+   "nhom": "8716",
+   "maDaChon": "87168090"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8716:ct:38#xe ba gác nhỏ có vách cách nhiệt dùng để",
+   "ten": "Xe ba gác nhỏ có vách cách nhiệt dùng để bán kem",
+   "nhom": "8716",
+   "maDaChon": "87168090"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8716:ct:39#xe đẩy các kiểu để chở hàng",
+   "ten": "Xe đẩy các kiểu để chở hàng",
+   "nhom": "8716",
+   "maDaChon": "87168010"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8716:ct:40#xe trượt (kéo tay) dùng để chở gỗ ở vùng",
+   "ten": "Xe trượt (kéo tay) dùng để chở gỗ ở vùng núi",
+   "nhom": "8716",
+   "maDaChon": "87168020"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8716:ct:49#xe tang",
+   "ten": "Xe tang",
+   "nhom": "8716",
+   "maDaChon": "87163100"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8716:ct:50#xe đua ngựa (sulkys)",
+   "ten": "Xe đua ngựa (sulkys)",
+   "nhom": "8716",
+   "maDaChon": "87168090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8716:ct:51#xe chở trẻ em, dùng lừa hoặc ngựa giống ",
+   "ten": "Xe chở trẻ em, dùng lừa hoặc ngựa giống nhỏ kéo, trong công viên, quảng trường, v",
+   "nhom": "8716",
+   "maDaChon": "87168090"
+  }
+ ],
+ "maHopLe": [
+  "87120010",
+  "87120020",
+  "87120030",
+  "87120090",
+  "87141010",
+  "87141020",
+  "87141030",
+  "87141040",
+  "87141050",
+  "87141060",
+  "87141070",
+  "87141090",
+  "87142011",
+  "87142012",
+  "87142019",
+  "87142090",
+  "87149110",
+  "87149191",
+  "87149199",
+  "87149210",
+  "87149290",
+  "87149310",
+  "87149390",
+  "87149410",
+  "87149490",
+  "87149510",
+  "87149590",
+  "87149610",
+  "87149690",
+  "87149911",
+  "87149912",
+  "87149991",
+  "87149993",
+  "87149994",
+  "87150000",
+  "87161000",
+  "87162000",
+  "87163100",
+  "87163940",
+  "87163991",
+  "87163999",
+  "87164000",
+  "87168010",
+  "87168020",
+  "87168090",
+  "87169013",
+  "87169019",
+  "87169021",
+  "87169022",
+  "87169023",
+  "87169024",
+  "87169094",
+  "87169095",
+  "87169096",
+  "87169099"
+ ]
+}

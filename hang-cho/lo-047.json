@@ -1,0 +1,199 @@
+{
+ "lo": "lo-047",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9029:ct:36#hệ thống ly tâm",
+   "ten": "Hệ thống ly tâm",
+   "nhom": "9029",
+   "maDaChon": "90292090"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9029:ct:38#hệ thống rung",
+   "ten": "Hệ thống rung",
+   "nhom": "9029",
+   "maDaChon": "90292090"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9030:ct:11#các dụng cụ đo bức xạ của vũ trụ hoặc bứ",
+   "ten": "Các dụng cụ đo bức xạ của vũ trụ hoặc bức xạ tương tự",
+   "nhom": "9030",
+   "maDaChon": "90301000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9030:ct:27#máy điện từ",
+   "ten": "Máy điện từ",
+   "nhom": "9030",
+   "maDaChon": "90303390"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9030:ct:28#dụng cụ sắt từ",
+   "ten": "Dụng cụ sắt từ",
+   "nhom": "9030",
+   "maDaChon": "90303310"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9030:ct:29#dụng cụ điện động",
+   "ten": "Dụng cụ điện động",
+   "nhom": "9030",
+   "maDaChon": "90303390"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9030:ct:30#dụng cụ cảm ứng",
+   "ten": "Dụng cụ cảm ứng",
+   "nhom": "9030",
+   "maDaChon": "90308990"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9030:ct:31#dụng cụ cặp nhiệt ngẫu",
+   "ten": "Dụng cụ cặp nhiệt ngẫu",
+   "nhom": "9030",
+   "maDaChon": "90308990"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9030:ct:4#các thiết bị dò tìm có các buồng ion hoá",
+   "ten": "Các thiết bị dò tìm có các buồng ion hoá",
+   "nhom": "9030",
+   "maDaChon": "90301000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9030:ct:5#ống đếm geiger",
+   "ten": "Ống đếm Geiger",
+   "nhom": "9030",
+   "maDaChon": "90301000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9031:ct:30#các thanh hình sin và các thanh hình sin",
+   "ten": "Các thanh hình sin và các thanh hình sin cho bàn điều chỉnh để kiểm tra các góc",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9031:ct:35#dây quả dọi",
+   "ten": "Dây quả dọi",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9031:ct:36#các cầu thể kế để đo đường cong các bề m",
+   "ten": "Các cầu thể kế để đo đường cong các bề mặt hình cầu (thấu kính, gương, kính mắt",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9031:ct:42#những thiết bị kiểm tra chất liệu vải nh",
+   "ten": "Những thiết bị kiểm tra chất liệu vải như",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9031:ct:43#các dụng cụ đo độ nhám và máy để kiểm tr",
+   "ten": "Các dụng cụ đo độ nhám và máy để kiểm tra tình trạng các bề mặt",
+   "nhom": "9031",
+   "maDaChon": "90318010"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9031:ct:47#các công cụ đo độ co của một mẫu kiểm tr",
+   "ten": "Các công cụ đo độ co của một mẫu kiểm tra làm từ đất sét, v",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9031:ct:50#các dụng cụ đo và kiểm tra liên tục độ d",
+   "ten": "Các dụng cụ đo và kiểm tra liên tục độ dày các tấm hoặc dải kim loại trong các máy cán, v",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9031:ct:53#các dụng cụ chuyên dụng để kiểm tra đồng",
+   "ten": "Các dụng cụ chuyên dụng để kiểm tra đồng hồ hoặc các bộ phận của đồng hồ",
+   "nhom": "9031",
+   "maDaChon": "90318090"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9031:ct:75#các thước quang học để đo các độ lệch củ",
+   "ten": "Các thước quang học để đo các độ lệch của mặt phẳng",
+   "nhom": "9031",
+   "maDaChon": "90314990"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9032:ct:23#một thành phần nhạy cảm với những thay đ",
+   "ten": "Một thành phần nhạy cảm với những thay đổi nhiệt độ, chúng hoạt động phụ thuộc vào",
+   "nhom": "9032",
+   "maDaChon": "90321000"
+  }
+ ],
+ "maHopLe": [
+  "90291020",
+  "90291090",
+  "90292010",
+  "90292020",
+  "90292090",
+  "90299010",
+  "90299020",
+  "90301000",
+  "90302000",
+  "90303100",
+  "90303200",
+  "90303310",
+  "90303320",
+  "90303330",
+  "90303340",
+  "90303390",
+  "90303900",
+  "90304000",
+  "90308210",
+  "90308290",
+  "90308410",
+  "90308490",
+  "90308910",
+  "90308990",
+  "90309010",
+  "90309030",
+  "90309040",
+  "90309090",
+  "90311000",
+  "90312000",
+  "90314100",
+  "90314910",
+  "90314920",
+  "90314930",
+  "90314990",
+  "90318010",
+  "90318090",
+  "90319030",
+  "90319040",
+  "90319050",
+  "90319090",
+  "90321000",
+  "90322000",
+  "90328100",
+  "90328910",
+  "90328920",
+  "90328931",
+  "90328939",
+  "90328990",
+  "90329010",
+  "90329020",
+  "90329090"
+ ]
+}

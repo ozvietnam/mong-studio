@@ -1,0 +1,191 @@
+{
+ "lo": "lo-016",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4823:ct:19#đăng ten và đồ thêu giấy",
+   "ten": "Đăng ten và đồ thêu giấy",
+   "nhom": "4823",
+   "maDaChon": "48239094"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4823:ct:22#thẻ phẳng được tạo hình cho việc quấn sợ",
+   "ten": "thẻ phẳng được tạo hình cho việc quấn sợi, ruy băng…, các tờ đã tạo khuôn để đựng trứng",
+   "nhom": "4823",
+   "maDaChon": "48239094"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5602:ct:5#hoặc",
+   "ten": "hoặc",
+   "nhom": "5602",
+   "maDaChon": "56021000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5605:ct:3#sợi làm bằng vật liệu dệt bất kỳ (bao gồ",
+   "ten": "Sợi làm bằng vật liệu dệt bất kỳ (bao gồm",
+   "nhom": "5605",
+   "maDaChon": "56050000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5608:ct:1#tấm lưới được thắt nút bằng sợi xe, chão",
+   "ten": "Tấm lưới được thắt nút bằng sợi xe, chão bện (cordage) hoặc thừng",
+   "nhom": "5608",
+   "maDaChon": "56089090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7110:ct:19#cuộn dây buồng đốt",
+   "ten": "cuộn dây buồng đốt",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7110:ct:19#các thành phần trong công nghiệp thủy ti",
+   "ten": "các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:7110:ct:19#hợp kim bạch kim - rodi, -dây cặp nhiệt ",
+   "ten": "Hợp kim bạch kim - rodi, -dây cặp nhiệt điện",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:7110:ct:19#máy dệt sợi tổng hợp",
+   "ten": "máy dệt sợi tổng hợp",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:7110:ct:20#hợp kim bạch kim - iridi, - các công tắc",
+   "ten": "Hợp kim bạch kim - iridi, - các công tắc điện",
+   "nhom": "7110",
+   "maDaChon": "71104900"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:7110:ct:20#kim khâu dưới da",
+   "ten": "kim khâu dưới da",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:7110:ct:20#đồ trang sức",
+   "ten": "đồ trang sức",
+   "nhom": "7110",
+   "maDaChon": "71104900"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:7110:ct:21#hợp kim bạch kim - ruteni, - các công tắ",
+   "ten": "Hợp kim bạch kim - ruteni, - các công tắc điện",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:7110:ct:22#hợp kim bạch kim -đồng, (nhiều nhất là 5",
+   "ten": "Hợp kim bạch kim -đồng, (nhiều nhất là 5% đồng),- đồ trang sức",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:7110:ct:23#các dây mồi bằng tia lửa",
+   "ten": "các dây mồi bằng tia lửa",
+   "nhom": "7110",
+   "maDaChon": "71101900"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:7110:ct:26#màng khuyếch tán hydro",
+   "ten": "màng khuyếch tán hydro",
+   "nhom": "7110",
+   "maDaChon": "71102900"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:7110:ct:27#hợp kim paladi - đồng, - công tắc điện, ",
+   "ten": "Hợp kim paladi - đồng, - công tắc điện, hàn đồng",
+   "nhom": "7110",
+   "maDaChon": "71102900"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:7110:ct:28#hợp kim paladi - nhôm, - dây cầu chì",
+   "ten": "Hợp kim paladi - nhôm, - dây cầu chì",
+   "nhom": "7110",
+   "maDaChon": "71102900"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:7110:ct:30#hợp kim iridi - osmi, - đầu bút",
+   "ten": "Hợp kim iridi - osmi, - đầu bút",
+   "nhom": "7110",
+   "maDaChon": "71104900"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:7110:ct:31#hợp kim iriđi - vonfram, - dây tóc nhiệt",
+   "ten": "Hợp kim iriđi - vonfram, - dây tóc nhiệt độ cao",
+   "nhom": "7110",
+   "maDaChon": "71104900"
+  }
+ ],
+ "maHopLe": [
+  "48232010",
+  "48232090",
+  "48234021",
+  "48234029",
+  "48234090",
+  "48236100",
+  "48236900",
+  "48237000",
+  "48239010",
+  "48239020",
+  "48239030",
+  "48239040",
+  "48239051",
+  "48239059",
+  "48239060",
+  "48239070",
+  "48239091",
+  "48239092",
+  "48239094",
+  "48239095",
+  "48239096",
+  "48239099",
+  "56021000",
+  "56022100",
+  "56022900",
+  "56029000",
+  "56050000",
+  "56081100",
+  "56081920",
+  "56081990",
+  "56089010",
+  "56089090",
+  "71101110",
+  "71101190",
+  "71101900",
+  "71102110",
+  "71102190",
+  "71102900",
+  "71103110",
+  "71103190",
+  "71103900",
+  "71104110",
+  "71104190",
+  "71104900"
+ ]
+}

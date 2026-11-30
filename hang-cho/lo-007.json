@@ -1,0 +1,183 @@
+{
+ "lo": "lo-007",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0106:ct:4#cá voi, cá nục heo và cá heo (động vật c",
+   "ten": "Cá voi, cá nục heo và cá heo (động vật có vú thuộc bộ cá voi Cetacea)",
+   "nhom": "0106",
+   "maDaChon": "01061220"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0106:ct:4#hải cẩu, sư tử biển và hải mã (con moóc)",
+   "ten": "hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)",
+   "nhom": "0106",
+   "maDaChon": "01061220"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0106:ct:4#lợn biển và cá nược (động vật có vú thuộ",
+   "ten": "lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)",
+   "nhom": "0106",
+   "maDaChon": "01061210"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0106:ct:8#chim săn mồi",
+   "ten": "Chim săn mồi",
+   "nhom": "0106",
+   "maDaChon": "01063100"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0406:ct:4#pho mát đã chế biến, còn gọi là pho mát ",
+   "ten": "Pho mát đã chế biến, còn gọi là pho mát chế biến",
+   "nhom": "0406",
+   "maDaChon": "04063000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0406:ct:5#pho mát vân xanh và pho mát khác có vân ",
+   "ten": "Pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti",
+   "nhom": "0406",
+   "maDaChon": "04064000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0406:ct:6#pho mát mềm (ví dụ",
+   "ten": "Pho mát mềm (ví dụ",
+   "nhom": "0406",
+   "maDaChon": "04069000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0406:ct:7#pho mát cứng vừa và pho mát cứng (ví dụ",
+   "ten": "Pho mát cứng vừa và pho mát cứng (ví dụ",
+   "nhom": "0406",
+   "maDaChon": "04069000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0410:ct:3#trứng rùa",
+   "ten": "Trứng rùa",
+   "nhom": "0410",
+   "maDaChon": "04109020"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0410:ct:5#tổ yến",
+   "ten": "Tổ yến",
+   "nhom": "0410",
+   "maDaChon": "04109010"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0504:ct:3#dạ múi khế (của bê, dê non, v",
+   "ten": "Dạ múi khế (của bê, dê non, v",
+   "nhom": "0504",
+   "maDaChon": "05040000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:0504:ct:4#lòng và dạ cỏ",
+   "ten": "Lòng và dạ cỏ",
+   "nhom": "0504",
+   "maDaChon": "05040000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:0504:ct:5#màng ruột già chưa được xử lý, bao phía ",
+   "ten": "Màng ruột già chưa được xử lý, bao phía ngoài ruột tịt (manh tràng) của bò hoặc của cừu",
+   "nhom": "0504",
+   "maDaChon": "05040000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:0505:ct:2#da và các bộ phận khác của chim và gia c",
+   "ten": "Da và các bộ phận khác của chim và gia cầm (ví dụ",
+   "nhom": "0505",
+   "maDaChon": "05059010"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:0507:ct:11#toàn phần hay một phần của mai",
+   "ten": "Toàn phần hay một phần của mai",
+   "nhom": "0507",
+   "maDaChon": "05079020"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:0507:ct:4#ngà voi, sừng hà mã, sừng con moóc (hải ",
+   "ten": "Ngà voi, sừng hà mã, sừng con moóc (hải mã), kỳ lân biển hoặc răng nanh lợn lòi đực",
+   "nhom": "0507",
+   "maDaChon": "05071000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:0507:ct:5#sừng tê giác",
+   "ten": "Sừng tê giác",
+   "nhom": "0507",
+   "maDaChon": "05071000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:0507:ct:6#răng của tất cả động vật trên cạn hoặc đ",
+   "ten": "Răng của tất cả động vật trên cạn hoặc động vật dưới biển",
+   "nhom": "0507",
+   "maDaChon": "05071000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:0508:ct:4#san hô, chưa xử lý, hoặc chỉ loại bỏ lớp",
+   "ten": "San hô, chưa xử lý, hoặc chỉ loại bỏ lớp vỏ cứng bên ngoài",
+   "nhom": "0508",
+   "maDaChon": "05080090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:0510:ct:8#mật, đã hoặc chưa làm khô (chất chiết từ",
+   "ten": "Mật, đã hoặc chưa làm khô (chất chiết từ mật bị loại trừ - nhóm 30",
+   "nhom": "0510",
+   "maDaChon": "05100000"
+  }
+ ],
+ "maHopLe": [
+  "01061100",
+  "01061210",
+  "01061220",
+  "01061300",
+  "01061400",
+  "01061900",
+  "01062000",
+  "01063100",
+  "01063200",
+  "01063300",
+  "01063900",
+  "01064100",
+  "01064900",
+  "01069000",
+  "04061010",
+  "04061020",
+  "04062010",
+  "04062090",
+  "04063000",
+  "04064000",
+  "04069000",
+  "04101000",
+  "04109010",
+  "04109020",
+  "04109090",
+  "05040000",
+  "05051010",
+  "05051090",
+  "05059010",
+  "05059090",
+  "05071000",
+  "05079020",
+  "05079090",
+  "05080020",
+  "05080090",
+  "05100000"
+ ]
+}

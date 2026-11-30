@@ -1,0 +1,230 @@
+{
+ "lo": "lo-013",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1521:ct:10#sáp esparto, thu được từ cỏ giấy (espart",
+   "ten": "Sáp Esparto, thu được từ cỏ giấy (Esparto) và được thu như bụi khi các kiện cỏ khô được mở",
+   "nhom": "1521",
+   "maDaChon": "15211000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1521:ct:3#sáp ouricury, thu được từ lá của nhiều c",
+   "ten": "Sáp ouricury, thu được từ lá của nhiều các loại cọ (Attalea excelsa)",
+   "nhom": "1521",
+   "maDaChon": "15211000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1521:ct:7#sáp bông và sáp lanh, có trong sợi thực ",
+   "ten": "Sáp bông và sáp lanh, có trong sợi thực vật được chiết xuất bằng dung môi",
+   "nhom": "1521",
+   "maDaChon": "15211000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1521:ct:8#sáp ocotilla, chiết bằng dung môi của vỏ",
+   "ten": "Sáp ocotilla, chiết bằng dung môi của vỏ một loại cây trồng ở Mexico",
+   "nhom": "1521",
+   "maDaChon": "15211000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1521:ct:9#sáp pyzang, thu được từ một loại bụi phấ",
+   "ten": "Sáp pyzang, thu được từ một loại bụi phấn có trên lá một số loại cây chuối ở Java",
+   "nhom": "1521",
+   "maDaChon": "15211000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1522:ct:11#nguyên liệu sản xuất xà phòng (soap- sto",
+   "ten": "Nguyên liệu sản xuất xà phòng (soap- stocks)",
+   "nhom": "1522",
+   "maDaChon": "15220090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1522:ct:12#hắc ín stearin hoặc nhựa stearin thu đượ",
+   "ten": "Hắc ín stearin hoặc nhựa stearin thu được từ chưng cất axit béo",
+   "nhom": "1522",
+   "maDaChon": "15220010"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1522:ct:15#đất sử dụng đã tẩy màu đã qua sử dụng có",
+   "ten": "Đất sử dụng đã tẩy màu đã qua sử dụng có chứa chất béo hoặc sáp động vật hoặc thực vật",
+   "nhom": "1522",
+   "maDaChon": "15220090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1602:ct:6#các chế phẩm từ tiết, trừ dồi đen (dồi t",
+   "ten": "Các chế phẩm từ tiết, trừ dồi đen (dồi tiết) và sản phẩm tương tự thuộc nhóm 16",
+   "nhom": "1602",
+   "maDaChon": "16029020"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1603:ct:4#nước thịt ép thu được bằng cách ép thịt ",
+   "ten": "Nước thịt ép thu được bằng cách ép thịt sống",
+   "nhom": "1603",
+   "maDaChon": "16030010"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1604:ct:6#trứng cá tầm muối",
+   "ten": "Trứng cá tầm muối",
+   "nhom": "1604",
+   "maDaChon": "16043100"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1604:ct:7#các sản phẩm thay thế trứng cá tầm muối",
+   "ten": "Các sản phẩm thay thế trứng cá tầm muối",
+   "nhom": "1604",
+   "maDaChon": "16043200"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1702:ct:14#đường sucroza, thu được từ các nguồn khô",
+   "ten": "Đường sucroza, thu được từ các nguồn không phải là củ cải đường và mía đường",
+   "nhom": "1702",
+   "maDaChon": "17022000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1702:ct:20#xirô đường (simple syrup) thu được từ sự",
+   "ten": "Xirô đường (simple syrup) thu được từ sự hoà tan các loại đường của Chương này trong nước",
+   "nhom": "1702",
+   "maDaChon": "17029091"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1702:ct:21#nước ép và xirô thu được trong quá trình",
+   "ten": "Nước ép và xirô thu được trong quá trình chiết xuất đường từ mía đường, củ cải đường",
+   "nhom": "1702",
+   "maDaChon": "17029091"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1702:ct:22#xirô vàng, dùng làm đồ uống hoặc làm thứ",
+   "ten": "Xirô vàng, dùng làm đồ uống hoặc làm thức ăn có chứa đường sucroza và đường nghịch chuyển",
+   "nhom": "1702",
+   "maDaChon": "17029091"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1702:ct:9#đường glucoza, thường có tự nhiên trong ",
+   "ten": "Đường glucoza, thường có tự nhiên trong trái cây và trong mật ong",
+   "nhom": "1702",
+   "maDaChon": "17023010"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1704:ct:15#các chế phẩm làm từ mật ong tự nhiên đượ",
+   "ten": "Các chế phẩm làm từ mật ong tự nhiên được đóng gói dưới dạng kẹo đường (ví dụ",
+   "nhom": "1704",
+   "maDaChon": "17049099"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1704:ct:3#kẹo cao su có đường (kể cả kẹo cao su đư",
+   "ten": "Kẹo cao su có đường (kể cả kẹo cao su được làm ngọt và các loại tương tự)",
+   "nhom": "1704",
+   "maDaChon": "17041000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1704:ct:6#bánh hạnh nhân",
+   "ten": "Bánh hạnh nhân",
+   "nhom": "1704",
+   "maDaChon": "17049020"
+  }
+ ],
+ "maHopLe": [
+  "15211000",
+  "15219010",
+  "15219020",
+  "15220010",
+  "15220090",
+  "16021010",
+  "16021090",
+  "16022000",
+  "16023110",
+  "16023191",
+  "16023199",
+  "16023210",
+  "16023290",
+  "16023900",
+  "16024110",
+  "16024190",
+  "16024210",
+  "16024290",
+  "16024911",
+  "16024919",
+  "16024991",
+  "16024999",
+  "16025010",
+  "16025090",
+  "16029010",
+  "16029020",
+  "16029090",
+  "16030010",
+  "16030090",
+  "16041110",
+  "16041190",
+  "16041210",
+  "16041290",
+  "16041311",
+  "16041319",
+  "16041391",
+  "16041399",
+  "16041411",
+  "16041419",
+  "16041491",
+  "16041499",
+  "16041510",
+  "16041590",
+  "16041610",
+  "16041690",
+  "16041710",
+  "16041790",
+  "16041810",
+  "16041891",
+  "16041899",
+  "16041920",
+  "16041930",
+  "16041990",
+  "16042020",
+  "16042030",
+  "16042040",
+  "16042091",
+  "16042099",
+  "16043100",
+  "16043200",
+  "17021100",
+  "17021900",
+  "17022000",
+  "17023010",
+  "17023020",
+  "17024000",
+  "17025000",
+  "17026010",
+  "17026020",
+  "17029011",
+  "17029019",
+  "17029020",
+  "17029030",
+  "17029040",
+  "17029051",
+  "17029059",
+  "17029091",
+  "17029099",
+  "17041000",
+  "17049010",
+  "17049020",
+  "17049091",
+  "17049099"
+ ]
+}

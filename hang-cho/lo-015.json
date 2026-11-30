@@ -1,0 +1,225 @@
+{
+ "lo": "lo-015",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4805:ct:7#giấy nỉ và bìa nỉ",
+   "ten": "Giấy nỉ và bìa nỉ",
+   "nhom": "4805",
+   "maDaChon": "48055000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4805:ct:8#giấy thấm",
+   "ten": "Giấy thấm",
+   "nhom": "4805",
+   "maDaChon": "48059320"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4808:ct:10#giấy và bìa được rập nổi",
+   "ten": "Giấy và bìa được rập nổi",
+   "nhom": "4808",
+   "maDaChon": "48089030"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4808:ct:12#giấy và bìa đục lỗ",
+   "ten": "Giấy và bìa đục lỗ",
+   "nhom": "4808",
+   "maDaChon": "48089090"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4808:ct:3#giấy và bìa đã tạo sóng",
+   "ten": "Giấy và bìa đã tạo sóng",
+   "nhom": "4808",
+   "maDaChon": "48081000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4808:ct:6#giấy đã làm chun hoặc làm nhăn",
+   "ten": "Giấy đã làm chun hoặc làm nhăn",
+   "nhom": "4808",
+   "maDaChon": "48084000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4813:ct:4#dạng ống có kích thước của một điếu thuố",
+   "ten": "Dạng ống có kích thước của một điếu thuốc",
+   "nhom": "4813",
+   "maDaChon": "48131000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4814:ct:6#có bề mặt không bằng phẳng do sự hợp nhấ",
+   "ten": "Có bề mặt không bằng phẳng do sự hợp nhất, trong quá trình sản xuất, của các mảnh gỗ, rơm",
+   "nhom": "4814",
+   "maDaChon": "48149000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4816:ct:14#giấy chuyển nhiệt",
+   "ten": "Giấy chuyển nhiệt",
+   "nhom": "4816",
+   "maDaChon": "48169040"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4816:ct:18#giấy cho giấy nến nhân bản và giấy nến n",
+   "ten": "Giấy cho giấy nến nhân bản và giấy nến nhân bản",
+   "nhom": "4816",
+   "maDaChon": "48169050"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4816:ct:22#giấy cho tấm in ofset và tấm in offset",
+   "ten": "Giấy cho tấm in ofset và tấm in offset",
+   "nhom": "4816",
+   "maDaChon": "48169030"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4820:ct:10#các mặt hàng văn phòng phẩm khác như tập",
+   "ten": "Các mặt hàng văn phòng phẩm khác như tập giấy thấm (gấp hoặc không)",
+   "nhom": "4820",
+   "maDaChon": "48209000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4820:ct:4#vở bài tập",
+   "ten": "Vở bài tập",
+   "nhom": "4820",
+   "maDaChon": "48202000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4820:ct:7#biểu mẫu thương mại nhiều liên",
+   "ten": "Biểu mẫu thương mại nhiều liên",
+   "nhom": "4820",
+   "maDaChon": "48204000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4820:ct:9#album để mẫu hay để các bộ sưu tập khác ",
+   "ten": "Album để mẫu hay để các bộ sưu tập khác (ví dụ, tem, ảnh)",
+   "nhom": "4820",
+   "maDaChon": "48205000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4823:ct:10#đĩa số đã được in, trừ dạng hình chữ nhậ",
+   "ten": "Đĩa số đã được in, trừ dạng hình chữ nhật (kể cả hình vuông), cho thiết bị tự ghi",
+   "nhom": "4823",
+   "maDaChon": "48234090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4823:ct:12#khay, bát, đĩa, cốc, chén và các vật phẩ",
+   "ten": "Khay, bát, đĩa, cốc, chén và các vật phẩm tương tự bằng giấy hoặc bìa",
+   "nhom": "4823",
+   "maDaChon": "48236900"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4823:ct:13#các sản phẩm bằng bột giấy được đúc khuô",
+   "ten": "Các sản phẩm bằng bột giấy được đúc khuôn hoặc nén",
+   "nhom": "4823",
+   "maDaChon": "48237000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4823:ct:17#giấy đã tạo hình làm túi",
+   "ten": "giấy đã tạo hình làm túi",
+   "nhom": "4823",
+   "maDaChon": "48239096"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4823:ct:17#nắp lọ mứt",
+   "ten": "nắp lọ mứt",
+   "nhom": "4823",
+   "maDaChon": "48239099"
+  }
+ ],
+ "maHopLe": [
+  "48051100",
+  "48051200",
+  "48051910",
+  "48051990",
+  "48052400",
+  "48052510",
+  "48052590",
+  "48053010",
+  "48053090",
+  "48054000",
+  "48055000",
+  "48059110",
+  "48059120",
+  "48059190",
+  "48059210",
+  "48059290",
+  "48059310",
+  "48059320",
+  "48059390",
+  "48081000",
+  "48084000",
+  "48089020",
+  "48089030",
+  "48089090",
+  "48131000",
+  "48132010",
+  "48132021",
+  "48132022",
+  "48132023",
+  "48132029",
+  "48132031",
+  "48132032",
+  "48132039",
+  "48139011",
+  "48139012",
+  "48139019",
+  "48139091",
+  "48139099",
+  "48142010",
+  "48142091",
+  "48142099",
+  "48149000",
+  "48162010",
+  "48162090",
+  "48169010",
+  "48169020",
+  "48169030",
+  "48169040",
+  "48169050",
+  "48169090",
+  "48201000",
+  "48202000",
+  "48203000",
+  "48204000",
+  "48205000",
+  "48209000",
+  "48232010",
+  "48232090",
+  "48234021",
+  "48234029",
+  "48234090",
+  "48236100",
+  "48236900",
+  "48237000",
+  "48239010",
+  "48239020",
+  "48239030",
+  "48239040",
+  "48239051",
+  "48239059",
+  "48239060",
+  "48239070",
+  "48239091",
+  "48239092",
+  "48239094",
+  "48239095",
+  "48239096",
+  "48239099"
+ ]
+}

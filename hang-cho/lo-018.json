@@ -1,0 +1,215 @@
+{
+ "lo": "lo-018",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7319:ct:20#ghim băng",
+   "ten": "Ghim băng",
+   "nhom": "7319",
+   "maDaChon": "73194010"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7319:ct:21#các loại ghim thông thường",
+   "ten": "Các loại ghim thông thường",
+   "nhom": "7319",
+   "maDaChon": "73194010"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7319:ct:5#kim đan (các kim dài không có lỗ kim)",
+   "ten": "Kim đan (các kim dài không có lỗ kim)",
+   "nhom": "7319",
+   "maDaChon": "73199010"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7319:ct:7#kim móc (kim được chuốt nhọn đầu thành m",
+   "ten": "Kim móc (kim được chuốt nhọn đầu thành một cái móc ở một đầu và được sử dụng cho nghề móc)",
+   "nhom": "7319",
+   "maDaChon": "73199090"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7319:ct:8#kim thêu, được sử dụng để xoi lỗ chân ki",
+   "ten": "Kim thêu, được sử dụng để xoi lỗ chân kim cho vải trong nghề thêu",
+   "nhom": "7319",
+   "maDaChon": "73199010"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7319:ct:9#kim đan lưới, được mài nhọn ở một hoặc c",
+   "ten": "Kim đan lưới, được mài nhọn ở một hoặc cả hai đầu",
+   "nhom": "7319",
+   "maDaChon": "73199090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7321:ct:11#bếp dùng cồn hoặc các lò áp suất, bếp lò",
+   "ten": "Bếp dùng cồn hoặc các lò áp suất, bếp lò dùng cho cắm trại, bếp du lịch",
+   "nhom": "7321",
+   "maDaChon": "73211200"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:7321:ct:8#lò sưởi dầu và khí có kèm theo các phần ",
+   "ten": "Lò sưởi dầu và khí có kèm theo các phần tử đốt nóng, sử dụng cho cùng công dụng",
+   "nhom": "7321",
+   "maDaChon": "73211100"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:7323:ct:7#thùng rác, thùng xô, xô và thùng đựng th",
+   "ten": "thùng rác, thùng xô, xô và thùng đựng than",
+   "nhom": "7323",
+   "maDaChon": "73239990"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:7326:ct:3#bàn đạp để trèo cây",
+   "ten": "bàn đạp để trèo cây",
+   "nhom": "7326",
+   "maDaChon": "73261900"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:7326:ct:3#các vật bảo vệ giày hoặc bốt có hoặc khô",
+   "ten": "các vật bảo vệ giày hoặc bốt có hoặc không kèm theo đầu nhọn gắn",
+   "nhom": "7326",
+   "maDaChon": "73261900"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:7326:ct:3#máy thông gió phi cơ khí",
+   "ten": "máy thông gió phi cơ khí",
+   "nhom": "7326",
+   "maDaChon": "73269099"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:7326:ct:3#tấm chắn venetian",
+   "ten": "tấm chắn Venetian",
+   "nhom": "7326",
+   "maDaChon": "73269099"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:7616:ct:5#xích và các bộ phận của xích làm bằng nh",
+   "ten": "Xích và các bộ phận của xích làm bằng nhôm",
+   "nhom": "7616",
+   "maDaChon": "76169990"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8302:ct:12#các loại khóa móc cửa có xích, chốt cửa",
+   "ten": "Các loại khóa móc cửa có xích, chốt cửa",
+   "nhom": "8302",
+   "maDaChon": "83024131"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8302:ct:15#các tấm mặt lỗ khóa và những tấm biển hi",
+   "ten": "Các tấm mặt lỗ khóa và những tấm biển hiệu nhỏ gắn trên các cánh cửa của các tòa nhà",
+   "nhom": "8302",
+   "maDaChon": "83024190"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8302:ct:18#các loại miếng bịt góc, tấm hoặc ke gia ",
+   "ten": "Các loại miếng bịt góc, tấm hoặc ke gia cố cho cửa đi, cửa sổ hoặc cửa chớp",
+   "nhom": "8302",
+   "maDaChon": "83024190"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8302:ct:23#các loại đinh mũ (có 1 hoặc nhiều đầu nh",
+   "ten": "Các loại đinh mũ (có 1 hoặc nhiều đầu nhọn) dùng để bảo vệ chân các đồ vật trong nhà",
+   "nhom": "8302",
+   "maDaChon": "83024290"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8302:ct:26#các loại khóa nắp (nắp móc) dùng cho tủ,",
+   "ten": "Các loại khóa nắp (nắp móc) dùng cho tủ, hòm v",
+   "nhom": "8302",
+   "maDaChon": "83024220"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8302:ct:29#các loại miếng bịt góc, tấm hoặc ke gia ",
+   "ten": "Các loại miếng bịt góc, tấm hoặc ke gia cố cho các loại rương, hòm, tủ, hộp nữ trang, vali",
+   "nhom": "8302",
+   "maDaChon": "83024999"
+  }
+ ],
+ "maHopLe": [
+  "73194010",
+  "73194020",
+  "73199010",
+  "73199090",
+  "73211100",
+  "73211200",
+  "73211910",
+  "73211990",
+  "73218100",
+  "73218200",
+  "73218900",
+  "73219010",
+  "73219021",
+  "73219029",
+  "73219090",
+  "73231000",
+  "73239110",
+  "73239120",
+  "73239190",
+  "73239200",
+  "73239310",
+  "73239320",
+  "73239390",
+  "73239400",
+  "73239910",
+  "73239920",
+  "73239990",
+  "73261100",
+  "73261900",
+  "73262050",
+  "73262060",
+  "73262070",
+  "73262090",
+  "73269010",
+  "73269020",
+  "73269030",
+  "73269060",
+  "73269070",
+  "73269091",
+  "73269099",
+  "76161010",
+  "76161020",
+  "76161090",
+  "76169100",
+  "76169920",
+  "76169930",
+  "76169940",
+  "76169951",
+  "76169959",
+  "76169960",
+  "76169970",
+  "76169980",
+  "76169990",
+  "83021000",
+  "83022010",
+  "83022090",
+  "83023010",
+  "83023090",
+  "83024131",
+  "83024139",
+  "83024190",
+  "83024220",
+  "83024290",
+  "83024910",
+  "83024991",
+  "83024999",
+  "83025000",
+  "83026000"
+ ]
+}

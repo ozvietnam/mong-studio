@@ -1,0 +1,183 @@
+{
+ "lo": "lo-025",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8438:ct:49#máy tạo bánh và đổ khuôn, thường kèm các",
+   "ten": "Máy tạo bánh và đổ khuôn, thường kèm các thiết bị làm rung",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8438:ct:61#thiết bị khuếch tán để chiết xuất nước t",
+   "ten": "Thiết bị khuếch tán để chiết xuất nước từ củ cải đường đã được thái bằng cách thẩm thấu",
+   "nhom": "8438",
+   "maDaChon": "84383010"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8438:ct:74#máy tán mạch nha",
+   "ten": "Máy tán mạch nha",
+   "nhom": "8438",
+   "maDaChon": "84384000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8438:ct:75#thùng ủ với điều kiện chúng chứa đựng nh",
+   "ten": "Thùng ủ với điều kiện chúng chứa đựng những bộ khuấy cơ khí, v",
+   "nhom": "8438",
+   "maDaChon": "84384000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8438:ct:84#máy mổ và máy xử lý các bước tiếp theo d",
+   "ten": "Máy mổ và máy xử lý các bước tiếp theo dùng cho động vật",
+   "nhom": "8438",
+   "maDaChon": "84385000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8438:ct:86#máy cắt hoặc chặt thịt để chia nhỏ thịt ",
+   "ten": "Máy cắt hoặc chặt thịt để chia nhỏ thịt súc vật",
+   "nhom": "8438",
+   "maDaChon": "84385000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8438:ct:89#máy băm hoặc thái nhỏ thịt",
+   "ten": "Máy băm hoặc thái nhỏ thịt",
+   "nhom": "8438",
+   "maDaChon": "84385000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8438:ct:92#máy thái lát thịt hoặc thịt lợn muối",
+   "ten": "Máy thái lát thịt hoặc thịt lợn muối",
+   "nhom": "8438",
+   "maDaChon": "84385000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8439:ct:5#máy nghiền giấy loại hoặc bìa",
+   "ten": "Máy nghiền giấy loại hoặc bìa",
+   "nhom": "8439",
+   "maDaChon": "84393000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8439:ct:7#máy nghiền tre và máy cắt rơm đặc biệt đ",
+   "ten": "Máy nghiền tre và máy cắt rơm đặc biệt để phục vụ trong công nghiệp chế biến giấy",
+   "nhom": "8439",
+   "maDaChon": "84391000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8439:ct:8#máy cắt mẩu gỗ và máy phân loại gỗ vụn b",
+   "ten": "Máy cắt mẩu gỗ và máy phân loại gỗ vụn bằng rung",
+   "nhom": "8439",
+   "maDaChon": "84391000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8439:ct:9#máy nghiền gỗ khúc",
+   "ten": "Máy nghiền gỗ khúc",
+   "nhom": "8439",
+   "maDaChon": "84391000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8441:ct:10#máy khác dùng để làm hộp bằng bìa giấy v",
+   "ten": "Máy khác dùng để làm hộp bằng bìa giấy và hộp khác",
+   "nhom": "8441",
+   "maDaChon": "84413000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8441:ct:12#máy làm thành các tách, hộp đựng",
+   "ten": "Máy làm thành các tách, hộp đựng",
+   "nhom": "8441",
+   "maDaChon": "84413000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8441:ct:6#máy làm túi giấy",
+   "ten": "Máy làm túi giấy",
+   "nhom": "8441",
+   "maDaChon": "84412000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8441:ct:7#máy làm phong bì (cắt, gấp, kẻ",
+   "ten": "Máy làm phong bì (cắt, gấp, kẻ",
+   "nhom": "8441",
+   "maDaChon": "84412000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8441:ct:8#máy gấp hộp bằng bìa",
+   "ten": "Máy gấp hộp bằng bìa",
+   "nhom": "8441",
+   "maDaChon": "84413000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8442:ct:10#máy dùng để chế tạo tấm in bằng việc tái",
+   "ten": "Máy dùng để chế tạo tấm in bằng việc tái tạo trực tiếp từ một tài liệu",
+   "nhom": "8442",
+   "maDaChon": "84423000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8442:ct:11#máy dùng để khắc axit tấm hoặc ống in",
+   "ten": "Máy dùng để khắc axit tấm hoặc ống in",
+   "nhom": "8442",
+   "maDaChon": "84423000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8442:ct:21#khuôn in bản chạm nổi hoặc bản khắc được",
+   "ten": "Khuôn in bản chạm nổi hoặc bản khắc được chạm khắc bằng tay, bằng máy hoặc bằng khắc axit",
+   "nhom": "8442",
+   "maDaChon": "84425000"
+  }
+ ],
+ "maHopLe": [
+  "84381000",
+  "84382010",
+  "84382020",
+  "84383010",
+  "84383020",
+  "84384000",
+  "84385000",
+  "84386000",
+  "84388011",
+  "84388012",
+  "84388021",
+  "84388022",
+  "84388091",
+  "84388092",
+  "84389011",
+  "84389012",
+  "84389019",
+  "84389021",
+  "84389022",
+  "84389029",
+  "84391000",
+  "84392000",
+  "84393000",
+  "84399100",
+  "84399900",
+  "84411010",
+  "84411020",
+  "84412000",
+  "84413000",
+  "84414000",
+  "84418010",
+  "84418020",
+  "84419000",
+  "84423000",
+  "84424000",
+  "84425000"
+ ]
+}

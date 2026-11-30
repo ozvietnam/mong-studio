@@ -1,0 +1,216 @@
+{
+ "lo": "lo-009",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0709:ct:4#cần tây (trừ cần củ thuộc nhóm 07",
+   "ten": "Cần tây (trừ cần củ thuộc nhóm 07",
+   "nhom": "0709",
+   "maDaChon": "07094000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0709:ct:5#nấm (bao gồm cả nấm thuộc chi agaricus, ",
+   "ten": "Nấm (bao gồm cả nấm thuộc chi Agaricus, như là nấm trắng thông thường, A",
+   "nhom": "0709",
+   "maDaChon": "07095920"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0709:ct:7#rau chân vịt, kể cả rau chân vịt new zea",
+   "ten": "Rau chân vịt, kể cả rau chân vịt New Zealand và rau chân vịt lê (trồng trong vườn)",
+   "nhom": "0709",
+   "maDaChon": "07097000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0709:ct:8#hoa a-ti-sô",
+   "ten": "Hoa a-ti-sô",
+   "nhom": "0709",
+   "maDaChon": "07099100"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0709:ct:9#ngô ngọt (zea mays var",
+   "ten": "Ngô ngọt (Zea mays var",
+   "nhom": "0709",
+   "maDaChon": "07099990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0805:ct:10#quả bưởi (bao gồm cả bưởi chùm)",
+   "ten": "Quả bưởi (bao gồm cả bưởi chùm)",
+   "nhom": "0805",
+   "maDaChon": "08054000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0805:ct:12#quả thanh yên, quất vàng và cam bergamot",
+   "ten": "Quả thanh yên, quất vàng và cam bergamot",
+   "nhom": "0805",
+   "maDaChon": "08059000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0805:ct:3#cam/quýt mandarin các loại (kể cả quýt t",
+   "ten": "Cam/quýt mandarin các loại (kể cả quýt tangerine và quýt satsuma)",
+   "nhom": "0805",
+   "maDaChon": "08052100"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0810:ct:3#quả dâu tây",
+   "ten": "Quả dâu tây",
+   "nhom": "0810",
+   "maDaChon": "08101000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0810:ct:4#quả mâm xôi, dâu tằm và dâu đỏ",
+   "ten": "Quả mâm xôi, dâu tằm và dâu đỏ",
+   "nhom": "0810",
+   "maDaChon": "08102000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0810:ct:5#quả lý gai và quả lý chua đen, trắng hoặ",
+   "ten": "Quả lý gai và quả lý chua đen, trắng hoặc đỏ",
+   "nhom": "0810",
+   "maDaChon": "08103000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:0810:ct:7#quả ki-wi (actinidia chinensis planch, h",
+   "ten": "Quả Ki-wi (Actinidia chinensis Planch, hoặc Actinidia deliciosa)",
+   "nhom": "0810",
+   "maDaChon": "08105000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:0810:ct:8#quả sầu riêng (durio zibethinus)",
+   "ten": "Quả sầu riêng (Durio zibethinus)",
+   "nhom": "0810",
+   "maDaChon": "08106000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:0810:ct:9#quả hồng vàng (kakis)",
+   "ten": "Quả hồng vàng (kakis)",
+   "nhom": "0810",
+   "maDaChon": "08107000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:0901:ct:5#vỏ quả và vỏ lụa cà phê",
+   "ten": "Vỏ quả và vỏ lụa cà phê",
+   "nhom": "0901",
+   "maDaChon": "09019010"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:0901:ct:6#các chất thay thế cà phê có chứa cà phê ",
+   "ten": "Các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+   "nhom": "0901",
+   "maDaChon": "09019020"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:0907:ct:2#quả đinh hương, (có vị và hương thơm đặc",
+   "ten": "Quả đinh hương, (có vị và hương thơm đặc trưng của nụ đinh hương nhưng nhẹ hơn)",
+   "nhom": "0907",
+   "maDaChon": "09071000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:0907:ct:3#nụ và hoa đinh hương, hái trước khi hoa ",
+   "ten": "Nụ và hoa đinh hương, hái trước khi hoa nở và phơi khô",
+   "nhom": "0907",
+   "maDaChon": "09071000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:0907:ct:4#thân, cành nhỏ màu nâu nhạt, hương rất đ",
+   "ten": "Thân, cành nhỏ màu nâu nhạt, hương rất đậm của hoa đinh hương",
+   "nhom": "0907",
+   "maDaChon": "09071000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:0908:ct:7#bạch đậu khấu loại to, hình tam giác, dà",
+   "ten": "Bạch đậu khấu loại to, hình tam giác, dài từ 27 đến 40 mm, và có vỏ cứng mầu nâu nhạt",
+   "nhom": "0908",
+   "maDaChon": "09083100"
+  }
+ ],
+ "maHopLe": [
+  "07092000",
+  "07093000",
+  "07094000",
+  "07095100",
+  "07095200",
+  "07095300",
+  "07095400",
+  "07095500",
+  "07095600",
+  "07095920",
+  "07095990",
+  "07096010",
+  "07096090",
+  "07097000",
+  "07099100",
+  "07099200",
+  "07099300",
+  "07099910",
+  "07099920",
+  "07099990",
+  "08051010",
+  "08051020",
+  "08052100",
+  "08052200",
+  "08052900",
+  "08054000",
+  "08055010",
+  "08055020",
+  "08059000",
+  "08101000",
+  "08102000",
+  "08103000",
+  "08104000",
+  "08105000",
+  "08106000",
+  "08107000",
+  "08109010",
+  "08109020",
+  "08109030",
+  "08109040",
+  "08109050",
+  "08109060",
+  "08109070",
+  "08109091",
+  "08109092",
+  "08109093",
+  "08109094",
+  "08109099",
+  "09011120",
+  "09011130",
+  "09011190",
+  "09011220",
+  "09011290",
+  "09012111",
+  "09012112",
+  "09012119",
+  "09012120",
+  "09012210",
+  "09012220",
+  "09019010",
+  "09019020",
+  "09071000",
+  "09072000",
+  "09081100",
+  "09081200",
+  "09082100",
+  "09082200",
+  "09083100",
+  "09083200"
+ ]
+}

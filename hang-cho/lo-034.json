@@ -1,0 +1,205 @@
+{
+ "lo": "lo-034",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8513:ct:8#đèn tín hiệu mật mã morse",
+   "ten": "Đèn tín hiệu mật mã morse",
+   "nhom": "8513",
+   "maDaChon": "85131090"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8513:ct:9#đèn an toàn thợ mỏ",
+   "ten": "Đèn an toàn thợ mỏ",
+   "nhom": "8513",
+   "maDaChon": "85131090"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8514:ct:17#lò nha khoa",
+   "ten": "Lò nha khoa",
+   "nhom": "8514",
+   "maDaChon": "85143990"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8514:ct:18#lò hỏa táng",
+   "ten": "Lò hỏa táng",
+   "nhom": "8514",
+   "maDaChon": "85143910"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8514:ct:19#lò đốt chất phế thải",
+   "ten": "Lò đốt chất phế thải",
+   "nhom": "8514",
+   "maDaChon": "85143990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8514:ct:26#máy sấy sơ bộ các vật liệu đúc tôi cứng ",
+   "ten": "máy sấy sơ bộ các vật liệu đúc tôi cứng bằng nhiệt ở dưới dạng viên hoặc bột",
+   "nhom": "8514",
+   "maDaChon": "85144000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8515:ct:28#hàn bằng tia lade",
+   "ten": "Hàn bằng tia lade",
+   "nhom": "8515",
+   "maDaChon": "85158090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8515:ct:30#hàn bằng chùm tia sáng",
+   "ten": "Hàn bằng chùm tia sáng",
+   "nhom": "8515",
+   "maDaChon": "85158090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8515:ct:33#hàn với khí được làm nóng bằng điện (hàn",
+   "ten": "Hàn với khí được làm nóng bằng điện (hàn khí nóng)",
+   "nhom": "8515",
+   "maDaChon": "85158090"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8515:ct:37#máy hàn cao tần",
+   "ten": "Máy hàn cao tần",
+   "nhom": "8515",
+   "maDaChon": "85158090"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8516:ct:16#thiết bị bức xạ điện",
+   "ten": "Thiết bị bức xạ điện",
+   "nhom": "8516",
+   "maDaChon": "85162900"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8516:ct:17#các thiết bị nhiệt đối lưu",
+   "ten": "Các thiết bị nhiệt đối lưu",
+   "nhom": "8516",
+   "maDaChon": "85162900"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8516:ct:21#thiết bị làm nóng động cơ để đặt dưới xe",
+   "ten": "Thiết bị làm nóng động cơ để đặt dưới xe ô tô để dễ dàng khởi động",
+   "nhom": "8516",
+   "maDaChon": "85168090"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8516:ct:26#thiết bị cuộn tóc và thiết bị uốn tóc cố",
+   "ten": "Thiết bị cuộn tóc và thiết bị uốn tóc cố định dùng điện",
+   "nhom": "8516",
+   "maDaChon": "85163200"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8516:ct:27#thiết bị làm nóng kiểu kẹp tóc",
+   "ten": "Thiết bị làm nóng kiểu kẹp tóc",
+   "nhom": "8516",
+   "maDaChon": "85163200"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8516:ct:28#máy làm khô tay",
+   "ten": "Máy làm khô tay",
+   "nhom": "8516",
+   "maDaChon": "85163300"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8516:ct:3#thiết bị đun nước nóng trong đó nước đượ",
+   "ten": "Thiết bị đun nước nóng trong đó nước được làm nóng khi chảy qua nó",
+   "nhom": "8516",
+   "maDaChon": "85161019"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8516:ct:34#lò vi sóng",
+   "ten": "Lò vi sóng",
+   "nhom": "8516",
+   "maDaChon": "85165000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8516:ct:36#máy pha chè hoặc cà phê (bao gồm cả bình",
+   "ten": "Máy pha chè hoặc cà phê (bao gồm cả bình pha cà phê)",
+   "nhom": "8516",
+   "maDaChon": "85167100"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8516:ct:38#bình ủ để làm nóng sữa, súp và các loại ",
+   "ten": "bình ủ để làm nóng sữa, súp và các loại tương tự",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  }
+ ],
+ "maHopLe": [
+  "85131030",
+  "85131090",
+  "85139010",
+  "85139030",
+  "85139090",
+  "85141100",
+  "85141900",
+  "85142020",
+  "85142090",
+  "85143110",
+  "85143190",
+  "85143210",
+  "85143290",
+  "85143910",
+  "85143990",
+  "85144000",
+  "85149020",
+  "85149090",
+  "85151100",
+  "85151911",
+  "85151919",
+  "85151990",
+  "85152100",
+  "85152900",
+  "85153100",
+  "85153910",
+  "85153990",
+  "85158010",
+  "85158090",
+  "85159010",
+  "85159021",
+  "85159029",
+  "85159090",
+  "85161011",
+  "85161019",
+  "85161030",
+  "85162100",
+  "85162900",
+  "85163100",
+  "85163200",
+  "85163300",
+  "85164010",
+  "85164090",
+  "85165000",
+  "85166010",
+  "85166090",
+  "85167100",
+  "85167200",
+  "85167910",
+  "85167990",
+  "85168010",
+  "85168030",
+  "85168090",
+  "85169021",
+  "85169029",
+  "85169030",
+  "85169040",
+  "85169090"
+ ]
+}

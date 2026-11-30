@@ -1,0 +1,208 @@
+{
+ "lo": "lo-020",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8412:ct:27#hệ thống thủy lực, bao gồm một tập hợp c",
+   "ten": "Hệ thống thủy lực, bao gồm một tập hợp các bộ phận đẩy thủy (chủ yếu gồm",
+   "nhom": "8412",
+   "maDaChon": "84122100"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8412:ct:4#động cơ phản lực thuận dòng",
+   "ten": "Động cơ phản lực thuận dòng",
+   "nhom": "8412",
+   "maDaChon": "84121000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8412:ct:6#động cơ phản lực xung",
+   "ten": "Động cơ phản lực xung",
+   "nhom": "8412",
+   "maDaChon": "84121000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8412:ct:9#động cơ tên lửa",
+   "ten": "Động cơ tên lửa",
+   "nhom": "8412",
+   "maDaChon": "84121000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8413:ct:14#bơm bánh răng",
+   "ten": "Bơm bánh răng",
+   "nhom": "8413",
+   "maDaChon": "84136090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8413:ct:26#bơm điện từ",
+   "ten": "Bơm điện từ",
+   "nhom": "8413",
+   "maDaChon": "84138119"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8413:ct:29#bơm nhũ (bơm nâng bằng khí)",
+   "ten": "Bơm nhũ (bơm nâng bằng khí)",
+   "nhom": "8413",
+   "maDaChon": "84138220"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8413:ct:30#các loại bơm, trong đó áp suất hơi nước ",
+   "ten": "Các loại bơm, trong đó áp suất hơi nước hoặc khí tác động trực tiếp lên bề mặt chất lỏng",
+   "nhom": "8413",
+   "maDaChon": "84138119"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8416:ct:11#đầu đốt kết hợp",
+   "ten": "Đầu đốt kết hợp",
+   "nhom": "8416",
+   "maDaChon": "84162000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8416:ct:17#ghi lò cơ khí",
+   "ten": "Ghi lò cơ khí",
+   "nhom": "8416",
+   "maDaChon": "84163000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8416:ct:5#đầu đốt dầu nặng (bình phun, xịt)",
+   "ten": "Đầu đốt dầu nặng (bình phun, xịt)",
+   "nhom": "8416",
+   "maDaChon": "84161000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8416:ct:7#đầu đốt than nghiền",
+   "ten": "Đầu đốt than nghiền",
+   "nhom": "8416",
+   "maDaChon": "84162000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8416:ct:9#đầu đốt khí ga",
+   "ten": "Đầu đốt khí ga",
+   "nhom": "8416",
+   "maDaChon": "84162000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8417:ct:10#lò đốt than từ gỗ",
+   "ten": "Lò đốt than từ gỗ",
+   "nhom": "8417",
+   "maDaChon": "84178090"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8417:ct:11#lò sản xuất xi măng, lò nung gạch và lò ",
+   "ten": "Lò sản xuất xi măng, lò nung gạch và lò nấu thạch cao dạng quay",
+   "nhom": "8417",
+   "maDaChon": "84178010"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8417:ct:12#lò nung dùng trong công nghiệp thủy tinh",
+   "ten": "Lò nung dùng trong công nghiệp thủy tinh, gốm sứ, kể cả lò dạng tunnel",
+   "nhom": "8417",
+   "maDaChon": "84178090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8417:ct:13#lò tráng men",
+   "ten": "Lò tráng men",
+   "nhom": "8417",
+   "maDaChon": "84178090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8417:ct:15#lò dùng để hoả táng",
+   "ten": "Lò dùng để hoả táng",
+   "nhom": "8417",
+   "maDaChon": "84178090"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8417:ct:16#lò đốt rác và các thiết bị tương tự được",
+   "ten": "Lò đốt rác và các thiết bị tương tự được thiết kế đặc biệt để đốt chất thải",
+   "nhom": "8417",
+   "maDaChon": "84178090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8417:ct:4#lò dùng để nung quặng hoặc quặng pirit",
+   "ten": "Lò dùng để nung quặng hoặc quặng pirit",
+   "nhom": "8417",
+   "maDaChon": "84171000"
+  }
+ ],
+ "maHopLe": [
+  "84121000",
+  "84122100",
+  "84122900",
+  "84123100",
+  "84123900",
+  "84128000",
+  "84129010",
+  "84129020",
+  "84129090",
+  "84131100",
+  "84131910",
+  "84131920",
+  "84132010",
+  "84132020",
+  "84132090",
+  "84133030",
+  "84133040",
+  "84133051",
+  "84133052",
+  "84133090",
+  "84134000",
+  "84135031",
+  "84135032",
+  "84135040",
+  "84135090",
+  "84136031",
+  "84136032",
+  "84136040",
+  "84136090",
+  "84137011",
+  "84137019",
+  "84137031",
+  "84137039",
+  "84137042",
+  "84137043",
+  "84137049",
+  "84137051",
+  "84137059",
+  "84137091",
+  "84137099",
+  "84138113",
+  "84138114",
+  "84138115",
+  "84138119",
+  "84138210",
+  "84138220",
+  "84139110",
+  "84139120",
+  "84139130",
+  "84139140",
+  "84139190",
+  "84139200",
+  "84161000",
+  "84162000",
+  "84163000",
+  "84169000",
+  "84171000",
+  "84172000",
+  "84178010",
+  "84178090",
+  "84179000"
+ ]
+}

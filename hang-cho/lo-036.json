@@ -1,0 +1,238 @@
+{
+ "lo": "lo-036",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8518:ct:6#các micro than",
+   "ten": "Các micro than",
+   "nhom": "8518",
+   "maDaChon": "85181019"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8519:ct:21#máy hát/máy quay đĩa (record player)",
+   "ten": "Máy hát/máy quay đĩa (Record player)",
+   "nhom": "8519",
+   "maDaChon": "85193000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8519:ct:22#thiết bị ghi âm phim chiếu bóng mà nó gh",
+   "ten": "Thiết bị ghi âm phim chiếu bóng mà nó ghi âm bằng phương pháp quang điện",
+   "nhom": "8519",
+   "maDaChon": "85198191"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8522:ct:10#kim đầu đọc có hoặc không gắn xaphia và ",
+   "ten": "Kim đầu đọc có hoặc không gắn xaphia và kim cương",
+   "nhom": "8522",
+   "maDaChon": "85221000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8522:ct:11#thiết bị tạo rãnh",
+   "ten": "Thiết bị tạo rãnh",
+   "nhom": "8522",
+   "maDaChon": "85229099"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8522:ct:12#đồ nội thất có thiết kế và cấu trúc đặc ",
+   "ten": "Đồ nội thất có thiết kế và cấu trúc đặc biệt cho các thiết bị ghi và tái tạo âm thanh",
+   "nhom": "8522",
+   "maDaChon": "85229091"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8522:ct:14#các mũi kim từ",
+   "ten": "các mũi kim từ",
+   "nhom": "8522",
+   "maDaChon": "85229099"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8522:ct:14#mặt chia mức chỉ vị trí đạt được trong v",
+   "ten": "mặt chia mức chỉ vị trí đạt được trong việc đọc",
+   "nhom": "8522",
+   "maDaChon": "85229093"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8522:ct:15#thiết bị chân không để giữ băng từ tiếp ",
+   "ten": "thiết bị chân không để giữ băng từ tiếp xúc với đầu ghi hoặc đầu đọc",
+   "nhom": "8522",
+   "maDaChon": "85229091"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8522:ct:15#thiết bị cuộn băng…",
+   "ten": "thiết bị cuộn băng…",
+   "nhom": "8522",
+   "maDaChon": "85229093"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8522:ct:4#hệ thống đọc quang học bằng tia lade",
+   "ten": "Hệ thống đọc quang học bằng tia lade",
+   "nhom": "8522",
+   "maDaChon": "85221000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8522:ct:5#đầu đọc âm thanh bằng từ (đầu từ) được d",
+   "ten": "Đầu đọc âm thanh bằng từ (đầu từ) được dùng để ghi, phát lại hoặc xóa âm thanh",
+   "nhom": "8522",
+   "maDaChon": "85221000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8522:ct:7#đầu đọc âm thanh quang điện",
+   "ten": "Đầu đọc âm thanh quang điện",
+   "nhom": "8522",
+   "maDaChon": "85221000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8522:ct:8#thiết bị để cuộn băng hoặc để nhả băng",
+   "ten": "Thiết bị để cuộn băng hoặc để nhả băng",
+   "nhom": "8522",
+   "maDaChon": "85229040"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8522:ct:9#cần máy đĩa hát, mâm đỡ mặt quay đĩa hát",
+   "ten": "Cần máy đĩa hát, mâm đỡ mặt quay đĩa hát",
+   "nhom": "8522",
+   "maDaChon": "85229099"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8525:ct:10#hoặc",
+   "ten": "hoặc",
+   "nhom": "8525",
+   "maDaChon": "85258920"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8526:ct:12#các máy thu phát ra đa",
+   "ten": "Các máy thu phát ra đa",
+   "nhom": "8526",
+   "maDaChon": "85261090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8526:ct:14#các thiết bị radio để kích nổ mìn hoặc đ",
+   "ten": "Các thiết bị radio để kích nổ mìn hoặc để điều khiển máy móc từ xa",
+   "nhom": "8526",
+   "maDaChon": "85269200"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8526:ct:6#rađa khí tượng dò tìm các đám mây hình t",
+   "ten": "Rađa khí tượng dò tìm các đám mây hình thành bão hoặc các bóng bay khí tượng",
+   "nhom": "8526",
+   "maDaChon": "85261010"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8527:ct:6#radio catset bỏ túi (xem chú giải phân n",
+   "ten": "Radio catset bỏ túi (xem Chú giải Phân nhóm 1 Chương này)",
+   "nhom": "8527",
+   "maDaChon": "85271200"
+  }
+ ],
+ "maHopLe": [
+  "85181011",
+  "85181019",
+  "85181090",
+  "85182110",
+  "85182190",
+  "85182210",
+  "85182290",
+  "85182920",
+  "85182990",
+  "85183010",
+  "85183020",
+  "85183040",
+  "85183051",
+  "85183059",
+  "85183090",
+  "85184020",
+  "85184030",
+  "85184040",
+  "85184090",
+  "85185010",
+  "85185020",
+  "85185090",
+  "85189010",
+  "85189020",
+  "85189030",
+  "85189040",
+  "85189090",
+  "85192010",
+  "85192090",
+  "85193000",
+  "85198110",
+  "85198120",
+  "85198130",
+  "85198141",
+  "85198149",
+  "85198150",
+  "85198161",
+  "85198162",
+  "85198169",
+  "85198171",
+  "85198179",
+  "85198191",
+  "85198199",
+  "85198910",
+  "85198920",
+  "85198930",
+  "85198940",
+  "85198990",
+  "85221000",
+  "85229020",
+  "85229030",
+  "85229040",
+  "85229050",
+  "85229091",
+  "85229092",
+  "85229093",
+  "85229099",
+  "85255000",
+  "85256000",
+  "85258110",
+  "85258120",
+  "85258190",
+  "85258210",
+  "85258220",
+  "85258290",
+  "85258310",
+  "85258320",
+  "85258390",
+  "85258910",
+  "85258920",
+  "85258930",
+  "85258990",
+  "85261010",
+  "85261090",
+  "85269110",
+  "85269190",
+  "85269200",
+  "85271200",
+  "85271310",
+  "85271390",
+  "85271920",
+  "85271990",
+  "85272110",
+  "85272190",
+  "85272900",
+  "85279110",
+  "85279190",
+  "85279220",
+  "85279290",
+  "85279920",
+  "85279990"
+ ]
+}

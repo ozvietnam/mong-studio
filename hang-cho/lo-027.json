@@ -1,0 +1,163 @@
+{
+ "lo": "lo-027",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8448:ct:51#thanh trượt của máy dệt kim",
+   "ten": "Thanh trượt của máy dệt kim",
+   "nhom": "8448",
+   "maDaChon": "84483900"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8448:ct:52#ống bọc kéo sợi bằng nhựa",
+   "ten": "Ống bọc kéo sợi bằng nhựa",
+   "nhom": "8448",
+   "maDaChon": "84482000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8448:ct:54#tấm kim loại của máy dệt kim, ví dụ",
+   "ten": "Tấm kim loại của máy dệt kim, ví dụ",
+   "nhom": "8448",
+   "maDaChon": "84483900"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8448:ct:57#tấm kim loại và các móc nối treo của đĩa",
+   "ten": "Tấm kim loại và các móc nối treo của đĩa và răng của bàn chải kỹ",
+   "nhom": "8448",
+   "maDaChon": "84483100"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8448:ct:58#tamplet của máy dệt",
+   "ten": "Tamplet của máy dệt",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8448:ct:59#hộp con thoi",
+   "ten": "Hộp con thoi",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8448:ct:61#các móc nối của máy thêu bằng kim móc ( ",
+   "ten": "Các móc nối của máy thêu bằng kim móc ( không có con thoi)",
+   "nhom": "8448",
+   "maDaChon": "84485100"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8448:ct:64#kim và khung thêu của máy thêu",
+   "ten": "Kim và khung thêu của máy thêu",
+   "nhom": "8448",
+   "maDaChon": "84482000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8448:ct:67#kim, tấm kim loại, \"dao\" và griff dung c",
+   "ten": "Kim, tấm kim loại, \"dao\" và griff dung cho dobbie hoặc Jacquard",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8448:ct:68#ngăn chứa (hộp nâng, hộp quay",
+   "ten": "Ngăn chứa (hộp nâng, hộp quay",
+   "nhom": "8448",
+   "maDaChon": "84482000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8448:ct:70#lamellae (tấm kim loại mỏng) của bộ bảo ",
+   "ten": "Lamellae (tấm kim loại mỏng) của bộ bảo vệ sợi dọc tự động",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8448:ct:8#giá đỡ hoặc khung đỡ trục sợi dọc",
+   "ten": "Giá đỡ hoặc khung đỡ trục sợi dọc",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8449:ct:14#máy dùng để tạo phớt lông động vật thành",
+   "ten": "Máy dùng để tạo phớt lông động vật thành các hình mũ",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8449:ct:16#máy ép con lăn để hoàn thiện nỉ hóa cho ",
+   "ten": "Máy ép con lăn để hoàn thiện nỉ hóa cho các hình mũ",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8449:ct:17#máy kéo căng mà trên đó hình mũ được gia",
+   "ten": "Máy kéo căng mà trên đó hình mũ được gia cố thêm và góc hình nón được làm tròn",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8449:ct:18#máy tạo vành mũ, bằng cách đưa các gờ, c",
+   "ten": "Máy tạo vành mũ, bằng cách đưa các gờ, cạnh xuyên qua các con lăn hình nón",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8449:ct:19#máy đánh bóng, máy mà loại bỏ lông thừa ",
+   "ten": "Máy đánh bóng, máy mà loại bỏ lông thừa ra khỏi bề mặt bằng đá bọt hoặc vải nhám",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8449:ct:20#máy đốt lông dùng để đốt lông ra khỏi bề",
+   "ten": "Máy đốt lông dùng để đốt lông ra khỏi bề mặt của hình mũ",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8449:ct:23#máy ép cát",
+   "ten": "Máy ép cát",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8449:ct:7#máy chà xà phòng dùng để xát xà phòng lê",
+   "ten": "Máy chà xà phòng dùng để xát xà phòng lên tấm ni đã được tạo hình một phần",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  }
+ ],
+ "maHopLe": [
+  "84481110",
+  "84481120",
+  "84481910",
+  "84481920",
+  "84482000",
+  "84483100",
+  "84483200",
+  "84483300",
+  "84483900",
+  "84484200",
+  "84484911",
+  "84484912",
+  "84484990",
+  "84485100",
+  "84485900",
+  "84490000"
+ ]
+}

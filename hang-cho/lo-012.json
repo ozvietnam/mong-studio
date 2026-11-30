@@ -1,0 +1,177 @@
+{
+ "lo": "lo-012",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1404:ct:31#các loại hạt (\"nut\") tương tự của một số",
+   "ten": "Các loại hạt (\"nut\") tương tự của một số cây cọ khác (ví dụ, quả hạch Tahiti hoặc Pamira)",
+   "nhom": "1404",
+   "maDaChon": "14049092"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1404:ct:32#hạt của cây cọ sợi",
+   "ten": "hạt của cây cọ sợi",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1404:ct:32#hạt của cây sậy họ canna indica (hạt cà ",
+   "ten": "Hạt của cây sậy họ Canna indica (hạt cà na)",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1404:ct:32#quả chà là",
+   "ten": "quả chà là",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1404:ct:33#vỏ quả dừa",
+   "ten": "Vỏ quả dừa",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1404:ct:42#rong lươn (ví dụ, zostera marina), một l",
+   "ten": "Rong lươn (ví dụ, Zostera marina), một loài cây ở biển, có hình dạng giống tóc hoặc cỏ",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1404:ct:49#chùy hoa gạo, cây ngũ cốc dùng làm chổi ",
+   "ten": "Chùy hoa gạo, cây ngũ cốc dùng làm chổi (Sorghum vulgare var",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1404:ct:51#rễ của cỏ băng, một loài cây thuộc họ lú",
+   "ten": "Rễ của cỏ băng, một loài cây thuộc họ lúa giống Andropogon, được trồng trên đất cát, khô",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1404:ct:53#xơ gomuti lấy từ arenga saccharifera hoặ",
+   "ten": "Xơ Gomuti lấy từ Arenga saccharifera hoặc pinnata",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1404:ct:61#cỏ alfa, nếu không được chế biến cho mục",
+   "ten": "Cỏ alfa, nếu không được chế biến cho mục đích dệt may",
+   "nhom": "1404",
+   "maDaChon": "14049091"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1404:ct:65#bột quả dừa ngà, bột quả cọ đum, bột vỏ ",
+   "ten": "Bột quả dừa ngà, bột quả cọ đum, bột vỏ trái dừa hoặc tương tự",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1404:ct:67#ngọn lắc gai, kể cả loại đã chế biến dùn",
+   "ten": "Ngọn lắc gai, kể cả loại đã chế biến dùng trong hồ vải, nhưng chưa đóng khuôn",
+   "nhom": "1404",
+   "maDaChon": "14042000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1404:ct:70#lá trầu, là lá màu xanh, tươi của loại c",
+   "ten": "Lá trầu, là lá màu xanh, tươi của loại cây leo Piper betle L",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1404:ct:71#vỏ cây quilaia (vỏ cây xà phòng (\"soap b",
+   "ten": "Vỏ cây Quilaia (vỏ cây xà phòng (\"Soap bark\") hoặc vỏ cây Panama) (Quillaia saponaria)",
+   "nhom": "1404",
+   "maDaChon": "14049020"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1506:ct:3#mỡ của các loại ngựa, hà mã, gấu, thỏ, c",
+   "ten": "Mỡ của các loại ngựa, hà mã, gấu, thỏ, cua đất, rùa v",
+   "nhom": "1506",
+   "maDaChon": "15060000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1506:ct:9#dầu trứng rùa, có màu vàng nhạt, không m",
+   "ten": "Dầu trứng rùa, có màu vàng nhạt, không mùi, dùng làm thực phẩm",
+   "nhom": "1506",
+   "maDaChon": "15060000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1510:ct:8#dầu bã ô liu tinh chế",
+   "ten": "Dầu bã ô liu tinh chế",
+   "nhom": "1510",
+   "maDaChon": "15109090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1517:ct:3#các loại mỡ hoặc dầu động vật khác nhau ",
+   "ten": "Các loại mỡ hoặc dầu động vật khác nhau hoặc các phân đoạn của chúng",
+   "nhom": "1517",
+   "maDaChon": "15179080"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1517:ct:5#các loại chất béo hoặc dầu vi sinh vật k",
+   "ten": "Các loại chất béo hoặc dầu vi sinh vật khác nhau hoặc các phần phân đoạn của chúng",
+   "nhom": "1517",
+   "maDaChon": "15179090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1517:ct:5#hoặc",
+   "ten": "hoặc",
+   "nhom": "1517",
+   "maDaChon": "15179090"
+  }
+ ],
+ "maHopLe": [
+  "14042000",
+  "14049020",
+  "14049030",
+  "14049091",
+  "14049092",
+  "14049099",
+  "15060000",
+  "15101000",
+  "15109010",
+  "15109020",
+  "15109090",
+  "15171010",
+  "15171090",
+  "15179010",
+  "15179020",
+  "15179030",
+  "15179043",
+  "15179044",
+  "15179050",
+  "15179061",
+  "15179062",
+  "15179063",
+  "15179064",
+  "15179065",
+  "15179066",
+  "15179067",
+  "15179068",
+  "15179069",
+  "15179080",
+  "15179090"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "lo": "lo-046",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9025:ct:57#thiết bị ghi nhiệt độ - độ ẩm, các thiết",
+   "ten": "Thiết bị ghi nhiệt độ - độ ẩm, các thiết bị ghi khí áp - nhiệt độ - độ ẩm",
+   "nhom": "9025",
+   "maDaChon": "90258000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9027:ct:29#các máy dò khói điện tử, dùng cho lò nun",
+   "ten": "Các máy dò khói điện tử, dùng cho lò nung, lò đốt",
+   "nhom": "9027",
+   "maDaChon": "90271000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9027:ct:4#dụng cụ phân tích bản ảnh để phân tích á",
+   "ten": "Dụng cụ phân tích bản ảnh để phân tích ánh sáng bị phân cực thẳng hoặc theo hình ê-líp",
+   "nhom": "9027",
+   "maDaChon": "90275000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9027:ct:43#dụng cụ xác định độ xốp hoặc độ thấm (đố",
+   "ten": "Dụng cụ xác định độ xốp hoặc độ thấm (đối với nước, không khí hoặc các chất khí khác, v",
+   "nhom": "9027",
+   "maDaChon": "90278990"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9027:ct:66#dụng cụ và thiết bị dùng trong phòng thí",
+   "ten": "Dụng cụ và thiết bị dùng trong phòng thí nghiệm lâm sàng để xét nghiệm chẩn đoán in vitro",
+   "nhom": "9027",
+   "maDaChon": "90278990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9027:ct:8#các phổ kế để đo bước sóng của các tia p",
+   "ten": "Các phổ kế để đo bước sóng của các tia phổ phát xạ hoặc phổ hấp thụ",
+   "nhom": "9027",
+   "maDaChon": "90273000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9027:ct:84#việc kết hợp các bộ phận thủy tinh với c",
+   "ten": "Việc kết hợp các bộ phận thủy tinh với các công cụ đo đạc (ví dụ áp kế, nhiệt kế",
+   "nhom": "9027",
+   "maDaChon": "90278990"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9028:ct:40#công tơ trần (chỉ lượng năng lượng tiêu ",
+   "ten": "Công tơ trần (chỉ lượng năng lượng tiêu thụ vượt trên một giá trị trần nào đó)",
+   "nhom": "9028",
+   "maDaChon": "90283010"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9028:ct:43#công tơ phản lực",
+   "ten": "Công tơ phản lực",
+   "nhom": "9028",
+   "maDaChon": "90283090"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9028:ct:45#công tơ dòng một chiều (công tơ đo theo ",
+   "ten": "Công tơ dòng một chiều (công tơ đo theo Vôn/giờ, Ampe/giờ, Oát/giờ)",
+   "nhom": "9028",
+   "maDaChon": "90283090"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9028:ct:8#công tơ ẩm",
+   "ten": "Công tơ ẩm",
+   "nhom": "9028",
+   "maDaChon": "90282020"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9029:ct:10#công tơ đo lượng sản xuất",
+   "ten": "Công tơ đo lượng sản xuất",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9029:ct:15#công tơ đếm giờ làm việc cho máy, môtơ, ",
+   "ten": "Công tơ đếm giờ làm việc cho máy, môtơ, v",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9029:ct:17#công tơ nhập",
+   "ten": "Công tơ nhập",
+   "nhom": "9029",
+   "maDaChon": "90291020"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9029:ct:19#công tơ bi-a",
+   "ten": "Công tơ bi-a",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9029:ct:23#đồng hồ tính tiền xe taxi (máy đếm cây s",
+   "ten": "Đồng hồ tính tiền xe taxi (máy đếm cây số để tính tiền taxi)",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9029:ct:25#công tơ hành trình (công tơ cây số)",
+   "ten": "Công tơ hành trình (công tơ cây số)",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9029:ct:27#lộ trình kế (cũng gọi là thước đếm bước,",
+   "ten": "Lộ trình kế (cũng gọi là thước đếm bước, máy đo đường đi, công tơ bước)",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9029:ct:29#công tơ cầm tay",
+   "ten": "Công tơ cầm tay",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9029:ct:34#hệ thống đo thời gian",
+   "ten": "Hệ thống đo thời gian",
+   "nhom": "9029",
+   "maDaChon": "90291090"
+  }
+ ],
+ "maHopLe": [
+  "90251100",
+  "90251911",
+  "90251919",
+  "90251920",
+  "90258000",
+  "90259000",
+  "90271000",
+  "90272000",
+  "90273000",
+  "90275000",
+  "90278100",
+  "90278910",
+  "90278990",
+  "90279000",
+  "90281010",
+  "90281090",
+  "90282020",
+  "90282090",
+  "90283010",
+  "90283090",
+  "90289010",
+  "90289090",
+  "90291020",
+  "90291090",
+  "90292010",
+  "90292020",
+  "90292090",
+  "90299010",
+  "90299020"
+ ]
+}

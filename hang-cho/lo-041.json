@@ -1,0 +1,171 @@
+{
+ "lo": "lo-041",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9010:ct:14#máy tách hoặc cắt phim (chẳng hạn cắt từ",
+   "ten": "Máy tách hoặc cắt phim (chẳng hạn cắt từ một cuộn phim dài 35 mm thành 2 cuộn 16mm)",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9010:ct:15#máy in ảnh và các máy thu nhỏ và phóng t",
+   "ten": "Máy in ảnh và các máy thu nhỏ và phóng to của điện ảnh (các máy in quang học)",
+   "nhom": "9010",
+   "maDaChon": "90105020"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9010:ct:16#các máy hiệu ứng quang học",
+   "ten": "Các máy hiệu ứng quang học",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9010:ct:17#các thiết bị điều khiển âm thanh để biên",
+   "ten": "Các thiết bị điều khiển âm thanh để biên tập và đồng bộ hoá các phim có âm thanh",
+   "nhom": "9010",
+   "maDaChon": "90105020"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9010:ct:19#các máy làm sạch phim",
+   "ten": "Các máy làm sạch phim",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9010:ct:19#máy kết hợp làm sạch và xử lý phim",
+   "ten": "máy kết hợp làm sạch và xử lý phim",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9010:ct:19#máy làm sạch các âm bản",
+   "ten": "máy làm sạch các âm bản",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9010:ct:21#máy dán (hoạt động bằng tay hoặc bằng bà",
+   "ten": "Máy dán (hoạt động bằng tay hoặc bằng bàn đạp",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9010:ct:22#các bàn đồng bộ để dựng phim",
+   "ten": "Các bàn đồng bộ để dựng phim",
+   "nhom": "9010",
+   "maDaChon": "90105020"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9010:ct:24#các máy đánh số các phiên bản phim bằng ",
+   "ten": "Các máy đánh số các phIên bản phim bằng hình thức đục lỗ",
+   "nhom": "9010",
+   "maDaChon": "90105090"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9010:ct:25#các bàn dựng phim để thao tác các cuộn p",
+   "ten": "Các bàn dựng phim để thao tác các cuộn phim được khớp với thiết bị cuốn lại phim",
+   "nhom": "9010",
+   "maDaChon": "90105020"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9010:ct:26#các thiết bị lồng phụ đề cho phim",
+   "ten": "Các thiết bị lồng phụ đề cho phim",
+   "nhom": "9010",
+   "maDaChon": "90105020"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9010:ct:27#các bộ nhìn dùng cho việc biên tập phim ",
+   "ten": "Các bộ nhìn dùng cho việc biên tập phim điện ảnh sau khi in",
+   "nhom": "9010",
+   "maDaChon": "90105020"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9011:ct:9#và gồm hoặc những loại thông dụng, hoặc ",
+   "ten": "và gồm hoặc những loại thông dụng, hoặc những mẫu riêng biệt có thể lắp vào máy",
+   "nhom": "9011",
+   "maDaChon": "90118000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9012:ct:4#một thiết bị phóng và gia tốc các điện t",
+   "ten": "Một thiết bị phóng và gia tốc các điện tử (gọi là súng điện tử)",
+   "nhom": "9012",
+   "maDaChon": "90121000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9012:ct:7#các bơm này đôi khi tự kết nối với thiết",
+   "ten": "các bơm này đôi khi tự kết nối với thiết bị",
+   "nhom": "9012",
+   "maDaChon": "90129000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9012:ct:7#một thiết bị bơm chân không dùng để duy ",
+   "ten": "Một thiết bị bơm chân không dùng để duy trì chân không trong đèn điện tử",
+   "nhom": "9012",
+   "maDaChon": "90129000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9012:ct:9#các giá và bảng điều khiển gồm các cơ qu",
+   "ten": "Các giá và bảng điều khiển gồm các cơ quan kiểm soát và điều chỉnh chùm điện tử",
+   "nhom": "9012",
+   "maDaChon": "90121000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9013:ct:14#cũng tương tự như các mặt hàng được cung",
+   "ten": "cũng tương tự như các mặt hàng được cung cấp hệ thống quang học",
+   "nhom": "9013",
+   "maDaChon": "90138010"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9013:ct:14#“những mắt kính gắn lên cửa” để nhìn ra ",
+   "ten": "“Những mắt kính gắn lên cửa” để nhìn ra bên ngoài",
+   "nhom": "9013",
+   "maDaChon": "90138090"
+  }
+ ],
+ "maHopLe": [
+  "90101000",
+  "90105010",
+  "90105020",
+  "90105090",
+  "90106010",
+  "90106090",
+  "90109020",
+  "90109030",
+  "90109090",
+  "90111000",
+  "90112000",
+  "90118000",
+  "90119000",
+  "90121000",
+  "90129000",
+  "90131010",
+  "90131020",
+  "90132000",
+  "90138010",
+  "90138090",
+  "90139010",
+  "90139060",
+  "90139070",
+  "90139090"
+ ]
+}

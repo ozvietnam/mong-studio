@@ -1,0 +1,177 @@
+{
+ "lo": "lo-043",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9017:ct:21#thước chữ v và chữ x để đỡ các chi tiết ",
+   "ten": "Thước chữ V và chữ X để đỡ các chi tiết hình ống",
+   "nhom": "9017",
+   "maDaChon": "90172010"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9017:ct:31#com pa trượt (có vạch, mặt số hay com pa",
+   "ten": "Com pa trượt (có vạch, mặt số hay com pa điện tử), để đo đường kính, độ dày, chiều sâu v",
+   "nhom": "9017",
+   "maDaChon": "90173000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9017:ct:32#dụng cụ đo, có cơ cấu điều chỉnh",
+   "ten": "Dụng cụ đo, có cơ cấu điều chỉnh",
+   "nhom": "9017",
+   "maDaChon": "90173000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9017:ct:35#các thước thanh (có hay không chia độ, t",
+   "ten": "Các thước thanh (có hay không chia độ, thẳng hoặc gấp), và các thước dây (ví dụ",
+   "nhom": "9017",
+   "maDaChon": "90172010"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9017:ct:37#thước chia độ (thước trong học tập, v",
+   "ten": "Thước chia độ (thước trong học tập, v",
+   "nhom": "9017",
+   "maDaChon": "90172010"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9017:ct:38#dụng cụ đo biểu đồ (thước đo đường cong)",
+   "ten": "Dụng cụ đo biểu đồ (thước đo đường cong)",
+   "nhom": "9017",
+   "maDaChon": "90178000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9017:ct:38#những dụng cụ nhỏ, có hay không có mặt s",
+   "ten": "những dụng cụ nhỏ, có hay không có mặt số để đo khoảng cách trên bản đồ, sơ đồ, v",
+   "nhom": "9017",
+   "maDaChon": "90178000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9018:ct:100#dụng cụ và đồ dùng cho vú",
+   "ten": "Dụng cụ và đồ dùng cho vú",
+   "nhom": "9018",
+   "maDaChon": "90183910"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9018:ct:102#dụng cụ và đồ chuyên dụng cho đỡ đẻ",
+   "ten": "Dụng cụ và đồ chuyên dụng cho đỡ đẻ",
+   "nhom": "9018",
+   "maDaChon": "90189010"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9018:ct:111#máy điện chẩn đoán, bao gồm",
+   "ten": "Máy điện chẩn đoán, bao gồm",
+   "nhom": "9018",
+   "maDaChon": "90181900"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9018:ct:124#các máy điều trị dùng điện",
+   "ten": "Các máy điều trị dùng điện",
+   "nhom": "9018",
+   "maDaChon": "90189010"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9018:ct:128#máy khử rung tim dùng để phục hồi nhịp đ",
+   "ten": "Máy khử rung tim dùng để phục hồi nhịp đập bình thường của tim bằng cách sử dụng dòng điện",
+   "nhom": "9018",
+   "maDaChon": "90189031"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9018:ct:131#chúng thường được lắp trên xe đẩy và thư",
+   "ten": "chúng thường được lắp trên xe đẩy và thường gồm cả một cần trẻ em",
+   "nhom": "9018",
+   "maDaChon": "90189010"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9018:ct:27#kim (sử dụng cho khâu vết mổ, nối vết th",
+   "ten": "Kim (sử dụng cho khâu vết mổ, nối vết thương, tiêm chủng, lấy máu, tiêm dưới da, v",
+   "nhom": "9018",
+   "maDaChon": "90183200"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9018:ct:29#dùi chọc (để chích hút)(lấy mật, nhiều m",
+   "ten": "Dùi chọc (để chích hút)(lấy mật, nhiều mục đích, v",
+   "nhom": "9018",
+   "maDaChon": "90183990"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9018:ct:31#ống (dây) thông (tuyến tiền liệt, bọng đ",
+   "ten": "Ống (dây) thông (tuyến tiền liệt, bọng đái, niệu đạo",
+   "nhom": "9018",
+   "maDaChon": "90183910"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9018:ct:32#banh (soi mũi, miệng, thanh quản, âm đạo",
+   "ten": "Banh (soi mũi, miệng, thanh quản, âm đạo, trực tràng, v",
+   "nhom": "9018",
+   "maDaChon": "90189020"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9018:ct:33#gương và gương phản xạ (để khám mắt, tha",
+   "ten": "Gương và gương phản xạ (để khám mắt, thanh quản, tai, v",
+   "nhom": "9018",
+   "maDaChon": "90189010"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9018:ct:34#kéo, kẹp, kìm nhổ răng, dao cắt đục máng",
+   "ten": "Kéo, kẹp, kìm nhổ răng, dao cắt đục máng, chuỳ, búa, cưa, dao, thìa nạo, dao phết",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9018:ct:35#ống thông dò, ống thông đường tiểu, ống ",
+   "ten": "Ống thông dò, ống thông đường tiểu, ống hút v",
+   "nhom": "9018",
+   "maDaChon": "90183910"
+  }
+ ],
+ "maHopLe": [
+  "90171010",
+  "90171090",
+  "90172010",
+  "90172040",
+  "90172050",
+  "90172090",
+  "90173000",
+  "90178000",
+  "90179030",
+  "90179040",
+  "90179090",
+  "90181100",
+  "90181200",
+  "90181300",
+  "90181400",
+  "90181900",
+  "90182000",
+  "90183110",
+  "90183190",
+  "90183200",
+  "90183910",
+  "90183990",
+  "90184100",
+  "90184900",
+  "90185000",
+  "90189010",
+  "90189020",
+  "90189031",
+  "90189039",
+  "90189090"
+ ]
+}

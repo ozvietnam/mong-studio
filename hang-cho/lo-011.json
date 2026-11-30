@@ -1,0 +1,181 @@
+{
+ "lo": "lo-011",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1301:ct:23#nhựa mecca",
+   "ten": "nhựa mecca",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1301:ct:23#nhựa thapsia",
+   "ten": "nhựa thapsia",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1301:ct:24#nhựa gai dầu (canabis) (thô hoặc đã tinh",
+   "ten": "Nhựa gai dầu (canabis) (thô hoặc đã tinh chế) thu được từ cây gai dầu",
+   "nhom": "1301",
+   "maDaChon": "13019030"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1302:ct:10#chiết xuất và cồn của bất kỳ cây nào họ ",
+   "ten": "Chiết xuất và cồn của bất kỳ cây nào họ Cannabis (gai dầu)",
+   "nhom": "1302",
+   "maDaChon": "13021920"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1302:ct:16#hoàng nà (nhựa độc curare), nước chiết x",
+   "ten": "Hoàng nà (nhựa độc curare), nước chiết xuất từ lá và vỏ của các loại cây có họ Strychnos",
+   "nhom": "1302",
+   "maDaChon": "13021990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1302:ct:20#\"manna\", nhựa ngọt, thể rắn thu được từ ",
+   "ten": "\"Manna\", nhựa ngọt, thể rắn thu được từ vết nứt, rãnh của một số loại cây tần bì",
+   "nhom": "1302",
+   "maDaChon": "13021990"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1302:ct:22#chiết xuất nước thu được từ lõi cây cass",
+   "ten": "Chiết xuất nước thu được từ lõi cây cassia",
+   "nhom": "1302",
+   "maDaChon": "13021990"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1302:ct:23#gôm \"kino\", một loại nhựa cô đặc của một",
+   "ten": "Gôm \"Kino\", một loại nhựa cô đặc của một số cây nhiệt đới được dùng làm thuốc và thuộc da",
+   "nhom": "1302",
+   "maDaChon": "13021990"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1302:ct:27#chiết xuất từ vỏ hạt điều",
+   "ten": "Chiết xuất từ vỏ hạt điều",
+   "nhom": "1302",
+   "maDaChon": "13021990"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1302:ct:62#bột lá mầm từ hạt me (tamarindus indica)",
+   "ten": "Bột lá mầm từ hạt me (tamarindus indica)",
+   "nhom": "1302",
+   "maDaChon": "13023990"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1302:ct:7#chiết xuất từ hublong (hoa bia)",
+   "ten": "Chiết xuất từ hublong (hoa bia)",
+   "nhom": "1302",
+   "maDaChon": "13021300"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1302:ct:9#chiết xuất từ rễ cây có chứa chất roteno",
+   "ten": "Chiết xuất từ rễ cây có chứa chất rotenone (dây mật, cubé, timbo, barbasco",
+   "nhom": "1302",
+   "maDaChon": "13021940"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1401:ct:8#rơm ngũ cốc, còn hoặc không còn bông, đã",
+   "ten": "Rơm ngũ cốc, còn hoặc không còn bông, đã được làm sạch, chuội hoặc đã nhuộm (xem dưới đây)",
+   "nhom": "1401",
+   "maDaChon": "14019000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1401:ct:9#vỏ trong (sợi vỏ) của một số loại cây đo",
+   "ten": "Vỏ trong (sợi vỏ) của một số loại cây đoan (loài Tilia)",
+   "nhom": "1401",
+   "maDaChon": "14019000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1404:ct:15#vỏ cây",
+   "ten": "Vỏ cây",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1404:ct:16#rễ cây và các loại tương tự",
+   "ten": "Rễ cây và các loại tương tự",
+   "nhom": "1404",
+   "maDaChon": "14049030"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1404:ct:17#quả, quả mọng và hạt",
+   "ten": "Quả, quả mọng và hạt",
+   "nhom": "1404",
+   "maDaChon": "14049099"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1404:ct:20#thân cây, lá và hoa",
+   "ten": "Thân cây, lá và hoa",
+   "nhom": "1404",
+   "maDaChon": "14049020"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1404:ct:22#địa y",
+   "ten": "Địa y",
+   "nhom": "1404",
+   "maDaChon": "14049020"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1404:ct:29#quả dừa ngà, là hạt (“nut”) của một vài ",
+   "ten": "Quả dừa ngà, là hạt (“nut”) của một vài loại cây cọ mọc chủ yếu ở Nam Mỹ",
+   "nhom": "1404",
+   "maDaChon": "14049092"
+  }
+ ],
+ "maHopLe": [
+  "13012000",
+  "13019030",
+  "13019040",
+  "13019090",
+  "13021110",
+  "13021190",
+  "13021200",
+  "13021300",
+  "13021400",
+  "13021920",
+  "13021940",
+  "13021950",
+  "13021990",
+  "13022000",
+  "13023100",
+  "13023200",
+  "13023911",
+  "13023912",
+  "13023913",
+  "13023919",
+  "13023990",
+  "14011000",
+  "14012010",
+  "14012021",
+  "14012029",
+  "14012030",
+  "14012090",
+  "14019000",
+  "14042000",
+  "14049020",
+  "14049030",
+  "14049091",
+  "14049092",
+  "14049099"
+ ]
+}

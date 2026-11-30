@@ -1,0 +1,197 @@
+{
+ "lo": "lo-008",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0511:ct:10#trứng , sẹ và bọc trứng cá, không dùng l",
+   "ten": "Trứng , sẹ và bọc trứng cá, không dùng làm thực phẩm",
+   "nhom": "0511",
+   "maDaChon": "05119110"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0511:ct:25#trứng tằm",
+   "ten": "Trứng tằm",
+   "nhom": "0511",
+   "maDaChon": "05119920"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0511:ct:26#trứng kiến",
+   "ten": "Trứng kiến",
+   "nhom": "0511",
+   "maDaChon": "05119990"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0511:ct:28#mẩu vụn và phế liệu tương tự, của da và ",
+   "ten": "Mẩu vụn và phế liệu tương tự, của da và da sống thô",
+   "nhom": "0511",
+   "maDaChon": "05119990"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0511:ct:3#phôi động vật, ở dạng đông lạnh để cấy v",
+   "ten": "Phôi động vật, ở dạng đông lạnh để cấy vào một con vật cái khác",
+   "nhom": "0511",
+   "maDaChon": "05119990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0511:ct:34#bọt biển thiên nhiên có nguồn gốc động v",
+   "ten": "Bọt biển thiên nhiên có nguồn gốc động vật",
+   "nhom": "0511",
+   "maDaChon": "05119930"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0602:ct:4#rễ sống của cây",
+   "ten": "Rễ sống của cây",
+   "nhom": "0602",
+   "maDaChon": "06029090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0602:ct:5#cành ghép (mắt ghép hoặc chồi)",
+   "ten": "cành ghép (mắt ghép hoặc chồi)",
+   "nhom": "0602",
+   "maDaChon": "06021010"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0602:ct:5#cành giâm và chồi gốc",
+   "ten": "cành giâm và chồi gốc",
+   "nhom": "0602",
+   "maDaChon": "06021090"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0602:ct:6#hệ sợi nấm gồm đám thể sợi nấm, đã hoặc ",
+   "ten": "Hệ sợi nấm gồm đám thể sợi nấm, đã hoặc chưa trộn đất hoặc chất thực vật",
+   "nhom": "0602",
+   "maDaChon": "06029090"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0705:ct:3#rau diếp xoăn rễ củ (cichorium intybus v",
+   "ten": "Rau diếp xoăn rễ củ (Cichorium intybus var",
+   "nhom": "0705",
+   "maDaChon": "07052100"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:0705:ct:4#rau diếp mạ (cichorium endivia var",
+   "ten": "Rau diếp mạ (Cichorium endivia var",
+   "nhom": "0705",
+   "maDaChon": "07052900"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:0705:ct:5#rau diếp xoăn cũng được biết đến như rau",
+   "ten": "Rau diếp xoăn cũng được biết đến như rau cúc đắng (Cichorium endivia var",
+   "nhom": "0705",
+   "maDaChon": "07052900"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:0708:ct:2#đậu hà lan (pisum sativum), gồm cả đậu h",
+   "ten": "Đậu Hà Lan (Pisum sativum), gồm cả đậu Hà Lan hạt xanh hoặc đậu làm thức ăn cho gia súc",
+   "nhom": "0708",
+   "maDaChon": "07081000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:0708:ct:4#đậu tằm (vicia faba var",
+   "ten": "Đậu tằm (Vicia faba var",
+   "nhom": "0708",
+   "maDaChon": "07089000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:0708:ct:5#đậu hà lan loại nhỏ (garbanzos)",
+   "ten": "Đậu Hà Lan loại nhỏ (garbanzos)",
+   "nhom": "0708",
+   "maDaChon": "07089000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:0709:ct:10#quả bí ngô, rau bí, quả bí và quả bầu (c",
+   "ten": "Quả bí ngô, rau bí, quả bí và quả bầu (Cucurbita spp",
+   "nhom": "0709",
+   "maDaChon": "07099300"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:0709:ct:12#cây đại hoàng, rau các-đông ăn được, cây",
+   "ten": "Cây đại hoàng, rau Các-đông ăn được, cây thì là, cây bạch hoa và cây chua me đất",
+   "nhom": "0709",
+   "maDaChon": "07099990"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:0709:ct:13#củ cải trắng và mướp tây",
+   "ten": "Củ cải trắng và mướp tây",
+   "nhom": "0709",
+   "maDaChon": "07099910"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:0709:ct:15#măng tre và giá đỗ",
+   "ten": "Măng tre và giá đỗ",
+   "nhom": "0709",
+   "maDaChon": "07099990"
+  }
+ ],
+ "maHopLe": [
+  "05111000",
+  "05119110",
+  "05119120",
+  "05119130",
+  "05119190",
+  "05119910",
+  "05119920",
+  "05119930",
+  "05119990",
+  "06021010",
+  "06021020",
+  "06021090",
+  "06022000",
+  "06023000",
+  "06024000",
+  "06029010",
+  "06029020",
+  "06029040",
+  "06029050",
+  "06029060",
+  "06029090",
+  "07051100",
+  "07051900",
+  "07052100",
+  "07052900",
+  "07081000",
+  "07082010",
+  "07082020",
+  "07082090",
+  "07089000",
+  "07092000",
+  "07093000",
+  "07094000",
+  "07095100",
+  "07095200",
+  "07095300",
+  "07095400",
+  "07095500",
+  "07095600",
+  "07095920",
+  "07095990",
+  "07096010",
+  "07096090",
+  "07097000",
+  "07099100",
+  "07099200",
+  "07099300",
+  "07099910",
+  "07099920",
+  "07099990"
+ ]
+}

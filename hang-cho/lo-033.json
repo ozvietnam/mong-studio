@@ -1,0 +1,175 @@
+{
+ "lo": "lo-033",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8505:ct:7#mâm cặp, kẹp bằng nam châm điện hoặc bằn",
+   "ten": "Mâm cặp, kẹp bằng nam châm điện hoặc bằng nam châm vĩnh cửu và các thiết bị giữ tương tự",
+   "nhom": "8505",
+   "maDaChon": "85059090"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8505:ct:9#các khớp nối và ly hợp điện từ",
+   "ten": "Các khớp nối và ly hợp điện từ",
+   "nhom": "8505",
+   "maDaChon": "85052000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8509:ct:12#các thiết bị để phun chất làm bóng lên s",
+   "ten": "Các thiết bị để phun chất làm bóng lên sàn trước khi đánh bóng",
+   "nhom": "8509",
+   "maDaChon": "85098010"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8509:ct:13#các thiết bị hủy rác trong nhà bếp",
+   "ten": "Các thiết bị hủy rác trong nhà bếp",
+   "nhom": "8509",
+   "maDaChon": "85098020"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8509:ct:14#máy bóc vô, máy cắt miếng, máy cắt",
+   "ten": "Máy bóc vô, máy cắt miếng, máy cắt",
+   "nhom": "8509",
+   "maDaChon": "85098090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8509:ct:16#máy mài và làm sạch dao",
+   "ten": "Máy mài và làm sạch dao",
+   "nhom": "8509",
+   "maDaChon": "85098090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8509:ct:17#bàn chải đánh răng chạy bằng điện",
+   "ten": "Bàn chải đánh răng chạy bằng điện",
+   "nhom": "8509",
+   "maDaChon": "85098090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8509:ct:18#các máy tạo ẩm và hút (khử) ẩm không khí",
+   "ten": "Các máy tạo ẩm và hút (khử) ẩm không khí",
+   "nhom": "8509",
+   "maDaChon": "85098090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8509:ct:7#máy xay và trộn thực phẩm, ví dụ, xay th",
+   "ten": "Máy xay và trộn thực phẩm, ví dụ, xay thịt, cá, rau, hoặc trái cây",
+   "nhom": "8509",
+   "maDaChon": "85094000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8509:ct:7#máy xay đa chức năng (dùng cho cà phê, g",
+   "ten": "máy xay đa chức năng (dùng cho cà phê, gạo, lúa mạch, đậu Hà Lan",
+   "nhom": "8509",
+   "maDaChon": "85094000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8509:ct:8#các máy ép trái cây, ép rau",
+   "ten": "Các máy ép trái cây, ép rau",
+   "nhom": "8509",
+   "maDaChon": "85094000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8512:ct:17#cần gạt nước, bao gồm cần gạt nước kép, ",
+   "ten": "Cần gạt nước, bao gồm cần gạt nước kép, được điều khiển bằng một động cơ điện",
+   "nhom": "8512",
+   "maDaChon": "85124000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8512:ct:18#gạt và chống tạo sương và tuyết",
+   "ten": "Gạt và chống tạo sương và tuyết",
+   "nhom": "8512",
+   "maDaChon": "85124000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8512:ct:4#các hộp đựng ắc quy, gắn với công tắc, c",
+   "ten": "Các hộp đựng ắc quy, gắn với công tắc, các đầu nối, các bộ phận tiếp xúc",
+   "nhom": "8512",
+   "maDaChon": "85129020"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8512:ct:5#đèn rọi",
+   "ten": "đèn rọi",
+   "nhom": "8512",
+   "maDaChon": "85122099"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8512:ct:6#đèn chiếu sáng biển số xe",
+   "ten": "đèn chiếu sáng biển số xe",
+   "nhom": "8512",
+   "maDaChon": "85122099"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8513:ct:11#đèn pin dạng đặc biệt có hình dạng súng,",
+   "ten": "Đèn pin dạng đặc biệt có hình dạng súng, thỏi son",
+   "nhom": "8513",
+   "maDaChon": "85131090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8513:ct:12#đèn đọc sách lắp với một kẹp hoặc tương ",
+   "ten": "Đèn đọc sách lắp với một kẹp hoặc tương tự để gắn vào sách hoặc tạp chí",
+   "nhom": "8513",
+   "maDaChon": "85131090"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8513:ct:5#các đèn bỏ túi",
+   "ten": "Các đèn bỏ túi",
+   "nhom": "8513",
+   "maDaChon": "85131030"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8513:ct:6#các đèn cầm tay khác (bao gồm các loại c",
+   "ten": "Các đèn cầm tay khác (bao gồm các loại có điều chỉnh tia)",
+   "nhom": "8513",
+   "maDaChon": "85131090"
+  }
+ ],
+ "maHopLe": [
+  "85051100",
+  "85051900",
+  "85052000",
+  "85059010",
+  "85059020",
+  "85059090",
+  "85094000",
+  "85098010",
+  "85098020",
+  "85098090",
+  "85099010",
+  "85099090",
+  "85121000",
+  "85122020",
+  "85122091",
+  "85122099",
+  "85123010",
+  "85123020",
+  "85123091",
+  "85123099",
+  "85124000",
+  "85129010",
+  "85129020",
+  "85131030",
+  "85131090",
+  "85139010",
+  "85139030",
+  "85139090"
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "lo": "lo-029",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8454:ct:17#máy đúc liên tục",
+   "ten": "Máy đúc liên tục",
+   "nhom": "8454",
+   "maDaChon": "84543000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8455:ct:16#mannesmann hoặc máy tương tự dùng để tạo",
+   "ten": "Mannesmann hoặc máy tương tự dùng để tạo các lỗ trên các thanh kim loại",
+   "nhom": "8455",
+   "maDaChon": "84551000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8455:ct:19#máy cán kiểu tỏa tròn dùng để cán thành ",
+   "ten": "Máy cán kiểu tỏa tròn dùng để cán thành các ống thép đúc có đường kính lớn",
+   "nhom": "8455",
+   "maDaChon": "84551000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8456:ct:30#máy mài, cắt ba via các loại bánh răng k",
+   "ten": "Máy mài, cắt ba via các loại bánh răng khác nhau bằng sử phân hủy anot (cực dương)",
+   "nhom": "8456",
+   "maDaChon": "84563000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8460:ct:14#máy mài khôn và mài rà dùng để tạo ra bề",
+   "ten": "Máy mài khôn và mài rà dùng để tạo ra bề mặt có độ chính xác phù hợp",
+   "nhom": "8460",
+   "maDaChon": "84604000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8460:ct:3#đĩa đánh bóng làm từ cacbít kim loại, th",
+   "ten": "đĩa đánh bóng làm từ cacbít kim loại, thép, kim loại mềm, gỗ, nỉ, vật liệu dệt hoặc da",
+   "nhom": "8460",
+   "maDaChon": "84609010"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8461:ct:29#máy chạm khắc, trừ những loại được xếp v",
+   "ten": "Máy chạm khắc, trừ những loại được xếp vào nhóm 84",
+   "nhom": "8461",
+   "maDaChon": "84619090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8461:ct:9#máy chuốt",
+   "ten": "Máy chuốt",
+   "nhom": "8461",
+   "maDaChon": "84613000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8465:ct:17#máy lắp ráp",
+   "ten": "Máy lắp ráp",
+   "nhom": "8465",
+   "maDaChon": "84659400"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8465:ct:23#máy đục mộng",
+   "ten": "Máy đục mộng",
+   "nhom": "8465",
+   "maDaChon": "84659590"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8465:ct:24#máy xẻ, dập nổi, chia nhỏ, xén và cắt mỏ",
+   "ten": "Máy xẻ, dập nổi, chia nhỏ, xén và cắt mỏng",
+   "nhom": "8465",
+   "maDaChon": "84651000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8465:ct:34#máy móc bóc vỏ gỗ (máy tróc vỏ gỗ, v",
+   "ten": "Máy móc bóc vỏ gỗ (máy tróc vỏ gỗ, v",
+   "nhom": "8465",
+   "maDaChon": "84659600"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8465:ct:35#máy khoan mắt gỗ để chế biến gỗ (ví dụ, ",
+   "ten": "Máy khoan mắt gỗ để chế biến gỗ (ví dụ, dùng để làm bột giấy)",
+   "nhom": "8465",
+   "maDaChon": "84659510"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8465:ct:44#máy dùng để đục mộng hoặc khoan các tà v",
+   "ten": "Máy dùng để đục mộng hoặc khoan các tà vẹt đường sắt",
+   "nhom": "8465",
+   "maDaChon": "84659590"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8465:ct:50#máy dùng để gia công cây liễu gai, mây",
+   "ten": "Máy dùng để gia công cây liễu gai, mây",
+   "nhom": "8465",
+   "maDaChon": "84659600"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8465:ct:6#máy cưa các loại",
+   "ten": "Máy cưa các loại",
+   "nhom": "8465",
+   "maDaChon": "84659190"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8466:ct:11#phụ kiện gắn thêm để cắt rãnh, để tiện c",
+   "ten": "Phụ kiện gắn thêm để cắt rãnh, để tiện cầu",
+   "nhom": "8466",
+   "maDaChon": "84663000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8466:ct:13#dụng cụ gắn thêm để hoàn thiện bề mặt dù",
+   "ten": "Dụng cụ gắn thêm để hoàn thiện bề mặt dùng cho máy tiện, máy bào, máy tạo hình v",
+   "nhom": "8466",
+   "maDaChon": "84663000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8467:ct:12#bào, dưỡng, bàn máp và các thiết bị tươn",
+   "ten": "Bào, dưỡng, bàn máp và các thiết bị tương tự",
+   "nhom": "8467",
+   "maDaChon": "84678900"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8467:ct:19#máy đầm nền, dụng cụ tháo lõi của các má",
+   "ten": "Máy đầm nền, dụng cụ tháo lõi của các máy đúc, dụng cụ để rung khuôn đúc",
+   "nhom": "8467",
+   "maDaChon": "84678900"
+  }
+ ],
+ "maHopLe": [
+  "84541000",
+  "84542000",
+  "84543000",
+  "84549000",
+  "84551000",
+  "84552100",
+  "84552200",
+  "84553000",
+  "84559000",
+  "84561110",
+  "84561190",
+  "84561210",
+  "84561290",
+  "84562000",
+  "84563000",
+  "84564010",
+  "84564020",
+  "84564090",
+  "84565000",
+  "84569020",
+  "84569090",
+  "84601200",
+  "84601900",
+  "84602200",
+  "84602300",
+  "84602400",
+  "84602910",
+  "84602920",
+  "84603110",
+  "84603190",
+  "84603910",
+  "84603920",
+  "84604000",
+  "84609010",
+  "84609020",
+  "84612000",
+  "84613000",
+  "84614000",
+  "84615000",
+  "84619020",
+  "84619090",
+  "84651000",
+  "84652000",
+  "84659110",
+  "84659190",
+  "84659210",
+  "84659290",
+  "84659310",
+  "84659320",
+  "84659400",
+  "84659510",
+  "84659590",
+  "84659600",
+  "84659910",
+  "84659950",
+  "84659960",
+  "84659990",
+  "84661010",
+  "84661090",
+  "84662010",
+  "84662090",
+  "84663000",
+  "84669100",
+  "84669200",
+  "84669330",
+  "84669340",
+  "84669390",
+  "84669400",
+  "84671100",
+  "84671900",
+  "84672100",
+  "84672200",
+  "84672900",
+  "84678100",
+  "84678900",
+  "84679110",
+  "84679190",
+  "84679200",
+  "84679910",
+  "84679990"
+ ]
+}

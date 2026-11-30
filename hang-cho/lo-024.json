@@ -1,0 +1,187 @@
+{
+ "lo": "lo-024",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8433:ct:20#máy để thu hoạch rau (dùng cho các loại ",
+   "ten": "Máy để thu hoạch rau (dùng cho các loại đỗ, cà chua",
+   "nhom": "8433",
+   "maDaChon": "84335990"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8433:ct:21#máy đào khoai tây (kiểu lưỡi cày, cuốc d",
+   "ten": "Máy đào khoai tây (kiểu lưỡi cày, cuốc dĩa đào đất và kiểu vỉ)",
+   "nhom": "8433",
+   "maDaChon": "84335300"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8433:ct:23#máy thu hoạch thức ăn cho gia súc",
+   "ten": "Máy thu hoạch thức ăn cho gia súc",
+   "nhom": "8433",
+   "maDaChon": "84335920"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8433:ct:24#máy lay và rung cây",
+   "ten": "Máy lay và rung cây",
+   "nhom": "8433",
+   "maDaChon": "84335990"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8433:ct:27#máy tách vỏ ra khỏi bắp ngô",
+   "ten": "Máy tách vỏ ra khỏi bắp ngô",
+   "nhom": "8433",
+   "maDaChon": "84335200"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8433:ct:27#máy đập ngô",
+   "ten": "máy đập ngô",
+   "nhom": "8433",
+   "maDaChon": "84335200"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8433:ct:8#máy cắt (kể cả những máy cắt cỏ chạy bằn",
+   "ten": "Máy cắt (kể cả những máy cắt cỏ chạy bằng động cơ) dùng để cắt cỏ khô, v",
+   "nhom": "8433",
+   "maDaChon": "84332000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8434:ct:20#máy làm bơ liên hợp",
+   "ten": "Máy làm bơ liên hợp",
+   "nhom": "8434",
+   "maDaChon": "84342000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8434:ct:25#máy ép pho mát (ví dụ loại cơ khí, khí n",
+   "ten": "Máy ép pho mát (ví dụ loại cơ khí, khí nén",
+   "nhom": "8434",
+   "maDaChon": "84342000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8438:ct:102#máy gọt hoa quả thuộc họ cam quýt",
+   "ten": "Máy gọt hoa quả thuộc họ cam quýt",
+   "nhom": "8438",
+   "maDaChon": "84386000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8438:ct:103#dụng cụ bóc vỏ hóa học",
+   "ten": "Dụng cụ bóc vỏ hóa học",
+   "nhom": "8438",
+   "maDaChon": "84386000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8438:ct:11#máy trộn bột nhào hoặc bột bánh ngọt",
+   "ten": "Máy trộn bột nhào hoặc bột bánh ngọt",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8438:ct:126#máy bóc vỏ hạt cà phê (kiểu trục, đĩa ho",
+   "ten": "Máy bóc vỏ hạt cà phê (kiểu trục, đĩa hoặc lưỡi dao)",
+   "nhom": "8438",
+   "maDaChon": "84388012"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8438:ct:127#máy chiết xuất, loại có con lăn có đinh ",
+   "ten": "Máy chiết xuất, loại có con lăn có đinh nhọn, để chiết xuất tinh dầu từ cam",
+   "nhom": "8438",
+   "maDaChon": "84386000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8438:ct:14#máy cắt lát bánh mì, bánh ngọt",
+   "ten": "Máy cắt lát bánh mì, bánh ngọt",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8438:ct:16#máy cắt, tạo hình, cưa hoặc làm đầy bánh",
+   "ten": "Máy cắt, tạo hình, cưa hoặc làm đầy bánh bích quy, bánh ngọt",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8438:ct:17#máy cán bánh để định số lượng nhất định ",
+   "ten": "Máy cán bánh để định số lượng nhất định bột bánh nhào thành những chiếc bánh",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8438:ct:23#máy trộn để chế biến bột mì macaroni dạn",
+   "ten": "Máy trộn để chế biến bột mì macaroni dạng nhão",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8438:ct:25#máy ép đùn liên tục mì macaroni, spaghet",
+   "ten": "Máy ép đùn liên tục mì macaroni, spaghetti",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8438:ct:27#máy xoắn mì macaroni, mì sợi, v",
+   "ten": "Máy xoắn mì macaroni, mì sợi, v",
+   "nhom": "8438",
+   "maDaChon": "84381000"
+  }
+ ],
+ "maHopLe": [
+  "84331100",
+  "84331910",
+  "84331990",
+  "84332000",
+  "84333000",
+  "84334000",
+  "84335100",
+  "84335200",
+  "84335300",
+  "84335920",
+  "84335990",
+  "84336010",
+  "84336020",
+  "84339010",
+  "84339020",
+  "84339030",
+  "84339090",
+  "84341000",
+  "84342000",
+  "84349000",
+  "84381000",
+  "84382010",
+  "84382020",
+  "84383010",
+  "84383020",
+  "84384000",
+  "84385000",
+  "84386000",
+  "84388011",
+  "84388012",
+  "84388021",
+  "84388022",
+  "84388091",
+  "84388092",
+  "84389011",
+  "84389012",
+  "84389019",
+  "84389021",
+  "84389022",
+  "84389029"
+ ]
+}

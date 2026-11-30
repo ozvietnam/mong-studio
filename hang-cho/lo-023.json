@@ -1,0 +1,217 @@
+{
+ "lo": "lo-023",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8428:ct:52#các máy đảo phôi, lật phôi",
+   "ten": "Các máy đảo phôi, lật phôi",
+   "nhom": "8428",
+   "maDaChon": "84289090"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8431:ct:10#thanh cắt, xích và cần dùng cho máy cắt ",
+   "ten": "Thanh cắt, xích và cần dùng cho máy cắt than",
+   "nhom": "8431",
+   "maDaChon": "84312010"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8431:ct:13#gầu xúc và cần xúc cho máy xúc, các than",
+   "ten": "Gầu xúc và cần xúc cho máy xúc, các thang gầu dùng cho máy xúc nhiều gầu",
+   "nhom": "8431",
+   "maDaChon": "84314190"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8431:ct:9#trống dùng cho tời ngang hoặc tời dọc",
+   "ten": "Trống dùng cho tời ngang hoặc tời dọc",
+   "nhom": "8431",
+   "maDaChon": "84314910"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8432:ct:18#máy gieo hạt, máy trồng cây và máy cấy, ",
+   "ten": "Máy gieo hạt, máy trồng cây và máy cấy, đối với các hạt, củ, thân củ, cây",
+   "nhom": "8432",
+   "maDaChon": "84323900"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8432:ct:20#máy rắc phân bón và máy rải phân hữu cơ",
+   "ten": "Máy rắc phân bón và máy rải phân hữu cơ",
+   "nhom": "8432",
+   "maDaChon": "84324200"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8432:ct:24#máy để dọn cỏ, cây bụi, rạ, rễ, v",
+   "ten": "Máy để dọn cỏ, cây bụi, rạ, rễ, v",
+   "nhom": "8432",
+   "maDaChon": "84328010"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8432:ct:26#máy cán, chủ yếu được dùng để cuốn đất",
+   "ten": "Máy cán, chủ yếu được dùng để cuốn đất",
+   "nhom": "8432",
+   "maDaChon": "84328010"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8432:ct:27#máy tỉa cây (ví dụ máy tách củ cải đường",
+   "ten": "Máy tỉa cây (ví dụ máy tách củ cải đường) được dùng để tỉa tự động những cây con",
+   "nhom": "8432",
+   "maDaChon": "84328020"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8432:ct:28#máy để tỉa cành hoặc cuống của cây để cắ",
+   "ten": "Máy để tỉa cành hoặc cuống của cây để cắt bớt phần phát triển quá",
+   "nhom": "8432",
+   "maDaChon": "84328010"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8433:ct:10#máy phơi cỏ (ví dụ, với dĩa (càng, cào) ",
+   "ten": "Máy phơi cỏ (ví dụ, với dĩa (càng, cào) nâng hoặc trống)",
+   "nhom": "8433",
+   "maDaChon": "84333000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8433:ct:11#cào cỏ khô, thường có một hàng răng bán ",
+   "ten": "Cào cỏ khô, thường có một hàng răng bán nguyệt được lắp bánh lăn, có thể được nâng tự động",
+   "nhom": "8433",
+   "maDaChon": "84333000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8433:ct:12#máy cào cỏ phơi, máy cào luống cỏ thành ",
+   "ten": "Máy cào cỏ phơi, máy cào luống cỏ thành đống, máy cào bó",
+   "nhom": "8433",
+   "maDaChon": "84333000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8433:ct:13#máy bó và xe lăn bó, để thu lượm và bó c",
+   "ten": "Máy bó và xe lăn bó, để thu lượm và bó cỏ khô hoặc rạ để lại trên cánh đồng",
+   "nhom": "8433",
+   "maDaChon": "84334000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8433:ct:14#máy gặt đập liên hợp, máy này lần lượt g",
+   "ten": "Máy gặt đập liên hợp, máy này lần lượt gặt, đập, dọn và dỡ các loại hạt",
+   "nhom": "8433",
+   "maDaChon": "84335100"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8433:ct:15#máy cắt, máy hái, máy thu hoạch và máy b",
+   "ten": "Máy cắt, máy hái, máy thu hoạch và máy bóc vỏ ngô",
+   "nhom": "8433",
+   "maDaChon": "84335920"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8433:ct:16#xe tự chất tải có gắn sẵn thiết bị thu h",
+   "ten": "Xe tự chất tải có gắn sẵn thiết bị thu hoạch, để cắt, chặt và vận chuyển cỏ, ngô",
+   "nhom": "8433",
+   "maDaChon": "84335990"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8433:ct:17#máy hái bông",
+   "ten": "Máy hái bông",
+   "nhom": "8433",
+   "maDaChon": "84335920"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8433:ct:18#máy thu hoạch lanh",
+   "ten": "Máy thu hoạch lanh",
+   "nhom": "8433",
+   "maDaChon": "84335990"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8433:ct:19#máy thu hoạch nho (được kéo hoặc tự hành",
+   "ten": "Máy thu hoạch nho (được kéo hoặc tự hành)",
+   "nhom": "8433",
+   "maDaChon": "84335990"
+  }
+ ],
+ "maHopLe": [
+  "84281031",
+  "84281039",
+  "84281040",
+  "84282010",
+  "84282090",
+  "84283100",
+  "84283210",
+  "84283290",
+  "84283310",
+  "84283390",
+  "84283910",
+  "84283990",
+  "84284000",
+  "84286000",
+  "84287000",
+  "84289020",
+  "84289030",
+  "84289090",
+  "84311013",
+  "84311019",
+  "84311022",
+  "84311029",
+  "84312010",
+  "84312090",
+  "84313110",
+  "84313120",
+  "84313910",
+  "84313940",
+  "84313950",
+  "84313990",
+  "84314110",
+  "84314190",
+  "84314200",
+  "84314300",
+  "84314910",
+  "84314920",
+  "84314940",
+  "84314950",
+  "84314960",
+  "84314990",
+  "84321000",
+  "84322100",
+  "84322900",
+  "84323100",
+  "84323900",
+  "84324100",
+  "84324200",
+  "84328010",
+  "84328020",
+  "84328090",
+  "84329010",
+  "84329020",
+  "84329090",
+  "84331100",
+  "84331910",
+  "84331990",
+  "84332000",
+  "84333000",
+  "84334000",
+  "84335100",
+  "84335200",
+  "84335300",
+  "84335920",
+  "84335990",
+  "84336010",
+  "84336020",
+  "84339010",
+  "84339020",
+  "84339030",
+  "84339090"
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "lo": "lo-040",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8716:ct:52#xe giao hàng các kiểu",
+   "ten": "Xe giao hàng các kiểu",
+   "nhom": "8716",
+   "maDaChon": "87168010"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8716:ct:52#xe mui cứng tháo rời",
+   "ten": "xe mui cứng tháo rời",
+   "nhom": "8716",
+   "maDaChon": "87168090"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8716:ct:53#xe đẩy hàng các loại, bao gồm cả xe có t",
+   "ten": "Xe đẩy hàng các loại, bao gồm cả xe có thùng lật",
+   "nhom": "8716",
+   "maDaChon": "87168010"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8716:ct:54#xe trượt",
+   "ten": "Xe trượt",
+   "nhom": "8716",
+   "maDaChon": "87168010"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8716:ct:72#các thiết bị móc nối",
+   "ten": "Các thiết bị móc nối",
+   "nhom": "8716",
+   "maDaChon": "87169019"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8716:ct:9#rơmoóc loại nhà lưu động (rơmoóc du lịch",
+   "ten": "Rơmoóc loại nhà lưu động (Rơmoóc du lịch) dùng làm nhà ở hoặc cắm trại",
+   "nhom": "8716",
+   "maDaChon": "87161000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9001:ct:17#gương được tạo thành bởi nhiều bộ phận q",
+   "ten": "Gương được tạo thành bởi nhiều bộ phận quang học",
+   "nhom": "9001",
+   "maDaChon": "90019090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9001:ct:18#các bộ lọc màu (ví dụ, cho máy ảnh)",
+   "ten": "Các bộ lọc màu (ví dụ, cho máy ảnh)",
+   "nhom": "9001",
+   "maDaChon": "90019010"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9001:ct:19#các thành phần phân cực (dùng cho kính h",
+   "ten": "Các thành phần phân cực (dùng cho kính hiển vi hoặc các dụng cụ khoa học khác",
+   "nhom": "9001",
+   "maDaChon": "90012000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9001:ct:19#kính dùng để xem phim điện ảnh không gia",
+   "ten": "kính dùng để xem phim điện ảnh không gian 3 chiều, v",
+   "nhom": "9001",
+   "maDaChon": "90012000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9002:ct:4#các bộ lọc phân cực cho kính hiển vi hay",
+   "ten": "Các bộ lọc phân cực cho kính hiển vi hay các phân cực kế",
+   "nhom": "9002",
+   "maDaChon": "90022090"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9002:ct:9#các thấu kính có khung được xác định rõ ",
+   "ten": "Các thấu kính có khung được xác định rõ ràng là phụ kiện của bàn quang học",
+   "nhom": "9002",
+   "maDaChon": "90021900"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9005:ct:6#kính viễn vọng phản xạ",
+   "ten": "Kính viễn vọng phản xạ",
+   "nhom": "9005",
+   "maDaChon": "90058010"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9006:ct:12#các máy chụp ảnh toàn cảnh, dùng để chụp",
+   "ten": "Các máy chụp ảnh toàn cảnh, dùng để chụp ảnh cảnh tầm rộng hoặc một hàng dài đông người",
+   "nhom": "9006",
+   "maDaChon": "90065990"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9006:ct:18#các máy ảnh có hộp không thấm nước để ch",
+   "ten": "Các máy ảnh có hộp không thấm nước để chụp ảnh dưới nước",
+   "nhom": "9006",
+   "maDaChon": "90063000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9006:ct:22#các máy ảnh đối chiếu dùng trong mục đíc",
+   "ten": "Các máy ảnh đối chiếu dùng trong mục đích pháp y hoặc tội phạm",
+   "nhom": "9006",
+   "maDaChon": "90063000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9006:ct:39#đèn flash máy ảnh dạng rời",
+   "ten": "Đèn flash máy ảnh dạng rời",
+   "nhom": "9006",
+   "maDaChon": "90066100"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9006:ct:44#các đèn hộp - chớp",
+   "ten": "Các đèn hộp - chớp",
+   "nhom": "9006",
+   "maDaChon": "90066900"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9006:ct:46#đèn chiếu để chụp ảnh chạy bằng pin",
+   "ten": "Đèn chiếu để chụp ảnh chạy bằng pin",
+   "nhom": "9006",
+   "maDaChon": "90066900"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9010:ct:13#máy tráng phim tự động hoặc không",
+   "ten": "Máy tráng phim tự động hoặc không",
+   "nhom": "9010",
+   "maDaChon": "90101000"
+  }
+ ],
+ "maHopLe": [
+  "87161000",
+  "87162000",
+  "87163100",
+  "87163940",
+  "87163991",
+  "87163999",
+  "87164000",
+  "87168010",
+  "87168020",
+  "87168090",
+  "87169013",
+  "87169019",
+  "87169021",
+  "87169022",
+  "87169023",
+  "87169024",
+  "87169094",
+  "87169095",
+  "87169096",
+  "87169099",
+  "90011010",
+  "90011090",
+  "90012000",
+  "90013000",
+  "90014000",
+  "90015000",
+  "90019010",
+  "90019090",
+  "90021100",
+  "90021900",
+  "90022010",
+  "90022020",
+  "90022090",
+  "90029020",
+  "90029030",
+  "90029090",
+  "90051000",
+  "90058010",
+  "90058090",
+  "90059010",
+  "90059090",
+  "90063000",
+  "90064000",
+  "90065310",
+  "90065390",
+  "90065911",
+  "90065919",
+  "90065921",
+  "90065929",
+  "90065930",
+  "90065990",
+  "90066100",
+  "90066900",
+  "90069110",
+  "90069140",
+  "90069150",
+  "90069190",
+  "90069910",
+  "90069990",
+  "90101000",
+  "90105010",
+  "90105020",
+  "90105090",
+  "90106010",
+  "90106090",
+  "90109020",
+  "90109030",
+  "90109090"
+ ]
+}

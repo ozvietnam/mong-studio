@@ -1,0 +1,203 @@
+{
+ "lo": "lo-035",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8516:ct:39#máy làm bánh crep",
+   "ten": "Máy làm bánh crep",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8516:ct:40#máy làm bánh quế",
+   "ten": "Máy làm bánh quế",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8516:ct:41#máy sấy đĩa và máy hâm nóng thức ăn",
+   "ten": "Máy sấy đĩa và máy hâm nóng thức ăn",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8516:ct:42#chảo rán và chảo chao dầu mỡ (chảo sâu)",
+   "ten": "Chảo rán và chảo chao dầu mỡ (chảo sâu)",
+   "nhom": "8516",
+   "maDaChon": "85166090"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8516:ct:45#máy làm sữa chua và pho mát",
+   "ten": "Máy làm sữa chua và pho mát",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8516:ct:46#thiết bị khử trùng trước khi bảo quản",
+   "ten": "Thiết bị khử trùng trước khi bảo quản",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8516:ct:47#thiết bị làm bắp rang bơ",
+   "ten": "Thiết bị làm bắp rang bơ",
+   "nhom": "8516",
+   "maDaChon": "85167910"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8516:ct:48#thiết bị sấy khô mặt và các thiết bị tươ",
+   "ten": "Thiết bị sấy khô mặt và các thiết bị tương tự",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8516:ct:50#giá để khăn và các thanh làm nóng các kh",
+   "ten": "Giá để khăn và các thanh làm nóng các khăn này",
+   "nhom": "8516",
+   "maDaChon": "85167910"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8516:ct:51#thiết bị làm nóng giường",
+   "ten": "Thiết bị làm nóng giường",
+   "nhom": "8516",
+   "maDaChon": "85167990"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8516:ct:53#nồi hơi rửa không có cơ chế cơ khí",
+   "ten": "Nồi hơi rửa không có cơ chế cơ khí",
+   "nhom": "8516",
+   "maDaChon": "85161019"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8516:ct:6#nồi đun nước nóng bằng điện cực trong đó",
+   "ten": "Nồi đun nước nóng bằng điện cực trong đó một dòng xoay chiều đi qua nước giữa hai điện cực",
+   "nhom": "8516",
+   "maDaChon": "85161019"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8517:ct:12#thiết bị chọn quay số, mà cho phép người",
+   "ten": "Thiết bị chọn quay số, mà cho phép người gọi thu được một kết nối",
+   "nhom": "8517",
+   "maDaChon": "85177991"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8517:ct:22#điện thoại vệ tinh",
+   "ten": "Điện thoại vệ tinh",
+   "nhom": "8517",
+   "maDaChon": "85171400"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8517:ct:34#thiết bị nhận tin nhắn (ví dụ thiết bị n",
+   "ten": "Thiết bị nhận tin nhắn (ví dụ thiết bị nhận tín hiệu điện báo đánh chữ)",
+   "nhom": "8517",
+   "maDaChon": "85176900"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8517:ct:37#bảng chuyển mạch và tổng đài tự động",
+   "ten": "Bảng chuyển mạch và tổng đài tự động",
+   "nhom": "8517",
+   "maDaChon": "85176230"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8517:ct:43#tổng đài và trạm điện thoại không tự độn",
+   "ten": "Tổng đài và trạm điện thoại không tự động",
+   "nhom": "8517",
+   "maDaChon": "85176230"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8517:ct:57#thẻ giao diện mạng (ví dụ thẻ giao diện ",
+   "ten": "Thẻ giao diện mạng (ví dụ thẻ giao diện Ethernet)",
+   "nhom": "8517",
+   "maDaChon": "85176243"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8517:ct:58#modem (kết hợp điều biến-giải biến)",
+   "ten": "Modem (kết hợp điều biến-giải biến)",
+   "nhom": "8517",
+   "maDaChon": "85176241"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8517:ct:7#thiết bị phát, một micro mà chuyển đổi c",
+   "ten": "Thiết bị phát, một micro mà chuyển đổi các sóng âm thanh thành một dòng điều biến",
+   "nhom": "8517",
+   "maDaChon": "85176269"
+  }
+ ],
+ "maHopLe": [
+  "85161011",
+  "85161019",
+  "85161030",
+  "85162100",
+  "85162900",
+  "85163100",
+  "85163200",
+  "85163300",
+  "85164010",
+  "85164090",
+  "85165000",
+  "85166010",
+  "85166090",
+  "85167100",
+  "85167200",
+  "85167910",
+  "85167990",
+  "85168010",
+  "85168030",
+  "85168090",
+  "85169021",
+  "85169029",
+  "85169030",
+  "85169040",
+  "85169090",
+  "85171100",
+  "85171300",
+  "85171400",
+  "85171800",
+  "85176100",
+  "85176210",
+  "85176230",
+  "85176241",
+  "85176242",
+  "85176243",
+  "85176249",
+  "85176251",
+  "85176252",
+  "85176253",
+  "85176259",
+  "85176261",
+  "85176269",
+  "85176291",
+  "85176292",
+  "85176299",
+  "85176900",
+  "85177100",
+  "85177910",
+  "85177921",
+  "85177929",
+  "85177931",
+  "85177932",
+  "85177939",
+  "85177991",
+  "85177992",
+  "85177999"
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "lo": "lo-044",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9018:ct:39#panh - xơ (thanh quản, niệu đạo, thực qu",
+   "ten": "Panh - xơ (thanh quản, niệu đạo, thực quản, tử cung, v",
+   "nhom": "9018",
+   "maDaChon": "90182000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9018:ct:43#ghim bấm dùng trong phẫu thuật để đóng k",
+   "ten": "Ghim bấm dùng trong phẫu thuật để đóng kín vết mổ",
+   "nhom": "9018",
+   "maDaChon": "90189090"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9018:ct:47#dụng cụ đo tỷ lệ trao đổi hô hấp (để xác",
+   "ten": "Dụng cụ đo tỷ lệ trao đổi hô hấp (để xác định sự chuyển hoá cơ sở)",
+   "nhom": "9018",
+   "maDaChon": "90181900"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9018:ct:48#máy đo áp lực động mạch, huyết áp kế và ",
+   "ten": "Máy đo áp lực động mạch, huyết áp kế và dao động kế (để đo huyết áp)",
+   "nhom": "9018",
+   "maDaChon": "90181900"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9018:ct:49#phế dung kế (để xác định dung lượng của ",
+   "ten": "Phế dung kế (để xác định dung lượng của phổi)",
+   "nhom": "9018",
+   "maDaChon": "90181900"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9018:ct:51#thước đo khung chậu",
+   "ten": "Thước đo khung chậu",
+   "nhom": "9018",
+   "maDaChon": "90189090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9018:ct:53#dụng cụ phẫu thuật như khoan trephine ch",
+   "ten": "Dụng cụ phẫu thuật như khoan trephine cho giác mạc, dụng cụ mổ giác mạc",
+   "nhom": "9018",
+   "maDaChon": "90185000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9018:ct:54#banh mắt",
+   "ten": "banh mắt",
+   "nhom": "9018",
+   "maDaChon": "90185000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9018:ct:54#dụng cụ chẩn đoán như kính soi đáy mắt",
+   "ten": "Dụng cụ chẩn đoán như kính soi đáy mắt",
+   "nhom": "9018",
+   "maDaChon": "90185000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9018:ct:54#nhãn áp kế (để đo áp lực máu trong nhãn ",
+   "ten": "nhãn áp kế (để đo áp lực máu trong nhãn cầu)",
+   "nhom": "9018",
+   "maDaChon": "90185000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9018:ct:74#banh má hay môi, đè lưỡi, kẹp kéo lưỡi",
+   "ten": "banh má hay môi, đè lưỡi, kẹp kéo lưỡi",
+   "nhom": "9018",
+   "maDaChon": "90189010"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9018:ct:74#găng tay của các bác sĩ phẫu thuật (nối ",
+   "ten": "Găng tay của các bác sĩ phẫu thuật (nối với nhau hay không) và cái banh miệng",
+   "nhom": "9018",
+   "maDaChon": "90189090"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9018:ct:77#các dụng cụ để đào và thông răng",
+   "ten": "các dụng cụ để đào và thông răng",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9018:ct:77#các loại kìm chuyên dùng cho nha sĩ",
+   "ten": "các loại kìm chuyên dùng cho nha sĩ",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9018:ct:77#thìa nạo",
+   "ten": "thìa nạo",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9018:ct:77#đục và chuỳ để cắt hàm hoặc xoang hàm",
+   "ten": "đục và chuỳ để cắt hàm hoặc xoang hàm",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9018:ct:78#các dụng cụ chuyên dụng để cọ rửa lợi ha",
+   "ten": "Các dụng cụ chuyên dụng để cọ rửa lợi hay ổ răng",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9018:ct:78#dụng cụ nạo cao răng, dụng cụ nạo và nạy",
+   "ten": "dụng cụ nạo cao răng, dụng cụ nạo và nạy men răng",
+   "nhom": "9018",
+   "maDaChon": "90184900"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9018:ct:79#các loại ống thông dò",
+   "ten": "Các loại ống thông dò",
+   "nhom": "9018",
+   "maDaChon": "90183990"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9018:ct:79#kim (chích ap-xe, tiêm dưới da, khâu, đặ",
+   "ten": "kim (chích ap-xe, tiêm dưới da, khâu, đặt bông, v",
+   "nhom": "9018",
+   "maDaChon": "90183200"
+  }
+ ],
+ "maHopLe": [
+  "90181100",
+  "90181200",
+  "90181300",
+  "90181400",
+  "90181900",
+  "90182000",
+  "90183110",
+  "90183190",
+  "90183200",
+  "90183910",
+  "90183990",
+  "90184100",
+  "90184900",
+  "90185000",
+  "90189010",
+  "90189020",
+  "90189031",
+  "90189039",
+  "90189090"
+ ]
+}

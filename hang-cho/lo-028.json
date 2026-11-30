@@ -1,0 +1,162 @@
+{
+ "lo": "lo-028",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8449:ct:9#máy dùng để sản xuất nỉ được gia cố",
+   "ten": "Máy dùng để sản xuất nỉ được gia cố",
+   "nhom": "8449",
+   "maDaChon": "84490000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8451:ct:23#máy ngâm kiềm mà trong đó các sợi dệt ho",
+   "ten": "Máy ngâm kiềm mà trong đó các sợi dệt hoặc vải dệt được xử lý bằng xô đa ăn mòn",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8451:ct:25#máy nghiền quay",
+   "ten": "Máy nghiền quay",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8451:ct:28#máy chải tuyết, được sử dụng để chải tuy",
+   "ten": "Máy chải tuyết, được sử dụng để chải tuyết các sợi xơ trên bề mặt của vải",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8451:ct:29#máy dùng để đập mặt sau của vải dệt để l",
+   "ten": "Máy dùng để đập mặt sau của vải dệt để làm cho lông ở trên bề mặt dựng đứng lên",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8451:ct:30#các máy tương tự được sử dụng trong việc",
+   "ten": "các máy tương tự được sử dụng trong việc hoàn thiện các mặt hàng nhung gấm",
+   "nhom": "8451",
+   "maDaChon": "84515000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8451:ct:30#máy cắt để xén bề mặt của vải cho bằng p",
+   "ten": "Máy cắt để xén bề mặt của vải cho bằng phẳng sau khi đã chải lông vải bằng bàn chải len",
+   "nhom": "8451",
+   "maDaChon": "84515000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8451:ct:33#máy đốt dùng để loại bỏ lông của sợi dệt",
+   "ten": "Máy đốt dùng để loại bỏ lông của sợi dệt hoặc của mảnh vải",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8451:ct:35#máy mài bằng bột mài dùng để tạo ra bề m",
+   "ten": "Máy mài bằng bột mài dùng để tạo ra bề mặt mịn, phẳng nhẵn trên vải",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8451:ct:38#máy căng vải dùng để khôi phục vải đến đ",
+   "ten": "Máy căng vải dùng để khôi phục vải đến độ rộng chuẩn của nó",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8451:ct:48#máy và thiết bị (bàn",
+   "ten": "Máy và thiết bị (bàn",
+   "nhom": "8451",
+   "maDaChon": "84515000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8451:ct:50#máy dùng để loại bỏ gôm ra khỏi vải trướ",
+   "ten": "Máy dùng để loại bỏ gôm ra khỏi vải trước khi tẩy trắng hoặc nhuộm",
+   "nhom": "8451",
+   "maDaChon": "84514000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8451:ct:51#máy dùng để xử lý vải với nước xô-đa kiề",
+   "ten": "Máy dùng để xử lý vải với nước xô-đa kiềm hoặc ka li trước khi tẩy trắng hoặc nhuộm",
+   "nhom": "8451",
+   "maDaChon": "84514000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8451:ct:54#máy ngâm tẩm và kéo vải dệt của lốp hơi",
+   "ten": "Máy ngâm tẩm và kéo vải dệt của lốp hơi",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8451:ct:55#máy đổ mực các băng mực dệt của máy chữ ",
+   "ten": "Máy đổ mực các băng mực dệt của máy chữ và các loại máy tương tự",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8451:ct:56#máy phân chia việc hoàn thiện vải dệt",
+   "ten": "Máy phân chia việc hoàn thiện vải dệt",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8451:ct:57#máy nhồi vải, ví dụ, máy nhồi tĩnh điện",
+   "ten": "Máy nhồi vải, ví dụ, máy nhồi tĩnh điện",
+   "nhom": "8451",
+   "maDaChon": "84518000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8451:ct:58#máy tạo nếp gấp trên vải",
+   "ten": "Máy tạo nếp gấp trên vải",
+   "nhom": "8451",
+   "maDaChon": "84515000"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8454:ct:14#máy đúc áp lực",
+   "ten": "Máy đúc áp lực",
+   "nhom": "8454",
+   "maDaChon": "84543000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8454:ct:16#kim loại này văng lên trên các thành khu",
+   "ten": "kim loại này văng lên trên các thành khuôn đúc và đông cứng dưới dạng ống",
+   "nhom": "8454",
+   "maDaChon": "84543000"
+  }
+ ],
+ "maHopLe": [
+  "84490000",
+  "84511000",
+  "84512100",
+  "84512900",
+  "84513010",
+  "84513090",
+  "84514000",
+  "84515000",
+  "84518000",
+  "84519010",
+  "84519090",
+  "84541000",
+  "84542000",
+  "84543000",
+  "84549000"
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "lo": "lo-026",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8442:ct:24#ống in được chạm khắc hoặc khắc axit",
+   "ten": "Ống in được chạm khắc hoặc khắc axit",
+   "nhom": "8442",
+   "maDaChon": "84425000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8442:ct:27#đá in litô nhẵn hoặc nổi hạt",
+   "ten": "Đá in litô nhẵn hoặc nổi hạt",
+   "nhom": "8442",
+   "maDaChon": "84425000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8442:ct:30#bản gốc bằng nhựa hoặc kim loại để dùng ",
+   "ten": "Bản gốc bằng nhựa hoặc kim loại để dùng đối với máy in offset loại dùng trong văn phòng",
+   "nhom": "8442",
+   "maDaChon": "84425000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8443:ct:23#máy in dọc, trước khi dệt, in một mẫu vẽ",
+   "ten": "Máy in dọc, trước khi dệt, in một mẫu vẽ trên tấm sợi dọc song song được tháo từ ống sợi",
+   "nhom": "8443",
+   "maDaChon": "84431900"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8443:ct:54#bộ phận cấp giấy tự động, được sử dụng c",
+   "ten": "Bộ phận cấp giấy tự động, được sử dụng cho in từng tờ",
+   "nhom": "8443",
+   "maDaChon": "84439990"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8443:ct:60#máy mạ đồng dùng trong công nghiệp in",
+   "ten": "Máy mạ đồng dùng trong công nghiệp in",
+   "nhom": "8443",
+   "maDaChon": "84431900"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8445:ct:22#hộp kéo sợi, chải sợi, v",
+   "ten": "Hộp kéo sợi, chải sợi, v",
+   "nhom": "8445",
+   "maDaChon": "84451300"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8445:ct:23#máy chải kỹ",
+   "ten": "Máy chải kỹ",
+   "nhom": "8445",
+   "maDaChon": "84451200"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8448:ct:16#thiết bị con thoi quay",
+   "ten": "Thiết bị con thoi quay",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8448:ct:20#bộ phận thay đổi ống cuộn chỉ tự động ch",
+   "ten": "Bộ phận thay đổi ống cuộn chỉ tự động cho máy dệt",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8448:ct:22#bộ bảo vệ sợi dọc của máy mắc sợi dọc, m",
+   "ten": "Bộ bảo vệ sợi dọc của máy mắc sợi dọc, máy hồ sợi dọc và máy dệt kim",
+   "nhom": "8448",
+   "maDaChon": "84485900"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8448:ct:24#màn và thiết bị đập (cánh đập) của thiết",
+   "ten": "Màn và thiết bị đập (cánh đập) của thiết bị mở và thiết bị đập của máy khâu cơ khí",
+   "nhom": "8448",
+   "maDaChon": "84485900"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8448:ct:32#giá dùng để giữ cuộn sợi trong khi mắc s",
+   "ten": "Giá dùng để giữ cuộn sợi trong khi mắc sợi dọc",
+   "nhom": "8448",
+   "maDaChon": "84481910"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8448:ct:33#con suốt và bánh đà con suốt của khung x",
+   "ten": "Con suốt và bánh đà con suốt của khung xe sợi",
+   "nhom": "8448",
+   "maDaChon": "84482000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8448:ct:35#bàn chải của máy chải kỹ",
+   "ten": "Bàn chải của máy chải kỹ",
+   "nhom": "8448",
+   "maDaChon": "84483100"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8448:ct:40#trục sợi dọc, mà từ trục đó các sợi dọc ",
+   "ten": "Trục sợi dọc, mà từ trục đó các sợi dọc được tháo ra trong khi dệt",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8448:ct:41#lược dệt (kể cả bàn chải kỹ to có thể đi",
+   "ten": "Lược dệt (kể cả bàn chải kỹ to có thể điều chỉnh)",
+   "nhom": "8448",
+   "maDaChon": "84481920"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8448:ct:42#khung mà trong đó go của máy dệt được gắ",
+   "ten": "Khung mà trong đó go của máy dệt được gắn vào",
+   "nhom": "8448",
+   "maDaChon": "84484200"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8448:ct:48#móc jacquard",
+   "ten": "Móc Jacquard",
+   "nhom": "8448",
+   "maDaChon": "84484990"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8448:ct:50#bộ phận trượt, bàn chải, thanh trượt, v",
+   "ten": "Bộ phận trượt, bàn chải, thanh trượt, v",
+   "nhom": "8448",
+   "maDaChon": "84482000"
+  }
+ ],
+ "maHopLe": [
+  "84423000",
+  "84424000",
+  "84425000",
+  "84431100",
+  "84431200",
+  "84431300",
+  "84431400",
+  "84431500",
+  "84431600",
+  "84431700",
+  "84431900",
+  "84433111",
+  "84433119",
+  "84433121",
+  "84433129",
+  "84433131",
+  "84433139",
+  "84433191",
+  "84433199",
+  "84433211",
+  "84433219",
+  "84433221",
+  "84433229",
+  "84433231",
+  "84433239",
+  "84433240",
+  "84433250",
+  "84433260",
+  "84433290",
+  "84433910",
+  "84433920",
+  "84433930",
+  "84433940",
+  "84433990",
+  "84439100",
+  "84439910",
+  "84439920",
+  "84439930",
+  "84439990",
+  "84451110",
+  "84451120",
+  "84451200",
+  "84451300",
+  "84451930",
+  "84451940",
+  "84451950",
+  "84452010",
+  "84452020",
+  "84453010",
+  "84453020",
+  "84454010",
+  "84454020",
+  "84459010",
+  "84459020",
+  "84481110",
+  "84481120",
+  "84481910",
+  "84481920",
+  "84482000",
+  "84483100",
+  "84483200",
+  "84483300",
+  "84483900",
+  "84484200",
+  "84484911",
+  "84484912",
+  "84484990",
+  "84485100",
+  "84485900"
+ ]
+}

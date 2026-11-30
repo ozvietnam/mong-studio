@@ -1,0 +1,32 @@
+{
+ "lo": "lo-048",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9032:ct:29#một tang trống, đĩa hoặc bất cứ một cơ c",
+   "ten": "Một tang trống, đĩa hoặc bất cứ một cơ cấu khác để tạo sẵn nhiệt độ danh định",
+   "nhom": "9032",
+   "maDaChon": "90321000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9032:ct:45#thiết bị đo bằng điện nói chung thuộc cá",
+   "ten": "Thiết bị đo bằng điện nói chung thuộc các nhóm 90",
+   "nhom": "9032",
+   "maDaChon": "90328939"
+  }
+ ],
+ "maHopLe": [
+  "90321000",
+  "90322000",
+  "90328100",
+  "90328910",
+  "90328920",
+  "90328931",
+  "90328939",
+  "90328990",
+  "90329010",
+  "90329020",
+  "90329090"
+ ]
+}

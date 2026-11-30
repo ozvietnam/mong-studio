@@ -1,0 +1,167 @@
+{
+ "lo": "lo-010",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1008:ct:4#kê, hạt tròn màu vàng rơm và bao gồm các",
+   "ten": "Kê, hạt tròn màu vàng rơm và bao gồm các loại",
+   "nhom": "1008",
+   "maDaChon": "10082100"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1008:ct:5#hạt cây thóc chim, là hạt có màu rơm, bó",
+   "ten": "Hạt cây thóc chim, là hạt có màu rơm, bóng, thon 2 đầu",
+   "nhom": "1008",
+   "maDaChon": "10083000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1104:ct:7#hai đầu được làm khá tròn",
+   "ten": "hai đầu được làm khá tròn",
+   "nhom": "1104",
+   "maDaChon": "11042920"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1301:ct:19#gôm anacardium (gôm từ cây đào lộn hột)",
+   "ten": "gôm Anacardium (gôm từ cây đào lộn hột)",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1301:ct:19#gôm basra",
+   "ten": "gôm Basra",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1301:ct:19#gôm tragacanth (thu được từ một số cây h",
+   "ten": "gôm tragacanth (thu được từ một số cây họ bộ đậu Astragalus)",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1301:ct:19#gôm ấn độ",
+   "ten": "gôm Ấn Độ",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1301:ct:21#gôm nhựa cây côri",
+   "ten": "gôm nhựa cây côri",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1301:ct:21#nhựa copal (của ấn độ, braxin, cônggô…),",
+   "ten": "Nhựa copal (của Ấn độ, Braxin, Cônggô…), kể cả thạch copal",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1301:ct:21#nhựa cây song máu rồng",
+   "ten": "nhựa cây song máu rồng",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1301:ct:21#nhựa damar, nhựa mastic",
+   "ten": "nhựa damar, nhựa mastic",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1301:ct:21#nhựa elemi",
+   "ten": "nhựa elemi",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1301:ct:21#nhựa trắc bách diệp",
+   "ten": "nhựa trắc bách diệp",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1301:ct:22#gôm a ngùy",
+   "ten": "gôm a ngùy",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1301:ct:22#gôm amôniac",
+   "ten": "gôm amôniac",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1301:ct:22#gôm cây đại kích, gôm galbanum, gôm cây ",
+   "ten": "gôm cây đại kích, gôm galbanum, gôm cây xương khô",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1301:ct:22#gôm gút hay gôm campuchia",
+   "ten": "Gôm gút hay gôm campuchia",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1301:ct:22#nhựa hương hay hương trầm, nhựa thơm, nh",
+   "ten": "nhựa hương hay hương trầm, nhựa thơm, nhựa acaroid",
+   "nhom": "1301",
+   "maDaChon": "13019090"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1301:ct:23#nhựa bôm tôhe, peru, canada, copaihu",
+   "ten": "nhựa bôm tôhe, peru, canada, copaihu",
+   "nhom": "1301",
+   "maDaChon": "13019030"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1301:ct:23#nhựa cây bồ đề (thể rắn hay lỏng)",
+   "ten": "nhựa cây bồ đề (thể rắn hay lỏng)",
+   "nhom": "1301",
+   "maDaChon": "13019030"
+  }
+ ],
+ "maHopLe": [
+  "10081000",
+  "10082100",
+  "10082900",
+  "10083000",
+  "10084000",
+  "10085000",
+  "10086000",
+  "10089000",
+  "11041200",
+  "11041910",
+  "11041990",
+  "11042200",
+  "11042300",
+  "11042920",
+  "11042990",
+  "11043000",
+  "13012000",
+  "13019030",
+  "13019040",
+  "13019090"
+ ]
+}
