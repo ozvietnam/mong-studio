@@ -1,6 +1,6 @@
 {
   "lo": "lo-001",
-  "moHinh": "gemini-4-hydrogen",
+  "moHinh": "models/gemini-4-hydrogen",
   "ca": [
     {
       "stt": 1,
@@ -9,7 +9,7 @@
       "maDung": "",
       "trichQuyetDinh": "39071000   - Các polyaxetal",
       "thieu": "",
-      "lyDo": "Các polyaxetal dạng nguyên sinh thuộc nhóm 39.07 và khớp trực tiếp với phân nhóm 3907.10.00."
+      "lyDo": "Các polyaxetal ở dạng nguyên sinh thuộc nhóm 39.07 và khớp duy nhất phân nhóm 3907.10 / mã 39071000."
     },
     {
       "stt": 2,
@@ -17,8 +17,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "39072910   - - - Polytetrametylen ete glycol",
-      "thieu": "tên hóa học cụ thể của polyete (Bis(polyoxyethylene) methylphosphonate, polytetrametylen ete glycol, hay loại polyete khác)",
-      "lyDo": "Tên hàng chỉ là 'Các polyete khác' (mức 5 số 3907.2), không đủ dữ kiện để gán vào mã riêng 39072910 (Polytetrametylen ete glycol) thay vì 39072100 hay 39072990."
+      "thieu": "tên hóa học cụ thể của polyete (Bis(polyoxyethylene) methylphosphonate, Polytetrametylen ete glycol hay loại khác)",
+      "lyDo": "Tên hàng chỉ nêu chung 'Các polyete khác' (bao gồm cả PEG, PPG, PPO theo chú giải), không đủ dữ kiện để chọn riêng 39072910 thay vì 39072100 hoặc 39072990."
     },
     {
       "stt": 3,
@@ -27,7 +27,7 @@
       "maDung": "",
       "trichQuyetDinh": "39074000   - Các polycarbonat",
       "thieu": "",
-      "lyDo": "Các polycarbonat dạng nguyên sinh thuộc nhóm 39.07 và khớp trực tiếp với mã 39074000."
+      "lyDo": "Các polycarbonate dạng nguyên sinh thuộc nhóm 39.07 và khớp trực tiếp mã 39074000."
     },
     {
       "stt": 4,
@@ -36,7 +36,7 @@
       "maDung": "",
       "trichQuyetDinh": "39095000   - Các polyurethan",
       "thieu": "",
-      "lyDo": "Các polyurethan dạng nguyên sinh thuộc nhóm 39.09 và khớp trực tiếp với mã 39095000."
+      "lyDo": "Các polyurethane dạng nguyên sinh thuộc nhóm 39.09 và khớp trực tiếp mã 39095000."
     },
     {
       "stt": 5,
@@ -45,7 +45,7 @@
       "maDung": "",
       "trichQuyetDinh": "39119000   - Loại khác",
       "thieu": "",
-      "lyDo": "Polyme có nhóm isocyanate chưa được chi tiết ở nơi khác thuộc nhóm 39.11, không thuộc 391110 hay 391120 nên vào 39119000."
+      "lyDo": "Thuộc nhóm 39.11 theo chú giải, không thuộc 3911.10 hay 3911.20 nên vào 39119000."
     },
     {
       "stt": 6,
@@ -54,7 +54,7 @@
       "maDung": "",
       "trichQuyetDinh": "39139020   - - Các dẫn xuất hóa học của cao su tự nhiên",
       "thieu": "",
-      "lyDo": "Các dẫn xuất hóa học của cao su tự nhiên dạng nguyên sinh khớp trực tiếp với mã 39139020."
+      "lyDo": "Khớp đích danh dòng 8 số 39139020 dưới phân nhóm 3913.90."
     },
     {
       "stt": 7,
@@ -63,7 +63,7 @@
       "maDung": "",
       "trichQuyetDinh": "39139090   - - Loại khác",
       "thieu": "",
-      "lyDo": "Dextran, glycogen, chitin và plastic từ lignin là polyme tự nhiên/biến đổi không thuộc 391310 hay 39139010-39139030 nên thuộc 39139090."
+      "lyDo": "Là polyme tự nhiên/biến đổi thuộc 3913.90 nhưng không phải protein đã làm cứng, dẫn xuất cao su tự nhiên hay polyme từ tinh bột nên vào 39139090."
     },
     {
       "stt": 8,
@@ -72,7 +72,7 @@
       "maDung": "",
       "trichQuyetDinh": "39131000   - Axit alginic, các muối và este của nó",
       "thieu": "",
-      "lyDo": "Axit alginic, các muối và este của nó dạng nguyên sinh khớp trực tiếp với mã 39131000."
+      "lyDo": "Khớp đích danh phân nhóm 3913.10 / mã 39131000."
     },
     {
       "stt": 9,
@@ -81,16 +81,16 @@
       "maDung": "",
       "trichQuyetDinh": "39139010   - - Các protein đã làm cứng",
       "thieu": "",
-      "lyDo": "Các protein đã làm cứng dạng nguyên sinh khớp trực tiếp với mã 39139010."
+      "lyDo": "Khớp đích danh dòng 8 số 39139010 dưới phân nhóm 3913.90."
     },
     {
       "stt": 10,
       "id": "nhom:3926:ct:14#bao cao su tránh thai (phòng ngừa)",
-      "ketLuan": "KHONG_DU",
+      "ketLuan": "SAI",
       "maDung": "",
-      "trichQuyetDinh": "(l) Cao su tổng hợp, như định nghĩa của Chương 40, hoặc các sản phẩm của chúng;",
-      "thieu": "chất liệu (plastic thuộc Chương 39 hay cao su thuộc Chương 40)",
-      "lyDo": "Tên hàng là 'bao cao su tránh thai' nhưng không nêu rõ chất liệu bằng plastic (nhóm 39.26, mã 39269039 cho sản phẩm vệ sinh/y tế, không phải 39269099) hay cao su (Chương 40)."
+      "trichQuyetDinh": "3926903    - - Các sản phẩm vệ sinh, y tế và phẫu thuật:",
+      "thieu": "",
+      "lyDo": "Mã 39269099 sai vì nếu làm bằng plastic thì sản phẩm vệ sinh/y tế thuộc 39269039, còn nếu bằng cao su như tên gọi thì thuộc Chương 40 (nhóm 40.14, ngoài lô)."
     },
     {
       "stt": 11,
@@ -99,7 +99,7 @@
       "maDung": "",
       "trichQuyetDinh": "3926903    - - Các sản phẩm vệ sinh, y tế và phẫu thuật:",
       "thieu": "",
-      "lyDo": "Vòng tránh thai bằng plastic thuộc nhóm 39.26, là sản phẩm vệ sinh/y tế không phải khuôn lấy dấu răng nên vào 39269039."
+      "lyDo": "Sản phẩm bằng plastic nêu tại chú giải 39.26(11), thuộc nhánh sản phẩm vệ sinh, y tế và phẫu thuật (39269039, loại khác ngoài khuôn lấy dấu răng)."
     },
     {
       "stt": 12,
@@ -108,7 +108,7 @@
       "maDung": "",
       "trichQuyetDinh": "3926903    - - Các sản phẩm vệ sinh, y tế và phẫu thuật:",
       "thieu": "",
-      "lyDo": "Ống của ống tiêm bằng plastic thuộc nhóm 39.26, là sản phẩm y tế nên thuộc 39269039."
+      "lyDo": "Sản phẩm bằng plastic nêu tại chú giải 39.26(11), thuộc nhánh sản phẩm vệ sinh, y tế và phẫu thuật (39269039, loại khác ngoài khuôn lấy dấu răng)."
     },
     {
       "stt": 13,
@@ -117,7 +117,7 @@
       "maDung": "",
       "trichQuyetDinh": "39269099   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Móng tay nhân tạo bằng plastic không thuộc các phân nhóm chi tiết từ 3926.10 đến 3926.90.93 nên thuộc 39269099."
+      "lyDo": "Móng tay nhân tạo bằng plastic thuộc 39.26 và không khớp dòng cụ thể nào trong 3926.10–39269093 nên vào 39269099."
     },
     {
       "stt": 14,
@@ -126,7 +126,7 @@
       "maDung": "",
       "trichQuyetDinh": "39263000   - Phụ kiện lắp vào đồ nội thất, trên thân xe (coachwork) hoặc các loại tương tự",
       "thieu": "",
-      "lyDo": "Mặt hàng khớp trực tiếp với mô tả của mã 39263000."
+      "lyDo": "Khớp đích danh phân nhóm 3926.30 / mã 39263000."
     },
     {
       "stt": 15,
@@ -135,7 +135,7 @@
       "maDung": "",
       "trichQuyetDinh": "39264000   - Tượng nhỏ và các đồ trang trí khác",
       "thieu": "",
-      "lyDo": "Mặt hàng khớp trực tiếp với mô tả của mã 39264000."
+      "lyDo": "Khớp đích danh phân nhóm 3926.40 / mã 39264000."
     },
     {
       "stt": 16,
@@ -144,25 +144,25 @@
       "maDung": "",
       "trichQuyetDinh": "39269099   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Đinh vít, bu-lông, vòng đệm bằng plastic có nhiều công dụng không thuộc 392630 hay các dòng riêng của 392690 nên thuộc 39269099."
+      "lyDo": "Phụ tùng nhiều công dụng bằng plastic thuộc 39.26, không có dòng chi tiết riêng dưới 3926.90 nên vào 39269099."
     },
     {
       "stt": 17,
       "id": "nhom:4001:ct:32#cao su dạng hạt đã được tái kết tụ",
       "ketLuan": "SAI",
-      "maDung": "40012996",
+      "maDung": "",
       "trichQuyetDinh": "40012994   - - - - Cao su tự nhiên đã khử protein (DPNR) (SEN)",
       "thieu": "",
-      "lyDo": "Cao su dạng hạt đã được tái kết tụ là dạng nguyên sinh theo Chú giải 3(b) Chương 40 nhưng không phải DPNR (40012994), mà thuộc 40012996."
+      "lyDo": "Mã 40012994 sai vì chỉ dành cho cao su tự nhiên đã khử protein (DPNR), còn cao su hạt tái kết tụ nếu định chuẩn kỹ thuật thuộc 4001.22 (TSNR), nếu không thuộc 40012996."
     },
     {
       "stt": 18,
       "id": "nhom:4001:ct:37#bột không dính (free-flowing) từ cao su ",
       "ketLuan": "DUNG",
       "maDung": "",
-      "trichQuyetDinh": "(b) Các khối có hình dạng không đều, cục, bành (phiến), bột, hạt, miếng, mảnh và dạng khối tương tự.",
+      "trichQuyetDinh": "40012996   - - - - Loại khác",
       "thieu": "",
-      "lyDo": "Bột từ cao su tự nhiên là dạng nguyên sinh theo Chú giải 3(b) Chương 40 và không phải DPNR nên thuộc 40012996."
+      "lyDo": "Bột cao su tự nhiên là dạng nguyên sinh (Chú giải 3(b) Chương 40), không thuộc các mã cụ thể 4001.10–40012994 nên vào 40012996."
     },
     {
       "stt": 19,
@@ -170,8 +170,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "40029940   - - - Loại khác, dạng nguyên sinh hoặc dạng tấm, tờ hoặc dải chưa lưu hóa, chưa pha trộn",
-      "thieu": "dạng (latex hay dạng rắn nguyên sinh/tấm/tờ/dải) và tình trạng lưu hóa, pha trộn (chưa lưu hóa, chưa pha trộn hay đã pha trộn)",
-      "lyDo": "Cao su tự nhiên biến đổi ghép/pha trộn plastic có thể thuộc 40029100 (latex), 40029940 (chưa lưu hóa, chưa pha trộn) hoặc 40029990 (loại khác) tùy dạng và tình trạng pha trộn."
+      "thieu": "dạng tồn tại và trạng thái pha trộn/lưu hóa (dạng latex 40029100, dạng nguyên sinh hoặc tấm/tờ/dải chưa lưu hóa chưa pha trộn 40029940, hay loại khác 40029990)",
+      "lyDo": "Chưa rõ dạng sản phẩm (latex, nguyên sinh chưa lưu hóa chưa pha trộn, hay đã pha trộn/lưu hóa) nên không đủ căn cứ chọn 40029990."
     },
     {
       "stt": 20,
@@ -180,7 +180,7 @@
       "maDung": "",
       "trichQuyetDinh": "40040000   Phế liệu, phế thải và mảnh vụn từ cao su (trừ cao su cứng) và bột và hạt thu được từ chúng",
       "thieu": "",
-      "lyDo": "Bột và hạt thu được từ phế liệu, phế thải cao su thuộc mã duy nhất 40040000 của nhóm 40.04."
+      "lyDo": "Nhóm 40.04 chỉ có một mã duy nhất 40040000 bao gồm cả bột và hạt từ phế liệu cao su mềm."
     }
   ]
 }

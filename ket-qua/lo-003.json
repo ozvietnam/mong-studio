@@ -1,6 +1,6 @@
 {
   "lo": "lo-003",
-  "moHinh": "gemini-4-hydrogen",
+  "moHinh": "models/gemini-4-hydrogen",
   "ca": [
     {
       "stt": 1,
@@ -9,7 +9,7 @@
       "maDung": "",
       "trichQuyetDinh": "95044000   - Bộ bài",
       "thieu": "",
-      "lyDo": "Trò chơi bài mọi loại và mọi kích thước thuộc nhóm 95.04 và khớp trực tiếp với mã 95044000."
+      "lyDo": "Các bộ bài trò chơi mọi loại và mọi kích thước thuộc phân nhóm 9504.40 / mã 95044000."
     },
     {
       "stt": 2,
@@ -17,8 +17,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "95051000   - Đồ dùng trong lễ Nô-en",
-      "thieu": "loại lễ hội (dùng cho lễ Nô-en thuộc 95051000 hay lễ hội khác thuộc 95059000)",
-      "lyDo": "Tên hàng không nêu rõ đồ trang trí dùng cho lễ Nô-en (95051000) hay lễ hội khác (95059000)."
+      "thieu": "loại lễ hội sử dụng (dùng trong lễ Nô-en thuộc 95051000 hay lễ hội khác thuộc 95059000)",
+      "lyDo": "Biểu thuế tách riêng đồ dùng trong lễ Nô-en (95051000) và loại khác (95059000); tên hàng không nêu rõ đồ trang trí phòng, bàn dùng cho lễ Nô-en hay lễ hội khác."
     },
     {
       "stt": 3,
@@ -27,7 +27,7 @@
       "maDung": "",
       "trichQuyetDinh": "95066200   - - Bóng có thể bơm hơi",
       "thieu": "",
-      "lyDo": "Bóng có van cho trò chơi dưới nước và bóng rổ là bóng có thể bơm hơi, thuộc mã 95066200."
+      "lyDo": "Bóng có van như bóng chơi dưới nước và bóng rổ là bóng có thể bơm hơi (không phải bóng gôn, bóng bàn hay bóng tennis), khớp mã 95066200."
     },
     {
       "stt": 4,
@@ -36,7 +36,7 @@
       "maDung": "",
       "trichQuyetDinh": "95066900   - - Loại khác",
       "thieu": "",
-      "lyDo": "Bóng cricket không phải bóng tennis (95066100) và không phải bóng bơm hơi (95066200) nên thuộc 95066900."
+      "lyDo": "Bóng cricket không bơm hơi và không phải bóng gôn, bóng bàn hay bóng tennis nên vào 95066900."
     },
     {
       "stt": 5,
@@ -45,7 +45,7 @@
       "maDung": "",
       "trichQuyetDinh": "95067000   - Lưỡi giày trượt băng và lưỡi trượt có bánh xe, kể cả giày trượt có gắn lưỡi trượt",
       "thieu": "",
-      "lyDo": "Lưỡi và bánh trượt băng kể cả giày trượt gắn lưỡi khớp trực tiếp với mã 95067000."
+      "lyDo": "Khớp đích danh phân nhóm 9506.70 / mã 95067000."
     },
     {
       "stt": 6,
@@ -54,7 +54,7 @@
       "maDung": "95069990",
       "trichQuyetDinh": "95063      - Gậy chơi gôn và các thiết bị chơi gôn khác:",
       "thieu": "",
-      "lyDo": "Bi đá (curling stones) không phải bóng chơi gôn (95063200), mà thuộc nhóm 95069990."
+      "lyDo": "Mã 95063200 chỉ dành cho bóng gôn (dưới phân nhóm thiết bị chơi gôn 9506.3), còn bi đá thuộc 95069990."
     },
     {
       "stt": 7,
@@ -63,7 +63,7 @@
       "maDung": "95069990",
       "trichQuyetDinh": "95063100   - - Gậy, bộ gậy chơi gôn",
       "thieu": "",
-      "lyDo": "Gậy hốc-cây và gậy cricket không phải gậy chơi gôn (95063100), mà thuộc mã 95069990."
+      "lyDo": "Mã 95063100 là gậy chơi gôn; gậy hốc-cây và gậy cricket thuộc 95069990."
     },
     {
       "stt": 8,
@@ -72,7 +72,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Đĩa cầu cho môn hốc-cây trên băng thuộc nhóm 95.06 và không có dòng riêng trước 95069990 nên vào 95069990."
+      "lyDo": "Đĩa cầu môn hốc-cây trên băng thuộc nhóm 95.06, không có dòng chi tiết riêng nên vào 95069990."
     },
     {
       "stt": 9,
@@ -81,7 +81,7 @@
       "maDung": "95069920",
       "trichQuyetDinh": "95069920   - - - Lưới (*), đệm bảo vệ ống chân và tấm ốp bảo vệ ống chân",
       "thieu": "",
-      "lyDo": "Lưới cho các trò chơi thể thao thuộc dòng riêng 95069920, không phải mã cung và mũi tên 95069910."
+      "lyDo": "Mã 95069910 là cung và mũi tên; lưới cho các môn thể thao (tennis, cầu lông, bóng chuyền, bóng đá, bóng rổ) có mã riêng là 95069920."
     },
     {
       "stt": 10,
@@ -89,8 +89,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "95069910   - - - Cung (kể cả nỏ) và mũi tên",
-      "thieu": "mặt hàng cụ thể (cung, nỏ, mũi tên thuộc 95069910 hay bia/mục tiêu và dụng cụ khác thuộc 95069990)",
-      "lyDo": "Mã 95069910 chỉ gồm cung (kể cả nỏ) và mũi tên; tên hàng gộp chung cả mục tiêu (bia) nên chưa đủ căn cứ gán duy nhất 95069910."
+      "thieu": "tên dụng cụ cụ thể (cung, tên thuộc 95069910 hay bia mục tiêu thuộc 95069990)",
+      "lyDo": "Mã 95069910 chỉ áp dụng cho cung và mũi tên, trong khi tên hàng nêu chung cả mục tiêu (bia bắn cung thuộc 95069990)."
     },
     {
       "stt": 11,
@@ -99,7 +99,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Thiết bị sân chơi trẻ em thuộc nhóm 95.06 và vào mã 95069990."
+      "lyDo": "Thiết bị sân chơi trẻ em (cầu bập bênh, cầu trượt, đu) thuộc 95.06 (loại trừ khỏi 95.08 theo Chú giải 6(a) Chương 95) và vào 95069990."
     },
     {
       "stt": 12,
@@ -108,7 +108,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Bu-mơ-rang thuộc nhóm 95.06 và vào mã 95069990."
+      "lyDo": "Bu-mơ-rang thuộc nhóm 95.06 và không khớp các phân nhóm cụ thể trước 9506.99.90 nên vào 95069990."
     },
     {
       "stt": 13,
@@ -117,7 +117,7 @@
       "maDung": "95069990",
       "trichQuyetDinh": "950640     - Dụng cụ và thiết bị cho môn bóng bàn:",
       "thieu": "",
-      "lyDo": "Bàn trượt có bánh xe (skateboard) không phải bàn bóng bàn (95064010), mà thuộc 95069990."
+      "lyDo": "Mã 95064010 là bàn bóng bàn; bàn trượt có bánh xe (skateboard) thuộc 95069990."
     },
     {
       "stt": 14,
@@ -126,7 +126,7 @@
       "maDung": "95069990",
       "trichQuyetDinh": "95069910   - - - Cung (kể cả nỏ) và mũi tên",
       "thieu": "",
-      "lyDo": "Bồ câu bằng đất sét và máy phóng bồ câu đất không phải cung và mũi tên (95069910), mà thuộc 95069990."
+      "lyDo": "Mã 95069910 chỉ gồm cung (kể cả nỏ) và mũi tên; bồ câu đất sét và máy phóng bồ câu đất thuộc 95069990."
     },
     {
       "stt": 15,
@@ -135,7 +135,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Các vật dụng, thiết bị trò chơi ngoài trời khác thuộc phân nhóm 95069990."
+      "lyDo": "Vật dụng thiết yếu cho môn tennis đất nện, vòng hoặc bát thuộc nhóm 95.06 và vào mã 95069990."
     },
     {
       "stt": 16,
@@ -144,7 +144,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Khung ép vợt và vồ cho bóng polo, cricket thuộc mã 95069990."
+      "lyDo": "Khung ép vợt, vồ bóng polo/croquet thuộc 95.06 và không khớp các dòng chi tiết trước 9506.99.90 nên vào 95069990."
     },
     {
       "stt": 17,
@@ -153,7 +153,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Rìu cuốc băng dùng cho thể thao leo núi băng thuộc mã 95069990."
+      "lyDo": "Rìu cuốc băng thuộc 95.06 và không có mã riêng nên vào 95069990."
     },
     {
       "stt": 18,
@@ -162,7 +162,7 @@
       "maDung": "",
       "trichQuyetDinh": "95069990   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Xe bobsleigh, xe luge không có động cơ lướt trên băng/tuyết thuộc nhóm 95.06 (Chú giải 1(n) Chương 95) và vào mã 95069990."
+      "lyDo": "Xe bobsleigh, xe luge không động cơ lướt trên băng/tuyết thuộc 95.06 (không phải thiết bị trượt tuyết 9506.1) nên vào 95069990."
     },
     {
       "stt": 19,
@@ -170,8 +170,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "95065100   - - Vợt tennis, đã hoặc chưa căng lưới",
-      "thieu": "loại vợt cụ thể (vợt tennis thuộc 95065100 hay vợt cầu lông/bóng quần thuộc 95065900)",
-      "lyDo": "Tên hàng gộp chung cả vợt tennis (95065100) và vợt cầu lông/bóng quần (95065900), không thể chốt chung một mã 95065900."
+      "thieu": "loại vợt cụ thể (vợt tennis thuộc 95065100 hay vợt cầu lông, bóng quần thuộc 95065900)",
+      "lyDo": "Biểu thuế tách riêng vợt tennis (95065100) với vợt cầu lông và vợt tương tự (95065900); tên hàng gộp chung cả hai loại nên không đủ căn cứ chọn 95065900."
     },
     {
       "stt": 20,
@@ -180,7 +180,7 @@
       "maDung": "",
       "trichQuyetDinh": "95079000   - Loại khác",
       "thieu": "",
-      "lyDo": "Vợt lưới bắt cá, bắt bướm thuộc nhóm 95.07, không phải cần câu/lưỡi câu/cuộn dây câu nên thuộc 95079000."
+      "lyDo": "Vợt lưới bắt cá, bắt bướm thuộc nhóm 95.07 nhưng không phải cần câu, lưỡi câu hay bộ cuộn dây câu nên vào 95079000."
     }
   ]
 }

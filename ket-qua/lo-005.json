@@ -1,6 +1,6 @@
 {
   "lo": "lo-005",
-  "moHinh": "gemini-4-hydrogen",
+  "moHinh": "models/gemini-4-hydrogen",
   "ca": [
     {
       "stt": 1,
@@ -9,7 +9,7 @@
       "maDung": "96089910",
       "trichQuyetDinh": "96089910   - - - Bút viết giấy nhân bản",
       "thieu": "",
-      "lyDo": "Bút viết giấy than (duplicating stylos) là bút viết giấy nhân bản thuộc mã 96089910, không phải bút chì bấm/đẩy (96084000)."
+      "lyDo": "Mã 96084000 là bút chì bấm hoặc bút chì đẩy; bút viết giấy than (duplicating stylos / bút viết giấy nhân bản) có mã riêng là 96089910."
     },
     {
       "stt": 2,
@@ -18,7 +18,7 @@
       "maDung": "",
       "trichQuyetDinh": "96084000   - Bút chì bấm hoặc bút chì đẩy",
       "thieu": "",
-      "lyDo": "Bút chì bấm hoặc bút chì đẩy khớp trực tiếp với mã 96084000."
+      "lyDo": "Bút chì bấm hoặc bút chì đẩy khớp trực tiếp phân nhóm 9608.40 / mã 96084000."
     },
     {
       "stt": 3,
@@ -26,8 +26,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96092000   - Ruột chì, đen hoặc màu",
-      "thieu": "sản phẩm chính (cụm từ rời không phải tên hàng độc lập: thuộc bút chì bấm 96084000 khi đi kèm bên trong hay ruột chì rời 96092000)",
-      "lyDo": "'Kể cả thanh chì dự phòng chứa ở bên trong' chỉ là mệnh đề phụ bổ nghĩa cho bút chì bấm (96084000), không đủ dữ kiện độc lập nếu là thanh chì rời (96092000)."
+      "thieu": "sản phẩm chính đi kèm (thuộc bút chì bấm 96084000 khi chứa bên trong bút hay ruột chì dự phòng đi riêng thuộc 96092000)",
+      "lyDo": "Cụm từ 'kể cả thanh chì dự phòng chứa ở bên trong' chỉ là vế bổ sung cho bút chì bấm; nếu nhập riêng ruột chì dự phòng sẽ thuộc 96092000 chứ không phải 96084000."
     },
     {
       "stt": 4,
@@ -36,7 +36,7 @@
       "maDung": "",
       "trichQuyetDinh": "96089999   - - - - Loại khác",
       "thieu": "",
-      "lyDo": "Quản bút chì và quản bút tương tự thuộc nhóm 96.08, không thuộc bút viết giấy nhân bản (96089910) hay bộ phận bút bi bằng plastic (96089991) nên vào 96089999."
+      "lyDo": "Quản bút chì và quản bút tương tự thuộc 96.08, không khớp các phân nhóm cụ thể 9608.10–96089991 nên vào 96089999."
     },
     {
       "stt": 5,
@@ -45,7 +45,7 @@
       "maDung": "",
       "trichQuyetDinh": "96091010   - - Bút chì đen",
       "thieu": "loại lõi chì (bút chì đen thuộc 96091010 hay bút chì màu/loại khác thuộc 96091090)",
-      "lyDo": "Phân nhóm 960910 tách riêng bút chì đen (96091010) và loại khác (96091090), nhưng tên hàng gộp chung cả bút chì và chì màu."
+      "lyDo": "Phân nhóm 9609.10 tách riêng bút chì đen (96091010) và loại khác như bút chì màu (96091090); tên hàng gộp chung cả hai nên chưa đủ dữ kiện chọn 96091090."
     },
     {
       "stt": 6,
@@ -54,7 +54,7 @@
       "maDung": "",
       "trichQuyetDinh": "96092000   - Ruột chì, đen hoặc màu",
       "thieu": "",
-      "lyDo": "Ruột chì màu làm từ oxit kim loại/sắc tố khoáng kết hợp đất sét, phấn hoặc sáp thuộc mã 96092000."
+      "lyDo": "Chì màu dạng ruột chì (mô tả tại chú giải ruột chì 96.09(7)) khớp phân nhóm 9609.20 / mã 96092000."
     },
     {
       "stt": 7,
@@ -63,7 +63,7 @@
       "maDung": "",
       "trichQuyetDinh": "96092000   - Ruột chì, đen hoặc màu",
       "thieu": "",
-      "lyDo": "Ruột chì đen hoặc màu khớp trực tiếp với mã 96092000."
+      "lyDo": "Ruột chì đen hoặc màu khớp trực tiếp phân nhóm 9609.20 / mã 96092000."
     },
     {
       "stt": 8,
@@ -72,7 +72,7 @@
       "maDung": "",
       "trichQuyetDinh": "96092000   - Ruột chì, đen hoặc màu",
       "thieu": "",
-      "lyDo": "Ruột chì tô thuộc mã 96092000 (Ruột chì, đen hoặc màu)."
+      "lyDo": "Ruột chì tô thuộc ruột chì màu của phân nhóm 9609.20 / mã 96092000."
     },
     {
       "stt": 9,
@@ -81,7 +81,7 @@
       "maDung": "96099030",
       "trichQuyetDinh": "96099030   - - Bút chì và bút màu khác trừ loại thuộc phân nhóm 9609.10",
       "thieu": "",
-      "lyDo": "Chì màu 'gốm' (bút màu không vỏ gỗ) thuộc mã 96099030 (Bút chì và bút màu khác), không phải phấn vẽ/phấn viết (96099091)."
+      "lyDo": "Mã 96099091 là phấn vẽ hoặc phấn viết; chì màu 'gốm' (ceramic crayons) là bút màu không bọc vỏ thuộc 96099030."
     },
     {
       "stt": 10,
@@ -90,7 +90,7 @@
       "maDung": "",
       "trichQuyetDinh": "96099099   - - - Loại khác",
       "thieu": "",
-      "lyDo": "Than vẽ thuộc nhóm 96.09, không phải bút chì đá phiến, bút chì/màu hay phấn vẽ/viết nên thuộc 96099099."
+      "lyDo": "Than vẽ thuộc 9609.90, không phải bút chì đá phiến, bút chì/bút màu hay phấn vẽ/viết nên vào 96099099."
     },
     {
       "stt": 11,
@@ -99,7 +99,7 @@
       "maDung": "",
       "trichQuyetDinh": "96110000   Con dấu ngày, con dấu niêm phong hoặc con dấu đánh số, và loại tương tự (kể cả dụng cụ để in hoặc dập nổi nhãn hiệu), được thiết kế để sử dụng thủ công; con dấu đóng để sử dụng thủ công và các bộ in bằng tay kèm theo các con dấu đó",
       "thieu": "",
-      "lyDo": "Con dấu các loại sử dụng thủ công khớp trực tiếp với mã duy nhất 96110000 của nhóm 96.11."
+      "lyDo": "Con dấu sử dụng thủ công các loại khớp duy nhất nhóm 96.11 / mã 96110000."
     },
     {
       "stt": 12,
@@ -108,7 +108,7 @@
       "maDung": "",
       "trichQuyetDinh": "96110000   Con dấu ngày, con dấu niêm phong hoặc con dấu đánh số, và loại tương tự (kể cả dụng cụ để in hoặc dập nổi nhãn hiệu), được thiết kế để sử dụng thủ công; con dấu đóng để sử dụng thủ công và các bộ in bằng tay kèm theo các con dấu đó",
       "thieu": "",
-      "lyDo": "Con dấu đóng tiếp nhận ký tự hoán đổi thuộc mã duy nhất 96110000 của nhóm 96.11."
+      "lyDo": "Con dấu đóng tiếp nhận ký tự hoán đổi sử dụng thủ công khớp mã duy nhất 96110000."
     },
     {
       "stt": 13,
@@ -117,7 +117,7 @@
       "maDung": "",
       "trichQuyetDinh": "96122000   - Tấm mực dấu",
       "thieu": "",
-      "lyDo": "Tấm mực dấu đã hoặc chưa tẩm mực khớp trực tiếp với mã 96122000."
+      "lyDo": "Tấm mực dấu đã hoặc chưa tẩm mực khớp đích danh phân nhóm 9612.20 / mã 96122000."
     },
     {
       "stt": 14,
@@ -125,8 +125,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96138010   - - Bật lửa áp điện dùng cho lò và bếp",
-      "thieu": "công dụng và chất liệu bật lửa điện (áp điện dùng cho lò/bếp 96138010, châm thuốc lá/để bàn bằng plastic 96138020, không bằng plastic 96138030, hay loại khác 96138090)",
-      "lyDo": "Tên hàng chỉ ghi 'Các bật lửa điện', chưa đủ căn cứ để chốt riêng vào mã bật lửa áp điện dùng cho lò và bếp (96138010)."
+      "thieu": "loại bật lửa, công dụng và chất liệu (bật lửa áp điện cho lò/bếp 96138010, bật lửa châm thuốc/để bàn bằng plastic 96138020 hay không bằng plastic 96138030, hay loại khác 96138090)",
+      "lyDo": "Mã 96138010 chỉ áp dụng cho bật lửa áp điện dùng cho lò và bếp; tên hàng 'Các bật lửa điện' chưa nêu công dụng (châm thuốc/để bàn hay cho bếp) và chất liệu."
     },
     {
       "stt": 15,
@@ -135,7 +135,7 @@
       "maDung": "",
       "trichQuyetDinh": "96140090   - Loại khác",
       "thieu": "",
-      "lyDo": "Đót thuốc lá và xì gà thuộc nhóm 96.14 và không phải phôi gỗ/rễ cây tạo dáng thô (96140010) nên vào 96140090."
+      "lyDo": "Đót thuốc lá và xì gà thuộc nhóm 96.14, không phải phôi gỗ/rễ cây làm tẩu (96140010) nên vào 96140090."
     },
     {
       "stt": 16,
@@ -144,7 +144,7 @@
       "maDung": "",
       "trichQuyetDinh": "96140010   - Gỗ hoặc rễ cây đã tạo dáng thô để làm tẩu thuốc",
       "thieu": "",
-      "lyDo": "Khối gỗ nhỏ hoặc rễ cây đẽo gọt thô để làm tẩu khớp trực tiếp với mã 96140010."
+      "lyDo": "Khối gỗ nhỏ hoặc rễ cây đã đẽo gọt thô để làm tẩu thuốc khớp đích danh mã 96140010."
     },
     {
       "stt": 17,
@@ -153,7 +153,7 @@
       "maDung": "96170010",
       "trichQuyetDinh": "96170010   - Phích chân không và các loại bình chân không khác, hoàn chỉnh",
       "thieu": "",
-      "lyDo": "Phích chân không và các bình chân không hoàn chỉnh thuộc 96170010, không phải mã bộ phận 96170020."
+      "lyDo": "Mã 96170020 chỉ dành cho bộ phận; phích chân không và bình chân không hoàn chỉnh có mã đúng là 96170010."
     },
     {
       "stt": 18,
@@ -162,7 +162,7 @@
       "maDung": "96170020",
       "trichQuyetDinh": "96170020   - Các bộ phận, trừ ruột thủy tinh",
       "thieu": "",
-      "lyDo": "Vỏ ngoài, nắp đậy và cốc uống dùng cho phích chân không là bộ phận (trừ ruột thủy tinh) thuộc 96170020, không phải phích hoàn chỉnh 96170010."
+      "lyDo": "Mã 96170010 dành cho phích/bình hoàn chỉnh; vỏ ngoài, nắp đậy và cốc uống của phích (không phải ruột thủy tinh) là bộ phận thuộc 96170020."
     },
     {
       "stt": 19,
@@ -171,7 +171,7 @@
       "maDung": "",
       "trichQuyetDinh": "96180000   Ma-nơ-canh dùng trong ngành may và các mô hình cơ thể khác; mô hình tự động và các vật trưng bày cử động được khác dùng cho cửa hàng may mặc",
       "thieu": "",
-      "lyDo": "Ma-nơ-canh dùng trong ngành may khớp trực tiếp với mã duy nhất 96180000 của nhóm 96.18."
+      "lyDo": "Ma-nơ-canh dùng trong ngành may khớp mã duy nhất 96180000 của nhóm 96.18."
     },
     {
       "stt": 20,
@@ -180,7 +180,7 @@
       "maDung": "",
       "trichQuyetDinh": "96180000   Ma-nơ-canh dùng trong ngành may và các mô hình cơ thể khác; mô hình tự động và các vật trưng bày cử động được khác dùng cho cửa hàng may mặc",
       "thieu": "",
-      "lyDo": "Các ma-nơ-canh khác và vật tương tự khớp trực tiếp với mã duy nhất 96180000 của nhóm 96.18."
+      "lyDo": "Các ma-nơ-canh/mô hình cơ thể khác thuộc nhóm 96.18 và khớp mã duy nhất 96180000."
     }
   ]
 }
