@@ -1,0 +1,202 @@
+{
+ "lo": "lo-004",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9508:ct:4#tàu lượn siêu tốc",
+   "ten": "Tàu lượn siêu tốc",
+   "nhom": "9508",
+   "maDaChon": "95082100"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9508:ct:5#đu quay, đánh đu và vòng quay ngựa gỗ",
+   "ten": "Đu quay, đánh đu và vòng quay ngựa gỗ",
+   "nhom": "9508",
+   "maDaChon": "95082200"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9508:ct:6#xe đụng hoặc trò chơi xe đụng",
+   "ten": "Xe đụng hoặc trò chơi xe đụng",
+   "nhom": "9508",
+   "maDaChon": "95082300"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9508:ct:8#cầu trượt nước",
+   "ten": "Cầu trượt nước",
+   "nhom": "9508",
+   "maDaChon": "95082500"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9601:ct:33#kim móc, kim đan",
+   "ten": "Kim móc, kim đan",
+   "nhom": "9601",
+   "maDaChon": "96019099"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9601:ct:37#sừng và gạc treo để trang trí (vật kỷ ni",
+   "ten": "Sừng và gạc treo để trang trí (vật kỷ niệm thành tích, v",
+   "nhom": "9601",
+   "maDaChon": "96019091"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9602:ct:20#các vật phẩm đúc khuôn hoặc chạm trổ làm",
+   "ten": "Các vật phẩm đúc khuôn hoặc chạm trổ làm bằng sáp",
+   "nhom": "9602",
+   "maDaChon": "96020090"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9602:ct:30#các sản phẩm đúc hoặc chạm khắc bằng par",
+   "ten": "Các sản phẩm đúc hoặc chạm khắc bằng paraphin (đặc biệt là bình chứa axit fluo hydric)",
+   "nhom": "9602",
+   "maDaChon": "96020090"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9602:ct:31#các sản phẩm đúc hoặc chạm khắc bằng ste",
+   "ten": "Các sản phẩm đúc hoặc chạm khắc bằng stearin",
+   "nhom": "9602",
+   "maDaChon": "96020090"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9602:ct:33#các sản phẩm đúc hoặc chạm khắc bằng côp",
+   "ten": "Các sản phẩm đúc hoặc chạm khắc bằng côpan (thường là các đồ giả hổ phách)",
+   "nhom": "9602",
+   "maDaChon": "96020090"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9603:ct:19#bàn chải răng, kể cả bàn chải đánh hàm r",
+   "ten": "Bàn chải răng, kể cả bàn chải đánh hàm răng giả",
+   "nhom": "9603",
+   "maDaChon": "96032100"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9603:ct:20#bàn chải xoa xà phòng để cạo râu",
+   "ten": "Bàn chải xoa xà phòng để cạo râu",
+   "nhom": "9603",
+   "maDaChon": "96032900"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9603:ct:28#bàn chải để thoa dầu cho vũ khí, xe đạp",
+   "ten": "Bàn chải để thoa dầu cho vũ khí, xe đạp",
+   "nhom": "9603",
+   "maDaChon": "96035000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9603:ct:30#bàn chải để lau con chữ in và thanh con ",
+   "ten": "Bàn chải để lau con chữ in và thanh con chữ in của máy đánh chữ",
+   "nhom": "9603",
+   "maDaChon": "96035000"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9603:ct:31#bàn chải để lau bugi đánh lửa, lau rửa, ",
+   "ten": "Bàn chải để lau bugi đánh lửa, lau rửa, lau các bộ phận trước khi hàn",
+   "nhom": "9603",
+   "maDaChon": "96039040"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9603:ct:32#bàn chải rêu hoặc vỏ cây khô của cây hoặ",
+   "ten": "Bàn chải rêu hoặc vỏ cây khô của cây hoặc bụi rậm",
+   "nhom": "9603",
+   "maDaChon": "96031010"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9605:ct:3#bộ đồ dùng cho vệ sinh, đựng trong một t",
+   "ten": "Bộ đồ dùng cho vệ sinh, đựng trong một túi bằng da, vải hoặc plastic",
+   "nhom": "9605",
+   "maDaChon": "96050000"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9606:ct:10#khuôn cúc",
+   "ten": "Khuôn cúc",
+   "nhom": "9606",
+   "maDaChon": "96063090"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9608:ct:3#các bút phớt, bút phớt có ngòi xốp khác ",
+   "ten": "Các bút phớt, bút phớt có ngòi xốp khác và bút đánh dấu, bao gồm cả loại bút mực",
+   "nhom": "9608",
+   "maDaChon": "96082000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9608:ct:4#các bút máy (bút máy ngòi ống) và các lo",
+   "ten": "Các bút máy (bút máy ngòi ống) và các loại bút khác (bơm, vỏ, pittông, ống chân không",
+   "nhom": "9608",
+   "maDaChon": "96083020"
+  }
+ ],
+ "maHopLe": [
+  "95081000",
+  "95082100",
+  "95082200",
+  "95082300",
+  "95082400",
+  "95082500",
+  "95082600",
+  "95082900",
+  "95083000",
+  "95084000",
+  "96011010",
+  "96011090",
+  "96019011",
+  "96019012",
+  "96019019",
+  "96019021",
+  "96019029",
+  "96019091",
+  "96019099",
+  "96020010",
+  "96020020",
+  "96020090",
+  "96031010",
+  "96031020",
+  "96032100",
+  "96032900",
+  "96033000",
+  "96034000",
+  "96035000",
+  "96039010",
+  "96039020",
+  "96039040",
+  "96039090",
+  "96050000",
+  "96061010",
+  "96061090",
+  "96062100",
+  "96062200",
+  "96062900",
+  "96063010",
+  "96063090",
+  "96081010",
+  "96081090",
+  "96082000",
+  "96083020",
+  "96083090",
+  "96084000",
+  "96085000",
+  "96086010",
+  "96086090",
+  "96089110",
+  "96089190",
+  "96089910",
+  "96089991",
+  "96089999"
+ ]
+}

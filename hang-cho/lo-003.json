@@ -1,0 +1,197 @@
+{
+ "lo": "lo-003",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9504:ct:18#trò chơi bài mọi loại và mọi kích thước ",
+   "ten": "Trò chơi bài mọi loại và mọi kích thước (bài bridge, tarot, lexicon…)",
+   "nhom": "9504",
+   "maDaChon": "95044000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9505:ct:3#đồ trang trí lễ hội được dùng để trang t",
+   "ten": "Đồ trang trí lễ hội được dùng để trang trí phòng, bàn",
+   "nhom": "9505",
+   "maDaChon": "95059000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9506:ct:10#bóng cho trò chơi dưới nước, bóng rổ và ",
+   "ten": "bóng cho trò chơi dưới nước, bóng rổ và các loại bóng có van tương tự",
+   "nhom": "9506",
+   "maDaChon": "95066200"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9506:ct:10#bóng cricket",
+   "ten": "bóng cricket",
+   "nhom": "9506",
+   "maDaChon": "95066900"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9506:ct:11#lưỡi và bánh trượt băng, kể cả giầy trượ",
+   "ten": "Lưỡi và bánh trượt băng, kể cả giầy trượt có gắn lưỡi ở dưới",
+   "nhom": "9506",
+   "maDaChon": "95067000"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9506:ct:12#bi đá",
+   "ten": "bi đá",
+   "nhom": "9506",
+   "maDaChon": "95063200"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9506:ct:12#gậy cho hốc-cây trên cỏ, cricket, hốc-câ",
+   "ten": "Gậy cho hốc-cây trên cỏ, cricket, hốc-cây trên băng",
+   "nhom": "9506",
+   "maDaChon": "95063100"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9506:ct:12#đĩa cầu cho môn hốc - cây trên băng",
+   "ten": "đĩa cầu cho môn hốc - cây trên băng",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9506:ct:13#lưới cho các trò chơi khác nhau (tennis,",
+   "ten": "Lưới cho các trò chơi khác nhau (tennis, cầu lông, bóng chuyền, bóng đá, bóng rổ",
+   "nhom": "9506",
+   "maDaChon": "95069920"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9506:ct:15#các dụng cụ để bắn cung, chẳng hạn cung,",
+   "ten": "Các dụng cụ để bắn cung, chẳng hạn cung, tên, mục tiêu",
+   "nhom": "9506",
+   "maDaChon": "95069910"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9506:ct:16#thiết bị của loại dùng trong các sân chơ",
+   "ten": "Thiết bị của loại dùng trong các sân chơi trẻ em (ví dụ cầu bập bênh, cầu trượt, đu)",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9506:ct:18#bu-mơ-rang",
+   "ten": "bu-mơ-rang",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9506:ct:18#bàn trượt có bánh xe",
+   "ten": "bàn trượt có bánh xe",
+   "nhom": "9506",
+   "maDaChon": "95064010"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9506:ct:18#bồ câu bằng đất sét, máy phóng bồ câu đấ",
+   "ten": "bồ câu bằng đất sét, máy phóng bồ câu đất",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9506:ct:18#các vật dụng và thiết bị khác như vật dụ",
+   "ten": "Các vật dụng và thiết bị khác như vật dụng thiết yếu cho môn tennis đất nện, vòng hoặc bát",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9506:ct:18#khung ép vợt, vồ cho bóng polo và cricke",
+   "ten": "khung ép vợt, vồ cho bóng polo và cricket",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9506:ct:18#rìu cuốc băng",
+   "ten": "rìu cuốc băng",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9506:ct:18#xe bobsleigh,xe luge và xe tương tự khôn",
+   "ten": "xe bobsleigh,xe luge và xe tương tự không có động cơ dùng cho lướt trên băng hoặc tuyết",
+   "nhom": "9506",
+   "maDaChon": "95069990"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9506:ct:9#vợt tennis, cầu lông, hoặc tương tự (ví ",
+   "ten": "Vợt tennis, cầu lông, hoặc tương tự (ví dụ vợt bóng quần), đã hoặc chưa căng dây",
+   "nhom": "9506",
+   "maDaChon": "95065900"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9507:ct:3#vợt lưới bắt cá, vợt lưới bắt bướm và cá",
+   "ten": "Vợt lưới bắt cá, vợt lưới bắt bướm và các loại lưới tương tự",
+   "nhom": "9507",
+   "maDaChon": "95079000"
+  }
+ ],
+ "maHopLe": [
+  "95042020",
+  "95042030",
+  "95042090",
+  "95043030",
+  "95043040",
+  "95043050",
+  "95043090",
+  "95044000",
+  "95045010",
+  "95045090",
+  "95049010",
+  "95049021",
+  "95049029",
+  "95049032",
+  "95049033",
+  "95049034",
+  "95049035",
+  "95049036",
+  "95049039",
+  "95049092",
+  "95049093",
+  "95049095",
+  "95049099",
+  "95051000",
+  "95059000",
+  "95061100",
+  "95061200",
+  "95061900",
+  "95062100",
+  "95062900",
+  "95063100",
+  "95063200",
+  "95063900",
+  "95064010",
+  "95064090",
+  "95065100",
+  "95065900",
+  "95066100",
+  "95066200",
+  "95066900",
+  "95067000",
+  "95069100",
+  "95069910",
+  "95069920",
+  "95069930",
+  "95069990",
+  "95071000",
+  "95072000",
+  "95073000",
+  "95079000"
+ ]
+}

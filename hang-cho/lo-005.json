@@ -1,0 +1,187 @@
+{
+ "lo": "lo-005",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9608:ct:5#bút viết giấy than",
+   "ten": "Bút viết giấy than",
+   "nhom": "9608",
+   "maDaChon": "96084000"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9608:ct:6#bút chì bấm hoặc bút chì đẩy, loại có mộ",
+   "ten": "Bút chì bấm hoặc bút chì đẩy, loại có một hay nhiều thanh chì",
+   "nhom": "9608",
+   "maDaChon": "96084000"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9608:ct:6#kể cả thanh chì dự phòng chứa ở bên tron",
+   "ten": "kể cả thanh chì dự phòng chứa ở bên trong",
+   "nhom": "9608",
+   "maDaChon": "96084000"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9608:ct:8#quản bút chì và quản bút tương tự (ví dụ",
+   "ten": "Quản bút chì và quản bút tương tự (ví dụ quản bút màu, thân giữ than vẽ)",
+   "nhom": "9608",
+   "maDaChon": "96089999"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9609:ct:11#bút chì và chì màu có thanh chì ở trong ",
+   "ten": "Bút chì và chì màu có thanh chì ở trong vỏ",
+   "nhom": "9609",
+   "maDaChon": "96091090"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9609:ct:12#chì màu, gồm oxit kim loại hoặc sắc tố k",
+   "ten": "chì màu, gồm oxit kim loại hoặc sắc tố khoáng khác kết hợp với đất sét, phấn hoặc sáp",
+   "nhom": "9609",
+   "maDaChon": "96092000"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9609:ct:12#ruột chì (ví dụ, ruột chì đen, gồm hỗn h",
+   "ten": "Ruột chì (ví dụ, ruột chì đen, gồm hỗn hợp đất sét và than chì",
+   "nhom": "9609",
+   "maDaChon": "96092000"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9609:ct:12#ruột chì tô gồm đất sét chứa chất nhuộm ",
+   "ten": "ruột chì tô gồm đất sét chứa chất nhuộm như là anilin hoặc fuexin)",
+   "nhom": "9609",
+   "maDaChon": "96092000"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9609:ct:14#chì màu \"gốm\" làm từ chất mầu thuỷ tinh ",
+   "ten": "Chì màu \"gốm\" làm từ chất mầu thuỷ tinh hoá, chất béo, bơ cacao, sáp",
+   "nhom": "9609",
+   "maDaChon": "96099091"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9609:ct:9#than vẽ thường lấy từ việc đốt gỗ cành c",
+   "ten": "Than vẽ thường lấy từ việc đốt gỗ cành cây thành than",
+   "nhom": "9609",
+   "maDaChon": "96099099"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9611:ct:4#con dấu các loại, có hay không có băng i",
+   "ten": "Con dấu các loại, có hay không có băng in, hoặc thiết bị bôi mực tự động",
+   "nhom": "9611",
+   "maDaChon": "96110000"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9611:ct:5#những con dấu đóng được thiết kế để tiếp",
+   "ten": "Những con dấu đóng được thiết kế để tiếp nhận các ký tự có thể hoán đổi",
+   "nhom": "9611",
+   "maDaChon": "96110000"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9612:ct:9#tấm mực dấu đã hoặc chưa tẩm mực, dùng c",
+   "ten": "Tấm mực dấu đã hoặc chưa tẩm mực, dùng cho con dấu đóng ngày tháng",
+   "nhom": "9612",
+   "maDaChon": "96122000"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9613:ct:4#các bật lửa điện",
+   "ten": "Các bật lửa điện",
+   "nhom": "9613",
+   "maDaChon": "96138010"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9614:ct:4#đót thuốc lá và xì gà",
+   "ten": "Đót thuốc lá và xì gà",
+   "nhom": "9614",
+   "maDaChon": "96140090"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9614:ct:5#khối gỗ nhỏ hoặc rễ cây thạch thảo trắng",
+   "ten": "Khối gỗ nhỏ hoặc rễ cây thạch thảo trắng được đẽo gọt thô thành hình để làm tẩu",
+   "nhom": "9614",
+   "maDaChon": "96140010"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9617:ct:2#các phích chân không và các bình chân kh",
+   "ten": "Các phích chân không và các bình chân không tương tự khác, với điều kiện chúng hoàn chỉnh",
+   "nhom": "9617",
+   "maDaChon": "96170010"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9617:ct:3#vỏ ngoài, nắp đậy và cốc uống bằng kim l",
+   "ten": "Vỏ ngoài, nắp đậy và cốc uống bằng kim loại, plastic",
+   "nhom": "9617",
+   "maDaChon": "96170020"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9618:ct:2#ma-nơ-canh dùng trong ngành may",
+   "ten": "Ma-nơ-canh dùng trong ngành may",
+   "nhom": "9618",
+   "maDaChon": "96180000"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9618:ct:4#các manơcanh khác và các vật tương tự",
+   "ten": "Các manơcanh khác và các vật tương tự",
+   "nhom": "9618",
+   "maDaChon": "96180000"
+  }
+ ],
+ "maHopLe": [
+  "96081010",
+  "96081090",
+  "96082000",
+  "96083020",
+  "96083090",
+  "96084000",
+  "96085000",
+  "96086010",
+  "96086090",
+  "96089110",
+  "96089190",
+  "96089910",
+  "96089991",
+  "96089999",
+  "96091010",
+  "96091090",
+  "96092000",
+  "96099010",
+  "96099030",
+  "96099091",
+  "96099099",
+  "96110000",
+  "96121010",
+  "96121090",
+  "96122000",
+  "96131010",
+  "96131090",
+  "96132010",
+  "96132090",
+  "96138010",
+  "96138020",
+  "96138030",
+  "96138090",
+  "96139010",
+  "96139090",
+  "96140010",
+  "96140090",
+  "96170010",
+  "96170020",
+  "96180000"
+ ]
+}
