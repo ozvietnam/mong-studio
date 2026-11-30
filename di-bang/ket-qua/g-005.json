@@ -1,0 +1,161 @@
+{
+ "goi": "g-005",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0602:ct:2#cây, cây bụi và bụi cây các loại (cây rừ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0602",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (1) gọi đích danh cây, cây bụi và bụi cây các loại, kể cả thân/gốc dùng để ghép; không thuộc 06.01 (củ/rễ củ), 06.03 (cành hoa), 06.04 (tán lá trang trí)."
+    }
+   ],
+   "giaDinh": [
+    "cây sống để trồng hoặc trang trí"
+   ],
+   "cauHoi": "Đây là loài cây nào: cây/cây bụi có quả hoặc quả hạch ăn được (0602.20), đỗ quyên/azalea (0602.30), hoa hồng (0602.40), phong lan/cao su hay cây rừng, cây cảnh khác (0602.90)?",
+   "thieu": "loài cây cụ thể"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0602:ct:3#cây và cây giống các loại để cấy trồng, ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0602",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (2) gọi đích danh cây và cây giống các loại để cấy trồng, trừ những loại thuộc nhóm 06.01."
+    }
+   ],
+   "giaDinh": [
+    "cây sống để trồng, không thuộc nhóm 06.01 và Chương 7"
+   ],
+   "cauHoi": "Cây và cây giống để cấy trồng này thuộc loài nào (cây ăn quả/quả hạch, đỗ quyên, hoa hồng, phong lan giống, cao su giống hay loài cây khác)?",
+   "thieu": "loài cây cụ thể"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0602:ct:4#rễ sống của cây",
+   "ketQua": "CHOT_8",
+   "ma": "06029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (3) gọi đích danh rễ sống của cây; không bao gồm rễ củ nhóm 06.01 và rễ rau diếp xoăn nhóm 06.01 hoặc 12.12."
+    },
+    {
+     "bac": 6,
+     "chon": "060290",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0602 (1 gạch), loại 060210 (cành giâm/ghép không rễ), 060220 (cây ăn quả), 060230 (đỗ quyên), 060240 (hoa hồng)."
+    },
+    {
+     "bac": 8,
+     "chon": "06029090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 060290 (2 gạch), loại 06029010 (cành giâm/ghép phong lan có rễ), 06029020 (cây phong lan giống), 06029040/50/60 (gốc/cây/chồi cao su)."
+    }
+   ],
+   "giaDinh": [
+    "không phải rễ củ (nhóm 06.01) và không phải rễ rau diếp xoăn (nhóm 06.01 hoặc 12.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0602:ct:5#cành ghép (mắt ghép hoặc chồi)",
+   "ketQua": "DUNG_HOI",
+   "ma": "0602",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (4) gọi đích danh cành ghép (mắt ghép hoặc chồi)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cành ghép này đã mọc rễ hay chưa có rễ, và của loài cây nào (phong lan, cao su hay loài cây khác)?",
+   "thieu": "tình trạng rễ (có rễ hay không) và loài cây"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0602:ct:5#cành giâm chưa mọc rễ",
+   "ketQua": "DUNG_HOI",
+   "ma": "060210",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (4) gọi đích danh cành giâm chưa mọc rễ."
+    },
+    {
+     "bac": 6,
+     "chon": "060210",
+     "trich": "- Cành giâm và cành ghép không có rễ:",
+     "daLoai": "Dưới 0602 (1 gạch), khớp 060210; loại 060220, 060230, 060240, 060290."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cành giâm chưa mọc rễ này của cây phong lan (0602.10.10), cây cao su (0602.10.20) hay loài cây khác (0602.10.90)?",
+   "thieu": "loài cây của cành giâm"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0602:ct:5#cành giâm và chồi gốc",
+   "ketQua": "DUNG_HOI",
+   "ma": "0602",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (4) gọi đích danh cành giâm và chồi gốc."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cành giâm và chồi gốc này đã có rễ hay chưa có rễ, và thuộc loài cây nào (phong lan, cao su hay loài khác)?",
+   "thieu": "tình trạng rễ và loài cây"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0602:ct:6#hệ sợi nấm gồm đám thể sợi nấm, đã hoặc ",
+   "ketQua": "CHOT_8",
+   "ma": "06029090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0602",
+     "trich": "Cây sống khác (kể cả rễ), cành giâm và cành ghép; hệ sợi nấm",
+     "daLoai": "Chú giải chi tiết 06.02 mục (5) gọi đích danh hệ sợi nấm gồm đám thể sợi nấm."
+    },
+    {
+     "bac": 6,
+     "chon": "060290",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0602 (1 gạch), loại 060210 (cành giâm/ghép không rễ), 060220 (cây ăn quả), 060230 (đỗ quyên), 060240 (hoa hồng)."
+    },
+    {
+     "bac": 8,
+     "chon": "06029090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 060290 (2 gạch), loại 06029010/20 (phong lan) và 06029040/50/60 (cao su)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

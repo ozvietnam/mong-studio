@@ -1,0 +1,99 @@
+{
+ "goi": "g-007",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0709:ct:7#rau chân vịt, kể cả rau chân vịt new zea",
+   "ketQua": "CHOT_8",
+   "ma": "07097000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (6) gọi đích danh Rau chân vịt, kể cả rau chân vịt New Zealand và rau chân vịt lê (trồng trong vườn)."
+    },
+    {
+     "bac": 6,
+     "chon": "070970",
+     "trich": "- Rau chân vịt, rau chân vịt New Zealand, rau chân vịt lê (rau chân vịt trồng trong vườn)",
+     "daLoai": "Dưới 0709 (1 gạch), khớp 070970; loại 070920, 070930, 070940, 07095, 070960, 07099."
+    },
+    {
+     "bac": 8,
+     "chon": "07097000",
+     "trich": "- Rau chân vịt, rau chân vịt New Zealand, rau chân vịt lê (rau chân vịt trồng trong vườn)",
+     "daLoai": "Dưới 070970 chỉ có duy nhất mã 07097000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0709:ct:8#hoa a-ti-sô",
+   "ketQua": "CHOT_8",
+   "ma": "07099100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (7) gọi đích danh Hoa a-ti-sô."
+    },
+    {
+     "bac": 6,
+     "chon": "070991",
+     "trich": "- - Hoa a-ti-sô",
+     "daLoai": "Vào 07099 (- Loại khác:); loại 070920–070970. Dưới 07099 (2 gạch), khớp 070991; loại 070992 (ô liu), 070993 (bí), 070999 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "07099100",
+     "trich": "- - Hoa a-ti-sô",
+     "daLoai": "Dưới 070991 chỉ có duy nhất mã 07099100."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0709:ct:9#ngô ngọt (zea mays var",
+   "ketQua": "CHOT_8",
+   "ma": "07099910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chương 07.2 và chú giải chi tiết 07.09 mục (8) gọi đích danh Ngô ngọt (Zea mays var. saccharata)."
+    },
+    {
+     "bac": 6,
+     "chon": "070999",
+     "trich": "- - Loại khác:",
+     "daLoai": "Vào 07099 (- Loại khác:); loại 070920–070970. Dưới 07099 (2 gạch), loại 070991 (a-ti-sô), 070992 (ô liu), 070993 (bí)."
+    },
+    {
+     "bac": 8,
+     "chon": "07099910",
+     "trich": "- - - Ngô ngọt",
+     "daLoai": "Dưới 070999 (3 gạch), khớp 07099910; loại 07099920 (đậu bắp), 07099990 (loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

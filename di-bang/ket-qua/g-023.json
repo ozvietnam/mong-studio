@@ -1,0 +1,671 @@
+{
+ "goi": "g-023",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2201:ct:10#các loại nước có lưu huỳnh",
+   "ketQua": "CHOT_8",
+   "ma": "22011010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2201",
+     "trich": "(4) Các loại nước có lưu huỳnh.",
+     "daLoai": "22.02 (đã làm ngọt hoặc pha hương liệu), 30.03/30.04 (dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "220110",
+     "trich": "220110     - Nước khoáng và nước có ga:",
+     "daLoai": "2201.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22011010",
+     "trich": "22011010   - - Nước khoáng",
+     "daLoai": "2201.10.20 (- - Nước có ga)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm đường, chất tạo ngọt khác hoặc hương liệu (22.02)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2201:ct:11#các loại nước có arsen",
+   "ketQua": "CHOT_8",
+   "ma": "22011010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2201",
+     "trich": "(5) Các loại nước có arsen.",
+     "daLoai": "22.02 (đã làm ngọt hoặc pha hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "220110",
+     "trich": "220110     - Nước khoáng và nước có ga:",
+     "daLoai": "2201.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22011010",
+     "trich": "22011010   - - Nước khoáng",
+     "daLoai": "2201.10.20 (- - Nước có ga)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm đường, chất tạo ngọt khác hoặc hương liệu"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2201:ct:12#các loại nước có sắt",
+   "ketQua": "CHOT_8",
+   "ma": "22011010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2201",
+     "trich": "(6) Các loại nước có sắt.",
+     "daLoai": "22.02 (đã làm ngọt hoặc pha hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "220110",
+     "trich": "220110     - Nước khoáng và nước có ga:",
+     "daLoai": "2201.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22011010",
+     "trich": "22011010   - - Nước khoáng",
+     "daLoai": "2201.10.20 (- - Nước có ga)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm đường, chất tạo ngọt khác hoặc hương liệu"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2201:ct:7#các loại nước có kiềm",
+   "ketQua": "CHOT_8",
+   "ma": "22011010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2201",
+     "trich": "(1) Các loại nước có kiềm.",
+     "daLoai": "22.02 (đã làm ngọt hoặc pha hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "220110",
+     "trich": "220110     - Nước khoáng và nước có ga:",
+     "daLoai": "2201.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22011010",
+     "trich": "22011010   - - Nước khoáng",
+     "daLoai": "2201.10.20 (- - Nước có ga)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm đường, chất tạo ngọt khác hoặc hương liệu"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2201:ct:8#các loại nước có sunfat",
+   "ketQua": "CHOT_8",
+   "ma": "22011010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2201",
+     "trich": "(2) Các loại nước có sunfat.",
+     "daLoai": "22.02 (đã làm ngọt hoặc pha hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "220110",
+     "trich": "220110     - Nước khoáng và nước có ga:",
+     "daLoai": "2201.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22011010",
+     "trich": "22011010   - - Nước khoáng",
+     "daLoai": "2201.10.20 (- - Nước có ga)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm đường, chất tạo ngọt khác hoặc hương liệu"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2201:ct:9#các loại nước có hợp chất halogen và một",
+   "ketQua": "CHOT_8",
+   "ma": "22011010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2201",
+     "trich": "(3) Các loại nước có hợp chất halogen và một nguyên tố hoặc gốc khác (halide water).",
+     "daLoai": "22.02 (đã làm ngọt hoặc pha hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "220110",
+     "trich": "220110     - Nước khoáng và nước có ga:",
+     "daLoai": "2201.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22011010",
+     "trich": "22011010   - - Nước khoáng",
+     "daLoai": "2201.10.20 (- - Nước có ga)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm đường, chất tạo ngọt khác hoặc hương liệu"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2202:ct:4#các loại nước khoáng (tự nhiên hoặc nhân",
+   "ketQua": "DUNG_HOI",
+   "ma": "220210",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2202",
+     "trich": "(1) Các loại nước khoáng (tự nhiên hoặc nhân tạo) đã được làm ngọt hoặc pha hương liệu.",
+     "daLoai": "22.01 (nước khoáng chưa pha thêm đường, chất tạo ngọt hoặc hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "220210",
+     "trich": "220210     - Nước, kể cả nước khoáng và nước có ga, đã pha thêm đường hoặc chất tạo ngọt khác hoặc hương liệu:",
+     "daLoai": "2202.91 (- - Bia không cồn), 2202.99 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Nước khoáng làm ngọt hoặc pha hương liệu thuộc loại nước tăng lực (2202.10.20), nước khoáng có ga có hương liệu (2202.10.30), hay loại khác như nước khoáng không ga chỉ làm ngọt/hương liệu (2202.10.90)?",
+   "thieu": "Loại đồ uống cụ thể (nước tăng lực hay không), có ga hay không ga và có hương liệu hay chỉ làm ngọt"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2202:ct:7#bia làm từ mạch nha, nồng độ cồn tính th",
+   "ketQua": "CHOT_8",
+   "ma": "22029100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2202",
+     "trich": "(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn.",
+     "daLoai": "22.03 (bia từ malt có nồng độ cồn trên 0,5%)"
+    },
+    {
+     "bac": 6,
+     "chon": "220291",
+     "trich": "220291     - - Bia không cồn",
+     "daLoai": "2202.10 (- Nước đã pha đường/hương liệu), 2202.99 (- - Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22029100",
+     "trich": "22029100   - - Bia không cồn",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2202:ct:8#bia gừng và bia thảo mộc, có nồng độ cồn",
+   "ketQua": "CHOT_8",
+   "ma": "22029100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2202",
+     "trich": "(2) Bia gừng và bia thảo mộc, có nồng độ cồn không quá 0,5% tính theo thể tích.",
+     "daLoai": "22.06 (bia gừng và bia thảo mộc lên men có nồng độ cồn trên 0,5%)"
+    },
+    {
+     "bac": 6,
+     "chon": "220291",
+     "trich": "220291     - - Bia không cồn",
+     "daLoai": "2202.10 (- Nước đã pha đường/hương liệu), 2202.99 (- - Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22029100",
+     "trich": "22029100   - - Bia không cồn",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2204:ct:16#bằng sử dụng tác động của axit salicylic",
+   "ketQua": "DUNG_HOI",
+   "ma": "220430",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(1) Bằng sử dụng tác động của axit salicylic hoặc của một số chất diệt khuẩn khác.",
+     "daLoai": "20.09 (hèm nho chưa lên men hoặc có nồng độ cồn không quá 0,5%)"
+    },
+    {
+     "bac": 6,
+     "chon": "220430",
+     "trich": "220430     - Hèm nho khác:",
+     "daLoai": "2204.10 (- Rượu vang nổ), 2204.2 (- Rượu vang khác; hèm nho đã pha cồn để ngăn ngừa hoặc cản sự lên men)"
+    }
+   ],
+   "giaDinh": [
+    "hèm nho đã lên men một phần có nồng độ cồn trên 0,5% theo thể tích (nếu từ 0,5% trở xuống thuộc nhóm 20.09)"
+   ],
+   "cauHoi": "Hèm nho có nồng độ cồn tính theo thể tích không quá 15% (2204.30.10) hay trên 15% (2204.30.20)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (trên 0,5% đến 15% hay trên 15%)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2204:ct:17#bằng cách cho vào hèm nho dioxide lưu hu",
+   "ketQua": "DUNG_HOI",
+   "ma": "220430",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(2) Bằng cách cho vào hèm nho dioxide lưu huỳnh.",
+     "daLoai": "20.09 (hèm nho chưa lên men hoặc có nồng độ cồn không quá 0,5%)"
+    },
+    {
+     "bac": 6,
+     "chon": "220430",
+     "trich": "220430     - Hèm nho khác:",
+     "daLoai": "2204.10 (- Rượu vang nổ), 2204.2 (- Rượu vang khác; hèm nho đã pha cồn)"
+    }
+   ],
+   "giaDinh": [
+    "hèm nho đã lên men một phần có nồng độ cồn trên 0,5% theo thể tích (nếu từ 0,5% trở xuống thuộc nhóm 20.09)"
+   ],
+   "cauHoi": "Hèm nho có nồng độ cồn tính theo thể tích không quá 15% (2204.30.10) hay trên 15% (2204.30.20)?",
+   "thieu": "Nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2204:ct:18#bằng cách pha thêm cồn",
+   "ketQua": "DUNG_HOI",
+   "ma": "2204",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(3) Bằng cách pha thêm cồn. Dòng sản phẩm này thường được uống ngay như rượu vang mà không cần qua công đoạn xử lý nào khác nữa. Một số khác, được gọi là hèm nho đã ngưng lên men, được sử dụng để sản xuất rượu vang mùi và rượu khai vị...",
+     "daLoai": "20.09 (nồng độ cồn không quá 0,5%)"
+    }
+   ],
+   "giaDinh": [
+    "nồng độ cồn theo thể tích trên 0,5%"
+   ],
+   "cauHoi": "Hèm nho đã pha thêm cồn được đóng trong đồ đựng dung tích không quá 2 lít (2204.21.2), trên 2 lít đến không quá 10 lít (2204.22.2), hay trên 10 lít (2204.29.2), và nồng độ cồn không quá 15% hay trên 15% tính theo thể tích?",
+   "thieu": "Dung tích đồ đựng và nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2204:ct:19#bằng cách làm lạnh",
+   "ketQua": "DUNG_HOI",
+   "ma": "220430",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(4) Bằng cách làm lạnh.",
+     "daLoai": "20.09 (hèm nho chưa lên men hoặc có nồng độ cồn không quá 0,5%)"
+    },
+    {
+     "bac": 6,
+     "chon": "220430",
+     "trich": "220430     - Hèm nho khác:",
+     "daLoai": "2204.10 (- Rượu vang nổ), 2204.2 (- Rượu vang khác; hèm nho đã pha cồn)"
+    }
+   ],
+   "giaDinh": [
+    "hèm nho đã lên men một phần có nồng độ cồn trên 0,5% theo thể tích (nếu từ 0,5% trở xuống thuộc nhóm 20.09)"
+   ],
+   "cauHoi": "Hèm nho có nồng độ cồn tính theo thể tích không quá 15% (2204.30.10) hay trên 15% (2204.30.20)?",
+   "thieu": "Nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2204:ct:4#rượu vang thông thường (vang đỏ, hồng ho",
+   "ketQua": "DUNG_HOI",
+   "ma": "2204",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(1) Rượu vang thông thường (vang đỏ, hồng hoặc trắng).",
+     "daLoai": "22.05 (đã pha hương liệu thảo mộc hoặc chất thơm), 21.03 (rượu vang nấu nướng không phù hợp làm đồ uống)"
+    }
+   ],
+   "giaDinh": [
+    "làm từ nho tươi, không phải vang nổ (2204.10)"
+   ],
+   "cauHoi": "Rượu vang được đựng trong đồ đựng không quá 2 lít (2204.21), trên 2 lít đến 10 lít (2204.22), hay trên 10 lít (2204.29), và có nồng độ cồn tính theo thể tích bao nhiêu (không quá 15%, trên 15% đến 23%, hay trên 23%)?",
+   "thieu": "Dung tích đồ đựng và nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2204:ct:5#rượu vang được làm cao độ với cồn",
+   "ketQua": "DUNG_HOI",
+   "ma": "2204",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(2) Rượu vang được làm cao độ với cồn.",
+     "daLoai": "22.05 (đã pha hương liệu thảo mộc/chất thơm)"
+    }
+   ],
+   "giaDinh": [
+    "làm từ nho tươi"
+   ],
+   "cauHoi": "Rượu vang cao độ được đựng trong đồ đựng không quá 2 lít (2204.21), trên 2 lít đến 10 lít (2204.22), hay trên 10 lít (2204.29), và nồng độ cồn tính theo thể tích thuộc mức nào (không quá 15%, trên 15% đến 23%, hay trên 23%)?",
+   "thieu": "Dung tích đồ đựng và nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2204:ct:6#rượu vang nổ",
+   "ketQua": "CHOT_8",
+   "ma": "22041000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(3) Rượu vang nổ. Các loại rượu vang này được nạp thêm khí carbon dioxide, hoặc từ quá trình lên men cuối cùng trong bình kín (các loại rượu vang nổ chính hiệu), hoặc bằng cách nạp thêm khí nhân tạo sau khi đóng chai (các loại vang có ga).",
+     "daLoai": "22.05 (vang pha hương liệu thảo mộc/chất thơm), 22.06 (vang nổ từ quả khác ngoài nho tươi)"
+    },
+    {
+     "bac": 6,
+     "chon": "220410",
+     "trich": "220410     - Rượu vang nổ (1)",
+     "daLoai": "2204.2 (- Rượu vang khác; hèm nho đã pha cồn), 2204.30 (- Hèm nho khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "22041000",
+     "trich": "22041000   - Rượu vang nổ (1)",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "rượu vang làm từ nho tươi"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2204:ct:7#các loại rượu vang ngọt tráng miệng (đôi",
+   "ketQua": "DUNG_HOI",
+   "ma": "2204",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2204",
+     "trich": "(4) Các loại rượu vang ngọt tráng miệng (đôi khi được gọi là rượu vang mùi).",
+     "daLoai": "22.05 (đã pha hương liệu thảo mộc/chất thơm)"
+    }
+   ],
+   "giaDinh": [
+    "rượu vang làm từ nho tươi"
+   ],
+   "cauHoi": "Rượu vang ngọt tráng miệng được đựng trong đồ đựng dung tích không quá 2 lít (2204.21), trên 2 lít đến 10 lít (2204.22), hay trên 10 lít (2204.29), và nồng độ cồn bao nhiêu (không quá 15%, trên 15% đến 23%, hay trên 23%)?",
+   "thieu": "Dung tích đồ đựng và nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2206:ct:10#rượu sa kê hoặc rượu vang làm từ gạo",
+   "ketQua": "DUNG_HOI",
+   "ma": "220600",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2206",
+     "trich": "(8) Rượu sa kê hoặc rượu vang làm từ gạo.",
+     "daLoai": "22.03 (bia từ malt), 22.08 (rượu mạnh chưng cất từ gạo)"
+    },
+    {
+     "bac": 6,
+     "chon": "220600",
+     "trich": "220600     Đồ uống đã lên men khác (ví dụ, vang táo, vang lê, vang mật ong, rượu sa kê); hỗn hợp của đồ uống đã lên men và hỗn hợp của đồ uống đã lên men với đồ uống không chứa cồn, chưa chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "nồng độ cồn theo thể tích trên 0,5%"
+   ],
+   "cauHoi": "Sản phẩm là rượu sa kê (2206.00.20) hay là rượu gạo lên men khác kể cả rượu gạo bổ (2206.00.91)?",
+   "thieu": "Loại cụ thể (rượu sa kê hay rượu gạo khác)"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2206:ct:11#vang cọ, được chế từ nhựa của một số cây",
+   "ketQua": "DUNG_HOI",
+   "ma": "220600",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2206",
+     "trich": "(9) Vang cọ, được chế từ nhựa của một số cây cọ.",
+     "daLoai": "22.08 (rượu arrack chưng cất từ rượu vang cọ)"
+    },
+    {
+     "bac": 6,
+     "chon": "220600",
+     "trich": "220600     Đồ uống đã lên men khác (ví dụ, vang táo, vang lê, vang mật ong, rượu sa kê); hỗn hợp của đồ uống đã lên men và hỗn hợp của đồ uống đã lên men với đồ uống không chứa cồn, chưa chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "nồng độ cồn theo thể tích trên 0,5%"
+   ],
+   "cauHoi": "Vang cọ thuộc loại toddy cọ dừa (2206.00.3 - đựng trong đồ đựng không quá 2 lít 2206.00.31 hay trên 2 lít 2206.00.39) hay vang cọ từ loài cọ khác (2206.00.99)?",
+   "thieu": "Loài cây cọ (cọ dừa hay cọ khác) và dung tích đồ đựng (nếu là toddy cọ dừa)"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2206:ct:3#vang táo, là loại đồ uống có cồn thu đượ",
+   "ketQua": "CHOT_8",
+   "ma": "22060010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2206",
+     "trich": "(1) Vang táo, là loại đồ uống có cồn thu được từ quá trình lên men của nước ép táo.",
+     "daLoai": "20.09 (nước táo ép chưa lên men, độ cồn <=0,5%), 22.08 (rượu mạnh calvados chưng cất từ vang táo)"
+    },
+    {
+     "bac": 6,
+     "chon": "220600",
+     "trich": "220600     Đồ uống đã lên men khác (ví dụ, vang táo, vang lê, vang mật ong, rượu sa kê); hỗn hợp của đồ uống đã lên men và hỗn hợp của đồ uống đã lên men với đồ uống không chứa cồn, chưa chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22060010",
+     "trich": "22060010   - Vang táo hoặc vang lê",
+     "daLoai": "2206.00.20 (rượu sa kê), 2206.00.3 (toddy cọ dừa), 2206.00.4 (shandy), 2206.00.50 (vang mật ong), 2206.00.60 (lên men nước ép rau/quả khác), 2206.00.9 (loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "nồng độ cồn theo thể tích trên 0,5%"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2206:ct:4#vang lê, là loại đồ uống được lên men tư",
+   "ketQua": "CHOT_8",
+   "ma": "22060010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2206",
+     "trich": "(2) Vang lê, là loại đồ uống được lên men tương tự như vang táo thu được từ nước ép lê.",
+     "daLoai": "20.09 (nước lê ép chưa lên men, độ cồn <=0,5%)"
+    },
+    {
+     "bac": 6,
+     "chon": "220600",
+     "trich": "220600     Đồ uống đã lên men khác (ví dụ, vang táo, vang lê, vang mật ong, rượu sa kê); hỗn hợp của đồ uống đã lên men và hỗn hợp của đồ uống đã lên men với đồ uống không chứa cồn, chưa chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22060010",
+     "trich": "22060010   - Vang táo hoặc vang lê",
+     "daLoai": "2206.00.20 (rượu sa kê), 2206.00.3 (toddy cọ dừa), 2206.00.4 (shandy), 2206.00.50 (vang mật ong), 2206.00.60 (lên men nước ép rau/quả khác), 2206.00.9 (loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "nồng độ cồn theo thể tích trên 0,5%"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2206:ct:6#vang nho khô",
+   "ketQua": "CHOT_8",
+   "ma": "22060099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2206",
+     "trich": "(4) Vang nho khô.",
+     "daLoai": "22.04/22.05 (rượu vang từ nho tươi)"
+    },
+    {
+     "bac": 6,
+     "chon": "220600",
+     "trich": "220600     Đồ uống đã lên men khác (ví dụ, vang táo, vang lê, vang mật ong, rượu sa kê); hỗn hợp của đồ uống đã lên men và hỗn hợp của đồ uống đã lên men với đồ uống không chứa cồn, chưa chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22060099",
+     "trich": "22060099   - - Loại khác",
+     "daLoai": "2206.00.10-2206.00.50 (vang táo/lê, sa kê, toddy cọ dừa, shandy, vang mật ong), 2206.00.60 (lên men nước ép rau/quả - mục (5) tách biệt với (4) vang nho khô), 2206.00.91 (rượu gạo khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2207:ct:3#cồn ê-ti-lích chưa biến tính có nồng độ ",
+   "ketQua": "CHOT_8",
+   "ma": "22071000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2207",
+     "trich": "(1) Cồn ê-ti-lích chưa biến tính có nồng độ cồn tính theo thể tích từ 80% trở lên.",
+     "daLoai": "22.08 (cồn ê-ti-lích chưa biến tính dưới 80%), 29.05 (loại trừ cồn ê-ti-lích)"
+    },
+    {
+     "bac": 6,
+     "chon": "220710",
+     "trich": "220710     - Cồn etylic chưa biến tính có nồng độ cồn từ 80% trở lên tính theo thể tích",
+     "daLoai": "2207.20 (- Cồn etylic và rượu mạnh khác, đã biến tính, ở mọi nồng độ)"
+    },
+    {
+     "bac": 8,
+     "chon": "22071000",
+     "trich": "22071000   - Cồn etylic chưa biến tính có nồng độ cồn từ 80% trở lên tính theo thể tích",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2207:ct:4#cồn ê-ti-lích và rượu mạnh khác, đã biến",
+   "ketQua": "DUNG_HOI",
+   "ma": "220720",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2207",
+     "trich": "(2) Cồn ê-ti-lích và rượu mạnh khác, đã biến tính, ở mọi nồng độ.",
+     "daLoai": "22.08 (rượu mạnh chưa biến tính), 36.06 (cồn đóng rắn)"
+    },
+    {
+     "bac": 6,
+     "chon": "220720",
+     "trich": "220720     - Cồn etylic và rượu mạnh khác, đã biến tính, ở mọi nồng độ:",
+     "daLoai": "2207.10 (- Cồn etylic chưa biến tính có nồng độ cồn từ 80% trở lên tính theo thể tích)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm là cồn etylic đã biến tính (có nồng độ trên 99% 2207.20.11 hay từ 99% trở xuống 2207.20.19) hay là rượu mạnh khác đã biến tính (2207.20.90)?",
+   "thieu": "Bản chất (cồn etylic hay rượu mạnh khác) và nồng độ cồn (trên 99% hay không)"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2208:ct:13#các loại rượu mùi được gọi cremes",
+   "ketQua": "DUNG_HOI",
+   "ma": "220870",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(7) Các loại rượu mùi được gọi cremes.",
+     "daLoai": "22.04/22.05 (rượu vang)"
+    },
+    {
+     "bac": 6,
+     "chon": "220870",
+     "trich": "220870     - Rượu mùi:",
+     "daLoai": "2208.20 (brandy/nho), 2208.30 (whisky), 2208.40 (rum), 2208.50 (gin/Geneva), 2208.60 (vodka), 2208.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Rượu mùi cremes có nồng độ cồn không quá 57% tính theo thể tích (2208.70.10) hay trên 57% (2208.70.90)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (trên hay không quá 57%)"
+  }
+ ]
+}

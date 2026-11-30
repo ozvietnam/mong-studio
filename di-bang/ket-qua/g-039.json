@@ -1,0 +1,717 @@
+{
+ "goi": "g-039",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2832:ct:16#canxi sulphit, bao gồm",
+   "ketQua": "CHOT_8",
+   "ma": "28322000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Canxi sulphit (trung tính và bisulphit) thuộc nhóm 28.32."
+    },
+    {
+     "bac": 6,
+     "chon": "283220",
+     "trich": "- Sulphit khác",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Thiosulphat' (2832.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28322000",
+     "trich": "- Sulphit khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2832:ct:19#các loại sulphit khác",
+   "ketQua": "CHOT_8",
+   "ma": "28322000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Các loại sulphit khác (magie, kẽm, crom hydro sulphit) thuộc nhóm 28.32 (loại trừ sulphit kiềm đậm đặc thuộc 38.04)."
+    },
+    {
+     "bac": 6,
+     "chon": "283220",
+     "trich": "- Sulphit khác",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Thiosulphat' (2832.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28322000",
+     "trich": "- Sulphit khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2832:ct:21#amoni thiosulphat ((nh4)2s2o3)",
+   "ketQua": "CHOT_8",
+   "ma": "28323000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Amoni thiosulphat thuộc nhóm 28.32 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "283230",
+     "trich": "- Thiosulphat",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Sulphit khác' (2832.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28323000",
+     "trich": "- Thiosulphat",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2832:ct:22#natri thiosulphat (na2s2o3",
+   "ketQua": "CHOT_8",
+   "ma": "28323000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Natri thiosulphat thuộc nhóm 28.32."
+    },
+    {
+     "bac": 6,
+     "chon": "283230",
+     "trich": "- Thiosulphat",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Sulphit khác' (2832.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28323000",
+     "trich": "- Thiosulphat",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2832:ct:23#canxi thiosulphat (cas2o3",
+   "ketQua": "CHOT_8",
+   "ma": "28323000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Canxi thiosulphat thuộc nhóm 28.32."
+    },
+    {
+     "bac": 6,
+     "chon": "283230",
+     "trich": "- Thiosulphat",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Sulphit khác' (2832.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28323000",
+     "trich": "- Thiosulphat",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2832:ct:24#thiosulphat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28323000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Thiosulphat khác (của bari, nhôm, chì) thuộc nhóm 28.32."
+    },
+    {
+     "bac": 6,
+     "chon": "283230",
+     "trich": "- Thiosulphat",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Sulphit khác' (2832.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28323000",
+     "trich": "- Thiosulphat",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2832:ct:7#natri sulphit",
+   "ketQua": "CHOT_8",
+   "ma": "28321000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Natri sulphit (bao gồm natri hydro sulphit, dinatri disulphit, natri sulphit trung tính) thuộc nhóm 28.32."
+    },
+    {
+     "bac": 6,
+     "chon": "283210",
+     "trich": "- Natri sulphit",
+     "daLoai": "Loại '- Sulphit khác' (2832.20) và '- Thiosulphat' (2832.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28321000",
+     "trich": "- Natri sulphit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2833:ct:10#nhôm sulphat (al2(so4)3)",
+   "ketQua": "DUNG_HOI",
+   "ma": "283322",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Nhôm sulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283322",
+     "trich": "- - Của nhôm:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:' (loại 2833.1, 2833.30, 2833.40), loại magiê (2833.21), niken (2833.24), đồng (2833.25), bari (2833.27) và Loại khác (2833.29)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Nhôm sulphat này là loại thương phẩm (2833.22.10) hay loại khác (2833.22.90)?",
+   "thieu": "phẩm cấp (loại thương phẩm hay loại khác)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2833:ct:12#crom sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332930",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Crom sulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332930",
+     "trich": "- - - Của crôm",
+     "daLoai": "Loại chì sulphat tribasic (2833.29.20), của kẽm (2833.29.40) và Loại khác (2833.29.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2833:ct:13#niken sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Niken sulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283324",
+     "trich": "- - Của niken",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), đồng (2833.25), bari (2833.27) và Loại khác (2833.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332400",
+     "trich": "- - Của niken",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.24."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2833:ct:14#đồng sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Đồng sulphat nhân tạo thuộc nhóm 28.33 (loại trừ brochantite tự nhiên thuộc 26.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "283325",
+     "trich": "- - Của đồng",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), bari (2833.27) và Loại khác (2833.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332500",
+     "trich": "- - Của đồng",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.25."
+    }
+   ],
+   "giaDinh": [
+    "là đồng sulphat nhân tạo (không phải khoáng brochantite tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2833:ct:18#kẽm sulphat (znso4",
+   "ketQua": "CHOT_8",
+   "ma": "28332940",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Kẽm sulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332940",
+     "trich": "- - - Của kẽm",
+     "daLoai": "Loại chì sulphat tribasic (2833.29.20), của crôm (2833.29.30) và Loại khác (2833.29.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2833:ct:19#bari sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332700",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Bari sulphat nhân tạo hoặc kết tủa thuộc nhóm 28.33 (loại trừ bari sulphat tự nhiên barytes thuộc 25.11)."
+    },
+    {
+     "bac": 6,
+     "chon": "283327",
+     "trich": "- - Của bari",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25) và Loại khác (2833.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332700",
+     "trich": "- - Của bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.27."
+    }
+   ],
+   "giaDinh": [
+    "là bari sulphat nhân tạo hoặc kết tủa (không phải barytes tự nhiên thuộc 25.11)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2833:ct:21#sắt sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Sắt sulphat (sắt II hoặc sắt III sulphat) thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải chì sulphat tribasic (2833.29.20), của crôm (2833.29.30) hay của kẽm (2833.29.40)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2833:ct:24#coban sulphat (coso4",
+   "ketQua": "CHOT_8",
+   "ma": "28332990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Coban sulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải chì sulphat tribasic (2833.29.20), của crôm (2833.29.30) hay của kẽm (2833.29.40)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2833:ct:25#stronti sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Stronti sulphat nhân tạo thuộc nhóm 28.33 (loại trừ celestin tự nhiên thuộc 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải chì sulphat tribasic (2833.29.20), của crôm (2833.29.30) hay của kẽm (2833.29.40)."
+    }
+   ],
+   "giaDinh": [
+    "là stronti sulphat nhân tạo (không phải celestin tự nhiên thuộc 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2833:ct:27#cadimi sulphat (cdso4)",
+   "ketQua": "CHOT_8",
+   "ma": "28332990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Cadimi sulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải chì sulphat tribasic (2833.29.20), của crôm (2833.29.30) hay của kẽm (2833.29.40)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2833:ct:28#chì sulphat",
+   "ketQua": "DUNG_HOI",
+   "ma": "283329",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Chì sulphat nhân tạo thuộc nhóm 28.33 (loại trừ quặng anglesite tự nhiên thuộc 26.07)."
+    },
+    {
+     "bac": 6,
+     "chon": "283329",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại magiê (2833.21), nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27)."
+    }
+   ],
+   "giaDinh": [
+    "là chì sulphat nhân tạo (không phải quặng anglesite tự nhiên thuộc 26.07)"
+   ],
+   "cauHoi": "Chì sulphat này là loại chì sulphat tribasic (2833.29.20) hay chì sulphat trung tính/cơ bản khác (2833.29.90)?",
+   "thieu": "loại chì sulphat cụ thể (tribasic hay loại khác)"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2833:ct:3#natri sulphat bao gồm",
+   "ketQua": "DUNG_HOI",
+   "ma": "2833",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Natri sulphat nhân tạo thuộc nhóm 28.33 (loại trừ natri sulphat tự nhiên thuộc 25.30)."
+    }
+   ],
+   "giaDinh": [
+    "là natri sulphat nhân tạo (không phải khoáng tự nhiên thuộc 25.30)"
+   ],
+   "cauHoi": "Natri sulphat này là dinatri sulphat Na2SO4 (2833.11) hay muối natri sulphat khác như natri hydro sulphat NaHSO4 hoặc natri pyrosulphat Na2S2O7 (2833.19)?",
+   "thieu": "dạng muối natri sulphat cụ thể (dinatri sulphat hay loại khác)"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2833:ct:34#phèn nhôm",
+   "ketQua": "CHOT_8",
+   "ma": "28333000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Phèn nhôm (nhôm kali sulphat, amoni nhôm sulphat, nhôm natri sulphat) thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283330",
+     "trich": "- Phèn",
+     "daLoai": "Loại natri sulphat (2833.1), sulphat loại khác (2833.2) và peroxosulphat (2833.40)."
+    },
+    {
+     "bac": 8,
+     "chon": "28333000",
+     "trich": "- Phèn",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2833:ct:38#phèn crom",
+   "ketQua": "CHOT_8",
+   "ma": "28333000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Phèn crom thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283330",
+     "trich": "- Phèn",
+     "daLoai": "Loại natri sulphat (2833.1), sulphat loại khác (2833.2) và peroxosulphat (2833.40)."
+    },
+    {
+     "bac": 8,
+     "chon": "28333000",
+     "trich": "- Phèn",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2833:ct:41#phèn sắt",
+   "ketQua": "CHOT_8",
+   "ma": "28333000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Phèn sắt thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283330",
+     "trich": "- Phèn",
+     "daLoai": "Loại natri sulphat (2833.1), sulphat loại khác (2833.2) và peroxosulphat (2833.40)."
+    },
+    {
+     "bac": 8,
+     "chon": "28333000",
+     "trich": "- Phèn",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2833:ct:44#diamoni peroxodisulphat ((nh4)2s2o8)",
+   "ketQua": "CHOT_8",
+   "ma": "28334000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Diamoni peroxodisulphat thuộc nhóm 28.33 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "283340",
+     "trich": "- Peroxosulphat (persulphat)",
+     "daLoai": "Loại natri sulphat (2833.1), sulphat loại khác (2833.2) và phèn (2833.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28334000",
+     "trich": "- Peroxosulphat (persulphat)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2833:ct:45#dinatri peroxodisulphat (na2s2o8)",
+   "ketQua": "CHOT_8",
+   "ma": "28334000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Dinatri peroxodisulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283340",
+     "trich": "- Peroxosulphat (persulphat)",
+     "daLoai": "Loại natri sulphat (2833.1), sulphat loại khác (2833.2) và phèn (2833.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28334000",
+     "trich": "- Peroxosulphat (persulphat)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2833:ct:46#dikali peroxodisulphat (k2s2o8)",
+   "ketQua": "CHOT_8",
+   "ma": "28334000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Dikali peroxodisulphat thuộc nhóm 28.33."
+    },
+    {
+     "bac": 6,
+     "chon": "283340",
+     "trich": "- Peroxosulphat (persulphat)",
+     "daLoai": "Loại natri sulphat (2833.1), sulphat loại khác (2833.2) và phèn (2833.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28334000",
+     "trich": "- Peroxosulphat (persulphat)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

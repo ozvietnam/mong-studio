@@ -1,0 +1,779 @@
+{
+ "goi": "g-012",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1301:ct:19#gôm anacardium (gôm từ cây đào lộn hột)",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (gôm hòa tan qua xử lý áp suất nước), 35.06 (gôm xử lý axit sulphuric)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên (thô, tẩy rửa, tinh chế, tẩy trắng, nghiền hoặc bột), chưa xử lý nước dưới áp suất hay axit vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1301:ct:19#gôm basra",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (gôm hòa tan qua xử lý áp suất nước), 35.06 (gôm xử lý axit sulphuric)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên, chưa xử lý nước dưới áp suất hay axit vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1301:ct:19#gôm tragacanth (thu được từ một số cây h",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (gôm hòa tan qua xử lý áp suất nước), 35.06 (gôm xử lý axit sulphuric)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên, chưa xử lý nước dưới áp suất hay axit vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1301:ct:19#gôm ấn độ",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (gôm hòa tan qua xử lý áp suất nước), 35.06 (gôm xử lý axit sulphuric)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên, chưa xử lý nước dưới áp suất hay axit vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1301:ct:21#gôm nhựa cây côri",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "25.30 (hổ phách), 33.01 (chất tựa nhựa, nhựa dầu đã chiết), 38.06 (nhựa xử lý nhiệt hòa tan trong dầu khô)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên (thô, tẩy rửa, tinh chế, tẩy trắng, nghiền hoặc bột), chưa qua xử lý nhiệt để hòa tan trong dầu khô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1301:ct:21#nhựa copal (của ấn độ, braxin, cônggô…),",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "25.30 (hổ phách), 33.01 (chất tựa nhựa), 38.06 (nhựa xử lý nhiệt)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên, chưa xử lý nhiệt để hòa tan trong dầu khô (38.06)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1301:ct:21#nhựa cây song máu rồng",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "32.03 (chất chiết xuất nhuộm), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên (thô, tinh chế, nghiền hoặc bột)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1301:ct:21#nhựa damar, nhựa mastic",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "33.01 (chất tựa nhựa), 38.06 (nhựa xử lý nhiệt hòa tan trong dầu khô)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên, chưa xử lý nhiệt để hòa tan trong dầu khô"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1301:ct:21#nhựa elemi",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "33.01 (chất tựa nhựa, nhựa dầu đã chiết)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng nhựa tự nhiên, chưa chiết xuất tinh dầu hay chất tựa nhựa"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1301:ct:21#nhựa trắc bách diệp",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "33.01 (chất tựa nhựa), 38.06 (nhựa xử lý nhiệt)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng nhựa tự nhiên"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1301:ct:22#gôm a ngùy",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (nhựa gôm hòa tan bằng áp suất nước), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa gôm tự nhiên, chưa xử lý nước dưới áp suất hay axit"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1301:ct:22#gôm amôniac",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (nhựa gôm hòa tan bằng áp suất nước), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa gôm tự nhiên, chưa xử lý nước dưới áp suất hay axit"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1301:ct:22#gôm cây đại kích, gôm galbanum, gôm cây ",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (nhựa gôm hòa tan bằng áp suất nước), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa gôm tự nhiên, chưa xử lý nước dưới áp suất hay axit"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1301:ct:22#gôm gút hay gôm campuchia",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "13.02 (nhựa gôm hòa tan bằng áp suất nước), 32.03 (chất màu chiết xuất)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa gôm tự nhiên, chưa xử lý nước dưới áp suất hay axit"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1301:ct:22#nhựa cây gaiac",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "33.01 (chất tựa nhựa), 38.06 (nhựa xử lý nhiệt)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng nhựa gôm/nhựa cây tự nhiên"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1301:ct:22#nhựa hương hay hương trầm, nhựa thơm, nh",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "33.01 (chất tựa nhựa, tinh dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng nhựa gôm tự nhiên"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1301:ct:23#cánh kiến trắng",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "30.03/30.04 (thuốc chứa nhựa balsam), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa thơm tự nhiên (không phải nhựa cánh kiến đỏ do côn trùng tiết ra), chưa điều chế thành thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1301:ct:23#nhựa bôm tôhe, peru, canada, copaihu",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "30.03/30.04 (thuốc chứa nhựa balsam), 33.01 (nhựa dầu đã chiết)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa dầu tự nhiên, chưa điều chế thành thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1301:ct:23#nhựa cây bồ đề (thể rắn hay lỏng)",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "30.03/30.04 (thuốc chứa nhựa balsam), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa dầu tự nhiên, chưa điều chế thành thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1301:ct:23#nhựa mecca",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "30.03/30.04 (thuốc chứa nhựa balsam), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa dầu tự nhiên, chưa điều chế thành thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:1301:ct:23#nhựa thapsia",
+   "ketQua": "CHOT_8",
+   "ma": "13019090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "13.01  Nhựa cánh kiến đỏ; gôm tự nhiên, nhựa cây, nhựa gôm và nhựa dầu tự nhiên (ví dụ, nhựa thơm từ cây balsam)",
+     "daLoai": "30.03/30.04 (thuốc), 33.01 (chất tựa nhựa)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019090",
+     "trich": "13019090   - - Loại khác",
+     "daLoai": "1301.90.30 (- - Nhựa cây gai dầu), 1301.90.40 (- - Nhựa cánh kiến đỏ)"
+    }
+   ],
+   "giaDinh": [
+    "nhựa dầu tự nhiên, chưa điều chế thành thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:1301:ct:24#nhựa gai dầu (canabis) (thô hoặc đã tinh",
+   "ketQua": "CHOT_8",
+   "ma": "13019030",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1301",
+     "trich": "(6) Nhựa gai dầu (canabis) (thô hoặc đã tinh chế) thu được từ cây gai dầu.",
+     "daLoai": "13.02 (chiết xuất và cồn thuốc của cây gai dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "130190",
+     "trich": "130190     - Loại khác:",
+     "daLoai": "1301.20 (- Gôm Ả rập)"
+    },
+    {
+     "bac": 8,
+     "chon": "13019030",
+     "trich": "13019030   - - Nhựa cây gai dầu",
+     "daLoai": "1301.90.40 (- - Nhựa cánh kiến đỏ), 1301.90.90 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:1302:ct:10#chiết xuất và cồn của bất kỳ cây nào họ ",
+   "ketQua": "CHOT_8",
+   "ma": "13021920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(6) Chiết xuất và cồn của bất kỳ cây nào họ Cannabis (gai dầu).",
+     "daLoai": "13.01 (nhựa gai dầu thô hoặc đã tinh chế), 30.03/30.04 (dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (- - Thuốc phiện), 1302.12 (- - Từ cam thảo), 1302.13 (- - Từ hoa bia (hublong)), 1302.14 (- - Từ cây ma hoàng); 1302.20 (- Chất pectic...), 1302.3 (- Chất nhầy...)"
+    },
+    {
+     "bac": 8,
+     "chon": "13021920",
+     "trich": "13021920   - - - Chiết xuất và cồn thuốc của cây gai dầu",
+     "daLoai": "1302.19.40 (- - - ...chứa rotenone), 1302.19.50 (- - - Sơn mài), 1302.19.90 (- - - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "chưa đóng gói thành liều lượng hoặc bán lẻ để làm thuốc (30.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:1302:ct:16#hoàng nà (nhựa độc curare), nước chiết x",
+   "ketQua": "CHOT_8",
+   "ma": "13021990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(10) Hoàng nà (nhựa độc curare), nước chiết xuất từ lá và vỏ của các loại cây có họ Strychnos.",
+     "daLoai": "30.03/30.04 (dược phẩm đã pha chế hoặc đóng gói bán lẻ)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021990",
+     "trich": "13021990   - - - Loại khác",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.40 (hoa cúc/chứa rotenone), 1302.19.50 (sơn mài)"
+    }
+   ],
+   "giaDinh": [
+    "chưa tinh chế ở mức độ cao hoặc pha chế/đóng gói bán lẻ làm thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:1302:ct:20#\"manna\", nhựa ngọt, thể rắn thu được từ ",
+   "ketQua": "CHOT_8",
+   "ma": "13021990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(13) \"Manna\", nhựa ngọt, thể rắn thu được từ vết nứt, rãnh của một số loại cây tần bì.",
+     "daLoai": "13.01 (gôm và nhựa tự nhiên khác), 30.03/30.04 (dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021990",
+     "trich": "13021990   - - - Loại khác",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.40 (hoa cúc/chứa rotenone), 1302.19.50 (sơn mài)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha chế hoặc đóng gói bán lẻ làm thuốc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

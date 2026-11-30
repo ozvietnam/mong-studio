@@ -1,0 +1,171 @@
+{
+ "goi": "g-010",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1001:ct:2#lúa mì thường, mềm, nửa cứng hoặc cứng v",
+   "ketQua": "DUNG_HOI",
+   "ma": "1001",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1001",
+     "trich": "Lúa mì và meslin",
+     "daLoai": "Chú giải chi tiết 10.01 mục (1) gọi đích danh lúa mì thường, mềm, nửa cứng hoặc cứng (dạng hạt theo Chú giải 1(A) Chương 10)."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng hạt, chưa xát vỏ hoặc chế biến cách khác"
+   ],
+   "cauHoi": "Lúa mì thường này là hạt giống (1001.91.00) hay loại khác (1001.99), và nếu loại khác thì có thích hợp sử dụng cho người hay không và đã bỏ lớp vỏ ngoài cùng chưa?",
+   "thieu": "mục đích làm hạt giống và/hoặc thích hợp cho người, tình trạng lớp vỏ ngoài cùng"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1001:ct:3#lúa mì durum (xem chú giải phân nhóm 1 c",
+   "ketQua": "DUNG_HOI",
+   "ma": "1001",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1001",
+     "trich": "Lúa mì và meslin",
+     "daLoai": "Chú giải chi tiết 10.01 mục (2) gọi đích danh Lúa mì Durum."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng hạt, chưa xát vỏ hoặc chế biến cách khác"
+   ],
+   "cauHoi": "Lúa mì Durum này là hạt giống (1001.11.00) hay loại khác (1001.19.00)?",
+   "thieu": "có phải hạt giống hay không"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1006:ct:4#gạo đã xát sơ bộ, tức là, gạo còn nguyên",
+   "ketQua": "DUNG_HOI",
+   "ma": "100630",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1006",
+     "trich": "Lúa gạo",
+     "daLoai": "Chú giải chương 10.1(B) và chú giải chi tiết 10.06 mục (3) gọi đích danh Gạo đã xát sơ bộ."
+    },
+    {
+     "bac": 6,
+     "chon": "100630",
+     "trich": "- Gạo đã xát toàn bộ hoặc sơ bộ, đã hoặc chưa được đánh bóng hoặc hồ (glazed):",
+     "daLoai": "Dưới 1006 (1 gạch), khớp 100630; loại 100610 (thóc), 100620 (gạo lứt), 100640 (tấm)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Gạo đã xát sơ bộ này thuộc loại gạo nào (gạo nếp, Hom Mali, Basmati, Malys, gạo thơm khác, gạo đồ hay gạo khác)?",
+   "thieu": "giống gạo hoặc quy trình đồ"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1006:ct:8#gạo tấm, là loại gạo bị vỡ trong quá trì",
+   "ketQua": "DUNG_HOI",
+   "ma": "100640",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1006",
+     "trich": "Lúa gạo",
+     "daLoai": "Chú giải chương 10.1(B) và chú giải chi tiết 10.06 mục (5) gọi đích danh Gạo tấm."
+    },
+    {
+     "bac": 6,
+     "chon": "100640",
+     "trich": "- Tấm:",
+     "daLoai": "Dưới 1006 (1 gạch), khớp 100640; loại 100610 (thóc), 100620 (gạo lứt), 100630 (gạo đã xát)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Gạo tấm này là loại dùng làm thức ăn chăn nuôi (1006.40.10) hay loại khác (1006.40.90)?",
+   "thieu": "mục đích sử dụng (thức ăn chăn nuôi hay loại khác)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1008:ct:3#kiều mạch",
+   "ketQua": "CHOT_8",
+   "ma": "10081000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1008",
+     "trich": "Kiều mạch, kê, hạt cây thóc chim; các loại ngũ cốc khác",
+     "daLoai": "Chú giải chi tiết 10.08 mục (A)(1) gọi đích danh Kiều mạch."
+    },
+    {
+     "bac": 6,
+     "chon": "100810",
+     "trich": "- Kiều mạch",
+     "daLoai": "Dưới 1008 (1 gạch), khớp 100810; loại 10082 (kê), 100830 (thóc chim), 100840 (Fonio), 100850 (diêm mạch), 100860 (Triticale), 100890 (khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "10081000",
+     "trich": "- Kiều mạch",
+     "daLoai": "Dưới 100810 chỉ có duy nhất mã 10081000."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng hạt, chưa xát vỏ hoặc chế biến cách khác"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1008:ct:4#kê, hạt tròn màu vàng rơm và bao gồm các",
+   "ketQua": "DUNG_HOI",
+   "ma": "1008",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1008",
+     "trich": "Kiều mạch, kê, hạt cây thóc chim; các loại ngũ cốc khác",
+     "daLoai": "Chú giải chi tiết 10.08 mục (A)(2) gọi đích danh Kê."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng hạt, chưa xát vỏ hoặc chế biến cách khác"
+   ],
+   "cauHoi": "Hạt kê này là hạt giống (1008.21.00) hay loại khác (1008.29.00)?",
+   "thieu": "có phải hạt giống hay không"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1008:ct:5#hạt cây thóc chim, là hạt có màu rơm, bó",
+   "ketQua": "CHOT_8",
+   "ma": "10083000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1008",
+     "trich": "Kiều mạch, kê, hạt cây thóc chim; các loại ngũ cốc khác",
+     "daLoai": "Chú giải chi tiết 10.08 mục (A)(3) gọi đích danh Hạt cây thóc chim."
+    },
+    {
+     "bac": 6,
+     "chon": "100830",
+     "trich": "- Hạt cây thóc chim (họ lúa)",
+     "daLoai": "Dưới 1008 (1 gạch), khớp 100830; loại 100810 (kiều mạch), 10082 (kê), 100840–100890."
+    },
+    {
+     "bac": 8,
+     "chon": "10083000",
+     "trich": "- Hạt cây thóc chim (họ lúa)",
+     "daLoai": "Dưới 100830 chỉ có duy nhất mã 10083000."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng hạt, chưa xát vỏ hoặc chế biến cách khác"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

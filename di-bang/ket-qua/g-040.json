@@ -1,0 +1,501 @@
+{
+ "goi": "g-040",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2833:ct:8#magie sulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28332100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2833",
+     "trich": "Sulphat; phèn (alums); peroxosulphat (persulphat)",
+     "daLoai": "Magie sulphat nhân tạo thuộc nhóm 28.33 (loại trừ kieserite tự nhiên thuộc 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "283321",
+     "trich": "- - Của magiê",
+     "daLoai": "Trong nhánh '- Sulphat loại khác:', loại nhôm (2833.22), niken (2833.24), đồng (2833.25), bari (2833.27) và Loại khác (2833.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28332100",
+     "trich": "- - Của magiê",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2833.21."
+    }
+   ],
+   "giaDinh": [
+    "là magie sulphat nhân tạo (không phải khoáng kieserite tự nhiên thuộc 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2834:ct:11#kali nitrat (kno3) (cũng được gọi là sal",
+   "ketQua": "CHOT_8",
+   "ma": "28342100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Kali nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283421",
+     "trich": "- - Của kali",
+     "daLoai": "Trong nhánh '- Nitrat:' (loại 2834.10), loại '- - Loại khác:' (2834.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342100",
+     "trich": "- - Của kali",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2834.21."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2834:ct:12#bismut nitrat",
+   "ketQua": "CHOT_8",
+   "ma": "28342910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Bismut nitrat (trung tính hoặc bazơ) thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342910",
+     "trich": "- - - Của bismut",
+     "daLoai": "Loại '- - - Loại khác' (2834.29.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2834:ct:15#magie nitrat (mg(no3)2",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Magie nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2834:ct:16#canxi nitrat (ca(no3)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Canxi nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2834:ct:17#sắt iii nitrat (fe(no3)3",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Sắt III nitrat thuộc nhóm 28.34 (loại trừ axetonitrat thuộc Chương 29)."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2834:ct:18#coban nitrat (co(no3)2",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Coban nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2834:ct:19#niken nitrat (ni(no3)2",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Niken nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2834:ct:20#đồng ii nitrat (cu(no3)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Đồng II nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2834:ct:21#stronti nitrat (sr(no3)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Stronti nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2834:ct:22#cadimi nitrat (cd(no3)2",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Cadimi nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2834:ct:23#bari nitrat",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Bari nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2834:ct:25#chì nitrat (pb(no3)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28342990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Chì nitrat thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283429",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Nitrat:', loại '- - Của kali' (2834.21)."
+    },
+    {
+     "bac": 8,
+     "chon": "28342990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Loại '- - - Của bismut' (2834.29.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2834:ct:3#natri nitrit (nano2)",
+   "ketQua": "CHOT_8",
+   "ma": "28341000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Natri nitrit thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283410",
+     "trich": "- Nitrit",
+     "daLoai": "Loại '- Nitrat:' (2834.2)."
+    },
+    {
+     "bac": 8,
+     "chon": "28341000",
+     "trich": "- Nitrit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2834.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2834:ct:4#kali nitrit (kno2)",
+   "ketQua": "CHOT_8",
+   "ma": "28341000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Kali nitrit thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283410",
+     "trich": "- Nitrit",
+     "daLoai": "Loại '- Nitrat:' (2834.2)."
+    },
+    {
+     "bac": 8,
+     "chon": "28341000",
+     "trich": "- Nitrit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2834.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2834:ct:5#bari nitrit (ba(no2)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28341000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Bari nitrit thuộc nhóm 28.34."
+    },
+    {
+     "bac": 6,
+     "chon": "283410",
+     "trich": "- Nitrit",
+     "daLoai": "Loại '- Nitrat:' (2834.2)."
+    },
+    {
+     "bac": 8,
+     "chon": "28341000",
+     "trich": "- Nitrit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2834.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2834:ct:6#các nitrit khác",
+   "ketQua": "CHOT_8",
+   "ma": "28341000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2834",
+     "trich": "Nitrit; nitrat",
+     "daLoai": "Các nitrit khác (như amoni nitrit) thuộc nhóm 28.34 (loại trừ cobaltinitrite thuộc 28.42)."
+    },
+    {
+     "bac": 6,
+     "chon": "283410",
+     "trich": "- Nitrit",
+     "daLoai": "Loại '- Nitrat:' (2834.2)."
+    },
+    {
+     "bac": 8,
+     "chon": "28341000",
+     "trich": "- Nitrit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2834.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

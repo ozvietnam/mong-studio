@@ -1,0 +1,534 @@
+{
+ "goi": "g-004",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0504:ct:3#dạ múi khế (của bê, dê non, v",
+   "ketQua": "CHOT_8",
+   "ma": "05040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0504",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Chú giải chi tiết 05.04 mục (1) gọi đích danh Dạ múi khế (của bê, dê non, v.v...); loại trừ các sản phẩm chế biến hoặc bảo quản cách khác thuộc Chương 16."
+    },
+    {
+     "bac": 6,
+     "chon": "050400",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Dưới 0504 chỉ có một phân nhóm 6 số là 050400."
+    },
+    {
+     "bac": 8,
+     "chon": "05040000",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Dưới 050400 chỉ có duy nhất mã 05040000."
+    }
+   ],
+   "giaDinh": [
+    "tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói (chưa làm chín)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0504:ct:4#lòng và dạ cỏ",
+   "ketQua": "CHOT_8",
+   "ma": "05040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0504",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Chú giải chi tiết 05.04 mục (2) gọi đích danh Lòng và dạ cỏ (khi làm chín thuộc Chương 16)."
+    },
+    {
+     "bac": 6,
+     "chon": "050400",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Dưới 0504 chỉ có một phân nhóm 6 số là 050400."
+    },
+    {
+     "bac": 8,
+     "chon": "05040000",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Dưới 050400 chỉ có duy nhất mã 05040000."
+    }
+   ],
+   "giaDinh": [
+    "chưa làm chín; bảo quản theo cách của nhóm 05.04"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0504:ct:5#màng ruột già chưa được xử lý, bao phía ",
+   "ketQua": "CHOT_8",
+   "ma": "05040000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0504",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Chú giải chi tiết 05.04 mục (3) gọi đích danh Màng ruột già chưa được xử lý, bao phía ngoài ruột tịt (manh tràng) của bò hoặc của cừu."
+    },
+    {
+     "bac": 6,
+     "chon": "050400",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Dưới 0504 chỉ có một phân nhóm 6 số là 050400."
+    },
+    {
+     "bac": 8,
+     "chon": "05040000",
+     "trich": "Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+     "daLoai": "Dưới 050400 chỉ có duy nhất mã 05040000."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0505:ct:2#da và các bộ phận khác của chim và gia c",
+   "ketQua": "CHOT_8",
+   "ma": "05059090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0505",
+     "trich": "Da và các bộ phận khác của loài chim và gia cầm, có lông vũ hoặc lông tơ, lông vũ và các phần của lông vũ (đã hoặc chưa cắt tỉa) và lông tơ, mới chỉ được làm sạch, khử trùng hoặc xử lý để bảo quản; bột và phế liệu từ lông vũ hoặc các phần của lông vũ",
+     "daLoai": "Chú giải chi tiết 05.05 mục (1) gọi đích danh da và các bộ phận khác của chim và gia cầm có lông vũ hoặc lông tơ; chú giải chương 05.1(b) loại trừ da khác sang Chương 41 hoặc 43 nhưng giữ lại hàng thuộc 05.05."
+    },
+    {
+     "bac": 6,
+     "chon": "050590",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0505 (1 gạch), loại 050510 (- Lông vũ dùng để nhồi; lông tơ:)."
+    },
+    {
+     "bac": 8,
+     "chon": "05059090",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 050590 (2 gạch), loại 05059010 (- - Lông vũ của vịt, ngan)."
+    }
+   ],
+   "giaDinh": [
+    "chưa xử lý quá mức làm sạch, khử trùng hoặc bảo quản (nếu tẩy, nhuộm, gắn lại thuộc nhóm 67.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0507:ct:11#toàn phần hay một phần của mai",
+   "ketQua": "CHOT_8",
+   "ma": "05079020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0507",
+     "trich": "Ngà, mai động vật họ rùa, lược cá voi (phiến sừng hàm trên) và hàm răng lược cá voi, sừng, gạc, móng guốc, móng, vuốt và mỏ, chưa xử lý hoặc đã sơ chế nhưng chưa cắt thành hình; bột và phế liệu từ các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 05.07 mục (B)(1) gọi đích danh toàn phần hay một phần của mai (mai động vật họ rùa); loại trừ sản phẩm đã cắt thành hình chữ nhật/ống/đúc khuôn (nhóm 96.01)."
+    },
+    {
+     "bac": 6,
+     "chon": "050790",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0507 (1 gạch), loại 050710 (- Ngà; bột và phế liệu từ ngà)."
+    },
+    {
+     "bac": 8,
+     "chon": "05079020",
+     "trich": "- - Mai động vật họ rùa",
+     "daLoai": "Dưới 050790 (2 gạch), khớp 05079020; loại 05079090 (- - Loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "chưa xử lý hoặc mới sơ chế, chưa cắt thành hình"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0507:ct:4#ngà voi, sừng hà mã, sừng con moóc (hải ",
+   "ketQua": "CHOT_8",
+   "ma": "05071000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0507",
+     "trich": "Ngà, mai động vật họ rùa, lược cá voi (phiến sừng hàm trên) và hàm răng lược cá voi, sừng, gạc, móng guốc, móng, vuốt và mỏ, chưa xử lý hoặc đã sơ chế nhưng chưa cắt thành hình; bột và phế liệu từ các sản phẩm trên",
+     "daLoai": "Chú giải chương 05.3 và chú giải chi tiết 05.07 mục (A)(1) gọi đích danh các loại này là ngà."
+    },
+    {
+     "bac": 6,
+     "chon": "050710",
+     "trich": "- Ngà; bột và phế liệu từ ngà",
+     "daLoai": "Dưới 0507 (1 gạch), khớp 050710; loại 050790 (- Loại khác:)."
+    },
+    {
+     "bac": 8,
+     "chon": "05071000",
+     "trich": "- Ngà; bột và phế liệu từ ngà",
+     "daLoai": "Dưới 050710 chỉ có duy nhất mã 05071000."
+    }
+   ],
+   "giaDinh": [
+    "chưa xử lý hoặc mới sơ chế, chưa cắt thành hình"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0507:ct:5#sừng tê giác",
+   "ketQua": "CHOT_8",
+   "ma": "05071000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0507",
+     "trich": "Ngà, mai động vật họ rùa, lược cá voi (phiến sừng hàm trên) và hàm răng lược cá voi, sừng, gạc, móng guốc, móng, vuốt và mỏ, chưa xử lý hoặc đã sơ chế nhưng chưa cắt thành hình; bột và phế liệu từ các sản phẩm trên",
+     "daLoai": "Chú giải chương 05.3 và chú giải chi tiết 05.07 mục (A)(2) coi sừng tê giác là ngà."
+    },
+    {
+     "bac": 6,
+     "chon": "050710",
+     "trich": "- Ngà; bột và phế liệu từ ngà",
+     "daLoai": "Dưới 0507 (1 gạch), khớp 050710; loại 050790 (- Loại khác:)."
+    },
+    {
+     "bac": 8,
+     "chon": "05071000",
+     "trich": "- Ngà; bột và phế liệu từ ngà",
+     "daLoai": "Dưới 050710 chỉ có duy nhất mã 05071000."
+    }
+   ],
+   "giaDinh": [
+    "chưa xử lý hoặc mới sơ chế, chưa cắt thành hình"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0507:ct:6#răng của tất cả động vật trên cạn hoặc đ",
+   "ketQua": "CHOT_8",
+   "ma": "05071000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0507",
+     "trich": "Ngà, mai động vật họ rùa, lược cá voi (phiến sừng hàm trên) và hàm răng lược cá voi, sừng, gạc, móng guốc, móng, vuốt và mỏ, chưa xử lý hoặc đã sơ chế nhưng chưa cắt thành hình; bột và phế liệu từ các sản phẩm trên",
+     "daLoai": "Chú giải chương 05.3 và chú giải chi tiết 05.07 mục (A)(3) coi răng của các loài động vật là ngà."
+    },
+    {
+     "bac": 6,
+     "chon": "050710",
+     "trich": "- Ngà; bột và phế liệu từ ngà",
+     "daLoai": "Dưới 0507 (1 gạch), khớp 050710; loại 050790 (- Loại khác:)."
+    },
+    {
+     "bac": 8,
+     "chon": "05071000",
+     "trich": "- Ngà; bột và phế liệu từ ngà",
+     "daLoai": "Dưới 050710 chỉ có duy nhất mã 05071000."
+    }
+   ],
+   "giaDinh": [
+    "chưa xử lý hoặc mới sơ chế, chưa cắt thành hình"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0508:ct:4#san hô, chưa xử lý, hoặc chỉ loại bỏ lớp",
+   "ketQua": "CHOT_8",
+   "ma": "05080090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0508",
+     "trich": "San hô và các chất liệu tương tự, chưa xử lý hoặc đã sơ chế nhưng chưa gia công thêm; mai, vỏ động vật thân mềm, động vật giáp xác hoặc động vật da gai và mai mực, chưa xử lý hoặc đã sơ chế nhưng chưa cắt thành hình, bột và phế liệu từ các sản phẩm trên",
+     "daLoai": "Chú giải chi tiết 05.08 mục (1) gọi đích danh san hô, chưa xử lý, hoặc chỉ loại bỏ lớp vỏ cứng bên ngoài."
+    },
+    {
+     "bac": 6,
+     "chon": "050800",
+     "trich": "San hô và các chất liệu tương tự, chưa xử lý hoặc đã sơ chế nhưng chưa gia công thêm; mai, vỏ động vật thân mềm, động vật giáp xác hoặc động vật da gai và mai mực, chưa xử lý hoặc đã sơ chế nhưng chưa cắt thành hình, bột và phế liệu từ các sản phẩm trên",
+     "daLoai": "Dưới 0508 chỉ có một phân nhóm 6 số là 050800."
+    },
+    {
+     "bac": 8,
+     "chon": "05080090",
+     "trich": "- Loại khác",
+     "daLoai": "Dưới 050800 (1 gạch), loại 05080020 (- Mai, vỏ động vật thân mềm, động vật giáp xác hoặc động vật da gai)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0510:ct:8#mật, đã hoặc chưa làm khô (chất chiết từ",
+   "ketQua": "CHOT_8",
+   "ma": "05100000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0510",
+     "trich": "Long diên hương, hương hải ly, chất xạ hương (từ cầy hương và hươu xạ); côn trùng cánh cứng cantharides; mật, đã hoặc chưa được làm khô; các tuyến và các sản phẩm động vật khác dùng để điều chế dược phẩm, tươi, ướp lạnh, đông lạnh hoặc bảo quản tạm thời dưới hình thức khác",
+     "daLoai": "Chú giải chi tiết 05.10 mục (2) gọi đích danh mật, đã hoặc chưa làm khô (chất chiết từ mật thuộc nhóm 30.01)."
+    },
+    {
+     "bac": 6,
+     "chon": "051000",
+     "trich": "Long diên hương, hương hải ly, chất xạ hương (từ cầy hương và hươu xạ); côn trùng cánh cứng cantharides; mật, đã hoặc chưa được làm khô; các tuyến và các sản phẩm động vật khác dùng để điều chế dược phẩm, tươi, ướp lạnh, đông lạnh hoặc bảo quản tạm thời dưới hình thức khác",
+     "daLoai": "Dưới 0510 chỉ có một phân nhóm 6 số là 051000."
+    },
+    {
+     "bac": 8,
+     "chon": "05100000",
+     "trich": "Long diên hương, hương hải ly, chất xạ hương (từ cầy hương và hươu xạ); côn trùng cánh cứng cantharides; mật, đã hoặc chưa được làm khô; các tuyến và các sản phẩm động vật khác dùng để điều chế dược phẩm, tươi, ướp lạnh, đông lạnh hoặc bảo quản tạm thời dưới hình thức khác",
+     "daLoai": "Dưới 051000 chỉ có duy nhất mã 05100000."
+    }
+   ],
+   "giaDinh": [
+    "mật nguyên chất đã hoặc chưa làm khô, không phải chất chiết từ mật (nhóm 30.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0511:ct:10#trứng , sẹ và bọc trứng cá, không dùng l",
+   "ketQua": "DUNG_HOI",
+   "ma": "051191",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chi tiết 05.11 mục (5) gọi đích danh trứng, sẹ và bọc trứng cá, không dùng làm thực phẩm (loại trừ dùng làm thực phẩm thuộc Chương 3)."
+    },
+    {
+     "bac": 6,
+     "chon": "051191",
+     "trich": "- - Sản phẩm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác; động vật đã chết thuộc Chương 3:",
+     "daLoai": "Dưới 0511 (1 gạch), loại 051110 (tinh dịch họ trâu, bò), vào 05119 (- Loại khác:). Dưới 05119 (2 gạch), khớp 051191; loại 051199 (- - Loại khác:)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng này là sẹ và bọc trứng cá (0511.91.10) hay trứng cá không ở dạng bọc trứng (0511.91.90)?",
+   "thieu": "phân biệt sẹ/bọc trứng cá với trứng cá loại khác"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:0511:ct:2#tinh dịch của động vật",
+   "ketQua": "DUNG_HOI",
+   "ma": "0511",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chi tiết 05.11 mục (1) gọi đích danh tinh dịch của động vật."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Tinh dịch này của động vật họ trâu, bò (0511.10), động vật nuôi khác (0511.99.10) hay động vật hoang dã?",
+   "thieu": "loài động vật cho tinh dịch"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:0511:ct:25#trứng tằm",
+   "ketQua": "CHOT_8",
+   "ma": "05119920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chi tiết 05.11 mục (7) gọi đích danh trứng tằm."
+    },
+    {
+     "bac": 6,
+     "chon": "051199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Dưới 0511 (1 gạch), loại 051110 (tinh dịch họ trâu bò), vào 05119 (- Loại khác:). Dưới 05119 (2 gạch), loại 051191 (sản phẩm từ cá/thủy sinh)."
+    },
+    {
+     "bac": 8,
+     "chon": "05119920",
+     "trich": "- - - Trứng tằm",
+     "daLoai": "Dưới 051199 (3 gạch), khớp 05119920; loại 05119910 (tinh dịch động vật nuôi), 05119930 (bọt biển thiên nhiên), 05119990 (loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:0511:ct:26#trứng kiến",
+   "ketQua": "CHOT_8",
+   "ma": "05119990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chi tiết 05.11 mục (8) gọi đích danh trứng kiến; không thuộc Chương 4 vì không dùng làm thực phẩm."
+    },
+    {
+     "bac": 6,
+     "chon": "051199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Loại 051110 (tinh dịch họ trâu bò) và 051191 (sản phẩm từ cá/thủy sinh)."
+    },
+    {
+     "bac": 8,
+     "chon": "05119990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 051199 (3 gạch), loại 05119910 (tinh dịch động vật nuôi), 05119920 (trứng tằm), 05119930 (bọt biển thiên nhiên)."
+    }
+   ],
+   "giaDinh": [
+    "không thích hợp dùng làm thức ăn cho người (nếu ăn được thuộc Chương 4)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:0511:ct:28#mẩu vụn và phế liệu tương tự, của da và ",
+   "ketQua": "CHOT_8",
+   "ma": "05119990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chương 05.1(b) giữ lại các đầu mẩu và phế liệu tương tự từ da hoặc da sống thô thuộc nhóm 05.11; chú giải chi tiết 05.11 mục (10) gọi đích danh."
+    },
+    {
+     "bac": 6,
+     "chon": "051199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Loại 051110 (tinh dịch họ trâu bò) và 051191 (sản phẩm từ cá/thủy sinh)."
+    },
+    {
+     "bac": 8,
+     "chon": "05119990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 051199 (3 gạch), loại 05119910 (tinh dịch), 05119920 (trứng tằm), 05119930 (bọt biển thiên nhiên)."
+    }
+   ],
+   "giaDinh": [
+    "không phải da cá (0511.91.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:0511:ct:3#phôi động vật, ở dạng đông lạnh để cấy v",
+   "ketQua": "CHOT_8",
+   "ma": "05119990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chi tiết 05.11 mục (2) gọi đích danh phôi động vật, ở dạng đông lạnh để cấy vào một con vật cái khác."
+    },
+    {
+     "bac": 6,
+     "chon": "051199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Loại 051110 (tinh dịch họ trâu bò) và 051191 (sản phẩm từ cá/thủy sinh)."
+    },
+    {
+     "bac": 8,
+     "chon": "05119990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 051199 (3 gạch), loại 05119910 (tinh dịch), 05119920 (trứng tằm), 05119930 (bọt biển thiên nhiên)."
+    }
+   ],
+   "giaDinh": [
+    "phôi của động vật không phải loài cá/thủy sinh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:0511:ct:34#bọt biển thiên nhiên có nguồn gốc động v",
+   "ketQua": "CHOT_8",
+   "ma": "05119930",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chi tiết 05.11 mục (14) gọi đích danh bọt biển thiên nhiên có nguồn gốc động vật (khác với xơ mướp thực vật thuộc nhóm 14.04)."
+    },
+    {
+     "bac": 6,
+     "chon": "051199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Loại 051110 (tinh dịch họ trâu bò) và 051191 (sản phẩm từ cá/giáp xác/thân mềm/thủy sinh)."
+    },
+    {
+     "bac": 8,
+     "chon": "05119930",
+     "trich": "- - - Bọt biển thiên nhiên",
+     "daLoai": "Dưới 051199 (3 gạch), khớp 05119930; loại 05119910 (tinh dịch), 05119920 (trứng tằm), 05119990 (loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:0511:ct:4#tiết động vật, ở dạng lỏng hoặc khô, có ",
+   "ketQua": "CHOT_8",
+   "ma": "05119990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0511",
+     "trich": "Các sản phẩm động vật khác chưa được chi tiết hoặc ghi ở nơi khác; động vật chết thuộc Chương 1 hoặc Chương 3, không thích hợp sử dụng cho người",
+     "daLoai": "Chú giải chương 05.1(a) giữ lại tiết động vật ở dạng lỏng hoặc khô; chú giải chi tiết 05.11 mục (3) gọi đích danh (loại trừ tiết điều chế dùng chữa/phòng/chẩn đoán bệnh thuộc nhóm 30.02)."
+    },
+    {
+     "bac": 6,
+     "chon": "051199",
+     "trich": "- - Loại khác:",
+     "daLoai": "Loại 051110 (tinh dịch họ trâu bò) và 051191 (sản phẩm từ cá/thủy sinh)."
+    },
+    {
+     "bac": 8,
+     "chon": "05119990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 051199 (3 gạch), loại 05119910 (tinh dịch), 05119920 (trứng tằm), 05119930 (bọt biển thiên nhiên)."
+    }
+   ],
+   "giaDinh": [
+    "tiết của động vật không phải cá/thủy sinh; chưa điều chế dùng chữa bệnh, phòng bệnh hoặc chẩn đoán bệnh (nhóm 30.02)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

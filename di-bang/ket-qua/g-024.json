@@ -1,0 +1,291 @@
+{
+ "goi": "g-024",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2208:ct:14#rượu mùi ratafia",
+   "ketQua": "DUNG_HOI",
+   "ma": "220870",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(8) Rượu mùi ratafia. Đây là các loại rượu mùi thu được từ các loại nước ép quả; chúng thường được pha thêm một lượng nhỏ các chất thơm",
+     "daLoai": "22.06 (đồ uống lên men từ nước ép quả chưa qua pha cồn/chưng cất)"
+    },
+    {
+     "bac": 6,
+     "chon": "220870",
+     "trich": "220870     - Rượu mùi:",
+     "daLoai": "2208.20 (brandy/nho), 2208.30 (whisky), 2208.40 (rum), 2208.50 (gin/Geneva), 2208.60 (vodka), 2208.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Rượu mùi ratafia có nồng độ cồn không quá 57% tính theo thể tích (2208.70.10) hay trên 57% (2208.70.90)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (trên hay không quá 57%)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2208:ct:17#rượu arrack, rượu mạnh thu được từ gạo h",
+   "ketQua": "DUNG_HOI",
+   "ma": "220890",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(11) Rượu arrack, rượu mạnh thu được từ gạo hoặc từ rượu vang cọ.",
+     "daLoai": "22.06 (rượu sa kê, rượu gạo, vang cọ lên men chưa chưng cất)"
+    },
+    {
+     "bac": 6,
+     "chon": "220890",
+     "trich": "220890     - Loại khác:",
+     "daLoai": "2208.20 (brandy), 2208.30 (whisky), 2208.40 (rum từ mía đường), 2208.50 (gin), 2208.60 (vodka), 2208.70 (rượu mùi)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Rượu arrack có nồng độ cồn không quá 40% tính theo thể tích (2208.90.50) hay trên 40% tính theo thể tích (2208.90.60)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (không quá 40% hay trên 40%)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2208:ct:18#rượu mạnh thu được từ việc chưng cất nướ",
+   "ketQua": "DUNG_HOI",
+   "ma": "220890",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(12) Rượu mạnh thu được từ việc chưng cất nước ép quả minh quyết đã lên men.",
+     "daLoai": "22.07 (đã biến tính hoặc cồn etylic từ 80% trở lên)"
+    },
+    {
+     "bac": 6,
+     "chon": "220890",
+     "trich": "220890     - Loại khác:",
+     "daLoai": "2208.20 (brandy), 2208.30 (whisky), 2208.40 (rum), 2208.50 (gin), 2208.60 (vodka), 2208.70 (rượu mùi)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Rượu mạnh từ quả minh quyết có nồng độ cồn không quá 1,14% tính theo thể tích (2208.90.91) hay trên 1,14% (2208.90.99)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (không quá 1,14% hay trên 1,14%)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2208:ct:19#các loại rượu khai vị có chứa cồn (rượu ",
+   "ketQua": "DUNG_HOI",
+   "ma": "220890",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(13) Các loại rượu khai vị có chứa cồn (rượu absinth (ngải đắng), rượu đắng...) trừ các loại có thành phần cơ bản là rượu vang từ nho tươi được phân loại vào nhóm 22.05.",
+     "daLoai": "22.05 (rượu khai vị gốc rượu vang nho tươi)"
+    },
+    {
+     "bac": 6,
+     "chon": "220890",
+     "trich": "220890     - Loại khác:",
+     "daLoai": "2208.20 (brandy), 2208.30 (whisky), 2208.40 (rum), 2208.50 (gin), 2208.60 (vodka), 2208.70 (rượu mùi)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm là rượu đắng và các loại đồ uống tương tự (2208.90.70 nếu <=57% hoặc 2208.90.80 nếu >57%) hay là rượu khai vị loại khác như absinth (2208.90.91 nếu <=1,14% hoặc 2208.90.99 nếu >1,14%)?",
+   "thieu": "Chủng loại rượu khai vị cụ thể (rượu đắng hay loại khác) và nồng độ cồn tính theo thể tích"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2208:ct:20#nước chanh có cồn (không phải dược phẩm)",
+   "ketQua": "DUNG_HOI",
+   "ma": "220890",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(14) Nước chanh có cồn (không phải dược phẩm).",
+     "daLoai": "22.02 (không cồn <=0,5%), 22.06 (hỗn hợp nước chanh với bia/vang đã lên men), 30.03/30.04 (dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "220890",
+     "trich": "220890     - Loại khác:",
+     "daLoai": "2208.20 (brandy), 2208.30 (whisky), 2208.40 (rum), 2208.50 (gin), 2208.60 (vodka), 2208.70 (rượu mùi)"
+    }
+   ],
+   "giaDinh": [
+    "nồng độ cồn trên 0,5% theo thể tích và không phải hỗn hợp với đồ uống lên men thuộc 22.06"
+   ],
+   "cauHoi": "Nước chanh có cồn có nồng độ cồn không quá 1,14% tính theo thể tích (2208.90.91) hay trên 1,14% (2208.90.99)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (không quá 1,14% hay trên 1,14%)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2208:ct:24#rượu mạnh thu được từ chưng cất mật củ c",
+   "ketQua": "DUNG_HOI",
+   "ma": "220890",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2208",
+     "trich": "(18) Rượu mạnh thu được từ chưng cất mật củ cải đường lên men.",
+     "daLoai": "22.07 (đã biến tính hoặc cồn etylic từ 80% trở lên)"
+    },
+    {
+     "bac": 6,
+     "chon": "220890",
+     "trich": "220890     - Loại khác:",
+     "daLoai": "2208.20 (brandy), 2208.30 (whisky), 2208.40 (rum từ mía đường), 2208.50 (gin), 2208.60 (vodka), 2208.70 (rượu mùi)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Rượu mạnh từ mật củ cải đường có nồng độ cồn không quá 1,14% tính theo thể tích (2208.90.91) hay trên 1,14% (2208.90.99)?",
+   "thieu": "Nồng độ cồn tính theo thể tích (không quá 1,14% hay trên 1,14%)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2209:ct:4#giấm làm từ rượu vang",
+   "ketQua": "CHOT_8",
+   "ma": "22090000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2209",
+     "trich": "(1) Giấm làm từ rượu vang.",
+     "daLoai": "30.03/30.04 (dược phẩm), 33.04 (giấm dùng trong vệ sinh)"
+    },
+    {
+     "bac": 6,
+     "chon": "220900",
+     "trich": "220900     Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22090000",
+     "trich": "22090000   Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2209:ct:5#giấm làm từ bia hoặc từ malt",
+   "ketQua": "CHOT_8",
+   "ma": "22090000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2209",
+     "trich": "(2) Giấm làm từ bia hoặc từ malt;",
+     "daLoai": "30.03/30.04 (dược phẩm), 33.04 (giấm dùng trong vệ sinh)"
+    },
+    {
+     "bac": 6,
+     "chon": "220900",
+     "trich": "220900     Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22090000",
+     "trich": "22090000   Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2209:ct:5#giấm làm từ vang táo, vang lê hoặc từ cá",
+   "ketQua": "CHOT_8",
+   "ma": "22090000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2209",
+     "trich": "giấm làm từ vang táo, vang lê hoặc từ các loại quả đã lên men khác.",
+     "daLoai": "30.03/30.04 (dược phẩm), 33.04 (giấm dùng trong vệ sinh)"
+    },
+    {
+     "bac": 6,
+     "chon": "220900",
+     "trich": "220900     Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22090000",
+     "trich": "22090000   Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2209:ct:6#giấm làm từ rượu mạnh, không có màu ở tr",
+   "ketQua": "CHOT_8",
+   "ma": "22090000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2209",
+     "trich": "(3) Giấm làm từ rượu mạnh, không có màu ở trạng thái tự nhiên.",
+     "daLoai": "30.03/30.04 (dược phẩm), 33.04 (giấm dùng trong vệ sinh)"
+    },
+    {
+     "bac": 6,
+     "chon": "220900",
+     "trich": "220900     Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22090000",
+     "trich": "22090000   Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2209:ct:7#giấm làm từ các loại hạt ngũ cốc, mật, k",
+   "ketQua": "CHOT_8",
+   "ma": "22090000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2209",
+     "trich": "(4) Giấm làm từ các loại hạt ngũ cốc, mật, khoai tây đã thuỷ phân, lactoserum,....",
+     "daLoai": "30.03/30.04 (dược phẩm), 33.04 (giấm dùng trong vệ sinh)"
+    },
+    {
+     "bac": 6,
+     "chon": "220900",
+     "trich": "220900     Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "22090000",
+     "trich": "22090000   Giấm và chất thay thế giấm làm từ axit axetic",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

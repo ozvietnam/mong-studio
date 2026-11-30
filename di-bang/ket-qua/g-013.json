@@ -1,0 +1,219 @@
+{
+ "goi": "g-013",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1302:ct:22#chiết xuất nước thu được từ lõi cây cass",
+   "ketQua": "CHOT_8",
+   "ma": "13021990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(15) Chiết xuất nước thu được từ lõi cây cassia. Tuy nhiên, quả và lõi cây cassia bị loại trừ (nhóm 12.11).",
+     "daLoai": "12.11 (quả và lõi cây cassia), 30.03/30.04 (dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021990",
+     "trich": "13021990   - - - Loại khác",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.40 (hoa cúc/chứa rotenone), 1302.19.50 (sơn mài)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha chế hoặc đóng gói bán lẻ để làm thuốc (30.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1302:ct:23#gôm \"kino\", một loại nhựa cô đặc của một",
+   "ketQua": "CHOT_8",
+   "ma": "13021990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(16) Gôm \"Kino\", một loại nhựa cô đặc của một số cây nhiệt đới được dùng làm thuốc và thuộc da.",
+     "daLoai": "32.01 (chiết xuất tanin), 30.03/30.04 (thuốc đóng gói bán lẻ/liều lượng)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021990",
+     "trich": "13021990   - - - Loại khác",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.40 (hoa cúc/chứa rotenone), 1302.19.50 (sơn mài)"
+    }
+   ],
+   "giaDinh": [
+    "chưa đóng gói thành liều lượng hay bán lẻ làm thuốc (30.04), không phải chiết xuất tanin 32.01"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1302:ct:25#nhựa đu đủ (papaw), đã hoặc chưa làm khô",
+   "ketQua": "CHOT_8",
+   "ma": "13021990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(18) Nhựa đu đủ (papaw), đã hoặc chưa làm khô, nhưng chưa được tinh chế thành enzym đu đủ.",
+     "daLoai": "35.07 (papain - enzym đu đủ đã tinh chế)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021990",
+     "trich": "13021990   - - - Loại khác",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.40 (hoa cúc/chứa rotenone), 1302.19.50 (sơn mài)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1302:ct:27#chiết xuất từ vỏ hạt điều",
+   "ketQua": "CHOT_8",
+   "ma": "13021990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(20) Chiết xuất từ vỏ hạt điều. Tuy nhiên, nhóm này không bao gồm chất polymer của chiết xuất dung dịch của vỏ hạt điều (thường thuộc nhóm 39.11).",
+     "daLoai": "39.11 (chất polymer của chiết xuất dung dịch của vỏ hạt điều)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021990",
+     "trich": "13021990   - - - Loại khác",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.40 (hoa cúc/chứa rotenone), 1302.19.50 (sơn mài)"
+    }
+   ],
+   "giaDinh": [
+    "không phải chất polymer của chiết xuất dung dịch của vỏ hạt điều (39.11)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1302:ct:62#bột lá mầm từ hạt me (tamarindus indica)",
+   "ketQua": "CHOT_8",
+   "ma": "13023990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(5) Bột lá mầm từ hạt me (tamarindus indica). Bột này được phân loại trong nhóm này cả trong trường hợp được cải biến qua xử lý bằng nhiệt hoặc hoá chất.",
+     "daLoai": "12.12 (rong biển và tảo khác), 39.13 (axit alginic và muối alginate)"
+    },
+    {
+     "bac": 6,
+     "chon": "130239",
+     "trich": "130239     - - Loại khác:",
+     "daLoai": "1302.31 (- - Thạch rau câu (agar-agar)), 1302.32 (- - Chất nhầy... từ quả minh quyết, hạt minh quyết hoặc hạt guar); 1302.1 (- Nhựa và các chất chiết xuất...), 1302.20 (- Chất pectic...)"
+    },
+    {
+     "bac": 8,
+     "chon": "13023990",
+     "trich": "13023990   - - - Loại khác",
+     "daLoai": "1302.39.1 (- - - Làm từ tảo carrageen (carrageenan))"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1302:ct:7#chiết xuất từ hublong (hoa bia)",
+   "ketQua": "CHOT_8",
+   "ma": "13021300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(3) Chiết xuất từ hublong (hoa bia).",
+     "daLoai": "33.01 (tinh dầu, chất tựa nhựa, nhựa dầu đã chiết)"
+    },
+    {
+     "bac": 6,
+     "chon": "130213",
+     "trich": "130213     - - Từ hoa bia (hublong)",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.14 (cây ma hoàng), 1302.19 (loại khác); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021300",
+     "trich": "13021300   - - Từ hoa bia (hublong)",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "là chiết xuất thực vật thuộc 13.02, không phải tinh dầu hay nhựa dầu đã chiết thuộc 33.01"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1302:ct:9#chiết xuất từ rễ cây có chứa chất roteno",
+   "ketQua": "CHOT_8",
+   "ma": "13021940",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1302",
+     "trich": "(5) Chiết xuất từ rễ cây có chứa chất rotenone (dây mật, cubé, timbo, barbasco,...)",
+     "daLoai": "38.08 (chế phẩm thuốc trừ sâu đã pha loãng hoặc thêm chất phụ trợ)"
+    },
+    {
+     "bac": 6,
+     "chon": "130219",
+     "trich": "130219     - - Loại khác:",
+     "daLoai": "1302.11 (thuốc phiện), 1302.12 (cam thảo), 1302.13 (hoa bia), 1302.14 (ma hoàng); 1302.20, 1302.3"
+    },
+    {
+     "bac": 8,
+     "chon": "13021940",
+     "trich": "13021940   - - - Nhựa và các chiết xuất thực vật từ hoa cúc hoặc rễ cây có chứa rotenone",
+     "daLoai": "1302.19.20 (gai dầu), 1302.19.50 (sơn mài), 1302.19.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha chế thành chế phẩm thuốc trừ sâu thuộc 38.08"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

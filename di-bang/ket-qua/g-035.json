@@ -1,0 +1,751 @@
+{
+ "goi": "g-035",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2824:ct:1#chì oxit (chì monoxit, dạng màu đỏ - lit",
+   "ketQua": "CHOT_8",
+   "ma": "28241000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2824",
+     "trich": "Chì oxit; chì đỏ và chì da cam",
+     "daLoai": "Chì monoxit (litharge, massicot) thuộc nhóm 28.24."
+    },
+    {
+     "bac": 6,
+     "chon": "282410",
+     "trich": "- Chì monoxit (litharge, maxicot)",
+     "daLoai": "Loại '- Loại khác' (2824.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28241000",
+     "trich": "- Chì monoxit (litharge, maxicot)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2824.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2824:ct:2#trilead tetraoxit (oxit saline chì, chì ",
+   "ketQua": "CHOT_8",
+   "ma": "28249000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2824",
+     "trich": "Chì oxit; chì đỏ và chì da cam",
+     "daLoai": "Trilead tetraoxit (chì đỏ, minium) thuộc nhóm 28.24."
+    },
+    {
+     "bac": 6,
+     "chon": "282490",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Chì monoxit (litharge, maxicot)' (2824.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28249000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2824.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2824:ct:3#chì dioxit (oxit chì màu xám, anhydrit c",
+   "ketQua": "CHOT_8",
+   "ma": "28249000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2824",
+     "trich": "Chì oxit; chì đỏ và chì da cam",
+     "daLoai": "Chì dioxit (PbO2) thuộc nhóm 28.24."
+    },
+    {
+     "bac": 6,
+     "chon": "282490",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Chì monoxit (litharge, maxicot)' (2824.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28249000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2824.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2825:ct:13#hydroxit và oxit liti",
+   "ketQua": "CHOT_8",
+   "ma": "28252000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit liti thuộc nhóm 28.25."
+    },
+    {
+     "bac": 6,
+     "chon": "282520",
+     "trich": "- Hydroxit và oxit liti",
+     "daLoai": "Loại hydrazin/hydroxilamin (2825.10), vanadi (2825.30), niken (2825.40), đồng (2825.50), germani/zircon (2825.60), molipden (2825.70), antimon (2825.80) và Loại khác (2825.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28252000",
+     "trich": "- Hydroxit và oxit liti",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2825:ct:14#hydroxit và oxit vanadi",
+   "ketQua": "CHOT_8",
+   "ma": "28253000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit vanadi thuộc nhóm 28.25."
+    },
+    {
+     "bac": 6,
+     "chon": "282530",
+     "trich": "- Hydroxit và oxit vanađi",
+     "daLoai": "Loại 2825.10, 2825.20 và 2825.40 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28253000",
+     "trich": "- Hydroxit và oxit vanađi",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2825:ct:16#hydroxit và oxit niken",
+   "ketQua": "CHOT_8",
+   "ma": "28254000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit niken tinh khiết thuộc nhóm 28.25 (loại trừ oxit niken tự nhiên thuộc 25.30 và oxit niken không tinh khiết thuộc 75.01)."
+    },
+    {
+     "bac": 6,
+     "chon": "282540",
+     "trich": "- Hydroxit và oxit niken",
+     "daLoai": "Loại 2825.10 đến 2825.30 và 2825.50 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28254000",
+     "trich": "- Hydroxit và oxit niken",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.40."
+    }
+   ],
+   "giaDinh": [
+    "tinh khiết, không phải khoáng bunsenite tự nhiên hay oxit niken thiêu kết không tinh khiết"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2825:ct:23#hydroxit và oxit đồng",
+   "ketQua": "CHOT_8",
+   "ma": "28255000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit đồng nhân tạo thuộc nhóm 28.25 (loại trừ cuprite và tenorite tự nhiên thuộc 26.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "282550",
+     "trich": "- Hydroxit và oxit đồng",
+     "daLoai": "Loại 2825.10 đến 2825.40 và 2825.60 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28255000",
+     "trich": "- Hydroxit và oxit đồng",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.50."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo (không phải quặng cuprite hay tenorite tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2825:ct:28#germani oxit",
+   "ketQua": "CHOT_8",
+   "ma": "28256000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Germani oxit thuộc nhóm 28.25."
+    },
+    {
+     "bac": 6,
+     "chon": "282560",
+     "trich": "- Germani oxit và zircon dioxit",
+     "daLoai": "Loại 2825.10 đến 2825.50 và 2825.70 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28256000",
+     "trich": "- Germani oxit và zircon dioxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.60."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2825:ct:29#hydroxit và oxit molipden",
+   "ketQua": "CHOT_8",
+   "ma": "28257000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit molipden thuộc nhóm 28.25."
+    },
+    {
+     "bac": 6,
+     "chon": "282570",
+     "trich": "- Hydroxit và oxit molipđen",
+     "daLoai": "Loại 2825.10 đến 2825.60 và 2825.80, 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28257000",
+     "trich": "- Hydroxit và oxit molipđen",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.70."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng hóa chất riêng biệt (không phải hỗn hợp bột màu thuộc Chương 32)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2825:ct:32#antimon oxit",
+   "ketQua": "CHOT_8",
+   "ma": "28258000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Antimon oxit nhân tạo thuộc nhóm 28.25 (loại trừ quặng tự nhiên thuộc 26.17 và hỗn hợp bột màu thuộc Chương 32)."
+    },
+    {
+     "bac": 6,
+     "chon": "282580",
+     "trich": "- Antimon oxit",
+     "daLoai": "Loại 2825.10 đến 2825.70 và 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28258000",
+     "trich": "- Antimon oxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.80."
+    }
+   ],
+   "giaDinh": [
+    "là oxit nhân tạo tinh khiết (không phải quặng tự nhiên hay hỗn hợp với kẽm oxit)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2825:ct:37#hydroxit và oxit beri",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit beri thuộc nhóm 28.25."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2825:ct:40#canxi oxit, hydroxit và peroxit",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Canxi oxit và hydroxit tinh khiết, vôi nung chảy và canxi peroxit thuộc nhóm 28.25 (loại trừ vôi sống và vôi tôi thương phẩm thuộc 25.22)."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [
+    "oxit và hydroxit ở trạng thái tinh khiết (không phải vôi sống/vôi tôi thuộc 25.22)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2825:ct:44#mangan hydroxit",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Mangan hydroxit nhân tạo thuộc nhóm 28.25 (loại trừ mangan hydroxit tự nhiên manganite thuộc 26.02 và mangan oxit không ngậm nước thuộc 28.20)."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [
+    "là mangan hydroxit nhân tạo"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2825:ct:49#zircon dioxit (zirconia) (zro2), không n",
+   "ketQua": "CHOT_8",
+   "ma": "28256000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Zircon dioxit nhân tạo thuộc nhóm 28.25 (loại trừ oxit zircon tự nhiên badeleit thuộc 26.15 và zircon silicat thuộc 26.15 hoặc 71.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "282560",
+     "trich": "- Germani oxit và zircon dioxit",
+     "daLoai": "Loại 2825.10 đến 2825.50 và 2825.70 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28256000",
+     "trich": "- Germani oxit và zircon dioxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.60."
+    }
+   ],
+   "giaDinh": [
+    "là zircon dioxit nhân tạo"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2825:ct:5#hydrazin và các muối vô cơ của nó",
+   "ketQua": "CHOT_8",
+   "ma": "28251000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydrazin và các muối vô cơ của nó thuộc nhóm 28.25 (loại trừ dẫn xuất hữu cơ thuộc 29.28)."
+    },
+    {
+     "bac": 6,
+     "chon": "282510",
+     "trich": "- Hydrazin và hydroxilamin và các muối vô cơ của chúng",
+     "daLoai": "Loại 2825.20 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28251000",
+     "trich": "- Hydrazin và hydroxilamin và các muối vô cơ của chúng",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2825:ct:52#hydroxit và oxit cadimi",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit cadimi thuộc nhóm 28.25."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2825:ct:55#hydroxit và oxit thiếc",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit thiếc nhân tạo thuộc nhóm 28.25 (loại trừ quặng cassiterite thuộc 26.09 và xỉ thiếc thuộc 26.20)."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo tinh khiết (không phải quặng cassiterite hay xỉ thiếc)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2825:ct:66#hydroxit và oxit vonfram",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit vonfram nhân tạo thuộc nhóm 28.25 (loại trừ oxit vonfram tự nhiên tungstite thuộc 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo (không phải tungstite tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2825:ct:69#hydroxit và oxit bismut",
+   "ketQua": "CHOT_8",
+   "ma": "28259000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxit và oxit bismut nhân tạo thuộc nhóm 28.25 (loại trừ quặng ochre bismut tự nhiên thuộc 26.17)."
+    },
+    {
+     "bac": 6,
+     "chon": "282590",
+     "trich": "- Loại khác",
+     "daLoai": "Loại 2825.10 đến 2825.80."
+    },
+    {
+     "bac": 8,
+     "chon": "28259000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.90."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo (không phải quặng ochre bismut tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2825:ct:9#hydroxilamin và muối vô cơ của nó",
+   "ketQua": "CHOT_8",
+   "ma": "28251000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2825",
+     "trich": "Hydrazin và hydroxilamin và các muối vô cơ của chúng; các loại bazơ vô cơ khác; các oxit, hydroxit và peroxit kim loại khác",
+     "daLoai": "Hydroxilamin và các muối vô cơ của nó thuộc nhóm 28.25 (loại trừ dẫn xuất hữu cơ thuộc 29.28)."
+    },
+    {
+     "bac": 6,
+     "chon": "282510",
+     "trich": "- Hydrazin và hydroxilamin và các muối vô cơ của chúng",
+     "daLoai": "Loại 2825.20 đến 2825.90."
+    },
+    {
+     "bac": 8,
+     "chon": "28251000",
+     "trich": "- Hydrazin và hydroxilamin và các muối vô cơ của chúng",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2825.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2826:ct:10#kẽm florua (znf2)",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Kẽm florua là muối florua kim loại thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:' (loại 2826.30 và 2826.90), không phải florua của nhôm (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2826:ct:11#antimon florua",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Antimon florua (SbF3, SbF5) là muối florua kim loại thuộc nhóm 28.26 (antimon được xếp là kim loại)."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:', không phải florua của nhôm (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2826:ct:12#bari florua (baf2)",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Bari florua là muối florua kim loại thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:', không phải florua của nhôm (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2826:ct:16#dinatri hexaflorosilicat (natri florosil",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Dinatri hexaflorosilicat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên không phải '- Florua:' (2826.1) hay '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2826:ct:17#dikali hexaflorosilicat (kali florosilic",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Dikali hexaflorosilicat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên không phải '- Florua:' (2826.1) hay '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

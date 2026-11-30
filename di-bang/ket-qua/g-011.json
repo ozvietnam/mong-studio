@@ -1,0 +1,45 @@
+{
+ "goi": "g-011",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1104:ct:4#yến mạch, kiều mạch và kê đã được xay bỏ",
+   "ketQua": "DUNG_HOI",
+   "ma": "1104",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1104",
+     "trich": "11.04  Hạt ngũ cốc được chế biến theo cách khác (ví dụ, xát vỏ, xay, vỡ mảnh, nghiền vụn, cắt lát hoặc nghiền thô), trừ gạo thuộc nhóm 10.06; mầm ngũ cốc, nguyên dạng, xay, vỡ mảnh hoặc nghiền",
+     "daLoai": "11.01 (bột mì/meslin), 11.02 (bột ngũ cốc khác), 11.03 (dạng tấm, bột thô, viên), 10.04 (hạt yến mạch tự nhiên không vỏ trấu chưa chế biến trừ đập/sàng sẩy), 10.06 (gạo), 19.04 (ngũ cốc nấu chín sẵn ăn)"
+    }
+   ],
+   "giaDinh": [
+    "đã xay bỏ vỏ ngoài (không phải yến mạch tự nhiên không vỏ trấu chỉ đập/sàng sẩy thuộc 10.04)",
+    "chưa xay thành bột (11.02) hay tấm/bột thô/viên (11.03)"
+   ],
+   "cauHoi": "Hạt ngũ cốc đã xay bỏ vỏ ngoài nhưng còn vỏ lụa là loại ngũ cốc nào: yến mạch (1104.22) hay kiều mạch/kê (1104.29)?",
+   "thieu": "Chủng loại ngũ cốc cụ thể (yến mạch, kiều mạch hay kê)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1104:ct:7#hai đầu được làm khá tròn",
+   "ketQua": "DUNG_HOI",
+   "ma": "1104",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1104",
+     "trich": "(4) Hạt xát tròn (chủ yếu là của lúa đại mạch), tức là, loại hạt đã được xay và xát gần như hết vỏ lụa; hai đầu được làm khá tròn.",
+     "daLoai": "11.01/11.02 (bột), 11.03 (tấm/bột thô/viên), 10.06 (gạo), 23.02 (phế liệu)"
+    }
+   ],
+   "giaDinh": [
+    "là hạt ngũ cốc đã xát tròn (chủ yếu lúa đại mạch, nhưng không loại trừ ngũ cốc khác)"
+   ],
+   "cauHoi": "Hạt xát tròn này làm từ loại ngũ cốc nào (lúa đại mạch/lúa mạch thuộc 1104.29.20, yến mạch thuộc 1104.22.00, ngô thuộc 1104.23.00, hay ngũ cốc khác thuộc 1104.29.90)?",
+   "thieu": "Chủng loại hạt ngũ cốc cụ thể để chọn phân nhóm 6 số (1104.22, 1104.23 hay 1104.29)"
+  }
+ ]
+}

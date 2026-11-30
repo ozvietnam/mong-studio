@@ -1,0 +1,120 @@
+{
+ "goi": "g-002",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0304:ct:2#phi-lê cá",
+   "ketQua": "DUNG_HOI",
+   "ma": "0304",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0304",
+     "trich": "Phi-lê cá và các loại thịt cá khác (đã hoặc chưa xay, nghiền, băm), tươi, ướp lạnh hoặc đông lạnh",
+     "daLoai": "Chú giải chi tiết 03.04 mục (1) gọi đích danh Phi-lê cá; loại 03.02/03.03 (trừ phi-lê thuộc 03.04) và 03.05 (phi-lê khô/muối/hun khói)."
+    }
+   ],
+   "giaDinh": [
+    "tươi, ướp lạnh hoặc đông lạnh; chưa làm chín, chưa bao bột hoặc vụn bánh mì"
+   ],
+   "cauHoi": "Phi-lê cá này thuộc loài cá nào và ở trạng thái tươi/ướp lạnh hay đông lạnh?",
+   "thieu": "loài cá và trạng thái bảo quản (tươi/ướp lạnh hay đông lạnh)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0305:ct:2#đã được làm khô",
+   "ketQua": "DUNG_HOI",
+   "ma": "0305",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0305",
+     "trich": "Cá, làm khô, muối hoặc ngâm nước muối; cá hun khói, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói",
+     "daLoai": "Chú giải chi tiết 03.05 mục (1) gọi đích danh cá và phụ phẩm ăn được của cá đã được làm khô; loại 03.01–03.04 (sống, tươi, ướp lạnh, đông lạnh) và 03.09 (bột/viên)."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp làm thức ăn cho người, không ở dạng bột/viên (nhóm 03.09)"
+   ],
+   "cauHoi": "Cá làm khô này là gan/sẹ/bọc trứng (0305.20), phi-lê (0305.3), cá nguyên con/cắt khúc (0305.5) hay phụ phẩm như vây/đầu/đuôi/bong bóng (0305.7), và thuộc loài cá nào?",
+   "thieu": "dạng sản phẩm và loài cá"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0305:ct:3#hoặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "0305",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0305",
+     "trich": "Cá, làm khô, muối hoặc ngâm nước muối; cá hun khói, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói",
+     "daLoai": "Chú giải chi tiết 03.05 mục (2) nêu cá và phụ phẩm ăn được đã được muối hoặc ngâm nước muối; loại 03.01–03.04 và 03.09."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp làm thức ăn cho người, không ở dạng bột/viên (nhóm 03.09)"
+   ],
+   "cauHoi": "Sản phẩm cá muối/ngâm nước muối này là gan/sẹ/bọc trứng (0305.20), phi-lê (0305.3), cá nguyên con/cắt khúc (0305.6) hay phụ phẩm ăn được (0305.7), và thuộc loài cá nào?",
+   "thieu": "dạng sản phẩm và loài cá"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0305:ct:3#đã được muối hoặc ngâm nước muối",
+   "ketQua": "DUNG_HOI",
+   "ma": "0305",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0305",
+     "trich": "Cá, làm khô, muối hoặc ngâm nước muối; cá hun khói, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói",
+     "daLoai": "Chú giải chi tiết 03.05 mục (2) gọi đích danh đã được muối hoặc ngâm nước muối; loại 03.01–03.04 và 03.09."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp làm thức ăn cho người, không ở dạng bột/viên (nhóm 03.09)"
+   ],
+   "cauHoi": "Sản phẩm cá đã được muối hoặc ngâm nước muối này là gan/sẹ/bọc trứng (0305.20), phi-lê (0305.3), cá nguyên con/cắt khúc (0305.6) hay phụ phẩm ăn được (0305.7), và thuộc loài cá nào?",
+   "thieu": "dạng sản phẩm và loài cá"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0305:ct:4#đã được hun khói",
+   "ketQua": "DUNG_HOI",
+   "ma": "0305",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0305",
+     "trich": "Cá, làm khô, muối hoặc ngâm nước muối; cá hun khói, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói",
+     "daLoai": "Chú giải chi tiết 03.05 mục (3) gọi đích danh đã được hun khói; loại 03.01–03.04 và 03.09."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp làm thức ăn cho người, không ở dạng bột/viên (nhóm 03.09)"
+   ],
+   "cauHoi": "Sản phẩm cá hun khói này là gan/sẹ/bọc trứng (0305.20), cá/phi-lê cá hun khói (0305.4) hay phụ phẩm ăn được (0305.7), và thuộc loài cá nào?",
+   "thieu": "dạng sản phẩm và loài cá"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0306:ct:4#chúng cũng có thể được ướp lạnh, đông lạ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0306",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0306",
+     "trich": "Động vật giáp xác, đã hoặc chưa bóc mai, vỏ, sống, tươi, ướp lạnh, đông lạnh, khô, muối hoặc ngâm nước muối; động vật giáp xác hun khói, đã hoặc chưa bóc mai, vỏ, đã hoặc chưa làm chín trước hoặc trong quá trình hun khói; động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước, đã hoặc chưa ướp lạnh, đông lạnh, khô, muối, hoặc ngâm nước muối",
+     "daLoai": "Chú giải chi tiết 03.06 mục (3) mô tả động vật giáp xác chưa bóc mai, vỏ đã hấp/luộc chín trong nước và được ướp lạnh, đông lạnh, làm khô, muối hoặc ngâm nước muối; loại 03.07 (thân mềm) và 03.08 (thủy sinh không xương sống khác)."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp dùng làm thức ăn cho người"
+   ],
+   "cauHoi": "Động vật giáp xác này thuộc loài nào (tôm hùm, cua/ghẹ, tôm...) và ở trạng thái đông lạnh (0306.1) hay ướp lạnh/làm khô/muối/ngâm nước muối (0306.9)?",
+   "thieu": "loài động vật giáp xác và trạng thái bảo quản"
+  }
+ ]
+}

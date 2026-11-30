@@ -1,0 +1,709 @@
+{
+ "goi": "g-031",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2803:ct:5#naphthalen, các dạng nhựa, dầu (muội đèn",
+   "ketQua": "DUNG_HOI",
+   "ma": "280300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2803",
+     "trich": "Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+     "daLoai": "Loại trừ graphit tự nhiên (25.04), nhiên liệu rắn/than cốc (Chương 27), chất màu muội khoáng (32.06), graphit nhân tạo (38.01), carbon hoạt tính/muội động vật (38.02), than củi (44.02), kim cương (71.02, 71.04)."
+    },
+    {
+     "bac": 6,
+     "chon": "280300",
+     "trich": "280300     Carbon (muội carbon và các dạng khác của carbon chưa được chi tiết hoặc ghi ở nơi khác)",
+     "daLoai": "Nhóm 28.03 chỉ có một phân nhóm 6 số là 2803.00."
+    }
+   ],
+   "giaDinh": [
+    "muội đèn dạng muội carbon nguyên chất hoặc chỉ lẫn tạp chất dầu thông thường, chưa pha chế thành sơn hoặc mực"
+   ],
+   "cauHoi": "Muội đèn này có phải là loại sử dụng để sản xuất cao su (2803.00.41) hay loại dùng cho mục đích khác (2803.00.49)?",
+   "thieu": "công dụng (dùng để sản xuất cao su hay mục đích khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2804:ct:10#argon (dạng khí không màu và không mùi đ",
+   "ketQua": "CHOT_8",
+   "ma": "28042100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Không phải halogen (28.01), lưu huỳnh (28.02), carbon (28.03); argon là khí hiếm."
+    },
+    {
+     "bac": 6,
+     "chon": "280421",
+     "trich": "- - Argon",
+     "daLoai": "Trong nhánh '- Khí hiếm:' (loại hydro 2804.10, nitơ 2804.30, oxy 2804.40, bo/telu 2804.50, silic 2804.6, phospho 2804.70, arsen 2804.80, selen 2804.90), chọn đúng '- - Argon' (loại '- - Loại khác' 2804.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28042100",
+     "trich": "- - Argon",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.21."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2804:ct:11#krypton (sử dụng tương tự như argon, hoặ",
+   "ketQua": "CHOT_8",
+   "ma": "28042900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Krypton là khí hiếm thuộc nhóm 28.04, không phải chất phóng xạ radon (28.44)."
+    },
+    {
+     "bac": 6,
+     "chon": "280429",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Khí hiếm:' (loại hydro, nitơ, oxy, bo/telu, silic, phospho, arsen, selen), không phải Argon (2804.21) nên chọn '- - Loại khác'."
+    },
+    {
+     "bac": 8,
+     "chon": "28042900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.29."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2804:ct:12#xenon (cho ánh sáng màu xanh)",
+   "ketQua": "CHOT_8",
+   "ma": "28042900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Xenon là khí hiếm thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280429",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Khí hiếm:', không phải Argon (2804.21) nên chọn '- - Loại khác'."
+    },
+    {
+     "bac": 8,
+     "chon": "28042900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.29."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2804:ct:17#nitơ",
+   "ketQua": "CHOT_8",
+   "ma": "28043000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Nitơ là nguyên tố phi kim loại thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280430",
+     "trich": "- Nitơ",
+     "daLoai": "Loại hydro (2804.10), khí hiếm (2804.2), oxy (2804.40), bo/telu (2804.50), silic (2804.6), phospho (2804.70), arsen (2804.80), selen (2804.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28043000",
+     "trich": "- Nitơ",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.30."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2804:ct:20#ôxy",
+   "ketQua": "CHOT_8",
+   "ma": "28044000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Ôxy là nguyên tố phi kim loại thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280440",
+     "trich": "- Oxy",
+     "daLoai": "Loại hydro (2804.10), khí hiếm (2804.2), nitơ (2804.30), bo/telu (2804.50), silic (2804.6), phospho (2804.70), arsen (2804.80), selen (2804.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28044000",
+     "trich": "- Oxy",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2804:ct:28#telu",
+   "ketQua": "CHOT_8",
+   "ma": "28045000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Telu là nguyên tố phi kim loại thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280450",
+     "trich": "- Bo; telu",
+     "daLoai": "Loại hydro (2804.10), khí hiếm (2804.2), nitơ (2804.30), oxy (2804.40), silic (2804.6), phospho (2804.70), arsen (2804.80), selen (2804.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28045000",
+     "trich": "- Bo; telu",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.50."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2804:ct:30#silic",
+   "ketQua": "DUNG_HOI",
+   "ma": "2804",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Silic ở dạng nguyên tố (chưa cắt thành đĩa, miếng dùng trong điện tử thuộc nhóm 38.18) thuộc nhóm 28.04."
+    }
+   ],
+   "giaDinh": [
+    "chưa gia công cắt thành hình đĩa, miếng dùng trong điện tử (nếu đã cắt thì thuộc 38.18)"
+   ],
+   "cauHoi": "Silic này có hàm lượng silic đạt từ 99,99% trở lên tính theo trọng lượng (2804.61) hay dưới 99,99% (2804.69)?",
+   "thieu": "hàm lượng silic (% trọng lượng)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2804:ct:34#photpho",
+   "ketQua": "CHOT_8",
+   "ma": "28047000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Photpho là nguyên tố phi kim loại thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280470",
+     "trich": "- Phospho",
+     "daLoai": "Loại hydro (2804.10), khí hiếm (2804.2), nitơ (2804.30), oxy (2804.40), bo/telu (2804.50), silic (2804.6), arsen (2804.80), selen (2804.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28047000",
+     "trich": "- Phospho",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.70."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2804:ct:40#asen",
+   "ketQua": "CHOT_8",
+   "ma": "28048000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Asen là nguyên tố phi kim loại thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280480",
+     "trich": "- Arsen",
+     "daLoai": "Loại hydro (2804.10), khí hiếm (2804.2), nitơ (2804.30), oxy (2804.40), bo/telu (2804.50), silic (2804.6), phospho (2804.70), selen (2804.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28048000",
+     "trich": "- Arsen",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.80."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2804:ct:46#selen",
+   "ketQua": "CHOT_8",
+   "ma": "28049000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Loại trừ selen dạng keo huyền phù dùng trong y học (Chương 30) và dạng đĩa/bánh dùng trong điện tử (38.18)."
+    },
+    {
+     "bac": 6,
+     "chon": "280490",
+     "trich": "- Selen",
+     "daLoai": "Loại hydro (2804.10), khí hiếm (2804.2), nitơ (2804.30), oxy (2804.40), bo/telu (2804.50), silic (2804.6), phospho (2804.70), arsen (2804.80)."
+    },
+    {
+     "bac": 8,
+     "chon": "28049000",
+     "trich": "- Selen",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.90."
+    }
+   ],
+   "giaDinh": [
+    "không ở dạng keo huyền phù dùng trong y học và chưa cắt thành đĩa/miếng dùng trong điện tử"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2804:ct:8#heli (không có khả năng cháy, ví dụ, đượ",
+   "ketQua": "CHOT_8",
+   "ma": "28042900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2804",
+     "trich": "Hydro, khí hiếm và các phi kim loại khác",
+     "daLoai": "Heli là khí hiếm thuộc nhóm 28.04."
+    },
+    {
+     "bac": 6,
+     "chon": "280429",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Khí hiếm:', không phải Argon (2804.21) nên chọn '- - Loại khác'."
+    },
+    {
+     "bac": 8,
+     "chon": "28042900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2804.29."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2805:ct:11#kali",
+   "ketQua": "CHOT_8",
+   "ma": "28051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Kali là kim loại kiềm thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280519",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:' (loại kim loại đất hiếm/scandi/ytri 2805.30, thủy ngân 2805.40), không phải Natri (2805.11) hay Canxi (2805.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2805:ct:14#rubidi",
+   "ketQua": "CHOT_8",
+   "ma": "28051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Rubidi là kim loại kiềm thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280519",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', không phải Natri (2805.11) hay Canxi (2805.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2805:ct:17#xezi",
+   "ketQua": "CHOT_8",
+   "ma": "28051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Xezi là kim loại kiềm thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280519",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', không phải Natri (2805.11) hay Canxi (2805.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2805:ct:22#canxi",
+   "ketQua": "CHOT_8",
+   "ma": "28051200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Canxi là kim loại kiềm thổ thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280512",
+     "trich": "- - Canxi",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', loại Natri (2805.11) và Loại khác (2805.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051200",
+     "trich": "- - Canxi",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.12."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2805:ct:24#stronti",
+   "ketQua": "CHOT_8",
+   "ma": "28051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Stronti là kim loại kiềm thổ thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280519",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', không phải Natri (2805.11) hay Canxi (2805.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2805:ct:26#bari",
+   "ketQua": "CHOT_8",
+   "ma": "28051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Bari là kim loại kiềm thổ thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280519",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', không phải Natri (2805.11) hay Canxi (2805.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2805:ct:3#liti",
+   "ketQua": "CHOT_8",
+   "ma": "28051900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Liti là kim loại kiềm thuộc nhóm 28.05."
+    },
+    {
+     "bac": 6,
+     "chon": "280519",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', không phải Natri (2805.11) hay Canxi (2805.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2805:ct:6#natri",
+   "ketQua": "CHOT_8",
+   "ma": "28051100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2805",
+     "trich": "Kim loại kiềm hoặc kim loại kiềm thổ; kim loại đất hiếm, scandi và ytri, đã hoặc chưa pha trộn hoặc tạo hợp kim với nhau; thủy ngân",
+     "daLoai": "Natri là kim loại kiềm thuộc nhóm 28.05 (loại trừ hỗn hống natri thuộc nhóm 28.53)."
+    },
+    {
+     "bac": 6,
+     "chon": "280511",
+     "trich": "- - Natri",
+     "daLoai": "Trong nhánh '- Kim loại kiềm hoặc kim loại kiềm thổ:', loại Canxi (2805.12) và Loại khác (2805.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28051100",
+     "trich": "- - Natri",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2805.11."
+    }
+   ],
+   "giaDinh": [
+    "không phải hỗn hống natri"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2809:ct:14#axit metaphotphoric",
+   "ketQua": "DUNG_HOI",
+   "ma": "280920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2809",
+     "trich": "Diphospho pentaoxit; axit phosphoric; axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Axit metaphotphoric thuộc nhóm 28.09 (chú giải chi tiết mục (C)(I)(2))."
+    },
+    {
+     "bac": 6,
+     "chon": "280920",
+     "trich": "- Axit phosphoric và axit polyphosphoric:",
+     "daLoai": "Loại '- Diphospho pentaoxit' (2809.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Axit metaphotphoric này là loại dùng cho thực phẩm (2809.20.39) hay loại khác (2809.20.99)?",
+   "thieu": "công dụng (loại dùng cho thực phẩm hay không)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2809:ct:16#các axit polyphosphoric theo kiểu liên k",
+   "ketQua": "DUNG_HOI",
+   "ma": "280920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2809",
+     "trich": "Diphospho pentaoxit; axit phosphoric; axit polyphosphoric, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Các axit polyphosphoric theo kiểu liên kết P – O – P khác thuộc nhóm 28.09."
+    },
+    {
+     "bac": 6,
+     "chon": "280920",
+     "trich": "- Axit phosphoric và axit polyphosphoric:",
+     "daLoai": "Loại '- Diphospho pentaoxit' (2809.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Axit polyphosphoric này là loại dùng cho thực phẩm (2809.20.39) hay loại khác (2809.20.99)?",
+   "thieu": "công dụng (loại dùng cho thực phẩm hay không)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2811:ct:13#axit hypocloric (hclo)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit vô cơ của phi kim không thuộc các nhóm 28.06 đến 28.10."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:' (loại nhánh hợp chất chứa oxy 2811.2), không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2811:ct:14#axit cloric (hclo3)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit cloric là axit vô cơ của phi kim thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2811:ct:15#axit percloric (hclo4)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit percloric là axit vô cơ của phi kim thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

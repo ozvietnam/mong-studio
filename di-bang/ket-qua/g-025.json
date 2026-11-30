@@ -1,0 +1,504 @@
+{
+ "goi": "g-025",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2302:ct:11#các phế liệu từ quá trình làm sạch thùng",
+   "ketQua": "DUNG_HOI",
+   "ma": "2302",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2302",
+     "trich": "(1) Các phế liệu từ quá trình làm sạch thùng chứa, hầm chứa của tàu, thuyền..., có thành phần tương tự với các thành phần nêu trên.",
+     "daLoai": "12.13 (vỏ trấu ngũ cốc thu từ quá trình đập ngũ cốc)"
+    }
+   ],
+   "giaDinh": [
+    "có thành phần từ ngũ cốc hoặc cây họ đậu, không đáp ứng hàm lượng tinh bột/tro Chương 11"
+   ],
+   "cauHoi": "Phế liệu làm sạch thùng/hầm tàu chủ yếu từ ngô (2302.10.00), lúa mì (2302.30), thóc gạo (2302.40.10), ngũ cốc khác (2302.40.90), hay cây họ đậu (2302.50.00)?",
+   "thieu": "Loại ngũ cốc hoặc cây họ đậu nguồn gốc"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2302:ct:12#vỏ lụa của gạo trong công đoạn tẩy trắng",
+   "ketQua": "CHOT_8",
+   "ma": "23024010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2302",
+     "trich": "(2) Vỏ lụa của gạo trong công đoạn tẩy trắng gạo.",
+     "daLoai": "12.13 (vỏ trấu thu được khi đập lúa), 23.06 (cám gạo đã khử dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "230240",
+     "trich": "230240     - Từ ngũ cốc khác:",
+     "daLoai": "2302.10 (- Từ ngô), 2302.30 (- Từ lúa mì), 2302.50 (- Từ cây họ đậu)"
+    },
+    {
+     "bac": 8,
+     "chon": "23024010",
+     "trich": "23024010   - - Từ thóc gạo",
+     "daLoai": "2302.40.90 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "chưa được khử dầu bằng dung môi hoặc ép (23.06)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2302:ct:4#cám gồm có phần vỏ ngoài của hạt ngũ cốc",
+   "ketQua": "DUNG_HOI",
+   "ma": "2302",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2302",
+     "trich": "(1) Cám gồm có phần vỏ ngoài của hạt ngũ cốc dính một phần nội nhũ và một ít bột.",
+     "daLoai": "Chương 11 (đáp ứng điều kiện hàm lượng tinh bột và tro của Chương 11), 23.06 (cám gạo đã khử dầu)"
+    }
+   ],
+   "giaDinh": [
+    "không đáp ứng tiêu chuẩn tinh bột/tro của Chương 11 và chưa khử dầu (23.06)"
+   ],
+   "cauHoi": "Cám thu được từ loại ngũ cốc nào: ngô (2302.10.00), lúa mì (2302.30.10), thóc gạo (2302.40.10), hay ngũ cốc khác (2302.40.90)?",
+   "thieu": "Loại ngũ cốc nguồn gốc (ngô, lúa mì, thóc gạo hay ngũ cốc khác)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2303:ct:10#bã phế liệu của một số công đoạn chưng c",
+   "ketQua": "CHOT_8",
+   "ma": "23033000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2303",
+     "trich": "(4) Bã phế liệu của một số công đoạn chưng cất rượu từ các loại hạt, khoai tây...",
+     "daLoai": "21.02 (men ỳ hoặc men đã qua sử dụng)"
+    },
+    {
+     "bac": 6,
+     "chon": "230330",
+     "trich": "230330     - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "2303.10 (- Phế liệu từ quá trình sản xuất tinh bột), 2303.20 (- Bã ép củ cải đường, bã mía và phế liệu khác từ sản xuất đường)"
+    },
+    {
+     "bac": 8,
+     "chon": "23033000",
+     "trich": "23033000   - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2303:ct:11#bã làm từ củ cải đường (phế thải thu đượ",
+   "ketQua": "CHOT_8",
+   "ma": "23033000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2303",
+     "trich": "(5) Bã làm từ củ cải đường (phế thải thu được sau quá trình chưng cất mật của củ cải đường).",
+     "daLoai": "26.21 (muối kali thô từ đốt/rửa phế liệu mật củ cải đường)"
+    },
+    {
+     "bac": 6,
+     "chon": "230330",
+     "trich": "230330     - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "2303.10 (- Phế liệu sản xuất tinh bột), 2303.20 (- Bã ép củ cải đường và phế liệu sản xuất đường)"
+    },
+    {
+     "bac": 8,
+     "chon": "23033000",
+     "trich": "23033000   - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2303:ct:7#bã ngũ cốc (đại mạch, mạch đen",
+   "ketQua": "CHOT_8",
+   "ma": "23033000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2303",
+     "trich": "(1) Bã ngũ cốc (đại mạch, mạch đen...), thu được trong quá trình sản xuất bia và bao gồm phần hạt đã được ép kiệt đọng lại trong các thùng ủ sau khi chắt nước hèm.",
+     "daLoai": "21.02 (men bia)"
+    },
+    {
+     "bac": 6,
+     "chon": "230330",
+     "trich": "230330     - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "2303.10 (- Phế liệu sản xuất tinh bột), 2303.20 (- Bã ép củ cải đường, bã mía)"
+    },
+    {
+     "bac": 8,
+     "chon": "23033000",
+     "trich": "23033000   - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2303:ct:8#mầm của malt tách ra từ hạt malt trong q",
+   "ketQua": "CHOT_8",
+   "ma": "23033000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2303",
+     "trich": "(2) Mầm của malt tách ra từ hạt malt trong quá trình sấy trong lò.",
+     "daLoai": "11.07 (malt)"
+    },
+    {
+     "bac": 6,
+     "chon": "230330",
+     "trich": "230330     - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "2303.10 (- Phế liệu sản xuất tinh bột), 2303.20 (- Bã ép củ cải đường, bã mía)"
+    },
+    {
+     "bac": 8,
+     "chon": "23033000",
+     "trich": "23033000   - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2303:ct:9#phế thải của hoa bia (houblon) đã hoàn t",
+   "ketQua": "CHOT_8",
+   "ma": "23033000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2303",
+     "trich": "(3) Phế thải của hoa bia (houblon) đã hoàn toàn được ép kiệt.",
+     "daLoai": "12.10 (hoa bia chưa ép kiệt)"
+    },
+    {
+     "bac": 6,
+     "chon": "230330",
+     "trich": "230330     - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "2303.10 (- Phế liệu sản xuất tinh bột), 2303.20 (- Bã ép củ cải đường, bã mía)"
+    },
+    {
+     "bac": 8,
+     "chon": "23033000",
+     "trich": "23033000   - Bã và phế liệu từ quá trình ủ hoặc chưng cất",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2308:ct:3#sồi và hạt dẻ ngựa",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(1) Sồi và hạt dẻ ngựa.",
+     "daLoai": "08.02 (quả hạch ăn được cho người)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2308:ct:4#lõi bắp ngô sau khi tách hạt",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(2) Lõi bắp ngô sau khi tách hạt; thân và lá ngô.",
+     "daLoai": "12.14 (thức ăn thô xanh), 23.02 (nghiền ngô nguyên bắp)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2308:ct:4#thân và lá ngô",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(2) Lõi bắp ngô sau khi tách hạt; thân và lá ngô.",
+     "daLoai": "12.14 (thức ăn gia súc dạng cỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2308:ct:5#cọng, lá của cà rốt hoặc của củ cải đườn",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(3) Cọng, lá của cà rốt hoặc của củ cải đường.",
+     "daLoai": "12.14 (củ cải làm thức ăn gia súc)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2308:ct:6#phần vỏ ngoài của rau (vỏ quả đậu hoặc v",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(4) Phần vỏ ngoài của rau (vỏ quả đậu hoặc vỏ đậu Hà Lan,...).",
+     "daLoai": "23.02 (phế liệu xay xát, chế biến cây họ đậu)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2308:ct:7#các phế thải từ quả (như vỏ và lõi táo, ",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(5) Các phế thải từ quả (như vỏ và lõi táo, lê...) và bã quả (từ việc ép nho, táo, lê, quả chi cam quýt,...), ngay cả khi chúng cũng có thể được sử dụng để chiết xuất lấy pectine.",
+     "daLoai": "23.07 (bã rượu vang)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2308:ct:8#cám thu được như là sản phẩm phụ từ việc",
+   "ketQua": "CHOT_8",
+   "ma": "23080000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2308",
+     "trich": "(6) Cám thu được như là sản phẩm phụ từ việc nghiền hạt mù tạt.",
+     "daLoai": "21.03 (bột mù tạt mịn/thô làm thực phẩm), 23.06 (khô dầu hạt mù tạt)"
+    },
+    {
+     "bac": 6,
+     "chon": "230800",
+     "trich": "230800     Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "23080000",
+     "trich": "23080000   Nguyên liệu thực vật và phế liệu thực vật, phế liệu và sản phẩm phụ từ thực vật, ở dạng viên hoặc không ở dạng viên, loại dùng trong chăn nuôi động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "loại dùng trong chăn nuôi động vật"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2309:ct:16#các chất dinh dưỡng \"chức năng\"",
+   "ketQua": "DUNG_HOI",
+   "ma": "2309",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2309",
+     "trich": "(3) Các chất dinh dưỡng \"chức năng\". Các loại này là các chất thúc đẩy việc hấp thụ carbohydrate, protein và muối khoáng. Chúng bao gồm vitamin, các nguyên tố vi lượng và kháng sinh.",
+     "daLoai": "29.36 (vitamin đơn chất ổn định thông thường), 30.03/30.04 (thuốc thú y)"
+    }
+   ],
+   "giaDinh": [
+    "được phối trộn thành chế phẩm dùng trong chăn nuôi động vật (không phải hóa chất đơn chất Chương 29 hoặc thuốc thú y Chương 30)"
+   ],
+   "cauHoi": "Chế phẩm chứa chất dinh dưỡng chức năng thuộc loại chất tổng hợp/chất bổ sung/phụ gia thức ăn (2309.90.20), thức ăn hoàn chỉnh cho loài vật nuôi nào (2309.90.1), hay thức ăn chó/mèo đóng gói bán lẻ (2309.10)?",
+   "thieu": "Loại chế phẩm (phụ gia/bổ sung, thức ăn hoàn chỉnh hay thức ăn chó mèo bán lẻ) và loài vật nuôi"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2309:ct:3#hoặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "2309",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2309",
+     "trich": "(2) để đạt được một chế độ ăn hàng ngày phù hợp bằng cách bổ sung vào thức ăn cơ bản được sản xuất ở trang trại bằng các chất hữu cơ hoặc vô cơ (thức ăn bổ sung); hoặc",
+     "daLoai": "23.08 (phụ phẩm/nguyên liệu thực vật đơn thuần), 30.03/30.04 (thuốc thú y)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Thức ăn bổ sung thuộc loại chất tổng hợp, chất bổ sung thức ăn hoặc phụ gia thức ăn (2309.90.20), loại khác (2309.90.90), hay đã đóng gói bán lẻ dùng cho chó hoặc mèo (2309.10)?",
+   "thieu": "Đối tượng vật nuôi/quy cách đóng gói bán lẻ và dạng thức ăn bổ sung hay chế phẩm khác"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2309:ct:36#các chế phẩm dùng cho chó, mèo",
+   "ketQua": "CHOT_8",
+   "ma": "23091010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2309",
+     "trich": "(1) Các chế phẩm dùng cho chó, mèo,..., gồm hỗn hợp giữa thịt, phụ phẩm thịt sau giết mổ và các thành phần khác, được đóng bao bì kín khí và có chứa một lượng tương đương với lượng cần thiết cho một bữa ăn.",
+     "daLoai": "23.01 (bột/viên từ thịt không thích hợp làm thức ăn cho người, đơn thuần)"
+    },
+    {
+     "bac": 6,
+     "chon": "230910",
+     "trich": "230910     - Thức ăn cho chó hoặc mèo, đã đóng gói để bán lẻ:",
+     "daLoai": "2309.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "23091010",
+     "trich": "23091010   - - Chứa thịt",
+     "daLoai": "2309.10.90 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "đóng bao bì kín khí một bữa ăn để bán lẻ cho chó hoặc mèo"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

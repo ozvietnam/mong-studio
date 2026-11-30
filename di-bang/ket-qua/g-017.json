@@ -1,0 +1,240 @@
+{
+ "goi": "g-017",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1601:ct:5#xúc xích gan (kể cả làm từ gan gia cầm)",
+   "ketQua": "DUNG_HOI",
+   "ma": "160100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1601",
+     "trich": "(2) Xúc xích gan (kể cả làm từ gan gia cầm).",
+     "daLoai": "16.02 (patê không có vỏ bọc xúc xích hoặc không nén hình xúc xích)"
+    },
+    {
+     "bac": 6,
+     "chon": "160100",
+     "trich": "160100     Xúc xích và các sản phẩm tương tự làm từ thịt, từ phụ phẩm dạng thịt sau giết mổ, tiết hoặc côn trùng; các chế phẩm thực phẩm từ các sản phẩm đó",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "được nhồi vỏ bọc xúc xích hoặc nén theo hình đặc trưng của xúc xích"
+   ],
+   "cauHoi": "Xúc xích gan có được đóng bao bì kín khí để bán lẻ (1601.00.10) hay không (1601.00.90)?",
+   "thieu": "Quy cách đóng gói (có đóng bao bì kín khí để bán lẻ hay không)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1601:ct:6#dồi đen và dồi trắng",
+   "ketQua": "DUNG_HOI",
+   "ma": "160100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1601",
+     "trich": "(3) Dồi đen và dồi trắng.",
+     "daLoai": "16.02 (các chế phẩm từ tiết trừ dồi đen và sản phẩm tương tự thuộc 16.01)"
+    },
+    {
+     "bac": 6,
+     "chon": "160100",
+     "trich": "160100     Xúc xích và các sản phẩm tương tự làm từ thịt, từ phụ phẩm dạng thịt sau giết mổ, tiết hoặc côn trùng; các chế phẩm thực phẩm từ các sản phẩm đó",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Dồi đen hoặc dồi trắng có được đóng bao bì kín khí để bán lẻ (1601.00.10) hay không (1601.00.90)?",
+   "thieu": "Quy cách đóng gói (có đóng bao bì kín khí để bán lẻ hay không)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1602:ct:6#các chế phẩm từ tiết, trừ dồi đen (dồi t",
+   "ketQua": "CHOT_8",
+   "ma": "16029020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1602",
+     "trich": "(4) Các chế phẩm từ tiết, trừ dồi đen (dồi tiết) và sản phẩm tương tự thuộc nhóm 16.01.",
+     "daLoai": "16.01 (dồi đen/dồi tiết), 21.03 (nước xốt, gia vị), 21.04 (súp, nước xuýt, chế phẩm thực phẩm tổng hợp đồng nhất)"
+    },
+    {
+     "bac": 6,
+     "chon": "160290",
+     "trich": "160290     - Loại khác, kể cả sản phẩm chế biến từ tiết động vật:",
+     "daLoai": "1602.10 (- Chế phẩm đồng nhất), 1602.20 (- Từ gan động vật), 1602.3 (- Từ gia cầm), 1602.4 (- Từ lợn), 1602.50 (- Từ động vật họ trâu bò)"
+    },
+    {
+     "bac": 8,
+     "chon": "16029020",
+     "trich": "16029020   - - Các chế phẩm từ tiết",
+     "daLoai": "1602.90.10 (- - Ca-ri cừu, đóng bao bì kín khí để bán lẻ), 1602.90.90 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "không phải chế phẩm đồng nhất (1602.10)",
+    "không ở dạng dồi tiết thuộc nhóm 16.01"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1603:ct:3#sản phẩm chiết xuất từ thịt",
+   "ketQua": "CHOT_8",
+   "ma": "16030010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1603",
+     "trich": "(1) Sản phẩm chiết xuất từ thịt.",
+     "daLoai": "21.04 (súp và nước xuýt chứa chiết xuất từ thịt có thêm chất béo, gelatin, muối), Chương 30 (dược phẩm), 35.04 (peptone)"
+    },
+    {
+     "bac": 6,
+     "chon": "160300",
+     "trich": "160300     Sản phẩm chiết xuất và nước ép từ thịt, cá hoặc từ động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "16030010",
+     "trich": "16030010   - Từ thịt",
+     "daLoai": "1603.00.90 (- Loại khác: từ cá, giáp xác, thân mềm...)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ có thể thêm lượng muối/chất bảo quản vừa đủ để bảo quản, chưa chế biến thành súp/nước xuýt (21.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1603:ct:4#nước thịt ép thu được bằng cách ép thịt ",
+   "ketQua": "CHOT_8",
+   "ma": "16030010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1603",
+     "trich": "(2) Nước thịt ép thu được bằng cách ép thịt sống.",
+     "daLoai": "21.04 (súp, nước xuýt), Chương 30 (dược phẩm), 35.04 (peptone)"
+    },
+    {
+     "bac": 6,
+     "chon": "160300",
+     "trich": "160300     Sản phẩm chiết xuất và nước ép từ thịt, cá hoặc từ động vật giáp xác, động vật thân mềm hoặc động vật thủy sinh không xương sống khác",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "16030010",
+     "trich": "16030010   - Từ thịt",
+     "daLoai": "1603.00.90 (- Loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1604:ct:2#cá được luộc, hấp, nướng, chiên, quay ho",
+   "ketQua": "DUNG_HOI",
+   "ma": "1604",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1604",
+     "trich": "(1) Cá được luộc, hấp, nướng, chiên, quay hoặc làm chín bằng các cách khác; tuy nhiên phải lưu ý là cá hun khói đã được làm chín trước hoặc trong quá trình hun khói vẫn được phân loại trong nhóm 03.05 miễn là nó chưa được chế biến bằng bất cứ một cách nào khác.",
+     "daLoai": "03.05 (cá hun khói chưa chế biến thêm), 16.03 (chiết xuất/nước ép cá), 19.02 (pasta nhồi cá)"
+    }
+   ],
+   "giaDinh": [
+    "chế biến/làm chín vượt quá phạm vi Chương 3 (không phải cá hun khói đơn thuần thuộc 03.05)"
+   ],
+   "cauHoi": "Cá đã làm chín ở dạng nguyên con/dạng miếng chưa cắt nhỏ (1604.1 - loài cá gì?) hay đã chế biến cách khác (1604.20 - xúc xích, viên, nhão, hay loại khác), và có đóng bao bì kín khí để bán lẻ không?",
+   "thieu": "Hình dạng sản phẩm (nguyên con/miếng chưa cắt nhỏ hay cắt nhỏ/xay), loài cá và quy cách đóng gói"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1604:ct:3#cá được chế biến hoặc bảo quản trong dầu",
+   "ketQua": "DUNG_HOI",
+   "ma": "1604",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1604",
+     "trich": "(2) Cá được chế biến hoặc bảo quản trong dầu, dấm .v.v;",
+     "daLoai": "Chương 3, 16.03 (chiết xuất/nước ép cá), 21.03 (nước xốt), 21.04 (súp, nước xuýt)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cá chế biến hoặc bảo quản trong dầu/dấm ở dạng nguyên con hoặc dạng miếng chưa cắt nhỏ (1604.1 - loài cá gì?) hay cắt nhỏ/bột nhão (1604.20), và có đóng bao bì kín khí để bán lẻ không?",
+   "thieu": "Hình dạng sản phẩm, loài cá và quy cách đóng gói (đóng bao bì kín khí để bán lẻ hay không)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1604:ct:6#trứng cá tầm muối",
+   "ketQua": "CHOT_8",
+   "ma": "16043100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1604",
+     "trich": "(5) Trứng cá tầm muối.",
+     "daLoai": "Chương 3 (bọc trứng cá chưa chế biến dùng ngay như trứng cá tầm muối)"
+    },
+    {
+     "bac": 6,
+     "chon": "160431",
+     "trich": "160431     - - Trứng cá tầm muối",
+     "daLoai": "1604.32 (- - Sản phẩm thay thế trứng cá tầm muối); 1604.1 (- Cá, nguyên con hoặc dạng miếng...), 1604.20 (- Cá đã được chế biến... cách khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "16043100",
+     "trich": "16043100   - - Trứng cá tầm muối",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1604:ct:7#các sản phẩm thay thế trứng cá tầm muối",
+   "ketQua": "CHOT_8",
+   "ma": "16043200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1604",
+     "trich": "(6) Các sản phẩm thay thế trứng cá tầm muối.",
+     "daLoai": "Chương 3 (trứng cá chưa chế biến làm sản phẩm thay thế trứng cá tầm muối)"
+    },
+    {
+     "bac": 6,
+     "chon": "160432",
+     "trich": "160432     - - Sản phẩm thay thế trứng cá tầm muối",
+     "daLoai": "1604.31 (- - Trứng cá tầm muối); 1604.1, 1604.20"
+    },
+    {
+     "bac": 8,
+     "chon": "16043200",
+     "trich": "16043200   - - Sản phẩm thay thế trứng cá tầm muối",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "goi": "g-015",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1404:ct:67#ngọn lắc gai, kể cả loại đã chế biến dùn",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(7) Ngọn lắc gai, kể cả loại đã chế biến dùng trong hồ vải, nhưng chưa đóng khuôn.",
+     "daLoai": "14.01 (nguyên liệu tết bện)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1404:ct:70#lá trầu, là lá màu xanh, tươi của loại c",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(9) Lá trầu, là lá màu xanh, tươi của loại cây leo Piper betle L.",
+     "daLoai": "14.01 (nguyên liệu tết bện)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1404:ct:71#vỏ cây quilaia (vỏ cây xà phòng (\"soap b",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(10) Vỏ cây Quilaia (vỏ cây xà phòng (\"Soap bark\") hoặc vỏ cây Panama) (Quillaia saponaria).",
+     "daLoai": "14.01 (nguyên liệu tết bện)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1404:ct:72#hạt hoặc quả bồ hòn (sapindus mukorossi,",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(11) Hạt hoặc quả bồ hòn (Sapindus mukorossi, S. trifoliatus, S. saponaria, S. marginatus, S. drummondii).",
+     "daLoai": "14.01 (nguyên liệu tết bện)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

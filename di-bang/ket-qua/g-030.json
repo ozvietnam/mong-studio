@@ -1,0 +1,658 @@
+{
+ "goi": "g-030",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2709:ct:3#lắng cặn",
+   "ketQua": "DUNG_HOI",
+   "ma": "270900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2709",
+     "trich": "Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+     "daLoai": "27.10 (dầu mỏ đã qua chưng cất hoặc tinh chế vượt quá quy trình sơ bộ)"
+    },
+    {
+     "bac": 6,
+     "chon": "270900",
+     "trich": "270900     Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "là dầu mỏ thô hoặc dầu thô từ khoáng bitum chỉ mới qua quá trình lắng cặn sơ bộ"
+   ],
+   "cauHoi": "Sản phẩm dầu thô đã lắng cặn là dầu mỏ thô (2709.00.10), condensate (2709.00.20), hay dầu thô từ khoáng bi-tum loại khác (2709.00.90)?",
+   "thieu": "Loại dầu thô cụ thể (dầu mỏ thô, condensate hay dầu khoáng bi-tum khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2709:ct:4#khử muối",
+   "ketQua": "DUNG_HOI",
+   "ma": "270900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2709",
+     "trich": "Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+     "daLoai": "27.10 (dầu mỏ đã qua tinh chế/chưng cất)"
+    },
+    {
+     "bac": 6,
+     "chon": "270900",
+     "trich": "270900     Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "là dầu mỏ thô hoặc dầu thô từ khoáng bitum chỉ mới qua quá trình khử muối"
+   ],
+   "cauHoi": "Sản phẩm dầu thô đã khử muối là dầu mỏ thô (2709.00.10), condensate (2709.00.20), hay dầu thô từ khoáng bi-tum loại khác (2709.00.90)?",
+   "thieu": "Loại dầu thô cụ thể (dầu mỏ thô, condensate hay loại khác)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2709:ct:5#loại nước",
+   "ketQua": "DUNG_HOI",
+   "ma": "270900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2709",
+     "trich": "(3) Loại nước",
+     "daLoai": "27.10 (dầu mỏ đã qua tinh chế/chưng cất)"
+    },
+    {
+     "bac": 6,
+     "chon": "270900",
+     "trich": "270900     Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "là dầu mỏ thô hoặc dầu thô từ khoáng bitum chỉ mới qua quá trình loại nước"
+   ],
+   "cauHoi": "Sản phẩm dầu thô đã loại nước là dầu mỏ thô (2709.00.10), condensate (2709.00.20), hay dầu thô từ khoáng bi-tum loại khác (2709.00.90)?",
+   "thieu": "Loại dầu thô cụ thể (dầu mỏ thô, condensate hay loại khác)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2709:ct:6#ổn định nhằm bình thường hóa áp suất hơi",
+   "ketQua": "DUNG_HOI",
+   "ma": "270900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2709",
+     "trich": "(4) Ổn định nhằm bình thường hóa áp suất hơi",
+     "daLoai": "27.10 (dầu mỏ đã chưng cất tách phân đoạn nhẹ làm thay đổi tính chất đặc trưng)"
+    },
+    {
+     "bac": 6,
+     "chon": "270900",
+     "trich": "270900     Dầu mỏ và các loại dầu thu được từ các khoáng bi-tum, ở dạng thô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "là dầu mỏ thô hoặc dầu thô từ khoáng bitum qua quá trình ổn định áp suất hơi"
+   ],
+   "cauHoi": "Sản phẩm dầu thô đã ổn định áp suất hơi là dầu mỏ thô (2709.00.10), condensate (2709.00.20), hay dầu thô từ khoáng bi-tum loại khác (2709.00.90)?",
+   "thieu": "Loại dầu thô cụ thể (dầu mỏ thô, condensate hay loại khác)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2710:ct:10#dầu nhiên liệu (dầu mazut)",
+   "ketQua": "CHOT_8",
+   "ma": "27101979",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(5) Dầu nhiên liệu (dầu mazut)",
+     "daLoai": "27.09 (dầu thô), 27.07 (dầu thơm chủ yếu)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    },
+    {
+     "bac": 8,
+     "chon": "27101979",
+     "trich": "27101979   - - - - Dầu nhiên liệu",
+     "daLoai": "2710.19.71 (diesel cho ô tô), 2710.19.72 (diesel khác)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa dầu diesel sinh học (2710.20) và không phải dầu thải (2710.9)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2710:ct:11#dầu tra trục quay và dầu bôi trơn",
+   "ketQua": "DUNG_HOI",
+   "ma": "271019",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(6) Dầu tra trục quay và dầu bôi trơn",
+     "daLoai": "34.03 (chế phẩm bôi trơn chứa dưới 70% dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 70% trở lên dầu mỏ/khoáng bitum, không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "Dầu tra trục quay và dầu bôi trơn thuộc loại nào: dầu khoáng đã tinh chế để sản xuất dầu bôi trơn (2710.19.41), dầu bôi trơn động cơ máy bay (2710.19.42), mỡ bôi trơn (2710.19.44), dầu bôi trơn cho nguyên liệu dệt (2710.19.45), hay dầu bôi trơn khác (2710.19.46)?",
+   "thieu": "Dạng (dầu hay mỡ) và công dụng cụ thể của dầu bôi trơn"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2710:ct:12#dầu trắng",
+   "ketQua": "DUNG_HOI",
+   "ma": "2710",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(7) Dầu trắng.",
+     "daLoai": "27.09 (dầu thô), 27.12 (vazơlin/sáp paraffin)"
+    }
+   ],
+   "giaDinh": [
+    "không phải dầu thải và không chứa dầu diesel sinh học"
+   ],
+   "cauHoi": "Dầu trắng có thông số chưng cất thuộc dầu nhẹ (2710.12) hay dầu khác (2710.19 - như dầu trung khác và các chế phẩm 2710.19.89 hay loại khác 2710.19.90)?",
+   "thieu": "Thông số chưng cất (dầu nhẹ hay dầu trung/nặng) và công dụng cụ thể"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2710:ct:22#dầu mỏ trắng có chứa thêm những lượng nh",
+   "ketQua": "DUNG_HOI",
+   "ma": "271012",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(1) Dầu mỏ trắng có chứa thêm những lượng nhỏ các sản phẩm chống kích nổ (ví dụ: tetraethyl chì, dibromoethane) và chất chống oxi hóa (ví dụ: para-butylaminophenol).",
+     "daLoai": "38.11 (phụ gia chống kích nổ đóng rời)"
+    },
+    {
+     "bac": 6,
+     "chon": "271012",
+     "trich": "271012     - - Dầu nhẹ và các chế phẩm:",
+     "daLoai": "2710.19 (- - Loại khác), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "là xăng động cơ có pha chì (do có tetraethyl chì)"
+   ],
+   "cauHoi": "Xăng động cơ có pha chì này có chỉ số ốc-tan (RON) ở mức nào: RON 97 và cao hơn (2710.12.11), RON 90 đến dưới 97 (2710.12.12), hay RON khác (2710.12.13)?",
+   "thieu": "Chỉ số ốc-tan (RON)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2710:ct:23#dầu bôi trơn (lubricants)",
+   "ketQua": "DUNG_HOI",
+   "ma": "271019",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(2) Dầu bôi trơn (Lubricants): bao gồm các hỗn hợp của loại dầu bôi trơn với lượng dao động đa dạng của các sản phẩm khác",
+     "daLoai": "34.03 (chế phẩm bôi trơn chứa dưới 70% dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 70% trở lên dầu mỏ/khoáng bitum, không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "Sản phẩm thuộc dạng mỡ bôi trơn (2710.19.44), dầu bôi trơn cho động cơ máy bay (2710.19.42), dầu bôi trơn cho nguyên liệu dệt (2710.19.45), hay dầu bôi trơn khác (2710.19.46)?",
+   "thieu": "Trạng thái (lỏng hay mỡ bôi trơn dạng rắn) và công dụng cụ thể"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2710:ct:25#dầu cắt được sử dụng để làm lạnh các dụn",
+   "ketQua": "DUNG_HOI",
+   "ma": "271019",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(4) Dầu cắt được sử dụng để làm lạnh các dụng cụ cắt, ... và các vật liệu được gia công.",
+     "daLoai": "34.03 (dầu cắt chứa dưới 70% dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 70% trở lên dầu mỏ (như mô tả chú giải 27.10 với 10-15% tác nhân nhũ hóa), chưa qua sử dụng thành dầu thải"
+   ],
+   "cauHoi": "Dầu cắt gọt kim loại được xếp vào dầu bôi trơn khác (2710.19.46), dầu trung khác và các chế phẩm (2710.19.89), hay loại khác (2710.19.90)?",
+   "thieu": "Phân loại công dụng/khoảng chưng cất cụ thể (dầu bôi trơn, dầu trung hay loại dầu nặng khác)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2710:ct:26#dầu làm sạch được sử dụng để làm sạch cá",
+   "ketQua": "CHOT_8",
+   "ma": "27101990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(5) Dầu làm sạch được sử dụng để làm sạch các mô tơ, động cơ và các thiết bị khác. Đây là loại dầu nặng thường có chứa thêm những lượng nhỏ các tác nhân pepti hóa",
+     "daLoai": "34.02/34.03 (chế phẩm chứa dưới 70% dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    },
+    {
+     "bac": 8,
+     "chon": "27101990",
+     "trich": "27101990   - - - Loại khác",
+     "daLoai": "2710.19.20-2710.19.89 (dầu thô tách phần nhẹ, nguyên liệu than đen, dầu/mỡ bôi trơn, dầu phanh, dầu biến thế, diesel/mazut, nhiên liệu phản lực, kerosine, dầu trung khác)"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 70% trở lên dầu nặng từ dầu mỏ, không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2710:ct:27#dầu tách khuôn đúc được sử dụng nhằm lấy",
+   "ketQua": "CHOT_8",
+   "ma": "27101990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(6) Dầu tách khuôn đúc được sử dụng nhằm lấy dễ dàng các sản phẩm gốm, cột betông... từ khuôn đúc. Chúng bao gồm dầu nặng có chứa, ví dụ khoảng 10% chất béo thực vật.",
+     "daLoai": "34.03 (chứa dưới 70% dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    },
+    {
+     "bac": 8,
+     "chon": "27101990",
+     "trich": "27101990   - - - Loại khác",
+     "daLoai": "2710.19.20-2710.19.89 (dầu thô tách phần nhẹ, nguyên liệu than đen, dầu/mỡ bôi trơn, dầu phanh, dầu biến thế, diesel/mazut, nhiên liệu phản lực, kerosine, dầu trung khác)"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 70% trở lên dầu nặng từ dầu mỏ, không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2710:ct:28#dầu phanh thủy lực v",
+   "ketQua": "CHOT_8",
+   "ma": "27101950",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(7) Dầu phanh thủy lực v.v. bao gồm các loại dầu nặng, có thêm một số phụ gia để tăng tính bôi trơn của chúng, các chất chống oxy hóa, chống gỉ và chống tạo bọt (chất khử bọt)...",
+     "daLoai": "38.19 (dầu phanh thủy lực chứa dưới 70% dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    },
+    {
+     "bac": 8,
+     "chon": "27101950",
+     "trich": "27101950   - - - Dầu dùng trong bộ hãm thủy lực (dầu phanh)",
+     "daLoai": "2710.19.20-46, 2710.19.60-90 (các loại dầu nặng khác)"
+    }
+   ],
+   "giaDinh": [
+    "chứa từ 70% trở lên dầu mỏ/khoáng bitum (nếu dưới 70% thuộc 38.19), chưa qua sử dụng và không chứa diesel sinh học"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2710:ct:6#dầu mỏ trắng",
+   "ketQua": "DUNG_HOI",
+   "ma": "271012",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(1) Dầu mỏ trắng",
+     "daLoai": "27.09 (dầu thô)"
+    },
+    {
+     "bac": 6,
+     "chon": "271012",
+     "trich": "271012     - - Dầu nhẹ và các chế phẩm:",
+     "daLoai": "2710.19 (- - Loại khác), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "Dầu mỏ trắng (motor spirit / xăng) là xăng động cơ có pha chì (2710.12.1), xăng động cơ không pha chì (2710.12.2 - chưa pha chế hay pha ethanol), xăng máy bay piston (2710.12.3), hay spirit dầu mỏ loại khác (2710.12.92/99), và chỉ số ốc-tan (RON/Octane) là bao nhiêu?",
+   "thieu": "Loại xăng/spirit dầu mỏ, tình trạng pha chì/ethanol và chỉ số ốc-tan"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2710:ct:7#dung môi trắng (white spirit)",
+   "ketQua": "CHOT_8",
+   "ma": "27101250",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(2) Dung môi trắng (White spirit)",
+     "daLoai": "38.14 (dung môi hữu cơ hỗn hợp/chất pha loãng vecni)"
+    },
+    {
+     "bac": 6,
+     "chon": "271012",
+     "trich": "271012     - - Dầu nhẹ và các chế phẩm:",
+     "daLoai": "2710.19 (- - Loại khác), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    },
+    {
+     "bac": 8,
+     "chon": "27101250",
+     "trich": "27101250   - - - Dung môi trắng (white spirit)(SEN)",
+     "daLoai": "2710.12.1-4, 2710.12.60-99 (xăng động cơ, xăng máy bay, tetrapropylene, dung môi khác, naphtha, loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2710:ct:8#kerosene",
+   "ketQua": "DUNG_HOI",
+   "ma": "271019",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(3) Kerosene",
+     "daLoai": "27.09 (dầu thô)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa dầu diesel sinh học và không phải dầu thải"
+   ],
+   "cauHoi": "Kerosene là loại nhiên liệu động cơ máy bay/phản lực có độ chớp cháy từ 23°C trở lên (2710.19.81), dưới 23°C (2710.19.82), hay các kerosine khác (2710.19.83)?",
+   "thieu": "Công dụng (nhiên liệu phản lực hay kerosine khác) và độ chớp cháy (nếu là nhiên liệu phản lực)"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2710:ct:9#dầu khí đốt (gas-oils)",
+   "ketQua": "DUNG_HOI",
+   "ma": "271019",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2710",
+     "trich": "(4) Dầu khí đốt (gas-oils)",
+     "daLoai": "27.09 (dầu thô)"
+    },
+    {
+     "bac": 6,
+     "chon": "271019",
+     "trich": "271019     - - Loại khác:",
+     "daLoai": "2710.12 (- - Dầu nhẹ và các chế phẩm), 2710.20 (có chứa dầu diesel sinh học), 2710.9 (dầu thải)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa dầu diesel sinh học (nếu có chứa thuộc 2710.20.00) và không phải dầu thải"
+   ],
+   "cauHoi": "Dầu khí đốt (gas-oils) là nhiên liệu diesel cho ô tô (2710.19.71), nhiên liệu diesel khác (2710.19.72), hay có pha chứa dầu diesel sinh học (2710.20.00)?",
+   "thieu": "Mục đích sử dụng (nhiên liệu diesel cho ô tô hay loại khác) và việc có chứa dầu diesel sinh học hay không"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2713:ct:4#các chất chiết thu được từ việc xử lý cá",
+   "ketQua": "CHOT_8",
+   "ma": "27139000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2713",
+     "trich": "(1) Các chất chiết thu được từ việc xử lý các dầu bôi trơn với các dung môi chọn lọc.",
+     "daLoai": "27.10 (dầu bôi trơn), 34.02/38.24 (naphthenate/sulphonate)"
+    },
+    {
+     "bac": 6,
+     "chon": "271390",
+     "trich": "271390     - Cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+     "daLoai": "2713.1 (cốc dầu mỏ), 2713.20 (- Bi-tum dầu mỏ)"
+    },
+    {
+     "bac": 8,
+     "chon": "27139000",
+     "trich": "27139000   - Cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2713:ct:5#gồm dầu mỏ và các loại chất nhựa khác th",
+   "ketQua": "CHOT_8",
+   "ma": "27139000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2713",
+     "trich": "(2) Gồm dầu mỏ và các loại chất nhựa khác thu được từ dầu mỏ.",
+     "daLoai": "27.13.20 (bi-tum dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271390",
+     "trich": "271390     - Cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+     "daLoai": "2713.1 (cốc dầu mỏ), 2713.20 (- Bi-tum dầu mỏ)"
+    },
+    {
+     "bac": 8,
+     "chon": "27139000",
+     "trich": "27139000   - Cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2713:ct:6#cặn axit và các loại đất sử dụng tẩy trắ",
+   "ketQua": "CHOT_8",
+   "ma": "27139000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2713",
+     "trich": "(3) Cặn axit và các loại đất sử dụng tẩy trắng có chứa một phần dầu.",
+     "daLoai": "15.22 (đất tẩy màu đã qua sử dụng chứa mỡ/sáp động thực vật)"
+    },
+    {
+     "bac": 6,
+     "chon": "271390",
+     "trich": "271390     - Cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+     "daLoai": "2713.1 (cốc dầu mỏ), 2713.20 (- Bi-tum dầu mỏ)"
+    },
+    {
+     "bac": 8,
+     "chon": "27139000",
+     "trich": "27139000   - Cặn khác từ dầu có nguồn gốc từ dầu mỏ hoặc từ các loại dầu thu được từ các khoáng bi-tum",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2714:ct:3#đá sét phiến chứa dầu hoặc có chứa bitum",
+   "ketQua": "CHOT_8",
+   "ma": "27141000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2714",
+     "trich": "(1) Đá sét phiến chứa dầu hoặc có chứa bitum và cát hắc ín",
+     "daLoai": "25.05 (cát tự nhiên không chứa hắc ín), 27.13 (bitum dầu mỏ)"
+    },
+    {
+     "bac": 6,
+     "chon": "271410",
+     "trich": "271410     - Đá phiến sét dầu hoặc đá phiến sét bi-tum và cát hắc ín",
+     "daLoai": "2714.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "27141000",
+     "trich": "27141000   - Đá phiến sét dầu hoặc đá phiến sét bi-tum và cát hắc ín",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2714:ct:4#asphaltites",
+   "ketQua": "CHOT_8",
+   "ma": "27149000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2714",
+     "trich": "(2) Asphaltites",
+     "daLoai": "27.13 (bitum dầu mỏ), 27.15 (hỗn hợp bitum pha thêm phụ gia)"
+    },
+    {
+     "bac": 6,
+     "chon": "271490",
+     "trich": "271490     - Loại khác",
+     "daLoai": "2714.10 (- Đá phiến sét dầu hoặc đá phiến sét bi-tum và cát hắc ín)"
+    },
+    {
+     "bac": 8,
+     "chon": "27149000",
+     "trich": "27149000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2714:ct:5#đá vôi asphaltic và các đá asphaltic khá",
+   "ketQua": "CHOT_8",
+   "ma": "27149000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2714",
+     "trich": "(3) Đá vôi asphaltic và các đá asphaltic khác.",
+     "daLoai": "25.17 (đá dăm trộn nhựa đường)"
+    },
+    {
+     "bac": 6,
+     "chon": "271490",
+     "trich": "271490     - Loại khác",
+     "daLoai": "2714.10 (- Đá phiến sét dầu hoặc đá phiến sét bi-tum và cát hắc ín)"
+    },
+    {
+     "bac": 8,
+     "chon": "27149000",
+     "trich": "27149000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2715:ct:2#cut-backs (nhựa đường pha) thường chứa 6",
+   "ketQua": "CHOT_8",
+   "ma": "27150090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2715",
+     "trich": "(1) Cut-backs (nhựa đường pha) thường chứa 60% hoặc hơn bitum hòa trong dung môi. Chúng được sử dụng cho rải mặt đường.",
+     "daLoai": "27.14 (bitum tự nhiên không trộn dung môi), 32.10 (sơn/vecni chứa bitum)"
+    },
+    {
+     "bac": 6,
+     "chon": "271500",
+     "trich": "271500     Hỗn hợp chứa bi-tum dựa trên asphalt tự nhiên, bi-tum tự nhiên, bi-tum dầu mỏ, hắc ín khoáng chất hoặc nhựa hắc ín khoáng chất (ví dụ, matít có chứa bi-tum, cut-backs (*))",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "27150090",
+     "trich": "27150090   - Loại khác",
+     "daLoai": "2715.00.10 (- Chất phủ hắc ín polyurethan (SEN))"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

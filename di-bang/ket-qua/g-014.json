@@ -1,0 +1,760 @@
+{
+ "goi": "g-014",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1401:ct:8#rơm ngũ cốc, còn hoặc không còn bông, đã",
+   "ketQua": "CHOT_8",
+   "ma": "14019000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1401",
+     "trich": "(6) Rơm ngũ cốc, còn hoặc không còn bông, đã được làm sạch, chuội hoặc đã nhuộm (xem dưới đây).",
+     "daLoai": "12.13 (rơm ngũ cốc chưa chế biến), 46.01 (dây tết bện), 53.03/53.05 (đã dát mỏng, dùi đập, chải làm sợi xe)"
+    },
+    {
+     "bac": 6,
+     "chon": "140190",
+     "trich": "140190     - Loại khác",
+     "daLoai": "1401.10 (- Tre), 1401.20 (- Song, mây)"
+    },
+    {
+     "bac": 8,
+     "chon": "14019000",
+     "trich": "14019000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chủ yếu dùng để tết bện, chưa dát mỏng/dùi đập/chải làm sợi xe (53.03/53.05)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1401:ct:9#vỏ trong (sợi vỏ) của một số loại cây đo",
+   "ketQua": "CHOT_8",
+   "ma": "14019000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1401",
+     "trich": "(7) Vỏ trong (sợi vỏ) của một số loại cây đoan (loài Tilia). Sợi của vỏ này rất bền và dùng tết thừng, dệt thành tấm vải và dệt thành thảm và còn để buộc cây.",
+     "daLoai": "44.04 (nan gỗ), 53.03/53.05 (chế biến làm sợi xe)"
+    },
+    {
+     "bac": 6,
+     "chon": "140190",
+     "trich": "140190     - Loại khác",
+     "daLoai": "1401.10 (- Tre), 1401.20 (- Song, mây)"
+    },
+    {
+     "bac": 8,
+     "chon": "14019000",
+     "trich": "14019000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chủ yếu dùng để tết bện, chưa chế biến làm sợi xe (53.03/53.05)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1404:ct:15#vỏ cây",
+   "ketQua": "CHOT_8",
+   "ma": "14049020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(B) Nguyên liệu thực vật thô loại chủ yếu dùng trong công nghệ nhuộm hoặc thuộc da.",
+     "daLoai": "32.01 (chiết xuất tannin), 32.03 (chiết xuất nhuộm)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049020",
+     "trich": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+     "daLoai": "1404.90.30 (- - Bông gòn), 1404.90.9 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "vỏ cây thuộc các loài dùng chủ yếu trong công nghệ nhuộm hoặc thuộc da (sồi, dẻ, bulô trắng, sơn, hoàng mộc, keo, trinh nữ, đước, tùng hemlock, liễu)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1404:ct:16#rễ cây và các loại tương tự",
+   "ketQua": "CHOT_8",
+   "ma": "14049020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(B) Nguyên liệu thực vật thô loại chủ yếu dùng trong công nghệ nhuộm hoặc thuộc da.",
+     "daLoai": "32.01 (chiết xuất tannin), 32.03 (chiết xuất nhuộm)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049020",
+     "trich": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+     "daLoai": "1404.90.30 (- - Bông gòn), 1404.90.9 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "rễ cây dùng chủ yếu trong công nghệ nhuộm hoặc thuộc da (thiên thảo căn, chút chít chát, hoàng liên gai, alkanet)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1404:ct:17#quả, quả mọng và hạt",
+   "ketQua": "CHOT_8",
+   "ma": "14049020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(B) Nguyên liệu thực vật thô loại chủ yếu dùng trong công nghệ nhuộm hoặc thuộc da.",
+     "daLoai": "32.01 (chiết xuất tannin), 32.03 (chiết xuất nhuộm)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049020",
+     "trich": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+     "daLoai": "1404.90.30 (- - Bông gòn), 1404.90.9 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "quả, quả mọng và hạt dùng chủ yếu trong công nghệ nhuộm hoặc thuộc da (Algarobilla, vallonia, kha tử, annatto, vỏ óc chó, vỏ hạnh nhân...)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1404:ct:18#mụn cây (vú lá)",
+   "ketQua": "CHOT_8",
+   "ma": "14049020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(5) Mụn cây (vú lá): là các nốt nổi ở lá hoặc trên cây (hạt galle, galle Trung Quốc, galle Alep, galle Hungari...)",
+     "daLoai": "32.01 (chiết xuất tannin từ u nước trên lá/thân cây), 32.03 (chiết xuất nhuộm)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049020",
+     "trich": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+     "daLoai": "1404.90.30 (- - Bông gòn), 1404.90.9 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng nguyên liệu thực vật thô, chưa chiết xuất tannin (32.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1404:ct:20#thân cây, lá và hoa",
+   "ketQua": "CHOT_8",
+   "ma": "14049020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(B) Nguyên liệu thực vật thô loại chủ yếu dùng trong công nghệ nhuộm hoặc thuộc da.",
+     "daLoai": "09.10 (đầu nhụy và bầu nhị của cây nghệ tây), 32.01 (chiết xuất tannin), 32.03 (chiết xuất nhuộm)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049020",
+     "trich": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+     "daLoai": "1404.90.30 (- - Bông gòn), 1404.90.9 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "thân cây, lá và hoa dùng chủ yếu trong công nghệ nhuộm hoặc thuộc da (tùng lam, lá móng, chàm, rum...), không phải đầu nhụy/bầu nhị nghệ tây (09.10)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1404:ct:22#địa y",
+   "ketQua": "CHOT_8",
+   "ma": "14049020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(7) Địa y: thuốc nhuộm từ cây địa y được biết đến là ocxen (hoặc thuốc nhuộm ocxen), địa y nhuộm và quỳ thu được từ địa y (Rocella tinctoria và Fucipomis, lichen tartareurs và lichen parellus, pustulous lichen hoặc Umbilcaria pustulat).",
+     "daLoai": "32.03 (chiết xuất nhuộm)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049020",
+     "trich": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+     "daLoai": "1404.90.30 (- - Bông gòn), 1404.90.9 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "cây địa y thô dùng chủ yếu trong công nghệ nhuộm (mục (B)(7)), chưa chiết xuất thành thuốc nhuộm (32.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1404:ct:29#quả dừa ngà, là hạt (“nut”) của một vài ",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(1) Quả dừa ngà, là hạt (“nut”) của một vài loại cây cọ mọc chủ yếu ở Nam Mỹ.",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác ngoài thái lát)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "nguyên dạng hoặc thái lát, chưa gia công cách khác để chạm khắc thành phẩm"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1404:ct:30#hạt (“nut”) của cọ đum sống chủ yếu ở vù",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(2) Hạt (“nut”) của cọ đum sống chủ yếu ở vùng Đông và Trung Phi (Eritrea, Somalie, Sudan...)",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác ngoài thái lát)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "nguyên dạng hoặc thái lát, chưa gia công cách khác"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1404:ct:31#các loại hạt (\"nut\") tương tự của một số",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(3) Các loại hạt (\"nut\") tương tự của một số cây cọ khác (ví dụ, quả hạch Tahiti hoặc Pamira)",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác ngoài thái lát)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "hạt nguyên dạng hoặc thái lát dùng để chạm khắc, không phải vỏ hạt cọ (1404.90.91)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1404:ct:32#hạt abrus (abrus precatorius) (còn gọi l",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi.",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "nguyên dạng hoặc thái lát dùng để chạm khắc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1404:ct:32#hạt của cây cọ sợi",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi.",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "nguyên dạng hoặc thái lát dùng để chạm khắc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1404:ct:32#hạt của cây sậy họ canna indica (hạt cà ",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi.",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "nguyên dạng hoặc thái lát dùng để chạm khắc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1404:ct:32#quả chà là",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi.",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "hạt cứng của quả chà là loại dùng để chạm khắc, chưa gia công cách khác"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1404:ct:33#vỏ quả dừa",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(5) Vỏ quả dừa.",
+     "daLoai": "96.02/96.06 (khi đã gia công cách khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "vỏ gáo dừa dùng để chạm khắc (nguyên dạng hoặc thái lát), không phải vỏ hạt cọ (1404.90.91)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1404:ct:42#rong lươn (ví dụ, zostera marina), một l",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(4) Rong lươn (ví dụ, Zostera marina), một loài cây ở biển, có hình dạng giống tóc hoặc cỏ.",
+     "daLoai": "12.12 (rong biển và tảo khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "chưa se sợi"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1404:ct:49#chùy hoa gạo, cây ngũ cốc dùng làm chổi ",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(1) Chùy hoa gạo, cây ngũ cốc dùng làm chổi (Sorghum vulgare var. technicum) hoặc cây kê, đã được loại bỏ hạt.",
+     "daLoai": "96.03 (túm hoặc búi đã làm sẵn dùng để làm chổi hoặc bàn chải)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "chưa làm thành túm/búi sẵn để kết chặt thành chổi (96.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1404:ct:50#sợi cỏ piassava, một loại xơ thu được từ",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(2) Sợi cỏ Piassava, một loại xơ thu được từ lá của một số loại cọ nhiệt đới.",
+     "daLoai": "96.03 (túm/búi làm sẵn dùng làm chổi/bàn chải)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "chưa xe sợi, chưa làm thành túm/búi sẵn (96.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1404:ct:51#rễ của cỏ băng, một loài cây thuộc họ lú",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(3) Rễ của cỏ băng, một loài cây thuộc họ lúa giống Andropogon, được trồng trên đất cát, khô.",
+     "daLoai": "12.11 (cỏ băng chữa bệnh), 96.03 (túm/búi làm chổi/bàn chải)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "dùng chủ yếu làm chổi/bàn chải, chưa làm thành túm/búi sẵn (96.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:1404:ct:53#xơ gomuti lấy từ arenga saccharifera hoặ",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(5) Xơ Gomuti lấy từ Arenga saccharifera hoặc pinnata.",
+     "daLoai": "96.03 (túm/búi làm sẵn dùng làm chổi/bàn chải)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [
+    "chưa xe sợi, chưa làm thành túm/búi sẵn (96.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:1404:ct:61#cỏ alfa, nếu không được chế biến cho mục",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(2) Cỏ alfa, nếu không được chế biến cho mục đích dệt may.",
+     "daLoai": "53.05 (cỏ alfa nếu được chế biến để sử dụng cho mục đích dệt may)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:1404:ct:62#sợi hoặc sợi lanh của đậu chổi đã được c",
+   "ketQua": "LOAI_TRU",
+   "ma": "",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "5303",
+     "trich": "cỏ alfa, cỏ giấy và thân của cây đậu chổi, nếu được chế biến để sử dụng cho mục đích dệt may (nhóm 53.03 (cây đậu chổi) hoặc nhóm 53.05 (cỏ alfa và cỏ giấy)), xơ dừa (hoặc sợi dừa) (nhóm 53.05)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:1404:ct:65#bột quả dừa ngà, bột quả cọ đum, bột vỏ ",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(5) Bột quả dừa ngà, bột quả cọ đum, bột vỏ trái dừa hoặc tương tự.",
+     "daLoai": "14.01 (nguyên liệu tết bện)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:1404:ct:66#cây địa y (trừ loại sử dụng để nhuộm (xe",
+   "ketQua": "CHOT_8",
+   "ma": "14049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1404",
+     "trich": "(6) Cây địa y (trừ loại sử dụng để nhuộm (xem Mục (A)(7)), làm dược liệu hoặc trang trí).",
+     "daLoai": "12.12 (tảo biển và tảo khác), 13.02 (thạch rau câu, carrageenan), 21.02 (tảo đơn bào đã chết)"
+    },
+    {
+     "bac": 6,
+     "chon": "140490",
+     "trich": "140490     - Loại khác:",
+     "daLoai": "1404.20 (- Xơ của cây bông)"
+    },
+    {
+     "bac": 8,
+     "chon": "14049099",
+     "trich": "14049099   - - - Loại khác",
+     "daLoai": "1404.90.20 (thuộc da/nhuộm), 1404.90.30 (bông gòn); dưới 1404.90.9: 1404.90.91 (vỏ hạt cọ), 1404.90.92 (chùm không quả của cây cọ dầu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,741 @@
+{
+ "goi": "g-038",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2828:ct:4#natri hypoclorit (naclo",
+   "ketQua": "CHOT_8",
+   "ma": "28289010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2828",
+     "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+     "daLoai": "Natri hypoclorit thuộc nhóm 28.28."
+    },
+    {
+     "bac": 6,
+     "chon": "282890",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Canxi hypoclorit thương phẩm và canxi hypoclorit khác' (2828.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28289010",
+     "trich": "- - Natri hypoclorit",
+     "daLoai": "Loại '- - Loại khác' (2828.90.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2828:ct:5#kali hypoclorit (kclo",
+   "ketQua": "CHOT_8",
+   "ma": "28289090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2828",
+     "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+     "daLoai": "Kali hypoclorit thuộc nhóm 28.28."
+    },
+    {
+     "bac": 6,
+     "chon": "282890",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Canxi hypoclorit thương phẩm và canxi hypoclorit khác' (2828.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28289090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Natri hypoclorit' (2828.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2828:ct:6#các hypoclorit khác",
+   "ketQua": "CHOT_8",
+   "ma": "28289090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2828",
+     "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+     "daLoai": "Các hypoclorit khác (của amoni, bari, magie, kẽm) thuộc nhóm 28.28."
+    },
+    {
+     "bac": 6,
+     "chon": "282890",
+     "trich": "- Loại khác:",
+     "daLoai": "Không phải canxi hypoclorit (2828.10) nên vào '- Loại khác:'."
+    },
+    {
+     "bac": 8,
+     "chon": "28289090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Natri hypoclorit' (2828.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2829:ct:10#amoni perclorat (nh4clo4)",
+   "ketQua": "CHOT_8",
+   "ma": "28299090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Amoni perclorat thuộc nhóm 28.29 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "282990",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Clorat:' (2829.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28299090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Natri perclorat' (2829.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2829:ct:11#natri perclorat (naclo4)",
+   "ketQua": "CHOT_8",
+   "ma": "28299010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Natri perclorat thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282990",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Clorat:' (2829.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28299010",
+     "trich": "- - Natri perclorat",
+     "daLoai": "Loại '- - Loại khác' (2829.90.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2829:ct:12#kali perclorat (kclo4)",
+   "ketQua": "CHOT_8",
+   "ma": "28299090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Kali perclorat thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282990",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Clorat:' (2829.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28299090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Natri perclorat' (2829.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2829:ct:13#perclorat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28299090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Các perclorat khác (của bari, chì) thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282990",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Clorat:' (2829.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28299090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Natri perclorat' (2829.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2829:ct:4#natri clorat (naclo3)",
+   "ketQua": "CHOT_8",
+   "ma": "28291100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Natri clorat thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282911",
+     "trich": "- - Của natri",
+     "daLoai": "Trong nhánh '- Clorat:' (loại 2829.90), loại '- - Loại khác' (2829.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28291100",
+     "trich": "- - Của natri",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2829.11."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2829:ct:5#kali clorat (kclo3)",
+   "ketQua": "CHOT_8",
+   "ma": "28291900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Kali clorat thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282919",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorat:', loại '- - Của natri' (2829.11)."
+    },
+    {
+     "bac": 8,
+     "chon": "28291900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2829.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2829:ct:6#bari clorat (ba(clo3)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28291900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Bari clorat thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282919",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorat:', loại '- - Của natri' (2829.11)."
+    },
+    {
+     "bac": 8,
+     "chon": "28291900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2829.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2829:ct:7#clorat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28291900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2829",
+     "trich": "Clorat và perclorat; bromat và perbromat; iodat và periodat",
+     "daLoai": "Các clorat khác (của amoni, stronti, crom, đồng) thuộc nhóm 28.29."
+    },
+    {
+     "bac": 6,
+     "chon": "282919",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorat:', loại '- - Của natri' (2829.11)."
+    },
+    {
+     "bac": 8,
+     "chon": "28291900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2829.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2830:ct:10#canxi sulphua (cas)",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Canxi sulphua thuộc nhóm 28.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2830:ct:11#sắt sulphua",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Sắt sulphua nhân tạo thuộc nhóm 28.30 (loại trừ pyrite tự nhiên thuộc 25.02, marcasite thuộc 71.03/71.05, mispickel thuộc 25.30, bornite/chalcopyrite thuộc 26.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [
+    "là sắt sulphua nhân tạo (không phải khoáng tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2830:ct:13#stronti sulphua (srs)",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Stronti sulphua thuộc nhóm 28.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2830:ct:14#thiếc sulphua",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Thiếc sulphua nhân tạo thuộc nhóm 28.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2830:ct:15#antimon sulphua",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Antimon sulphua nhân tạo thuộc nhóm 28.30 (loại trừ quặng stibnite/kermesite tự nhiên thuộc 26.17 và khoáng kermes thuộc 38.24)."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [
+    "là antimon sulphua nhân tạo (không phải quặng tự nhiên thuộc 26.17)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2830:ct:19#bari sulphua (bas)",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Bari sulphua thuộc nhóm 28.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2830:ct:2#natri sulphua",
+   "ketQua": "CHOT_8",
+   "ma": "28301000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Natri sulphua (Na2S, NaHS) thuộc nhóm 28.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283010",
+     "trich": "- Natri sulphua",
+     "daLoai": "Loại '- Loại khác:' (2830.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28301000",
+     "trich": "- Natri sulphua",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2830.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2830:ct:20#các loại sulphua khác",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Các loại sulphua nhân tạo khác (kali, đồng, chì sulphua) thuộc nhóm 28.30 (loại trừ quặng sulphua tự nhiên và thủy ngân sulphua thuộc 28.52)."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Mục (11) không bao gồm cadimi sulphua (mục 3) hay kẽm sulphua (mục 2) nên loại 2830.90.10."
+    }
+   ],
+   "giaDinh": [
+    "là sulphua nhân tạo (không phải quặng tự nhiên và không phải thủy ngân sulphua)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2830:ct:25#polysulphua, cũng được phân loại ở đây, ",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Polysulphua (hỗn hợp các sulphua của cùng một kim loại, như natri polysulphua, kali polysulphua) thuộc nhóm 28.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "2830.10 chỉ ghi '- Natri sulphua', không phải polysulphua nên vào '- Loại khác:'."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Không phải '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2830:ct:5#kẽm sulphua (zns)",
+   "ketQua": "CHOT_8",
+   "ma": "28309010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Kẽm sulphua nhân tạo không hỗn hợp và không hoạt hóa thuộc nhóm 28.30 (loại trừ blende thuộc 26.08, wurzite thuộc 25.30, lithopone và chất phát quang thuộc 32.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309010",
+     "trich": "- - Sulphua cađimi hoặc sulphua kẽm",
+     "daLoai": "Loại '- - Loại khác' (2830.90.90)."
+    }
+   ],
+   "giaDinh": [
+    "là kẽm sulphua nhân tạo, không ở dạng hỗn hợp và không hoạt hóa"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2830:ct:7#cadimi sulphua (cds)",
+   "ketQua": "CHOT_8",
+   "ma": "28309010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Cadimi sulphua nhân tạo thuộc nhóm 28.30 (loại trừ greenokite tự nhiên thuộc 25.30 và dạng kết tủa cùng BaSO4 thuộc 32.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309010",
+     "trich": "- - Sulphua cađimi hoặc sulphua kẽm",
+     "daLoai": "Loại '- - Loại khác' (2830.90.90)."
+    }
+   ],
+   "giaDinh": [
+    "là cadimi sulphua nhân tạo không kết tủa cùng bari sulphat"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2830:ct:9#amoni hydro sulphua (amoni hydrosulphua)",
+   "ketQua": "CHOT_8",
+   "ma": "28309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2830",
+     "trich": "Sulphua; polysulphua, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Amoni hydro sulphua thuộc nhóm 28.30 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "283090",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Natri sulphua' (2830.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28309090",
+     "trich": "- - Loại khác",
+     "daLoai": "Loại '- - Sulphua cađimi hoặc sulphua kẽm' (2830.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2832:ct:11#amoni sulphit ((nh4)2so3",
+   "ketQua": "CHOT_8",
+   "ma": "28322000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Amoni sulphit thuộc nhóm 28.32 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "283220",
+     "trich": "- Sulphit khác",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Thiosulphat' (2832.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28322000",
+     "trich": "- Sulphit khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2832:ct:12#kali sulphit",
+   "ketQua": "CHOT_8",
+   "ma": "28322000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2832",
+     "trich": "Sulphit; thiosulphat",
+     "daLoai": "Kali sulphit (trung tính, hydro sulphit, metabisulphit) thuộc nhóm 28.32."
+    },
+    {
+     "bac": 6,
+     "chon": "283220",
+     "trich": "- Sulphit khác",
+     "daLoai": "Loại '- Natri sulphit' (2832.10) và '- Thiosulphat' (2832.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28322000",
+     "trich": "- Sulphit khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2832.20."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

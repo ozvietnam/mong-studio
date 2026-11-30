@@ -1,0 +1,245 @@
+{
+ "goi": "g-021",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2004:ct:4#ngô ngọt còn nguyên bắp hoặc dạng hạt, c",
+   "ketQua": "DUNG_HOI",
+   "ma": "200490",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2004",
+     "trich": "(2) Ngô ngọt còn nguyên bắp hoặc dạng hạt, cà rốt, đậu hà lan,... đông lạnh, đã hoặc chưa nấu chín sơ, đóng trong bao bì kín khí với bơ hoặc nước xốt khác (ví dụ, trong túi plastic).",
+     "daLoai": "Chương 7 (rau đông lạnh chế biến theo quy trình Chương 7), 20.05 (không đông lạnh), 20.06 (bảo quản bằng đường)"
+    },
+    {
+     "bac": 6,
+     "chon": "200490",
+     "trich": "200490     - Rau khác và hỗn hợp các loại rau:",
+     "daLoai": "2004.10 (- Khoai tây)"
+    }
+   ],
+   "giaDinh": [
+    "không có chứa trên 20% thịt/cá/giáp xác (Chương 16), không phải chế phẩm thực phẩm tổng hợp đồng nhất (21.04)"
+   ],
+   "cauHoi": "Sản phẩm rau đông lạnh này có phù hợp dùng cho trẻ sơ sinh hoặc trẻ nhỏ (2004.90.10) hay là loại khác (2004.90.90)?",
+   "thieu": "Đối tượng sử dụng (phù hợp dùng cho trẻ sơ sinh hoặc trẻ nhỏ hay loại khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2004:ct:5#các sản phẩm “knödel”, “klösse”, “nocker",
+   "ketQua": "CHOT_8",
+   "ma": "20041000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2004",
+     "trich": "(3) Các sản phẩm “Knödel”, “Klösse”, “Nockerln”, được chế biến từ bột khoai tây, đông lạnh.",
+     "daLoai": "19.02 (pasta/bánh bột ngũ cốc), 20.05 (không đông lạnh)"
+    },
+    {
+     "bac": 6,
+     "chon": "200410",
+     "trich": "200410     - Khoai tây",
+     "daLoai": "2004.90 (- Rau khác và hỗn hợp các loại rau)"
+    },
+    {
+     "bac": 8,
+     "chon": "20041000",
+     "trich": "20041000   - Khoai tây",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chế biến chủ yếu từ khoai tây, không trộn lẫn với rau khác (2004.90)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2005:ct:6#dưa bắp cải, được chế biến bằng bắp cải ",
+   "ketQua": "DUNG_HOI",
+   "ma": "200599",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2005",
+     "trich": "(2) Dưa bắp cải, được chế biến bằng bắp cải thái chỉ lên men một phần và ướp muối.",
+     "daLoai": "20.01 (bảo quản bằng giấm hoặc axit axetic), 20.04 (đông lạnh)"
+    },
+    {
+     "bac": 6,
+     "chon": "200599",
+     "trich": "200599     - - Loại khác:",
+     "daLoai": "2005.10 (rau đồng nhất), 2005.20 (khoai tây), 2005.40 (đậu Hà Lan), 2005.5 (đậu hạt), 2005.60 (măng tây), 2005.70 (ô liu), 2005.80 (ngô ngọt), 2005.91 (măng tre)"
+    }
+   ],
+   "giaDinh": [
+    "không đông lạnh, không bảo quản bằng giấm hoặc axit axetic"
+   ],
+   "cauHoi": "Dưa bắp cải có được đóng bao bì kín khí để bán lẻ (2005.99.10) hay đóng gói loại khác (2005.99.90)?",
+   "thieu": "Quy cách đóng gói (đóng bao bì kín khí để bán lẻ hay loại khác)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2005:ct:7#ngô ngọt nguyên bắp hoặc dạng hạt, cà rố",
+   "ketQua": "DUNG_HOI",
+   "ma": "2005",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2005",
+     "trich": "(3) Ngô ngọt nguyên bắp hoặc dạng hạt, cà rốt, đậu hà lan... được làm chín sơ hoặc đóng hộp với bơ hay nước xốt khác.",
+     "daLoai": "20.01 (bảo quản bằng giấm/axit axetic), 20.04 (đông lạnh), 20.06 (bảo quản bằng đường)"
+    }
+   ],
+   "giaDinh": [
+    "không đông lạnh, không chứa trên 20% thịt/cá (Chương 16)"
+   ],
+   "cauHoi": "Sản phẩm là từng loại rau riêng lẻ (ngô ngọt 2005.80.00, đậu Hà Lan 2005.40.00, cà rốt 2005.99) hay hỗn hợp nhiều loại rau (2005.99), có ở dạng rau đồng nhất (2005.10) không và có đóng bao bì kín khí để bán lẻ không?",
+   "thieu": "Thành phần đơn loại hay hỗn hợp, trạng thái đồng nhất hay không và quy cách đóng gói"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2008:ct:10#me quả ngâm xirô đường",
+   "ketQua": "CHOT_8",
+   "ma": "20089940",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2008",
+     "trich": "(8) Me quả ngâm xirô đường.",
+     "daLoai": "20.06 (đóng gói dạng khô tẩm đường, không ngâm xirô), 20.07 (mứt, thạch, dạng nghiền/nhão)"
+    },
+    {
+     "bac": 6,
+     "chon": "200899",
+     "trich": "200899     - - Loại khác:",
+     "daLoai": "2008.1 (quả hạch/lạc/hạt), 2008.20-2008.80 (dứa, cam quýt, lê, mơ, anh đào, đào, dâu tây), 2008.91 (lõi cọ), 2008.93 (nam việt quất/lingonberry), 2008.97 (hỗn hợp)"
+    },
+    {
+     "bac": 8,
+     "chon": "20089940",
+     "trich": "20089940   - - - Loại khác, đã pha thêm đường hoặc chất tạo ngọt khác hoặc rượu",
+     "daLoai": "2008.99.10 (quả vải), 2008.99.20 (quả nhãn), 2008.99.30 (thân/rễ cây không gồm quả), 2008.99.90 (loại khác không pha đường/chất tạo ngọt/rượu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2008:ct:12#quả được bảo quản bằng phương pháp khử n",
+   "ketQua": "DUNG_HOI",
+   "ma": "2008",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2008",
+     "trich": "(10) Quả được bảo quản bằng phương pháp khử nước thẩm thấu.",
+     "daLoai": "Chương 8 (quả khô tự nhiên), 20.06 (bảo quản bằng đường dạng tẩm/bọc đường thuộc 20.06)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Quả bảo quản bằng khử nước thẩm thấu là loại quả nào (dứa 2008.20, cam quýt 2008.30, lê 2008.40, mơ 2008.50, anh đào 2008.60, đào 2008.70, dâu tây 2008.80, nam việt quất 2008.93, vải/nhãn/quả khác 2008.99 hay hỗn hợp 2008.97) và có pha thêm đường/rượu hay đóng bao bì kín khí bán lẻ không?",
+   "thieu": "Loài quả cụ thể (đơn loại hay hỗn hợp), phụ gia đường/chất tạo ngọt/rượu và quy cách đóng gói"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2008:ct:6#phần thịt quả, đã được tiệt trùng, đã ho",
+   "ketQua": "DUNG_HOI",
+   "ma": "2008",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2008",
+     "trich": "(4) Phần thịt quả, đã được tiệt trùng, đã hoặc chưa nấu chín.",
+     "daLoai": "20.07 (dạng nghiền/nhão thu được từ quá trình đun nấu), 08.11 (hấp/luộc trong nước rồi đông lạnh)"
+    }
+   ],
+   "giaDinh": [
+    "chưa qua đun nấu cô đặc thành dạng purée/nhão thuộc nhóm 20.07"
+   ],
+   "cauHoi": "Phần thịt quả tiệt trùng là của loại quả nào (dứa, cam quýt, lê, mơ, anh đào, đào, dâu tây, nam việt quất, vải/nhãn/loại khác hay hỗn hợp), có pha thêm đường/chất tạo ngọt khác/rượu không và quy cách đóng gói (nếu là dứa)?",
+   "thieu": "Loài quả cụ thể, có pha đường/chất tạo ngọt/rượu không và quy cách đóng gói"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2008:ct:8#các loại quả đã nấu chín",
+   "ketQua": "DUNG_HOI",
+   "ma": "2008",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2008",
+     "trich": "(6) Các loại quả đã nấu chín. Tuy nhiên, các loại quả đã được hấp chín hoặc luộc chín trong nước và được làm đông lạnh vẫn thuộc nhóm 08.11.",
+     "daLoai": "08.11 (hấp/luộc trong nước và đông lạnh), 20.07 (mứt/purée/nhão)"
+    }
+   ],
+   "giaDinh": [
+    "không phải quả hấp chín hoặc luộc chín trong nước và làm đông lạnh (thuộc nhóm 08.11)"
+   ],
+   "cauHoi": "Loại quả đã nấu chín là quả gì (dứa, cam quýt, lê, mơ, anh đào, đào, dâu tây, nam việt quất, vải/nhãn/loại khác hay hỗn hợp), có pha thêm đường/chất tạo ngọt/rượu không và quy cách đóng gói (nếu là dứa)?",
+   "thieu": "Loài quả cụ thể, có pha đường/chất tạo ngọt/rượu không và quy cách đóng gói"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2008:ct:9#thân, rễ và các phần ăn được khác của câ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2008",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2008",
+     "trich": "(7) Thân, rễ và các phần ăn được khác của cây (thí dụ: gừng, bạch chỉ, củ từ, khoai lang, ngọn hoa hublon, lá nho, lõi cọ) được bảo quản bằng xirô hoặc chế biến hoặc bảo quản bằng cách khác.",
+     "daLoai": "20.06 (bảo quản bằng đường dạng khô không ngâm xirô), 20.01 (bảo quản bằng giấm)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm là lõi cây cọ (2008.91.00), dạng hỗn hợp nhiều thân/rễ/phần cây (2008.97.10), hay một loại thân/rễ khác như gừng, củ từ, khoai lang, lá nho (2008.99.30)?",
+   "thieu": "Loại thân/rễ cụ thể (lõi cọ hay loại khác) và trạng thái đơn loại hay hỗn hợp"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2009:ct:14#đường",
+   "ketQua": "DUNG_HOI",
+   "ma": "2009",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2009",
+     "trich": "(1) Đường.",
+     "daLoai": "22.02 (nước giải khát pha loãng quá mức tự nhiên hoặc có gas quá mức bình thường), Chương 22 (nước ép lên men/pha cồn trên 0,5%)"
+    }
+   ],
+   "giaDinh": [
+    "đây là mặt hàng nước ép trái cây, quả hạch hoặc nước rau ép thuộc nhóm 20.09 có pha thêm đường (không phải đường đơn thuần thuộc Chương 17)"
+   ],
+   "cauHoi": "Nước ép có pha thêm đường là nước ép từ loại quả/quả hạch/rau nào (cam, bưởi, chi cam quýt khác, dứa, cà chua, nho, táo, nam việt quất, lý chua đen, dừa, xoài hay hỗn hợp), trị giá Brix bao nhiêu, có đông lạnh không và có phù hợp cho trẻ sơ sinh/trẻ nhỏ hay dùng ngay không?",
+   "thieu": "Loại quả/rau ép, trị giá Brix, trạng thái đông lạnh và đối tượng/mục đích dùng"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2009:ct:16#các sản phẩm được thêm vào để bảo quản n",
+   "ketQua": "DUNG_HOI",
+   "ma": "2009",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2009",
+     "trich": "(3) Các sản phẩm được thêm vào để bảo quản nước ép hoặc để chống sự lên men (thí dụ: sulphur dioxide, carbon dioxide, enzyme).",
+     "daLoai": "22.02 (nước ép có ga quá mức bình thường hoặc pha loãng)"
+    }
+   ],
+   "giaDinh": [
+    "đây là mặt hàng nước ép trái cây, quả hạch hoặc nước rau ép thuộc nhóm 20.09 có thêm chất bảo quản/chống lên men (không phải hóa chất/enzyme rời)"
+   ],
+   "cauHoi": "Nước ép có thêm chất bảo quản hoặc chống lên men là nước ép từ loại quả/quả hạch/rau nào, trị giá Brix bao nhiêu, có đông lạnh không và có phù hợp cho trẻ sơ sinh/trẻ nhỏ hay dùng ngay không?",
+   "thieu": "Loại quả/rau ép, trị giá Brix, trạng thái đông lạnh và đối tượng/mục đích dùng"
+  }
+ ]
+}

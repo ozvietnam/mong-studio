@@ -1,0 +1,130 @@
+{
+ "goi": "g-028",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2530:ct:5#đất sienas (đất sienna italia, màu nâu v",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(2) Đất sienas (đất sienna Italia, màu nâu vàng và đất sienna nung, nâu da cam...)",
+     "daLoai": "28.21 (chứa từ 70% Fe2O3 trở lên), Chương 32 (trộn chất khác hoặc phân tán trong nước/dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [
+    "hàm lượng sắt hóa hợp quy về Fe2O3 dưới 70% tính theo khối lượng (28.21) và chưa trộn chất khác ngoài chất màu từ đất"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2530:ct:6#umbers (bao gồm umber nung), có màu nâu ",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(3) Umbers (bao gồm umber nung), có màu nâu hoặc nâu tối",
+     "daLoai": "28.21 (chứa từ 70% Fe2O3 trở lên), Chương 32 (trộn chất khác hoặc phân tán trong nước/dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [
+    "hàm lượng sắt hóa hợp quy về Fe2O3 dưới 70% tính theo khối lượng (28.21) và chưa trộn chất khác ngoài chất màu từ đất"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2530:ct:7#đất đen và đất màu nâu vandyke tự nhiên ",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(4) Đất đen và đất màu nâu vandyke tự nhiên (đất cassel và cologne). Dạng đất nâu vandyke dễ tan là một chất màu được điều chế, được xếp vào nhóm 32.06.",
+     "daLoai": "32.06 (đất nâu vandyke dễ tan được điều chế)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tự nhiên chưa điều chế thành dạng dễ tan (32.06)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2530:ct:8#đất verona và đất cyprus (màu xanh)",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(5) Đất verona và đất Cyprus (màu xanh)",
+     "daLoai": "28.21 (chứa từ 70% Fe2O3 trở lên), Chương 32 (trộn chất khác hoặc phân tán trong nước/dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [
+    "hàm lượng sắt hóa hợp quy về Fe2O3 dưới 70% tính theo khối lượng (28.21) và chưa trộn chất khác ngoài chất màu từ đất"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "goi": "g-029",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2617:ct:11#quặng bismuth",
+   "ketQua": "CHOT_8",
+   "ma": "26179000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2617",
+     "trich": "(3) Quặng bismuth:",
+     "daLoai": "26.01-26.16 (quặng sắt, mangan, đồng, niken, coban, nhôm, chì, kẽm, thiếc, crom, vonfram, urani/thori, molipden, titan, niobi/tantali/vanadi/zircon, kim loại quý)"
+    },
+    {
+     "bac": 6,
+     "chon": "261790",
+     "trich": "261790     - Loại khác",
+     "daLoai": "2617.10 (- Quặng antimon và tinh quặng antimon)"
+    },
+    {
+     "bac": 8,
+     "chon": "26179000",
+     "trich": "26179000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2617:ct:15#quặng germanium",
+   "ketQua": "CHOT_8",
+   "ma": "26179000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2617",
+     "trich": "(4) Quặng Germanium.",
+     "daLoai": "28.25 (\"tinh quặng\" germanium thu từ quá trình không thông thường trong công nghiệp luyện kim)"
+    },
+    {
+     "bac": 6,
+     "chon": "261790",
+     "trich": "261790     - Loại khác",
+     "daLoai": "2617.10 (- Quặng antimon và tinh quặng antimon)"
+    },
+    {
+     "bac": 8,
+     "chon": "26179000",
+     "trich": "26179000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa qua quy trình không thông thường đối với công nghiệp luyện kim (28.25)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2617:ct:18#quặng thuỷ ngân",
+   "ketQua": "CHOT_8",
+   "ma": "26179000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2617",
+     "trich": "(5) Quặng thuỷ ngân:",
+     "daLoai": "26.01-26.16 (các loại quặng kim loại khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "261790",
+     "trich": "261790     - Loại khác",
+     "daLoai": "2617.10 (- Quặng antimon và tinh quặng antimon)"
+    },
+    {
+     "bac": 8,
+     "chon": "26179000",
+     "trich": "26179000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2617:ct:2#quặng antimony",
+   "ketQua": "CHOT_8",
+   "ma": "26171000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2617",
+     "trich": "(1) Quặng antimony",
+     "daLoai": "26.01-26.16 (các loại quặng kim loại khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "261710",
+     "trich": "261710     - Quặng antimon và tinh quặng antimon",
+     "daLoai": "2617.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "26171000",
+     "trich": "26171000   - Quặng antimon và tinh quặng antimon",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2617:ct:8#quặng beryllium",
+   "ketQua": "CHOT_8",
+   "ma": "26179000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2617",
+     "trich": "(2) Quặng Beryllium:",
+     "daLoai": "71.03 (beryl hoặc emerald ở dạng đá quý)"
+    },
+    {
+     "bac": 6,
+     "chon": "261790",
+     "trich": "261790     - Loại khác",
+     "daLoai": "2617.10 (- Quặng antimon và tinh quặng antimon)"
+    },
+    {
+     "bac": 8,
+     "chon": "26179000",
+     "trich": "26179000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "không ở dạng đá quý thuộc nhóm 71.03"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2620:ct:10#chất xúc tác thải có thể sử dụng chỉ để ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2620",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(8) Chất xúc tác thải có thể sử dụng chỉ để tách kim loại hoặc để sản xuất hóa chất.",
+     "daLoai": "71.12 / 85.49 (chất xúc tác thải chứa kim loại quý dùng thu hồi kim loại quý)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa kim loại quý thuộc loại dùng để thu hồi kim loại quý (71.12)"
+   ],
+   "cauHoi": "Chất xúc tác thải chứa kim loại chủ yếu nào: kẽm (2620.19), chì (2620.29), đồng (2620.30), nhôm (2620.40), arsen/thủy ngân/tali (2620.60), antimon/berili/cađimi/crom (2620.91), hay kim loại khác (2620.99)?",
+   "thieu": "Thành phần kim loại chủ yếu chứa trong chất xúc tác thải"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2620:ct:11#cặn từ dung dịch kiềm thải, chủ yếu được",
+   "ketQua": "CHOT_8",
+   "ma": "26209990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(9) Cặn từ dung dịch kiềm thải, chủ yếu được sử dụng để điều chế magiê chloride.",
+     "daLoai": "26.18/26.19 (từ luyện sắt thép), Chương 28 (hợp chất xác định về mặt hóa học)"
+    },
+    {
+     "bac": 6,
+     "chon": "262099",
+     "trich": "262099     - - Loại khác:",
+     "daLoai": "2620.1 (chứa chủ yếu kẽm), 2620.2 (chứa chủ yếu chì), 2620.30 (đồng), 2620.40 (nhôm), 2620.60 (arsen/thủy ngân/tali), 2620.91 (antimon/berily/cađimi/crom)"
+    },
+    {
+     "bac": 8,
+     "chon": "26209990",
+     "trich": "26209990   - - - Loại khác",
+     "daLoai": "2620.99.10 (- - - Xỉ và phần chưa cháy hết (hardhead) của thiếc(SEN))"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2620:ct:13#khói bụi từ kẽm, chì hoặc đồng luyện",
+   "ketQua": "DUNG_HOI",
+   "ma": "2620",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(11) Khói bụi từ kẽm, chì hoặc đồng luyện. Nói chung, arsenic có trong bụi khói từ luyện đồng và luyện chì, và thallium có trong bụi khói từ luyện chì và kẽm.",
+     "daLoai": "79.03 (bụi kẽm kim loại)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Khói bụi luyện kim này thuộc loại chứa chủ yếu kẽm (2620.19), chì (2620.29), đồng (2620.30), hay loại chứa arsen/thủy ngân/tali dùng để tách arsen hoặc các kim loại này (2620.60)?",
+   "thieu": "Kim loại chủ yếu (kẽm, chì, đồng) và việc có dùng để tách arsen hoặc tali hay không"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2620:ct:15#xỉ, tro và cặn chứa antimony, beryllium,",
+   "ketQua": "CHOT_8",
+   "ma": "26209100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(13) Xỉ, tro và cặn chứa antimony, beryllium, cadmium, crom hoặc các hỗn hợp của chúng.",
+     "daLoai": "26.18/26.19 (từ sản xuất sắt thép)"
+    },
+    {
+     "bac": 6,
+     "chon": "262091",
+     "trich": "262091     - - Chứa antimon, berily, cađimi, crom hoặc các hỗn hợp của chúng",
+     "daLoai": "2620.1 (kẽm), 2620.2 (chì), 2620.30 (đồng), 2620.40 (nhôm), 2620.60 (arsen/thủy ngân/tali), 2620.99 (loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "26209100",
+     "trich": "26209100   - - Chứa antimon, berily, cađimi, crom hoặc các hỗn hợp của chúng",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "dùng để tách kim loại hoặc sản xuất hợp chất hóa học (Chú giải 3 Chương 26)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2620:ct:5#cặn thu từ bể điện phân sau khi tuyển ho",
+   "ketQua": "DUNG_HOI",
+   "ma": "2620",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(3) Cặn thu từ bể điện phân sau khi tuyển hoặc tinh chế kim loại và cặn mạ điện.",
+     "daLoai": "71.12 (phế thải chứa kim loại quý dùng để thu hồi kim loại quý)"
+    }
+   ],
+   "giaDinh": [
+    "không dùng chủ yếu để thu hồi kim loại quý (71.12)"
+   ],
+   "cauHoi": "Cặn bể điện phân và cặn mạ điện chứa chủ yếu kim loại nào: kẽm (2620.1), chì (2620.29), đồng (2620.30), nhôm (2620.40), arsen/thủy ngân/tali (2620.60), antimon/berili/cađimi/crom (2620.91), hay kim loại khác (2620.99)?",
+   "thieu": "Thành phần kim loại chủ yếu"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2620:ct:6#các cặn ắc quy",
+   "ketQua": "DUNG_HOI",
+   "ma": "2620",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(4) Các cặn ắc quy",
+     "daLoai": "85.49 (phế liệu và mảnh vụn từ pin, ắc quy điện)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cặn ắc quy chứa chủ yếu kim loại nào: chì (2620.29.00), cađimi (2620.91.00), hay kim loại khác (2620.99.90)?",
+   "thieu": "Loại kim loại chứa trong cặn ắc quy (chì, cađimi hay kim loại khác)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2620:ct:8#cặn từ sản xuất đồng sunfat",
+   "ketQua": "CHOT_8",
+   "ma": "26203000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(6) Cặn từ sản xuất đồng sunfat",
+     "daLoai": "28.33 (đồng sunfat hóa chất tinh khiết)"
+    },
+    {
+     "bac": 6,
+     "chon": "262030",
+     "trich": "262030     - Chứa chủ yếu là đồng",
+     "daLoai": "2620.1 (kẽm), 2620.2 (chì), 2620.40 (nhôm), 2620.60 (arsen/thủy ngân/tali), 2620.9 (loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "26203000",
+     "trich": "26203000   - Chứa chủ yếu là đồng",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "thành phần chứa chủ yếu là đồng"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2620:ct:9#coban oxit không tinh khiết thu được từ ",
+   "ketQua": "CHOT_8",
+   "ma": "26209990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2620",
+     "trich": "(7) Coban oxit không tinh khiết thu được từ quá trình xử lý quặng có chứa bạc.",
+     "daLoai": "28.22 (coban oxit xác định về mặt hóa học), 71.12 (phế thải dùng thu hồi kim loại quý)"
+    },
+    {
+     "bac": 6,
+     "chon": "262099",
+     "trich": "262099     - - Loại khác:",
+     "daLoai": "2620.1 (kẽm), 2620.2 (chì), 2620.30 (đồng), 2620.40 (nhôm), 2620.60 (arsen/thủy ngân/tali), 2620.91 (antimon/berily/cađimi/crom)"
+    },
+    {
+     "bac": 8,
+     "chon": "26209990",
+     "trich": "26209990   - - - Loại khác",
+     "daLoai": "2620.99.10 (- - - Xỉ và phần chưa cháy hết (hardhead) của thiếc(SEN))"
+    }
+   ],
+   "giaDinh": [
+    "dùng tách coban hoặc sản xuất hợp chất hóa học của coban, không phải thu hồi bạc (71.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2621:ct:11#tro xương thu được từ việc nung xương tr",
+   "ketQua": "CHOT_8",
+   "ma": "26219090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2621",
+     "trich": "(3) Tro xương thu được từ việc nung xương trong không gian thoáng khí. Ngoài công dụng để cải tạo đất, sản phẩm này cũng được sử dụng để bọc khuôn đúc thép thỏi trong việc luyện đồng. Nhóm này loại trừ muội động vật, thu được từ việc nung xương trong các thùng kín (nhóm 38.02)",
+     "daLoai": "38.02 (muội động vật nung xương trong thùng kín)"
+    },
+    {
+     "bac": 6,
+     "chon": "262190",
+     "trich": "262190     - Loại khác:",
+     "daLoai": "2621.10 (- Tro và cặn từ quá trình đốt rác thải đô thị)"
+    },
+    {
+     "bac": 8,
+     "chon": "26219090",
+     "trich": "26219090   - - Loại khác",
+     "daLoai": "2621.90.10 (- - Các muối kali thô thu được từ cặn mật củ cải đường trong công nghiệp sản xuất đường (SEN))"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2621:ct:13#tro và cặn thu được từ quá trình đốt rác",
+   "ketQua": "CHOT_8",
+   "ma": "26211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2621",
+     "trich": "(5) Tro và cặn thu được từ quá trình đốt rác thải đô thị (xem chú giải 4 của chương 38).",
+     "daLoai": "26.20 (tro/cặn chứa kim loại dùng để tách kim loại hoặc sản xuất hóa chất trừ từ đốt rác thải đô thị)"
+    },
+    {
+     "bac": 6,
+     "chon": "262110",
+     "trich": "262110     - Tro và cặn từ quá trình đốt rác thải đô thị",
+     "daLoai": "2621.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "26211000",
+     "trich": "26211000   - Tro và cặn từ quá trình đốt rác thải đô thị",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2621:ct:9#tro tảo bẹ hoặc tro thực vật khác",
+   "ketQua": "CHOT_8",
+   "ma": "26219090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2621",
+     "trich": "(2) Tro tảo bẹ hoặc tro thực vật khác.",
+     "daLoai": "Chương 31 (phân bón trừ trường hợp tro thực vật vẫn giữ ở 26.21)"
+    },
+    {
+     "bac": 6,
+     "chon": "262190",
+     "trich": "262190     - Loại khác:",
+     "daLoai": "2621.10 (- Tro và cặn từ quá trình đốt rác thải đô thị)"
+    },
+    {
+     "bac": 8,
+     "chon": "26219090",
+     "trich": "26219090   - - Loại khác",
+     "daLoai": "2621.90.10 (- - Các muối kali thô thu được từ cặn mật củ cải đường trong công nghiệp sản xuất đường (SEN))"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

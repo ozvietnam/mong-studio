@@ -1,0 +1,511 @@
+{
+ "goi": "g-034",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2816:ct:2#magic hydroxit (mg(oh)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28161000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Magie hydroxit thuộc nhóm 28.16 (chú giải chi tiết mục (A)(1))."
+    },
+    {
+     "bac": 6,
+     "chon": "281610",
+     "trich": "- Magie hydroxit và magie peroxit",
+     "daLoai": "Loại '- Oxit, hydroxit và peroxit, của stronti hoặc bari' (2816.40)."
+    },
+    {
+     "bac": 8,
+     "chon": "28161000",
+     "trich": "- Magie hydroxit và magie peroxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2816:ct:3#magie peroxit (mgo2)",
+   "ketQua": "CHOT_8",
+   "ma": "28161000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Magie peroxit thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281610",
+     "trich": "- Magie hydroxit và magie peroxit",
+     "daLoai": "Loại '- Oxit, hydroxit và peroxit, của stronti hoặc bari' (2816.40)."
+    },
+    {
+     "bac": 8,
+     "chon": "28161000",
+     "trich": "- Magie hydroxit và magie peroxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2816:ct:6#stronti oxit (khan hoặc stronti ăn da) (",
+   "ketQua": "CHOT_8",
+   "ma": "28164000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Stronti oxit thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281640",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Loại '- Magie hydroxit và magie peroxit' (2816.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28164000",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2816:ct:7#stronti hydroxit (sr(oh)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28164000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Stronti hydroxit thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281640",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Loại '- Magie hydroxit và magie peroxit' (2816.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28164000",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2816:ct:8#stronti peroxit (sro2)",
+   "ketQua": "CHOT_8",
+   "ma": "28164000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Stronti peroxit thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281640",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Loại '- Magie hydroxit và magie peroxit' (2816.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28164000",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2819:ct:3#dicrom trioxit, crom (iii) oxit (crom se",
+   "ketQua": "CHOT_8",
+   "ma": "28199000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2819",
+     "trich": "Crom oxit và hydroxit",
+     "daLoai": "Dicrom trioxit (Cr2O3) tinh khiết thuộc nhóm 28.19 (loại trừ quặng cromit thuộc 26.10 và hỗn hợp bột màu chì cromat với sắt xanh)."
+    },
+    {
+     "bac": 6,
+     "chon": "281990",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Crom trioxit' (CrO3, 2819.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28199000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2819.90."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng tinh khiết (không phải quặng cromit hay hỗn hợp bột màu)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2820:ct:1#mangan dioxit (mangan anhydrit) (mno2)",
+   "ketQua": "CHOT_8",
+   "ma": "28201000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2820",
+     "trich": "Mangan oxit",
+     "daLoai": "Mangan dioxit nhân tạo thuộc nhóm 28.20 (loại trừ mangan dioxit tự nhiên pyrolusite, psilomelane thuộc 26.02)."
+    },
+    {
+     "bac": 6,
+     "chon": "282010",
+     "trich": "- Mangan dioxit",
+     "daLoai": "Loại '- Loại khác' (2820.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28201000",
+     "trich": "- Mangan dioxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2820.10."
+    }
+   ],
+   "giaDinh": [
+    "là mangan dioxit nhân tạo (không phải quặng tự nhiên thuộc 26.02)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2820:ct:11#permangan anhydrit (mn2o7)",
+   "ketQua": "CHOT_8",
+   "ma": "28209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2820",
+     "trich": "Mangan oxit",
+     "daLoai": "Permangan anhydrit (Mn2O7) là oxit mangan thuộc nhóm 28.20 (loại trừ axit permanganic thuộc 28.25)."
+    },
+    {
+     "bac": 6,
+     "chon": "282090",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Mangan dioxit' (2820.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28209000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2820.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2820:ct:5#mangan oxit (mno)",
+   "ketQua": "CHOT_8",
+   "ma": "28209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2820",
+     "trich": "Mangan oxit",
+     "daLoai": "Mangan oxit (MnO) thuộc nhóm 28.20 (loại trừ manganous hydroxit thuộc 28.25)."
+    },
+    {
+     "bac": 6,
+     "chon": "282090",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Mangan dioxit' (2820.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28209000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2820.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2820:ct:7#dimangan trioxit (mangan sesquioxit, man",
+   "ketQua": "CHOT_8",
+   "ma": "28209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2820",
+     "trich": "Mangan oxit",
+     "daLoai": "Dimangan trioxit (Mn2O3) nhân tạo thuộc nhóm 28.20 (loại trừ quặng braunite tự nhiên thuộc 26.02 và mangan hydroxit thuộc 28.25)."
+    },
+    {
+     "bac": 6,
+     "chon": "282090",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Mangan dioxit' (2820.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28209000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2820.90."
+    }
+   ],
+   "giaDinh": [
+    "là oxit nhân tạo (không phải quặng braunite tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2820:ct:9#manganomanganic oxit (mangan saline oxit",
+   "ketQua": "CHOT_8",
+   "ma": "28209000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2820",
+     "trich": "Mangan oxit",
+     "daLoai": "Manganomanganic oxit (Mn3O4) nhân tạo thuộc nhóm 28.20 (loại trừ oxit saline tự nhiên hausmannite thuộc 26.02)."
+    },
+    {
+     "bac": 6,
+     "chon": "282090",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Mangan dioxit' (2820.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28209000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2820.90."
+    }
+   ],
+   "giaDinh": [
+    "là oxit nhân tạo (không phải quặng hausmannite tự nhiên)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2821:ct:6#hydroxit sắt ii (fe(oh)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2821",
+     "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+     "daLoai": "Hydroxit sắt II nhân tạo thuộc nhóm 28.21."
+    },
+    {
+     "bac": 6,
+     "chon": "282110",
+     "trich": "- Hydroxit và oxit sắt",
+     "daLoai": "Loại '- Chất màu từ đất' (2821.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28211000",
+     "trich": "- Hydroxit và oxit sắt",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2821.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2821:ct:7#hydroxit sắt iii (oxit nâu) fe(oh)3",
+   "ketQua": "CHOT_8",
+   "ma": "28211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2821",
+     "trich": "Oxit sắt và hydroxit sắt; chất màu từ đất có hàm lượng sắt hóa hợp Fe2O3 chiếm từ 70% trở lên tính theo trọng lượng",
+     "daLoai": "Hydroxit sắt III ở dạng đơn lẻ thuộc nhóm 28.21 (loại trừ dạng hỗn hợp làm chất màu thuộc nhóm 32.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "282110",
+     "trich": "- Hydroxit và oxit sắt",
+     "daLoai": "Loại '- Chất màu từ đất' (2821.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28211000",
+     "trich": "- Hydroxit và oxit sắt",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2821.10."
+    }
+   ],
+   "giaDinh": [
+    "ở dạng đơn lẻ, chưa trộn lẫn với cacbon hay than nâu"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2822:ct:2#coban oxit (coban monoxit, coban oxit, o",
+   "ketQua": "CHOT_8",
+   "ma": "28220000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2822",
+     "trich": "Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Coban monoxit thuộc nhóm 28.22 (loại trừ coban oxit thô từ xử lý quặng chứa bạc thuộc 26.20)."
+    },
+    {
+     "bac": 6,
+     "chon": "282200",
+     "trich": "282200     Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Nhóm 28.22 chỉ có một phân nhóm 6 số là 2822.00."
+    },
+    {
+     "bac": 8,
+     "chon": "28220000",
+     "trich": "28220000   Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2822.00."
+    }
+   ],
+   "giaDinh": [
+    "không phải coban oxit thô từ xử lý quặng chứa bạc"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2822:ct:3#dicoban trioxit (coban sesquioxit, coban",
+   "ketQua": "CHOT_8",
+   "ma": "28220000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2822",
+     "trich": "Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Dicoban trioxit thuộc nhóm 28.22."
+    },
+    {
+     "bac": 6,
+     "chon": "282200",
+     "trich": "282200     Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Nhóm 28.22 chỉ có một phân nhóm 6 số là 2822.00."
+    },
+    {
+     "bac": 8,
+     "chon": "28220000",
+     "trich": "28220000   Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2822.00."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2822:ct:4#tricoban tetraoxit (coban saline oxit) (",
+   "ketQua": "CHOT_8",
+   "ma": "28220000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2822",
+     "trich": "Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Tricoban tetraoxit thuộc nhóm 28.22."
+    },
+    {
+     "bac": 6,
+     "chon": "282200",
+     "trich": "282200     Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Nhóm 28.22 chỉ có một phân nhóm 6 số là 2822.00."
+    },
+    {
+     "bac": 8,
+     "chon": "28220000",
+     "trich": "28220000   Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2822.00."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2822:ct:5#coban oxit thương phẩm",
+   "ketQua": "CHOT_8",
+   "ma": "28220000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2822",
+     "trich": "Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Coban oxit thương phẩm thuộc nhóm 28.22."
+    },
+    {
+     "bac": 6,
+     "chon": "282200",
+     "trich": "282200     Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Nhóm 28.22 chỉ có một phân nhóm 6 số là 2822.00."
+    },
+    {
+     "bac": 8,
+     "chon": "28220000",
+     "trich": "28220000   Coban oxit và hydroxit; coban oxit thương phẩm",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2822.00."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

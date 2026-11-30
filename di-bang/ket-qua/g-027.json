@@ -1,0 +1,713 @@
+{
+ "goi": "g-027",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2501:ct:11#muối (ví dụ, muối ăn) đã được iốt hóa ho",
+   "ketQua": "DUNG_HOI",
+   "ma": "250100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2501",
+     "trich": "(1) Muối (ví dụ, muối ăn) đã được iốt hóa hoặc phosphat hóa nhẹ, v.v, hoặc đã được xử lý thành dạng khô.",
+     "daLoai": "21.03 (đồ gia vị có muối như muối cần tây), Chương 30/33.07 (dung dịch y tế/vệ sinh), 38.24 (tinh thể nuôi cấy >=2,5g)"
+    },
+    {
+     "bac": 6,
+     "chon": "250100",
+     "trich": "250100     Muối (kể cả muối thực phẩm và muối đã bị làm biến tính) và natri clorua tinh khiết, có hoặc không ở trong dung dịch nước hoặc có chứa chất chống đóng bánh hoặc chất làm tăng độ chẩy; nước biển",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Muối này là muối thực phẩm dùng ăn trực tiếp (2501.00.10) hay muối loại khác (hàm lượng NaCl từ 60% đến dưới 97% đã bổ sung i-ốt 2501.00.91, từ 97% trở lên 2501.00.93, hay loại khác 2501.00.99)?",
+   "thieu": "Công dụng (muối thực phẩm hay muối công nghiệp/loại khác) và hàm lượng NaCl tính theo hàm lượng khô"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2501:ct:12#muối có thêm chất chống đóng bánh hoặc c",
+   "ketQua": "DUNG_HOI",
+   "ma": "250100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2501",
+     "trich": "(2) Muối có thêm chất chống đóng bánh hoặc chất chảy tự do",
+     "daLoai": "21.03 (đồ gia vị có muối)"
+    },
+    {
+     "bac": 6,
+     "chon": "250100",
+     "trich": "250100     Muối (kể cả muối thực phẩm và muối đã bị làm biến tính) và natri clorua tinh khiết, có hoặc không ở trong dung dịch nước hoặc có chứa chất chống đóng bánh hoặc chất làm tăng độ chẩy; nước biển",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Muối có thêm chất chống đóng bánh hoặc chất chảy tự do là muối thực phẩm (2501.00.10) hay muối loại khác (hàm lượng NaCl từ 60% đến dưới 97% đã bổ sung i-ốt 2501.00.91, từ 97% trở lên 2501.00.93, hay loại khác 2501.00.99)?",
+   "thieu": "Công dụng (muối thực phẩm hay loại khác), hàm lượng NaCl và việc có bổ sung i-ốt hay không"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2501:ct:13#muối đã được làm biến chất bằng một quá ",
+   "ketQua": "DUNG_HOI",
+   "ma": "250100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2501",
+     "trich": "(3) Muối đã được làm biến chất bằng một quá trình nào đó",
+     "daLoai": "21.03 (gia vị có muối)"
+    },
+    {
+     "bac": 6,
+     "chon": "250100",
+     "trich": "250100     Muối (kể cả muối thực phẩm và muối đã bị làm biến tính) và natri clorua tinh khiết, có hoặc không ở trong dung dịch nước hoặc có chứa chất chống đóng bánh hoặc chất làm tăng độ chẩy; nước biển",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    }
+   ],
+   "giaDinh": [
+    "muối đã làm biến chất không thích hợp làm muối thực phẩm (2501.00.10) và đã qua chế biến không còn là muối mỏ chưa chế biến (2501.00.20)"
+   ],
+   "cauHoi": "Muối đã làm biến chất có hàm lượng natri clorua tính theo hàm lượng khô ở mức nào: trên 60% đến dưới 97% và có bổ sung i-ốt (2501.00.91), từ 97% trở lên (2501.00.93), hay mức khác (2501.00.99)?",
+   "thieu": "Hàm lượng natri clorua tính theo hàm lượng khô và có bổ sung i-ốt hay không"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2503:ct:3#lưu huỳnh chưa tinh chế tách chiết từ kh",
+   "ketQua": "CHOT_8",
+   "ma": "25030000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2503",
+     "trich": "(2) Lưu huỳnh chưa tinh chế tách chiết từ khoáng lưu huỳnh bằng cách nấu chảy.",
+     "daLoai": "28.02 (lưu huỳnh thăng hoa, lưu huỳnh kết tủa hoặc lưu huỳnh dạng keo), 38.08 (đóng gói bán lẻ làm chất diệt nấm)"
+    },
+    {
+     "bac": 6,
+     "chon": "250300",
+     "trich": "250300     Lưu huỳnh các loại, trừ lưu huỳnh thăng hoa, lưu huỳnh kết tủa và lưu huỳnh dạng keo",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "25030000",
+     "trich": "25030000   Lưu huỳnh các loại, trừ lưu huỳnh thăng hoa, lưu huỳnh kết tủa và lưu huỳnh dạng keo",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2505:ct:5#các loại cát feldspathic, được dùng tron",
+   "ketQua": "CHOT_8",
+   "ma": "25059000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2505",
+     "trich": "(3) Các loại cát feldspathic, được dùng trong ngành công nghiệp gốm sứ",
+     "daLoai": "Chương 26 (cát chứa kim loại tách chiết thương mại), 25.17 (cát nhân tạo do nghiền đá), 25.29 (tràng thạch nguyên khối)"
+    },
+    {
+     "bac": 6,
+     "chon": "250590",
+     "trich": "250590     - Loại khác",
+     "daLoai": "2505.10 (- Cát oxit silic và cát thạch anh)"
+    },
+    {
+     "bac": 8,
+     "chon": "25059000",
+     "trich": "25059000   - Loại khác",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2517:ct:10#đá cuội và đá lửa",
+   "ketQua": "CHOT_8",
+   "ma": "25171000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2517",
+     "trich": "(2) Đá cuội và đá lửa",
+     "daLoai": "68.02 (đá lửa cắt khối hoặc gia công thành đá cuội nhân tạo cho máy nghiền bi)"
+    },
+    {
+     "bac": 6,
+     "chon": "251710",
+     "trich": "251710     - Đá cuội, sỏi, đá đã vỡ hoặc nghiền, chủ yếu để làm cốt bê tông, để rải đường bộ hoặc đường sắt hoặc đá ballast khác, đá cuội nhỏ và đá lửa tự nhiên (flint) khác, đã hoặc chưa qua xử lý nhiệt",
+     "daLoai": "2517.20 (đá dăm từ xỉ), 2517.30 (đá dăm trộn nhựa đường), 2517.4 (đá viên, mảnh, bột từ nhóm 25.15 hoặc 25.16)"
+    },
+    {
+     "bac": 8,
+     "chon": "25171000",
+     "trich": "25171000   - Đá cuội, sỏi, đá đã vỡ hoặc nghiền, chủ yếu để làm cốt bê tông, để rải đường bộ hoặc đường sắt hoặc đá ballast khác, đá cuội nhỏ và đá lửa tự nhiên (flint) khác, đã hoặc chưa qua xử lý nhiệt",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "đá cuội và đá lửa tự nhiên chưa cắt khối/gia công tạo hình (68.02)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2517:ct:11#hạt, mảnh vụn và bột của các đá của nhóm",
+   "ketQua": "DUNG_HOI",
+   "ma": "2517",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2517",
+     "trich": "(3) Hạt, mảnh vụn và bột của các đá của nhóm 25.15 hoặc 25.16",
+     "daLoai": "68.02 (hạt và mảnh vụn đã được nhuộm màu nhân tạo)"
+    }
+   ],
+   "giaDinh": [
+    "chưa nhuộm màu nhân tạo (68.02)"
+   ],
+   "cauHoi": "Hạt, mảnh vụn và bột này được làm từ đá hoa (marble) (2517.41.00) hay từ các loại đá khác thuộc nhóm 25.15 hoặc 25.16 (2517.49.00)?",
+   "thieu": "Loại đá nguồn gốc (đá hoa marble hay các loại đá khác thuộc nhóm 25.15/25.16)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2517:ct:9#đá cuội, sỏi, và đá vỡ hoặc nghiền",
+   "ketQua": "CHOT_8",
+   "ma": "25171000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2517",
+     "trich": "(1) Đá cuội, sỏi, và đá vỡ hoặc nghiền",
+     "daLoai": "25.17.20 (từ xỉ), 25.17.30 (trộn nhựa đường)"
+    },
+    {
+     "bac": 6,
+     "chon": "251710",
+     "trich": "251710     - Đá cuội, sỏi, đá đã vỡ hoặc nghiền, chủ yếu để làm cốt bê tông, để rải đường bộ hoặc đường sắt hoặc đá ballast khác, đá cuội nhỏ và đá lửa tự nhiên (flint) khác, đã hoặc chưa qua xử lý nhiệt",
+     "daLoai": "2517.20 (đá dăm từ xỉ), 2517.30 (đá dăm trộn nhựa đường), 2517.4 (đá viên, mảnh, bột từ 25.15/25.16)"
+    },
+    {
+     "bac": 8,
+     "chon": "25171000",
+     "trich": "25171000   - Đá cuội, sỏi, đá đã vỡ hoặc nghiền, chủ yếu để làm cốt bê tông, để rải đường bộ hoặc đường sắt hoặc đá ballast khác, đá cuội nhỏ và đá lửa tự nhiên (flint) khác, đã hoặc chưa qua xử lý nhiệt",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "dùng làm cốt bê tông, rải đường bộ/sắt hoặc đá ballast; chưa trộn nhựa đường và không từ xỉ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2519:ct:3#magiê oxit nung chảy, thu được bằng cách",
+   "ketQua": "CHOT_8",
+   "ma": "25199010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2519",
+     "trich": "(1) Magiê oxit nung chảy, thu được bằng cách nung chảy.",
+     "daLoai": "38.24 (tinh thể nuôi cấy MgO từ 2,5g trở lên), 90.01 (bộ phận quang học bằng MgO)"
+    },
+    {
+     "bac": 6,
+     "chon": "251990",
+     "trich": "251990     - Loại khác:",
+     "daLoai": "2519.10 (- Magiê carbonat tự nhiên (magnesite))"
+    },
+    {
+     "bac": 8,
+     "chon": "25199010",
+     "trich": "25199010   - - Magiê ôxít nấu chảy; magiê ôxít nung trơ (thiêu kết)",
+     "daLoai": "2519.90.90 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2519:ct:4#magiê nung trơ (thiêu kết), thu được bằn",
+   "ketQua": "CHOT_8",
+   "ma": "25199010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2519",
+     "trich": "(2) Magiê nung trơ (thiêu kết), thu được bằng cách nung ở nhiệt độ cao (khoảng 1400-1800°C).",
+     "daLoai": "38.24 (tinh thể nuôi cấy), 90.01 (bộ phận quang học)"
+    },
+    {
+     "bac": 6,
+     "chon": "251990",
+     "trich": "251990     - Loại khác:",
+     "daLoai": "2519.10 (- Magiê carbonat tự nhiên (magnesite))"
+    },
+    {
+     "bac": 8,
+     "chon": "25199010",
+     "trich": "25199010   - - Magiê ôxít nấu chảy; magiê ôxít nung trơ (thiêu kết)",
+     "daLoai": "2519.90.90 (- - Loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2520:ct:7#thạch cao plaster có thêm các chất tạo m",
+   "ketQua": "DUNG_HOI",
+   "ma": "252020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2520",
+     "trich": "(2) Thạch cao plaster có thêm các chất tạo màu.",
+     "daLoai": "34.07 (chế phẩm dùng trong nha khoa gốc thạch cao plaster)"
+    },
+    {
+     "bac": 6,
+     "chon": "252020",
+     "trich": "252020     - Thạch cao plaster:",
+     "daLoai": "2520.10 (- Thạch cao; thạch cao khan)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Thạch cao plaster có thêm chất tạo màu là loại phù hợp dùng trong nha khoa (2520.20.10) hay loại khác (2520.20.90)?",
+   "thieu": "Công dụng (loại phù hợp dùng trong nha khoa hay loại khác)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2525:ct:7#màng mỏng cho thiết bị ngưng tụ, thường ",
+   "ketQua": "CHOT_8",
+   "ma": "25251000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2525",
+     "trich": "(1) màng mỏng cho thiết bị ngưng tụ, thường có độ dày từ 25 đến 200 micromet (microns) hoặc",
+     "daLoai": "68.14 / Chương 85 (sản phẩm cắt rời hoặc dập nổi từ tấm mica tách lớp, hoặc mica ghép/tái chế)"
+    },
+    {
+     "bac": 6,
+     "chon": "252510",
+     "trich": "252510     - Mi ca thô và mi ca đã tách thành tấm hoặc lớp",
+     "daLoai": "2525.20 (- Bột mi ca), 2525.30 (- Phế liệu mi ca)"
+    },
+    {
+     "bac": 8,
+     "chon": "25251000",
+     "trich": "25251000   - Mi ca thô và mi ca đã tách thành tấm hoặc lớp",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa cắt rời theo hình dạng nhất định hoặc dập nổi để làm chi tiết thiết bị ngưng tụ (68.14 / Chương 85)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2528:ct:3#kernite hoặc tincal, natri borate cũng đ",
+   "ketQua": "CHOT_8",
+   "ma": "25280000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2528",
+     "trich": "(1) Kernite hoặc tincal, natri borate cũng được biết đến như là \"borax tự nhiên)",
+     "daLoai": "28.40 (natri borat tinh chế thu được bằng xử lý hóa học kernite/tincal)"
+    },
+    {
+     "bac": 6,
+     "chon": "252800",
+     "trich": "252800     Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "25280000",
+     "trich": "25280000   Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2528:ct:4#pandermite và priceite, borate canxi",
+   "ketQua": "CHOT_8",
+   "ma": "25280000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2528",
+     "trich": "(2) Pandermite và priceite, borate canxi",
+     "daLoai": "28.40 (borat tinh chế hóa học)"
+    },
+    {
+     "bac": 6,
+     "chon": "252800",
+     "trich": "252800     Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "25280000",
+     "trich": "25280000   Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2528:ct:5#boracite, magiê chloroborat",
+   "ketQua": "CHOT_8",
+   "ma": "25280000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2528",
+     "trich": "(3) Boracite, magiê chloroborat.",
+     "daLoai": "28.40 (borat tinh chế hóa học)"
+    },
+    {
+     "bac": 6,
+     "chon": "252800",
+     "trich": "252800     Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "25280000",
+     "trich": "25280000   Quặng borat tự nhiên và tinh quặng borat (đã hoặc chưa nung), nhưng không kể borat tách từ nước biển tự nhiên; axit boric tự nhiên chứa không quá 85% H3BO3 tính theo trọng lượng khô",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2530:ct:15#hổ phách là loại nhựa hoá thạch (còn đượ",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(2) Hổ phách là loại nhựa hoá thạch (còn được biết với tên \"succinite\" hoặc \"Karabé\").",
+     "daLoai": "05.10 (hổ phách xám - ambergris)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron (zircon silicat) loại dùng làm chất cản quang)"
+    }
+   ],
+   "giaDinh": [
+    "chưa gia công thành đồ trang sức hoặc sản phẩm điêu khắc (Chương 96)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2530:ct:17#đá jet là một loại than non đặc",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(3) Đá jet là một loại than non đặc.",
+     "daLoai": "27.02 (than non thông thường trừ than huyền)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [
+    "chưa gia công tạo hình/chạm đục thành sản phẩm hoàn chỉnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2530:ct:23#arsenic sulphide tự nhiên",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(1) Arsenic sulphide tự nhiên.",
+     "daLoai": "28.13 (arsenic sulphide tổng hợp)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2530:ct:27#alunite, còn được gọi là đá phèn bởi vì ",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(2) Alunite, còn được gọi là đá phèn bởi vì nó được dùng trong sản xuất phèn.",
+     "daLoai": "28.33 (phèn hóa chất)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2530:ct:28#cũng như chlorite và perlite, các khoáng",
+   "ketQua": "CHOT_8",
+   "ma": "25301000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "cũng như chlorite và perlite, các khoáng này về mặt hoá học có quan hệ với vermiculite. Các loại khoáng này bị trương nở khi nung và sau đó tạo thành các vật liệu cách nhiệt. Tuy nhiên, ở dạng trương nở (hoặc tróc vảy) chúng được xếp vào nhóm 68.06.",
+     "daLoai": "68.06 (dạng đã trương nở hoặc tróc vảy)"
+    },
+    {
+     "bac": 6,
+     "chon": "253010",
+     "trich": "253010     - Vermiculite, đá trân châu và clorit, chưa giãn nở",
+     "daLoai": "2530.20 (- Kiezerit, epsomit), 2530.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "25301000",
+     "trich": "25301000   - Vermiculite, đá trân châu và clorit, chưa giãn nở",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa giãn nở/trương nở (nếu đã giãn nở thuộc nhóm 68.06)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2530:ct:33#đá vôi (được hiểu là “đá in” và được dùn",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(8) Đá vôi (được hiểu là “đá in” và được dùng trong ngành công nghiệp in), ở dạng thô.",
+     "daLoai": "25.15 (đá vôi làm tượng đài/xây dựng), 84.42 (đá in đã gia công)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2530:ct:34#đồ gốm vỡ, các mảnh gạch vỡ và các miếng",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(9) Đồ gốm vỡ, các mảnh gạch vỡ và các miếng bê tông vỡ.",
+     "daLoai": "25.17 (đá nghiền làm cốt bê tông/rải đường từ phá dỡ)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2530:ct:35#quặng của các kim loại đất hiếm (ví dụ",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(10) Quặng của các kim loại đất hiếm (ví dụ: bastnasite, xenotime, gadolinite) nhưng không bao gồm manazite và các quặng khác được sử dụng duy nhất hoặc chủ yếu để tách uranium hoặc thorium (nhóm 26.12)",
+     "daLoai": "26.12 (quặng monazite dùng tách uranium hoặc thorium)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2530:ct:39#chiolite tự nhiên, mà, giống như criolit",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "chiolite tự nhiên, mà, giống như criolite, có thể được xem như là natri fluoroaluminate. Nhóm này không bao gồm các fluoride được sản xuất bằng hoá chất có thành phần tương tự đối với cryolite và chiolite (nhóm 28.26).",
+     "daLoai": "28.26 (fluoride sản xuất bằng hóa chất)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2530:ct:4#ochres (màu vàng, nâu, đỏ, đỏ tây ban nh",
+   "ketQua": "CHOT_8",
+   "ma": "25309090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2530",
+     "trich": "(1) Ochres (màu vàng, nâu, đỏ, đỏ Tây Ban Nha)",
+     "daLoai": "28.21 (chất màu từ đất chứa từ 70% Fe2O3 trở lên), Chương 32 (đã trộn chất khác hoặc phân tán trong nước/dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "253090",
+     "trich": "253090     - Loại khác:",
+     "daLoai": "2530.10 (- Vermiculite, đá trân châu và clorit, chưa giãn nở), 2530.20 (- Kiezerit, epsomit)"
+    },
+    {
+     "bac": 8,
+     "chon": "25309090",
+     "trich": "25309090   - - Loại khác",
+     "daLoai": "2530.90.10 (- - Cát zircon cỡ hạt micron)"
+    }
+   ],
+   "giaDinh": [
+    "hàm lượng sắt hóa hợp quy về Fe2O3 dưới 70% tính theo khối lượng (28.21) và chưa trộn với chất khác ngoài chất màu từ đất (Chương 32)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "goi": "g-020",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1901:ct:21#các loại bột, thu được từ việc làm khô h",
+   "ketQua": "DUNG_HOI",
+   "ma": "1901",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1901",
+     "trich": "(1) Các loại bột, thu được từ việc làm khô hỗn hợp sữa với đường và bột.",
+     "daLoai": "11.01/11.02 (bột ngũ cốc đơn thuần), 18.06 (nếu chứa từ 40% trở lên ca cao đã khử toàn bộ chất béo)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa ca cao hoặc chứa dưới 40% ca cao đã khử toàn bộ chất béo"
+   ],
+   "cauHoi": "Chế phẩm bột này dùng cho trẻ sơ sinh/trẻ nhỏ (1901.10 nếu đóng gói bán lẻ, hoặc 1901.90.1 nếu chưa đóng gói bán lẻ), làm bột trộn làm bánh nhóm 19.05 (1901.20), hay chế phẩm khác thuộc 1901.90 (dinh dưỡng y tế hay loại khác)?",
+   "thieu": "Công dụng (trẻ sơ sinh/trẻ nhỏ, làm bánh 19.05, dinh dưỡng y tế hay khác), quy cách đóng gói bán lẻ và thành phần bột (đỗ tương hay ngũ cốc)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1901:ct:22#các chế phẩm là hỗn hợp của bột trứng, s",
+   "ketQua": "DUNG_HOI",
+   "ma": "1901",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1901",
+     "trich": "(2) Các chế phẩm là hỗn hợp của bột trứng, sữa bột, chiết xuất malt và bột cacao.",
+     "daLoai": "18.06 (nếu chứa từ 40% trở lên ca cao đã khử toàn bộ chất béo hoặc thuộc 1806.90.40)"
+    }
+   ],
+   "giaDinh": [
+    "chứa dưới 40% tính theo khối lượng là ca cao đã khử toàn bộ chất béo"
+   ],
+   "cauHoi": "Chế phẩm này dùng cho trẻ sơ sinh/trẻ nhỏ (1901.10 đóng gói bán lẻ hoặc 1901.90.1 chưa đóng gói bán lẻ), dùng làm bột trộn làm bánh (1901.20.20/40), hay thuộc loại khác (1901.90.9)?",
+   "thieu": "Công dụng (trẻ sơ sinh/trẻ nhỏ, làm bánh 19.05, dinh dưỡng y tế hay loại khác) và quy cách đóng gói bán lẻ"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1901:ct:26#các sản phẩm có tên gọi “knödel”, “klöss",
+   "ketQua": "CHOT_8",
+   "ma": "19019099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1901",
+     "trich": "(6) Các sản phẩm có tên gọi “Knödel”, “Klösse”, “Nockerln” có chứa các thành phần như: bột hòn, bột ngũ cốc, bánh mì vụn, chất béo, đường, trứng, gia vị, men, mứt hoặc quả. Tuy nhiên, các sản phẩm loại này được chế biến từ bột khoai tây thì được phân loại ở Chương 20.",
+     "daLoai": "Chương 16 (chứa trên 20% thịt/cá...), Chương 20 (chế biến từ bột khoai tây), 19.05 (đã nướng chín)"
+    },
+    {
+     "bac": 6,
+     "chon": "190190",
+     "trich": "190190     - Loại khác:",
+     "daLoai": "1901.10 (- Các chế phẩm phù hợp dùng cho trẻ sơ sinh hoặc trẻ nhỏ, đã đóng gói để bán lẻ), 1901.20 (- Bột trộn và bột nhào để chế biến thành các loại bánh thuộc nhóm 19.05)"
+    },
+    {
+     "bac": 8,
+     "chon": "19019099",
+     "trich": "19019099   - - - Loại khác",
+     "daLoai": "1901.90.1 (cho trẻ sơ sinh/nhỏ chưa đóng gói bán lẻ), 1901.90.20 (chiết xuất malt), 1901.90.3 (từ 04.01-04.04), 1901.90.4 (từ đỗ tương); dưới 1901.90.9: 1901.90.91 (- - - Sản phẩm dinh dưỡng y tế)"
+    }
+   ],
+   "giaDinh": [
+    "không chế biến từ bột khoai tây (Chương 20)",
+    "không chứa trên 20% thịt/cá... (Chương 16)",
+    "không phải sản phẩm dinh dưỡng y tế"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1905:ct:17#bánh nướng không bột (ví dụ, bánh trứng ",
+   "ketQua": "CHOT_8",
+   "ma": "19059050",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1905",
+     "trich": "(11) Bánh nướng không bột (ví dụ, bánh trứng đường được làm từ lòng trắng trứng với đường).",
+     "daLoai": "17.04 (kẹo đường không nướng), Chương 16 (chứa trên 20% thịt/cá...)"
+    },
+    {
+     "bac": 6,
+     "chon": "190590",
+     "trich": "190590     - Loại khác:",
+     "daLoai": "1905.10 (- Bánh mì giòn), 1905.20 (- Bánh mì có gừng...), 1905.3 (- Bánh quy ngọt; bánh waffles và bánh xốp wafers), 1905.40 (- Bánh bít cốt, bánh mì nướng...)"
+    },
+    {
+     "bac": 8,
+     "chon": "19059050",
+     "trich": "19059050   - - Các loại bánh không bột",
+     "daLoai": "1905.90.10/20 (bánh quy không ngọt), 1905.90.30 (bánh ga tô), 1905.90.40 (bánh bột nhào), 1905.90.60 (vỏ viên nhộng), 1905.90.70 (bánh thánh/bánh đa...), 1905.90.80 (giòn có hương liệu), 1905.90.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1905:ct:18#bánh xèo và bánh crêpe",
+   "ketQua": "CHOT_8",
+   "ma": "19059090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1905",
+     "trich": "(12) Bánh xèo và bánh crêpe",
+     "daLoai": "Chương 16 (chứa trên 20% thịt, cá, giáp xác, thân mềm...)"
+    },
+    {
+     "bac": 6,
+     "chon": "190590",
+     "trich": "190590     - Loại khác:",
+     "daLoai": "1905.10 (bánh mì giòn), 1905.20 (bánh mì có gừng), 1905.3 (bánh quy ngọt, waffles, wafers), 1905.40 (bánh bít cốt, bánh mì nướng)"
+    },
+    {
+     "bac": 8,
+     "chon": "19059090",
+     "trich": "19059090   - - Loại khác",
+     "daLoai": "1905.90.10/20 (bánh quy không ngọt), 1905.90.30 (bánh ga tô), 1905.90.40 (bánh bột nhào pastry), 1905.90.50 (không bột), 1905.90.60 (vỏ viên nhộng), 1905.90.70 (bánh thánh/bánh đa), 1905.90.80 (giòn hương liệu)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa trên 20% tính theo khối lượng là thịt, cá, giáp xác, thân mềm... (Chương 16)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1905:ct:19#bánh kít, được làm từ bột nhào có cho th",
+   "ketQua": "CHOT_8",
+   "ma": "19059090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1905",
+     "trich": "(13) Bánh kít, được làm từ bột nhào có cho thêm một số thành phần như: pho mát, trứng, kem, bơ, muối, tiêu, hạt nhục đậu khấu và đối với loại bánh kít vùng lorraine thì có thêm thăn lợn hun khói hay thịt giăm bông (ham).",
+     "daLoai": "Chương 16 (nếu chứa trên 20% thịt/cá/giáp xác...)"
+    },
+    {
+     "bac": 6,
+     "chon": "190590",
+     "trich": "190590     - Loại khác:",
+     "daLoai": "1905.10 (bánh mì giòn), 1905.20 (bánh mì có gừng), 1905.3 (bánh quy ngọt, waffles, wafers), 1905.40 (bánh bít cốt, bánh mì nướng)"
+    },
+    {
+     "bac": 8,
+     "chon": "19059090",
+     "trich": "19059090   - - Loại khác",
+     "daLoai": "1905.90.10/20 (bánh quy không ngọt), 1905.90.30 (bánh ga tô), 1905.90.40 (bánh bột nhào pastry), 1905.90.50 (không bột), 1905.90.60 (vỏ viên nhộng), 1905.90.70 (bánh thánh/bánh đa), 1905.90.80 (giòn hương liệu)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa trên 20% tính theo khối lượng là thịt, cá, giáp xác, thân mềm... (Chương 16)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1905:ct:4#bánh mì thường, thường chỉ gồm có bột ng",
+   "ketQua": "CHOT_8",
+   "ma": "19059090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1905",
+     "trich": "(1) Bánh mì thường, thường chỉ gồm có bột ngũ cốc, bột nở và muối.",
+     "daLoai": "23.09 (bánh quy dùng chăn nuôi động vật)"
+    },
+    {
+     "bac": 6,
+     "chon": "190590",
+     "trich": "190590     - Loại khác:",
+     "daLoai": "1905.10 (bánh mì giòn), 1905.20 (bánh mì có gừng), 1905.3 (bánh quy ngọt, waffles, wafers), 1905.40 (bánh bít cốt, bánh mì nướng)"
+    },
+    {
+     "bac": 8,
+     "chon": "19059090",
+     "trich": "19059090   - - Loại khác",
+     "daLoai": "1905.90.10/20 (bánh quy không ngọt), 1905.90.30 (bánh ga tô), 1905.90.40 (bánh bột nhào), 1905.90.50 (không bột), 1905.90.60 (vỏ viên nhộng), 1905.90.70 (bánh thánh/bánh đa), 1905.90.80 (giòn hương liệu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1905:ct:5#bánh mỳ có thêm gluten, dùng cho người m",
+   "ketQua": "CHOT_8",
+   "ma": "19059090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1905",
+     "trich": "(2) Bánh mỳ có thêm gluten, dùng cho người mắc bệnh tiểu đường.",
+     "daLoai": "Chương 30 (thuốc)"
+    },
+    {
+     "bac": 6,
+     "chon": "190590",
+     "trich": "190590     - Loại khác:",
+     "daLoai": "1905.10 (bánh mì giòn), 1905.20 (bánh mì có gừng), 1905.3 (bánh quy ngọt, waffles, wafers), 1905.40 (bánh bít cốt, bánh mì nướng)"
+    },
+    {
+     "bac": 8,
+     "chon": "19059090",
+     "trich": "19059090   - - Loại khác",
+     "daLoai": "1905.90.10/20 (bánh quy không ngọt), 1905.90.30 (bánh ga tô), 1905.90.40 (bánh bột nhào), 1905.90.50 (không bột), 1905.90.60 (vỏ viên nhộng), 1905.90.70 (bánh thánh/bánh đa), 1905.90.80 (giòn hương liệu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1905:ct:6#bánh không men hoặc matzos (không cho bộ",
+   "ketQua": "CHOT_8",
+   "ma": "19059090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1905",
+     "trich": "(3) Bánh không men hoặc matzos (không cho bột nở).",
+     "daLoai": "23.09 (bánh quy dùng chăn nuôi động vật)"
+    },
+    {
+     "bac": 6,
+     "chon": "190590",
+     "trich": "190590     - Loại khác:",
+     "daLoai": "1905.10 (bánh mì giòn - đã lên men/khí nén), 1905.20 (bánh mì có gừng), 1905.3 (bánh quy ngọt, waffles, wafers), 1905.40 (bánh bít cốt, bánh mì nướng)"
+    },
+    {
+     "bac": 8,
+     "chon": "19059090",
+     "trich": "19059090   - - Loại khác",
+     "daLoai": "1905.90.10/20 (bánh quy không ngọt), 1905.90.30 (bánh ga tô), 1905.90.40 (bánh bột nhào), 1905.90.50 (không bột), 1905.90.60 (vỏ viên nhộng), 1905.90.70 (bánh thánh/bánh đa), 1905.90.80 (giòn hương liệu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

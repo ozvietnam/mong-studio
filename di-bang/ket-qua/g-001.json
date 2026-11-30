@@ -1,0 +1,256 @@
+{
+ "goi": "g-001",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0102:ct:3#gia súc",
+   "ketQua": "DUNG_HOI",
+   "ma": "0102",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0102",
+     "trich": "Động vật sống họ trâu bò",
+     "daLoai": "Chú giải chi tiết nhóm 01.02 mục (1) gọi đích danh Gia súc thuộc giống Bos; không thuộc 01.01 (ngựa, lừa, la), 01.03 (lợn), 01.04 (cừu, dê), 01.05 (gia cầm), 01.06 (động vật sống khác)."
+    }
+   ],
+   "giaDinh": [
+    "còn sống"
+   ],
+   "cauHoi": "Gia súc này có phải loại thuần chủng để nhân giống không (hay loại khác)?",
+   "thieu": "thuần chủng để nhân giống hay loại khác"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0102:ct:9#trâu",
+   "ketQua": "DUNG_HOI",
+   "ma": "0102",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0102",
+     "trich": "Động vật sống họ trâu bò",
+     "daLoai": "Chú giải chi tiết nhóm 01.02 mục (2) gọi đích danh Trâu (giống Bubalus, Syncerus, Bison); loại 01.01, 01.03, 01.04, 01.05, 01.06."
+    }
+   ],
+   "giaDinh": [
+    "còn sống"
+   ],
+   "cauHoi": "Trâu này có phải loại thuần chủng để nhân giống không?",
+   "thieu": "thuần chủng để nhân giống hay loại khác"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0106:ct:10#loại khác (ví dụ",
+   "ketQua": "CHOT_8",
+   "ma": "01063900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (C)(3) gọi đích danh các loại chim khác chưa được chi tiết trong nhóm 01.05 (gà gô, chim cút, chim bồ câu, vịt trời, ngỗng trời, công, thiên nga...); chú giải 01.05 loại trừ các chim sống này khỏi 01.05."
+    },
+    {
+     "bac": 6,
+     "chon": "010639",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong 0106 (1 gạch), loại 01061 (động vật có vú), 010620 (bò sát), 01064 (côn trùng), 010690 (loại khác); vào 01063 (- Các loại chim:). Dưới 01063 (2 gạch), loại 010631 (chim săn mồi), 010632 (vẹt), 010633 (đà điểu)."
+    },
+    {
+     "bac": 8,
+     "chon": "01063900",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 010639 chỉ có duy nhất mã 01063900."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không phải đà điểu và không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0106:ct:3#bộ động vật linh trưởng",
+   "ketQua": "CHOT_8",
+   "ma": "01061100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (A)(1) gọi đích danh Bộ động vật linh trưởng; không thuộc các nhóm 01.01 đến 01.05."
+    },
+    {
+     "bac": 6,
+     "chon": "010611",
+     "trich": "- - Bộ động vật linh trưởng",
+     "daLoai": "Trong 0106 (1 gạch), vào 01061 (- Động vật có vú:), loại 010620, 01063, 01064, 010690. Dưới 01061 (2 gạch), chọn đúng 010611."
+    },
+    {
+     "bac": 8,
+     "chon": "01061100",
+     "trich": "- - Bộ động vật linh trưởng",
+     "daLoai": "Dưới 010611 chỉ có duy nhất mã 01061100."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0106:ct:4#cá voi, cá nục heo và cá heo (động vật c",
+   "ketQua": "CHOT_8",
+   "ma": "01061210",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (A)(2) gọi đích danh cá voi, cá nục heo và cá heo (bộ Cetacea); chú giải chương 01.1(a) chỉ loại cá, giáp xác, thân mềm, thủy sinh không xương sống."
+    },
+    {
+     "bac": 6,
+     "chon": "010612",
+     "trich": "- - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia):",
+     "daLoai": "Vào 01061 (- Động vật có vú:). Dưới 01061 (2 gạch), loại 010611 (linh trưởng), 010613 (lạc đà), 010614 (thỏ), 010619 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "01061210",
+     "trich": "- - - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)",
+     "daLoai": "Dưới 010612 (3 gạch), khớp dòng 01061210; loại 01061220 (hải cẩu, sư tử biển và hải mã)."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0106:ct:4#hải cẩu, sư tử biển và hải mã (con moóc)",
+   "ketQua": "CHOT_8",
+   "ma": "01061220",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (A)(2) gọi đích danh hải cẩu, sư tử biển và hải mã (phân bộ Pinnipedia)."
+    },
+    {
+     "bac": 6,
+     "chon": "010612",
+     "trich": "- - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia):",
+     "daLoai": "Vào 01061 (- Động vật có vú:). Dưới 01061 (2 gạch), loại 010611, 010613, 010614, 010619."
+    },
+    {
+     "bac": 8,
+     "chon": "01061220",
+     "trich": "- - - Hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)",
+     "daLoai": "Dưới 010612 (3 gạch), khớp 01061220; loại 01061210 (cá voi, cá heo, lợn biển, cá nược)."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0106:ct:4#lợn biển và cá nược (động vật có vú thuộ",
+   "ketQua": "CHOT_8",
+   "ma": "01061210",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (A)(2) gọi đích danh lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)."
+    },
+    {
+     "bac": 6,
+     "chon": "010612",
+     "trich": "- - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia):",
+     "daLoai": "Vào 01061 (- Động vật có vú:). Dưới 01061 (2 gạch), loại 010611, 010613, 010614, 010619."
+    },
+    {
+     "bac": 8,
+     "chon": "01061210",
+     "trich": "- - - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)",
+     "daLoai": "Dưới 010612 (3 gạch), khớp 01061210; loại 01061220 (hải cẩu, sư tử biển, hải mã)."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0106:ct:5#loại khác (ví dụ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0106",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (A)(3) nêu các động vật có vú khác ngoài 01.01–01.05 (như tuần lộc, mèo, chó, lạc đà, thỏ, hươu nai...)."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "Động vật có vú này cụ thể là lạc đà/họ lạc đà (0106.13), thỏ/thỏ rừng (0106.14), hay động vật có vú khác (0106.19)?",
+   "thieu": "loài động vật có vú cụ thể"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0106:ct:8#chim săn mồi",
+   "ketQua": "CHOT_8",
+   "ma": "01063100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0106",
+     "trich": "Động vật sống khác",
+     "daLoai": "Chú giải chi tiết 01.06 mục (C)(1) gọi đích danh Chim săn mồi; không thuộc các loại gia cầm nhóm 01.05."
+    },
+    {
+     "bac": 6,
+     "chon": "010631",
+     "trich": "- - Chim săn mồi",
+     "daLoai": "Vào 01063 (- Các loại chim:). Dưới 01063 (2 gạch), khớp 010631; loại 010632 (vẹt), 010633 (đà điểu), 010639 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "01063100",
+     "trich": "- - Chim săn mồi",
+     "daLoai": "Dưới 010631 chỉ có duy nhất mã 01063100."
+    }
+   ],
+   "giaDinh": [
+    "còn sống",
+    "không thuộc rạp xiếc/lưu động (nhóm 95.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

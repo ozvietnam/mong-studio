@@ -1,0 +1,735 @@
+{
+ "goi": "g-037",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2827:ct:26#đồng clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28273990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Đồng clorua (CuCl, CuCl2) thuộc nhóm 28.27 (loại trừ đồng clorua tự nhiên nantokite thuộc nhóm 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải của bari/coban (2827.39.10), của sắt (2827.39.20) hay của kẽm (2827.39.30)."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo (không phải khoáng nantokite tự nhiên thuộc 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2827:ct:30#antimon clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28273990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Antimon clorua (SbCl3, SbCl5) thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải của bari/coban (2827.39.10), của sắt (2827.39.20) hay của kẽm (2827.39.30)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2827:ct:37#đồng clorua oxit và clorua hydroxit",
+   "ketQua": "CHOT_8",
+   "ma": "28274100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Đồng clorua oxit và clorua hydroxit nhân tạo thuộc nhóm 28.27 (loại trừ atacamite tự nhiên thuộc 26.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "282741",
+     "trich": "- - Của đồng",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Loại khác' (2827.49)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274100",
+     "trich": "- - Của đồng",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.41."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo (không phải atacamite tự nhiên thuộc 26.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2827:ct:39#nhôm clorua hydroxit (al2cl(oh)5",
+   "ketQua": "CHOT_8",
+   "ma": "28274900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Nhôm clorua hydroxit thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282749",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Của đồng' (2827.41)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2827:ct:40#crom clorua oxit (chromyl clorua) (crcl2",
+   "ketQua": "CHOT_8",
+   "ma": "28274900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Crom clorua oxit thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282749",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Của đồng' (2827.41)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2827:ct:41#thiếc clorua oxit",
+   "ketQua": "CHOT_8",
+   "ma": "28274900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Thiếc clorua oxit thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282749",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Của đồng' (2827.41)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2827:ct:42#antimon clorua oxit (sbclo)",
+   "ketQua": "CHOT_8",
+   "ma": "28274900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Antimon clorua oxit thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282749",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Của đồng' (2827.41)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2827:ct:43#chì clorua oxit và clorua hydroxit",
+   "ketQua": "CHOT_8",
+   "ma": "28274900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Chì clorua oxit và clorua hydroxit thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282749",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Của đồng' (2827.41)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2827:ct:44#bismut clorua oxit (bismuthyl clorua oxi",
+   "ketQua": "CHOT_8",
+   "ma": "28274900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Bismut clorua oxit thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282749",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua oxit và clorua hydroxit:', loại '- - Của đồng' (2827.41)."
+    },
+    {
+     "bac": 8,
+     "chon": "28274900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.49."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2827:ct:47#natri bromua (nabr)",
+   "ketQua": "CHOT_8",
+   "ma": "28275100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Natri bromua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282751",
+     "trich": "- - Natri bromua hoặc kali bromua",
+     "daLoai": "Trong nhánh '- Bromua và oxit bromua:', loại '- - Loại khác' (2827.59)."
+    },
+    {
+     "bac": 8,
+     "chon": "28275100",
+     "trich": "- - Natri bromua hoặc kali bromua",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.51."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2827:ct:48#kali bromua (kbr)",
+   "ketQua": "CHOT_8",
+   "ma": "28275100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Kali bromua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282751",
+     "trich": "- - Natri bromua hoặc kali bromua",
+     "daLoai": "Trong nhánh '- Bromua và oxit bromua:', loại '- - Loại khác' (2827.59)."
+    },
+    {
+     "bac": 8,
+     "chon": "28275100",
+     "trich": "- - Natri bromua hoặc kali bromua",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.51."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2827:ct:49#amoni bromua (nh4br)",
+   "ketQua": "CHOT_8",
+   "ma": "28275900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Amoni bromua thuộc nhóm 28.27 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "282759",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Bromua và oxit bromua:', loại '- - Natri bromua hoặc kali bromua' (2827.51)."
+    },
+    {
+     "bac": 8,
+     "chon": "28275900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.59."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2827:ct:5#amoni clorua (muối amoniac, amoni muriat",
+   "ketQua": "CHOT_8",
+   "ma": "28271000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Amoni clorua thuộc nhóm 28.27 (nếu không phải hỗn hợp phân bón thuộc nhóm 31.02 hoặc 31.05)."
+    },
+    {
+     "bac": 6,
+     "chon": "282710",
+     "trich": "- Amoni clorua",
+     "daLoai": "Loại canxi clorua (2827.20), clorua khác (2827.3), clorua oxit/clorua hydroxit (2827.4), bromua (2827.5), iođua (2827.60)."
+    },
+    {
+     "bac": 8,
+     "chon": "28271000",
+     "trich": "- Amoni clorua",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.10."
+    }
+   ],
+   "giaDinh": [
+    "dạng hóa chất riêng biệt, không phải phân bón trộn sẵn thuộc Chương 31"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2827:ct:50#canxi bromua (cabr2",
+   "ketQua": "CHOT_8",
+   "ma": "28275900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Canxi bromua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282759",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Bromua và oxit bromua:', loại '- - Natri bromua hoặc kali bromua' (2827.51)."
+    },
+    {
+     "bac": 8,
+     "chon": "28275900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.59."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2827:ct:51#đồng bromua",
+   "ketQua": "CHOT_8",
+   "ma": "28275900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Đồng bromua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282759",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Bromua và oxit bromua:', loại '- - Natri bromua hoặc kali bromua' (2827.51)."
+    },
+    {
+     "bac": 8,
+     "chon": "28275900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.59."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2827:ct:54#bromua và bromua oxit khác",
+   "ketQua": "CHOT_8",
+   "ma": "28275900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Bromua và bromua oxit khác (của stronti, bari,...) thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282759",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Bromua và oxit bromua:', loại '- - Natri bromua hoặc kali bromua' (2827.51)."
+    },
+    {
+     "bac": 8,
+     "chon": "28275900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.59."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2827:ct:57#amoni iodua (nh4i)",
+   "ketQua": "CHOT_8",
+   "ma": "28276000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Amoni iodua thuộc nhóm 28.27 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "282760",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Loại amoni clorua (2827.10), canxi clorua (2827.20), clorua khác (2827.3), clorua oxit/hydroxit (2827.4) và bromua (2827.5)."
+    },
+    {
+     "bac": 8,
+     "chon": "28276000",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.60."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2827:ct:58#natri iodua (nai)",
+   "ketQua": "CHOT_8",
+   "ma": "28276000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Natri iodua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282760",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Loại 2827.10 đến 2827.5."
+    },
+    {
+     "bac": 8,
+     "chon": "28276000",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.60."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2827:ct:59#kali iodua (ki)",
+   "ketQua": "CHOT_8",
+   "ma": "28276000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Kali iodua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282760",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Loại 2827.10 đến 2827.5."
+    },
+    {
+     "bac": 8,
+     "chon": "28276000",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.60."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2827:ct:60#canxi iodua (cai2)",
+   "ketQua": "CHOT_8",
+   "ma": "28276000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Canxi iodua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282760",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Loại 2827.10 đến 2827.5."
+    },
+    {
+     "bac": 8,
+     "chon": "28276000",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.60."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2827:ct:61#iodua và iodua oxit khác",
+   "ketQua": "CHOT_8",
+   "ma": "28276000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Iodua và iodua oxit khác thuộc nhóm 28.27 (loại trừ thủy ngân iodua thuộc nhóm 28.52)."
+    },
+    {
+     "bac": 6,
+     "chon": "282760",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Loại 2827.10 đến 2827.5."
+    },
+    {
+     "bac": 8,
+     "chon": "28276000",
+     "trich": "- Iođua và iođua oxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.60."
+    }
+   ],
+   "giaDinh": [
+    "không phải thủy ngân iodua"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2827:ct:7#canxi clorua (cacl2)",
+   "ketQua": "DUNG_HOI",
+   "ma": "282720",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Canxi clorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282720",
+     "trich": "- Canxi clorua:",
+     "daLoai": "Loại amoni clorua (2827.10), clorua khác (2827.3), clorua oxit/hydroxit (2827.4), bromua (2827.5) và iođua (2827.60)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Canxi clorua này chứa hàm lượng từ 73% đến 80% tính theo trọng lượng (2827.20.10) hay hàm lượng khác (2827.20.90)?",
+   "thieu": "hàm lượng CaCl2 (% theo trọng lượng)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2827:ct:8#magie clorua (mgcl2)",
+   "ketQua": "CHOT_8",
+   "ma": "28273100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Magie clorua nhân tạo thuộc nhóm 28.27 (loại trừ bischofite tự nhiên thuộc 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "282731",
+     "trich": "- - Của magiê",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại của nhôm (2827.32), của niken (2827.35) và Loại khác (2827.39)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273100",
+     "trich": "- - Của magiê",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.31."
+    }
+   ],
+   "giaDinh": [
+    "là sản phẩm nhân tạo (không phải khoáng bischofite tự nhiên thuộc 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2828:ct:12#natri clorit (naclo2)",
+   "ketQua": "CHOT_8",
+   "ma": "28289090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2828",
+     "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+     "daLoai": "Natri clorit thuộc nhóm 28.28."
+    },
+    {
+     "bac": 6,
+     "chon": "282890",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Canxi hypoclorit thương phẩm và canxi hypoclorit khác' (2828.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28289090",
+     "trich": "- - Loại khác",
+     "daLoai": "Không phải '- - Natri hypoclorit' (2828.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2828:ct:13#nhôm clorit",
+   "ketQua": "CHOT_8",
+   "ma": "28289090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2828",
+     "trich": "Hypoclorit; canxi hypoclorit thương phẩm; clorit; hypobromit",
+     "daLoai": "Nhôm clorit thuộc nhóm 28.28."
+    },
+    {
+     "bac": 6,
+     "chon": "282890",
+     "trich": "- Loại khác:",
+     "daLoai": "Loại '- Canxi hypoclorit thương phẩm và canxi hypoclorit khác' (2828.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28289090",
+     "trich": "- - Loại khác",
+     "daLoai": "Không phải '- - Natri hypoclorit' (2828.90.10)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

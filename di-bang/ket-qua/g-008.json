@@ -1,0 +1,317 @@
+{
+ "goi": "g-008",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0805:ct:10#quả bưởi (bao gồm cả bưởi chùm)",
+   "ketQua": "CHOT_8",
+   "ma": "08054000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0805",
+     "trich": "Quả thuộc chi cam quýt, tươi hoặc khô",
+     "daLoai": "Chú giải chi tiết 08.05 mục (4) gọi đích danh Quả bưởi (bao gồm cả bưởi chùm)."
+    },
+    {
+     "bac": 6,
+     "chon": "080540",
+     "trich": "- Bưởi chùm (Grapefruit) và bưởi (pomelos)",
+     "daLoai": "Dưới 0805 (1 gạch), khớp 080540; loại 080510 (cam), 08052 (quýt), 080550 (chanh), 080590 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "08054000",
+     "trich": "- Bưởi chùm (Grapefruit) và bưởi (pomelos)",
+     "daLoai": "Dưới 080540 chỉ có duy nhất mã 08054000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc khô (hoặc ướp lạnh theo Chú giải 2 Chương 8)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0805:ct:12#quả thanh yên, quất vàng và cam bergamot",
+   "ketQua": "DUNG_HOI",
+   "ma": "0805",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0805",
+     "trich": "Quả thuộc chi cam quýt, tươi hoặc khô",
+     "daLoai": "Chú giải chi tiết 08.05 mục (6) gọi đích danh Quả thanh yên, quất vàng và cam bergamot."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc khô (hoặc ướp lạnh theo Chú giải 2 Chương 8)"
+   ],
+   "cauHoi": "Mặt hàng này là quả quất (0805.21) hay quả thanh yên / cam bergamot (0805.90)?",
+   "thieu": "loại quả cụ thể (quất hay thanh yên/cam bergamot)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0805:ct:2#cam, ngọt hoặc đắng (cam đắng)",
+   "ketQua": "DUNG_HOI",
+   "ma": "080510",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0805",
+     "trich": "Quả thuộc chi cam quýt, tươi hoặc khô",
+     "daLoai": "Chú giải chi tiết 08.05 mục (1) gọi đích danh Cam, ngọt hoặc đắng (cam đắng)."
+    },
+    {
+     "bac": 6,
+     "chon": "080510",
+     "trich": "- Quả cam:",
+     "daLoai": "Dưới 0805 (1 gạch), khớp 080510; loại 08052 (quýt), 080540 (bưởi), 080550 (chanh), 080590 (loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc khô (không phải cam non không ăn được nhóm 12.11)"
+   ],
+   "cauHoi": "Quả cam này ở dạng tươi/ướp lạnh (0805.10.10) hay khô (0805.10.20)?",
+   "thieu": "trạng thái tươi hay khô"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0805:ct:3#cam/quýt mandarin các loại (kể cả quýt t",
+   "ketQua": "CHOT_8",
+   "ma": "08052100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0805",
+     "trich": "Quả thuộc chi cam quýt, tươi hoặc khô",
+     "daLoai": "Chú giải chi tiết 08.05 mục (2) gọi đích danh Cam/quýt mandarin các loại (kể cả quýt tangerine và quýt satsuma)."
+    },
+    {
+     "bac": 6,
+     "chon": "080521",
+     "trich": "- - Quả quýt các loại (kể cả quất)",
+     "daLoai": "Trong 0805 (1 gạch), vào 08052 (- Quả quýt các loại...). Dưới 08052 (2 gạch), khớp 080521; loại 080522 (clementines) và 080529 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "08052100",
+     "trich": "- - Quả quýt các loại (kể cả quất)",
+     "daLoai": "Dưới 080521 chỉ có duy nhất mã 08052100."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc khô (hoặc ướp lạnh)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0805:ct:9#cam nhỏ (clementines), quýt wilking và c",
+   "ketQua": "DUNG_HOI",
+   "ma": "0805",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0805",
+     "trich": "Quả thuộc chi cam quýt, tươi hoặc khô",
+     "daLoai": "Chú giải chi tiết 08.05 mục (3) gọi đích danh Cam nhỏ (Clementines), quýt wilking và các loại quả lai tương tự thuộc chi cam quýt."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc khô (hoặc ướp lạnh)"
+   ],
+   "cauHoi": "Mặt hàng này là cam nhỏ Clementines (0805.22) hay quýt wilking / giống lai tương tự khác (0805.29)?",
+   "thieu": "giống cụ thể (Clementines hay wilking/lai khác)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0810:ct:3#quả dâu tây",
+   "ketQua": "CHOT_8",
+   "ma": "08101000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0810",
+     "trich": "Quả khác, tươi",
+     "daLoai": "Chú giải chi tiết 08.10 mục (1) gọi đích danh Quả dâu tây."
+    },
+    {
+     "bac": 6,
+     "chon": "081010",
+     "trich": "- Quả dâu tây",
+     "daLoai": "Dưới 0810 (1 gạch), khớp 081010; loại 081020–081090."
+    },
+    {
+     "bac": 8,
+     "chon": "08101000",
+     "trich": "- Quả dâu tây",
+     "daLoai": "Dưới 081010 chỉ có duy nhất mã 08101000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh (nếu đông lạnh thuộc 08.11, bảo quản tạm thời thuộc 08.12)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0810:ct:4#quả mâm xôi, dâu tằm và dâu đỏ",
+   "ketQua": "CHOT_8",
+   "ma": "08102000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0810",
+     "trich": "Quả khác, tươi",
+     "daLoai": "Chú giải chi tiết 08.10 mục (2) gọi đích danh Quả mâm xôi, dâu tằm và dâu đỏ."
+    },
+    {
+     "bac": 6,
+     "chon": "081020",
+     "trich": "- Quả mâm xôi (Raspberries, blackberries), dâu tằm và dâu đỏ (loganberries)",
+     "daLoai": "Dưới 0810 (1 gạch), khớp 081020; loại 081010, 081030–081090."
+    },
+    {
+     "bac": 8,
+     "chon": "08102000",
+     "trich": "- Quả mâm xôi (Raspberries, blackberries), dâu tằm và dâu đỏ (loganberries)",
+     "daLoai": "Dưới 081020 chỉ có duy nhất mã 08102000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0810:ct:5#quả lý gai và quả lý chua đen, trắng hoặ",
+   "ketQua": "CHOT_8",
+   "ma": "08103000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0810",
+     "trich": "Quả khác, tươi",
+     "daLoai": "Chú giải chi tiết 08.10 mục (3) gọi đích danh Quả lý gai và quả lý chua đen, trắng hoặc đỏ."
+    },
+    {
+     "bac": 6,
+     "chon": "081030",
+     "trich": "- Quả lý gai và quả lý chua, đen, trắng hoặc đỏ",
+     "daLoai": "Dưới 0810 (1 gạch), khớp 081030; loại 081010, 081020, 081040–081090."
+    },
+    {
+     "bac": 8,
+     "chon": "08103000",
+     "trich": "- Quả lý gai và quả lý chua, đen, trắng hoặc đỏ",
+     "daLoai": "Dưới 081030 chỉ có duy nhất mã 08103000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0810:ct:7#quả ki-wi (actinidia chinensis planch, h",
+   "ketQua": "CHOT_8",
+   "ma": "08105000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0810",
+     "trich": "Quả khác, tươi",
+     "daLoai": "Chú giải chi tiết 08.10 mục (5) gọi đích danh Quả Ki-wi (Actinidia chinensis Planch, hoặc Actinidia deliciosa)."
+    },
+    {
+     "bac": 6,
+     "chon": "081050",
+     "trich": "- Quả kiwi",
+     "daLoai": "Dưới 0810 (1 gạch), khớp 081050; loại 081010–081040, 081060–081090."
+    },
+    {
+     "bac": 8,
+     "chon": "08105000",
+     "trich": "- Quả kiwi",
+     "daLoai": "Dưới 081050 chỉ có duy nhất mã 08105000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0810:ct:8#quả sầu riêng (durio zibethinus)",
+   "ketQua": "CHOT_8",
+   "ma": "08106000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0810",
+     "trich": "Quả khác, tươi",
+     "daLoai": "Chú giải chi tiết 08.10 mục (6) gọi đích danh Quả sầu riêng (Durio zibethinus)."
+    },
+    {
+     "bac": 6,
+     "chon": "081060",
+     "trich": "- Quả sầu riêng",
+     "daLoai": "Dưới 0810 (1 gạch), khớp 081060; loại 081010–081050, 081070, 081090."
+    },
+    {
+     "bac": 8,
+     "chon": "08106000",
+     "trich": "- Quả sầu riêng",
+     "daLoai": "Dưới 081060 chỉ có duy nhất mã 08106000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0810:ct:9#quả hồng vàng (kakis)",
+   "ketQua": "CHOT_8",
+   "ma": "08107000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0810",
+     "trich": "Quả khác, tươi",
+     "daLoai": "Chú giải chi tiết 08.10 mục (7) gọi đích danh Quả hồng vàng (kakis)."
+    },
+    {
+     "bac": 6,
+     "chon": "081070",
+     "trich": "- Quả hồng (Persimmons)",
+     "daLoai": "Dưới 0810 (1 gạch), khớp 081070; loại 081010–081060, 081090."
+    },
+    {
+     "bac": 8,
+     "chon": "08107000",
+     "trich": "- Quả hồng (Persimmons)",
+     "daLoai": "Dưới 081070 chỉ có duy nhất mã 08107000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

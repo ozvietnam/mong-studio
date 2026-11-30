@@ -1,0 +1,709 @@
+{
+ "goi": "g-033",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2811:ct:61#hydro xyanua (axit cyanhydric, prussic a",
+   "ketQua": "CHOT_8",
+   "ma": "28111200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro xyanua thuộc nhóm 28.11 theo Chú giải 2(a) Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "281112",
+     "trich": "- - Hydro xyanua (axit hydroxyanic)",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', loại Hydro florua (2811.11) và Loại khác (2811.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111200",
+     "trich": "- - Hydro xyanua (axit hydroxyanic)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2811.12."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2811:ct:64#isoxyanic, thioxyanic hoặc axit fulminic",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Các axit isoxyanic, thioxyanic, fulminic thuộc nhóm 28.11 theo Chú giải 2(a) Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2811:ct:7#fluoroacids",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Fluoroacids (axit tetrafluoroboric, axit hexafluorosilicic) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2812:ct:13#asen clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Asen clorua (asen triclorua) là halogenua của phi kim loại thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281219",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:' (loại 2812.90), không phải 2812.11 đến 2812.17."
+    },
+    {
+     "bac": 8,
+     "chon": "28121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2812:ct:15#silic clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Silic clorua (silic tetraclorua) thuộc nhóm 28.12 (loại trừ triclorosilan thuộc nhóm 28.53)."
+    },
+    {
+     "bac": 6,
+     "chon": "281219",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:', không phải 2812.11 đến 2812.17."
+    },
+    {
+     "bac": 8,
+     "chon": "28121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2812:ct:21#oxit clorua lưu huỳnh(sulphur chloride o",
+   "ketQua": "DUNG_HOI",
+   "ma": "2812",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Oxit clorua lưu huỳnh thuộc nhóm 28.12 (loại trừ axit clorosulphuric thuộc nhóm 28.06)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Oxit clorua lưu huỳnh này là thionyl clorua SOCl2 (2812.17) hay sulphuryl clorua SO2Cl2 (2812.19)?",
+   "thieu": "tên hợp chất cụ thể (thionyl clorua hay sulphuryl clorua)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2812:ct:25#selenium dichloride oxide",
+   "ketQua": "CHOT_8",
+   "ma": "28121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Selen diclorua oxit là oxit clorua của phi kim loại thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281219",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:', không phải 2812.11 đến 2812.17."
+    },
+    {
+     "bac": 8,
+     "chon": "28121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2812:ct:27#nitrosyl chloride (nitrogen chloride oxi",
+   "ketQua": "CHOT_8",
+   "ma": "28121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Nitrosyl chloride là oxit clorua của phi kim loại thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281219",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:', không phải 2812.11 đến 2812.17."
+    },
+    {
+     "bac": 8,
+     "chon": "28121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2812:ct:29#phospho oxit clorua (phospho triclorua o",
+   "ketQua": "CHOT_8",
+   "ma": "28121200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Phospho oxit clorua thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281212",
+     "trich": "- - Phospho oxyclorua",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:', chọn đúng '- - Phospho oxyclorua' (loại 2812.11, 2812.13 đến 2812.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28121200",
+     "trich": "- - Phospho oxyclorua",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.12."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2812:ct:3#iot clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28121900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Iot clorua (monoclorua hoặc triclorua) thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281219",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:', không phải 2812.11 đến 2812.17."
+    },
+    {
+     "bac": 8,
+     "chon": "28121900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2812:ct:31#carbonyl diclorua (phosgene, carbon clor",
+   "ketQua": "CHOT_8",
+   "ma": "28121100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Carbonyl diclorua (phosgene) thuộc nhóm 28.12 theo Chú giải 2(b) Chương 28 (loại trừ dung dịch hòa tan trong toluen/benzen thuộc nhóm 38.24)."
+    },
+    {
+     "bac": 6,
+     "chon": "281211",
+     "trich": "- - Carbonyl diclorua (phosgene)",
+     "daLoai": "Trong nhánh '- Clorua và oxit clorua:', chọn đúng '- - Carbonyl diclorua (phosgene)'."
+    },
+    {
+     "bac": 8,
+     "chon": "28121100",
+     "trich": "- - Carbonyl diclorua (phosgene)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.11."
+    }
+   ],
+   "giaDinh": [
+    "không hòa tan trong toluen hoặc benzen"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2812:ct:36#florua",
+   "ketQua": "CHOT_8",
+   "ma": "28129000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Florua của phi kim loại (như IF5, PF3/PF5, SiF4, BF3) thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281290",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Clorua và oxit clorua:' (2812.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28129000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.90."
+    }
+   ],
+   "giaDinh": [
+    "là florua của phi kim loại (không phải phức chất hữu cơ của BF3 thuộc 29.42)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2812:ct:40#bromua",
+   "ketQua": "CHOT_8",
+   "ma": "28129000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Bromua của phi kim loại (như IBr, PBr3) thuộc nhóm 28.12 (loại trừ PH4Br thuộc 28.53 và carbon bromua thuộc 29.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "281290",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Clorua và oxit clorua:' (2812.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28129000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.90."
+    }
+   ],
+   "giaDinh": [
+    "là bromua của phi kim loại (không phải PH4Br hoặc carbon bromua)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2812:ct:45#iodua",
+   "ketQua": "CHOT_8",
+   "ma": "28129000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Iodua của phi kim loại (như P2I4, PI3, AsI3) thuộc nhóm 28.12 (loại trừ PH4I thuộc 28.53)."
+    },
+    {
+     "bac": 6,
+     "chon": "281290",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Clorua và oxit clorua:' (2812.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28129000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.90."
+    }
+   ],
+   "giaDinh": [
+    "là iodua của phi kim loại (không phải PH4I)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2812:ct:53#halogenua oxit trừ loại oxit clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28129000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Halogenua oxit (trừ oxit clorua) của phi kim loại thuộc nhóm 28.12."
+    },
+    {
+     "bac": 6,
+     "chon": "281290",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Clorua và oxit clorua:' (2812.1)."
+    },
+    {
+     "bac": 8,
+     "chon": "28129000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2812.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2812:ct:6#sulphur clorua",
+   "ketQua": "DUNG_HOI",
+   "ma": "2812",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Sulphur clorua thuộc nhóm 28.12."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sulphur clorua này là lưu huỳnh monoclorua S2Cl2 (2812.15) hay lưu huỳnh diclorua SCl2 (2812.16)?",
+   "thieu": "loại hợp chất cụ thể (lưu huỳnh monoclorua hay lưu huỳnh diclorua)"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2812:ct:9#phospho clorua",
+   "ketQua": "DUNG_HOI",
+   "ma": "2812",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2812",
+     "trich": "Halogenua và oxit halogenua của phi kim loại",
+     "daLoai": "Phospho clorua thuộc nhóm 28.12 (loại trừ phosphonium chloride PH4Cl thuộc 28.53)."
+    }
+   ],
+   "giaDinh": [
+    "không phải phosphonium chloride PH4Cl"
+   ],
+   "cauHoi": "Phospho clorua này là phospho triclorua PCl3 (2812.13) hay phospho pentaclorua PCl5 (2812.14)?",
+   "thieu": "loại hợp chất cụ thể (phospho triclorua hay phospho pentaclorua)"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2813:ct:13#phospho sulphua",
+   "ketQua": "CHOT_8",
+   "ma": "28139000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2813",
+     "trich": "Sulphua của phi kim loại; phospho trisulphua thương phẩm",
+     "daLoai": "Phospho sulphua (P4S3, P2S5, phospho trisulphua thương phẩm) thuộc nhóm 28.13 (loại trừ oxysulphua và thiohalogenua của phi kim loại thuộc nhóm 28.53)."
+    },
+    {
+     "bac": 6,
+     "chon": "281390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Carbon disulphua' (2813.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28139000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2813.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2813:ct:2#carbon disulphua (cs2)",
+   "ketQua": "CHOT_8",
+   "ma": "28131000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2813",
+     "trich": "Sulphua của phi kim loại; phospho trisulphua thương phẩm",
+     "daLoai": "Carbon disulphua thuộc nhóm 28.13 theo Chú giải 2(c) Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "281310",
+     "trich": "- Carbon disulphua",
+     "daLoai": "Loại '- Loại khác' (2813.90)."
+    },
+    {
+     "bac": 8,
+     "chon": "28131000",
+     "trich": "- Carbon disulphua",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2813.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2813:ct:5#silic disulphua (sis2)",
+   "ketQua": "CHOT_8",
+   "ma": "28139000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2813",
+     "trich": "Sulphua của phi kim loại; phospho trisulphua thương phẩm",
+     "daLoai": "Silic disulphua thuộc nhóm 28.13."
+    },
+    {
+     "bac": 6,
+     "chon": "281390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Carbon disulphua' (2813.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28139000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2813.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2813:ct:7#asen sulphua",
+   "ketQua": "CHOT_8",
+   "ma": "28139000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2813",
+     "trich": "Sulphua của phi kim loại; phospho trisulphua thương phẩm",
+     "daLoai": "Asen sulphua nhân tạo thuộc nhóm 28.13 (loại trừ asen sulphua tự nhiên như hùng hoàng, orpiment thuộc nhóm 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "281390",
+     "trich": "- Loại khác",
+     "daLoai": "Loại '- Carbon disulphua' (2813.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28139000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2813.90."
+    }
+   ],
+   "giaDinh": [
+    "là asen sulphua nhân tạo (không phải khoáng chất tự nhiên thuộc 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2814:ct:3#amoniac khan (nh3), là dạng khí không mà",
+   "ketQua": "CHOT_8",
+   "ma": "28141000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2814",
+     "trich": "Amoniac, dạng khan hoặc dạng dung dịch nước",
+     "daLoai": "Amoniac khan thuộc nhóm 28.14."
+    },
+    {
+     "bac": 6,
+     "chon": "281410",
+     "trich": "- Dạng khan",
+     "daLoai": "Loại '- Dạng dung dịch nước' (2814.20)."
+    },
+    {
+     "bac": 8,
+     "chon": "28141000",
+     "trich": "- Dạng khan",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2814.10."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2816:ct:10#bari oxit (baryta khan) (bao)",
+   "ketQua": "CHOT_8",
+   "ma": "28164000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Bari oxit (đã tinh chế, không phải sản phẩm thô từ nung witherite tự nhiên thuộc 25.11) thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281640",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Loại '- Magie hydroxit và magie peroxit' (2816.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28164000",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.40."
+    }
+   ],
+   "giaDinh": [
+    "không phải sản phẩm thô thu được từ nung đơn thuần bari carbonat tự nhiên"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2816:ct:12#bari hydroxit (ba(oh)2)",
+   "ketQua": "CHOT_8",
+   "ma": "28164000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Bari hydroxit thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281640",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Loại '- Magie hydroxit và magie peroxit' (2816.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28164000",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2816:ct:13#bari peroxit (bao2)",
+   "ketQua": "CHOT_8",
+   "ma": "28164000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2816",
+     "trich": "Magie hydroxit và magie peroxit; oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Bari peroxit thuộc nhóm 28.16."
+    },
+    {
+     "bac": 6,
+     "chon": "281640",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Loại '- Magie hydroxit và magie peroxit' (2816.10)."
+    },
+    {
+     "bac": 8,
+     "chon": "28164000",
+     "trich": "- Oxit, hydroxit và peroxit, của stronti hoặc bari",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2816.40."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

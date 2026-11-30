@@ -1,0 +1,381 @@
+{
+ "goi": "g-022",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2101:ct:2#các chiết xuất, tinh chất và chất cô đặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "210111",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2101",
+     "trich": "(1) Các chiết xuất, tinh chất và chất cô đặc của cà phê. Các chất này có thể được chế biến trực tiếp từ cà phê nguyên chất (đã hoặc chưa tách caffeine) hoặc từ một hỗn hợp với tỉ lệ bất kỳ giữa cà phê nguyên chất và các sản phẩm thay thế cà phê.",
+     "daLoai": "09.01 (cà phê rang/xay thường hoặc chất thay thế cà phê có chứa cà phê)"
+    },
+    {
+     "bac": 6,
+     "chon": "210111",
+     "trich": "210111     - - Chất chiết xuất, tinh chất và các chất cô đặc:",
+     "daLoai": "2101.12 (chế phẩm có thành phần cơ bản là chất chiết xuất hoặc cà phê), 2101.20 (từ chè/chè Paragoay), 2101.30 (rau diếp xoăn rang và chất thay thế cà phê rang khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm là cà phê hòa tan (đóng gói với khối lượng tịnh từ 20kg trở lên 2101.11.11 hay dưới 20kg 2101.11.19) hay là chiết xuất/tinh chất/chất cô đặc cà phê dạng khác (2101.11.90)?",
+   "thieu": "Dạng cà phê hòa tan hay loại khác và khối lượng tịnh bao bì"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2101:ct:3#các chiết xuất, tinh chất và chất cô đặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "210120",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2101",
+     "trich": "(2) Các chiết xuất, tinh chất và chất cô đặc của chè, hoặc chè paragoay.",
+     "daLoai": "09.02 (chè đã hoặc chưa pha hương liệu)"
+    },
+    {
+     "bac": 6,
+     "chon": "210120",
+     "trich": "210120     - Chất chiết xuất, tinh chất và các chất cô đặc, từ chè hoặc chè Paragoay, và các chế phẩm có thành phần cơ bản là các chất chiết xuất, tinh chất hoặc các chất cô đặc này hoặc có thành phần cơ bản là chè hoặc chè Paragoay:",
+     "daLoai": "2101.1 (từ cà phê), 2101.30 (rau diếp xoăn rang và chất thay thế cà phê rang khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Sản phẩm có phải là chiết xuất từ chè dạng bột để sản xuất các chế phẩm chè (2101.20.20) hay dạng khác / từ chè Paragoay (2101.20.90)?",
+   "thieu": "Nguồn gốc (chè hay chè Paragoay), dạng vật lý (dạng bột hay dạng lỏng) và công dụng sản xuất chế phẩm chè"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2101:ct:5#các chế phẩm có thành phần cơ bản là cà ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2101",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2101",
+     "trich": "(4) Các chế phẩm có thành phần cơ bản là cà phê, chè hoặc chè paragoay.",
+     "daLoai": "09.01 (cà phê, chất thay thế cà phê có chứa cà phê), 09.02 (chè ướp hương)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm có thành phần cơ bản là cà phê (2101.12 - dạng bột nhão có chất béo thực vật, có chứa đường/kem hay dạng khác) hay là chè/chè Paragoay (2101.20 - hỗn hợp chè, sữa bột và đường 2101.20.30 hay loại khác 2101.20.90)?",
+   "thieu": "Thành phần cơ bản (cà phê, chè hay chè Paragoay) và công thức chế phẩm cụ thể"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2102:ct:5#men bia",
+   "ketQua": "CHOT_8",
+   "ma": "21021000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2102",
+     "trich": "(1) Men bia. Men bia được hình thành trong các thùng ủ men bia. Men bia có màu nâu vàng nhạt và thường có vị đắng của hoa bia (houblon) và có mùi của bia ở dạng rắn hoặc nhão.",
+     "daLoai": "21.06 (men tự phân), 30.03/30.04 (men đóng gói như dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "210210",
+     "trich": "210210     - Men sống",
+     "daLoai": "2102.20 (- Men ỳ; các vi sinh đơn bào khác, chết), 2102.30 (- Bột nở đã pha chế)"
+    },
+    {
+     "bac": 8,
+     "chon": "21021000",
+     "trich": "21021000   - Men sống",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "men bia đang ở trạng thái sống/hoạt động (mục Men sống trong chú giải 21.02), chưa bị làm khô thành men ỳ (2102.20)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2102:ct:8#men cấy",
+   "ketQua": "CHOT_8",
+   "ma": "21021000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2102",
+     "trich": "(4) Men cấy: nấm men thuần khiết nuôi cấy trong phòng thí nghiệm.",
+     "daLoai": "30.02 (vi sinh nuôi cấy trừ các loại men)"
+    },
+    {
+     "bac": 6,
+     "chon": "210210",
+     "trich": "210210     - Men sống",
+     "daLoai": "2102.20 (- Men ỳ; các vi sinh đơn bào khác, chết), 2102.30 (- Bột nở đã pha chế)"
+    },
+    {
+     "bac": 8,
+     "chon": "21021000",
+     "trich": "21021000   - Men sống",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2104:ct:3#các chế phẩm để làm súp hoặc nước xuýt c",
+   "ketQua": "DUNG_HOI",
+   "ma": "210410",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2104",
+     "trich": "(1) Các chế phẩm để làm súp hoặc nước xuýt chỉ cần thêm nước, sữa, ...",
+     "daLoai": "16.03 (chiết xuất và nước ép thịt/cá), 21.03 (nước xốt và chế phẩm làm nước xốt)"
+    },
+    {
+     "bac": 6,
+     "chon": "210410",
+     "trich": "210410     - Súp và nước xuýt (broths) và chế phẩm để làm súp và nước xuýt:",
+     "daLoai": "2104.20 (- Chế phẩm thực phẩm tổng hợp đồng nhất)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm để làm súp hoặc nước xuýt có chứa thịt không (2104.10.1 hay 2104.10.9) và có phù hợp dùng cho trẻ sơ sinh hoặc trẻ nhỏ không (2104.10.11/91 hay 2104.10.19/99)?",
+   "thieu": "Thành phần có chứa thịt hay không và đối tượng sử dụng (trẻ sơ sinh/trẻ nhỏ hay loại khác)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2104:ct:4#súp và nước xuýt chế biến ăn sẵn sau khi",
+   "ketQua": "DUNG_HOI",
+   "ma": "210410",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2104",
+     "trich": "(2) Súp và nước xuýt chế biến ăn sẵn sau khi hâm nóng.",
+     "daLoai": "21.03 (nước xốt), 20.04/20.05 (rau bảo quản dạng hỗn hợp)"
+    },
+    {
+     "bac": 6,
+     "chon": "210410",
+     "trich": "210410     - Súp và nước xuýt (broths) và chế phẩm để làm súp và nước xuýt:",
+     "daLoai": "2104.20 (- Chế phẩm thực phẩm tổng hợp đồng nhất)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Súp và nước xuýt ăn sẵn có chứa thịt không (2104.10.1 hay 2104.10.9) và có phù hợp dùng cho trẻ sơ sinh hoặc trẻ nhỏ không (2104.10.11/91 hay 2104.10.19/99)?",
+   "thieu": "Thành phần có chứa thịt hay không và đối tượng sử dụng (trẻ sơ sinh/trẻ nhỏ hay loại khác)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2106:ct:11#mật ong tự nhiên được làm giầu bằng sữa ",
+   "ketQua": "DUNG_HOI",
+   "ma": "210690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(5) Mật ong tự nhiên được làm giầu bằng sữa ong chúa.",
+     "daLoai": "04.09 (mật ong tự nhiên nguyên chất)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mật ong làm giàu bằng sữa ong chúa được đóng gói và trình bày như thực phẩm bảo vệ sức khỏe (2106.90.72) hay thực phẩm thông thường (2106.90.99)?",
+   "thieu": "Cách đóng gói và mục đích trình bày (thực phẩm bảo vệ sức khỏe hay thực phẩm thông thường)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2106:ct:12#bột đậu tương và một số chất protein khá",
+   "ketQua": "CHOT_8",
+   "ma": "21061000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "bột đậu tương và một số chất protein khác, đã được tạo kết cấu.",
+     "daLoai": "23.04 (bột đậu tương đã khử chất béo nhưng không được tạo kết cấu), 35.04 (protein biệt lập)"
+    },
+    {
+     "bac": 6,
+     "chon": "210610",
+     "trich": "210610     - Protein cô đặc và chất protein được làm rắn (textured protein substances)",
+     "daLoai": "2106.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "21061000",
+     "trich": "21061000   - Protein cô đặc và chất protein được làm rắn (textured protein substances)",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2106:ct:15#các loại viên nén ăn được với thành phần",
+   "ketQua": "DUNG_HOI",
+   "ma": "210690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(8) Các loại viên nén ăn được với thành phần cơ bản là hương liệu tự nhiên hay nhân tạo (ví dụ: vanillin).",
+     "daLoai": "17.04 (kẹo đường), 33.02 (chế phẩm thơm dùng trong công nghiệp)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Viên nén ăn được có thành phần cơ bản là hương liệu thuộc loại các chế phẩm hương liệu khác (2106.90.98), chế phẩm dùng để chế biến đồ uống (2106.90.5/2106.90.6), hay chế phẩm thực phẩm loại khác (2106.90.99)?",
+   "thieu": "Phân loại công dụng cụ thể (chế phẩm hương liệu hay chế phẩm đồ uống hay loại khác)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2106:ct:17#các chế phẩm (ví dụ",
+   "ketQua": "CHOT_8",
+   "ma": "21069099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(10) Các chế phẩm (ví dụ: dạng viên nén) gồm có saccharrin và một loại thực phẩm như lactoza, được sử dụng để làm ngọt.",
+     "daLoai": "17.01/17.02 (đường pha hương liệu/màu), 29.25 (saccharin nguyên chất)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    },
+    {
+     "bac": 8,
+     "chon": "21069099",
+     "trich": "21069099   - - - Loại khác",
+     "daLoai": "2106.90.1-2106.90.8 (đậu phụ, cồn bột, kem không sữa, men tự phân, chế phẩm đồ uống, thực phẩm bảo vệ sức khỏe, chế phẩm cho trẻ nhỏ), 2106.90.91-2106.90.98 (hỗn hợp hóa chất, xirô, nước cốt dừa, seri kaya, dinh dưỡng y tế, tempeh, chế phẩm hương liệu)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2106:ct:18#men tự phân và chiết xuất men khác, nhữn",
+   "ketQua": "DUNG_HOI",
+   "ma": "210690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(11) Men tự phân và chiết xuất men khác, những sản phẩm thu được từ quá trình thủy phân men.",
+     "daLoai": "21.02 (men sống hoặc men ỳ chưa thủy phân), 21.03 (nước xốt/gia vị hỗn hợp)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chất chiết nấm men tự phân ở dạng bột (2106.90.41) hay ở dạng khác như dạng sệt/lỏng (2106.90.49)?",
+   "thieu": "Dạng vật lý (dạng bột hay dạng khác)"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2106:ct:19#các chế phẩm để chế biến nước chanh hoặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "210690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(12) Các chế phẩm để chế biến nước chanh hoặc đồ uống khác, gồm có, ví dụ:",
+     "daLoai": "20.09 (nước ép giữ được cân bằng tự nhiên), 22.02 (đồ uống dùng ngay), 33.02 (chế phẩm dựa trên chất thơm)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Chế phẩm để chế biến đồ uống này là xirô đã pha màu hoặc hương liệu (2106.90.92), hay nước ép cô đặc biến đổi không chứa cồn (2106.90.54/55/59) hoặc có chứa cồn (2106.90.6)?",
+   "thieu": "Dạng chế phẩm (xirô pha màu/hương liệu, nước ép cô đặc hay chế phẩm khác) và tình trạng chứa cồn"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2106:ct:25#các hỗn hợp chiết xuất từ sâm với một số",
+   "ketQua": "CHOT_8",
+   "ma": "21069053",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(13) Các hỗn hợp chiết xuất từ sâm với một số chất khác (thí dụ: lactoza hoặc glucoza) được dùng để chế biến \"trà\" sâm hay đồ uống có sâm.",
+     "daLoai": "12.11 (rễ sâm thô), 13.02 (chiết xuất sâm đơn chất)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    },
+    {
+     "bac": 8,
+     "chon": "21069053",
+     "trich": "21069053   - - - Sản phẩm từ sâm",
+     "daLoai": "2106.90.54/55/59 (các chế phẩm không chứa cồn khác để sản xuất đồ uống), 2106.90.71 (thực phẩm bảo vệ sức khỏe từ sâm - loại dùng làm thực phẩm bổ sung chứ không phải pha chế trà/đồ uống)"
+    }
+   ],
+   "giaDinh": [
+    "chế phẩm không chứa cồn dùng để chế biến đồ uống/trà sâm (không đóng gói như thực phẩm bảo vệ sức khỏe thuộc 2106.90.71)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2106:ct:31#các chế phẩm có tên gọi là",
+   "ketQua": "DUNG_HOI",
+   "ma": "210690",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2106",
+     "trich": "(16) Các chế phẩm có tên gọi là: thực phẩm bảo vệ sức khỏe (food supplements hoặc dietary supplements), bao gồm, hoặc, một hoặc nhiều vitamin, khoáng chất, axit amin, chất cô đặc, chất chiết xuất, chất phân lập hoặc các chất tương tự có trong thực phẩm",
+     "daLoai": "18.06 (thực phẩm bảo vệ sức khỏe chứa ca cao), 21.02 (vi sinh vật đóng gói làm thực phẩm bổ sung), 30.03/30.04 (thuốc)"
+    },
+    {
+     "bac": 6,
+     "chon": "210690",
+     "trich": "210690     - Loại khác:",
+     "daLoai": "2106.10 (- Protein cô đặc và chất protein được làm rắn)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa ca cao (18.06), không phải vi sinh vật thuộc 21.02 và không có hoạt chất điều trị/phòng bệnh cụ thể (Chương 30)"
+   ],
+   "cauHoi": "Thực phẩm bảo vệ sức khỏe này có thành phần từ sâm (2106.90.71) hay là thực phẩm bảo vệ sức khỏe khác (2106.90.72)?",
+   "thieu": "Thành phần có từ sâm hay không"
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "goi": "g-009",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0901:ct:2#cà phê nguyên liệu dưới tất cả các dạng,",
+   "ketQua": "DUNG_HOI",
+   "ma": "090111",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0901",
+     "trich": "Cà phê, rang hoặc chưa rang, đã hoặc chưa khử chất caffeine; vỏ quả và vỏ lụa cà phê; các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+     "daLoai": "Chú giải chi tiết 09.01 mục (1) gọi đích danh cà phê nguyên liệu dưới tất cả các dạng (chưa rang)."
+    },
+    {
+     "bac": 6,
+     "chon": "090111",
+     "trich": "- - Chưa khử chất caffeine:",
+     "daLoai": "Trong 0901 (1 gạch), vào 09011 (- Cà phê, chưa rang:), loại 09012 (đã rang) và 090190 (vỏ quả/vỏ lụa/chất thay thế). Dưới 09011 (2 gạch), chọn 090111 vì mục (2) xét riêng cà phê đã khử chất caffeine (090112)."
+    }
+   ],
+   "giaDinh": [
+    "chưa khử chất caffeine"
+   ],
+   "cauHoi": "Cà phê nguyên liệu chưa rang này thuộc giống Arabica (0901.11.20), Robusta (0901.11.30) hay giống khác (0901.11.90)?",
+   "thieu": "giống cà phê (Arabica, Robusta hay loại khác)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0901:ct:3#cà phê đã khử chất caffeine bằng cách ng",
+   "ketQua": "DUNG_HOI",
+   "ma": "090112",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0901",
+     "trich": "Cà phê, rang hoặc chưa rang, đã hoặc chưa khử chất caffeine; vỏ quả và vỏ lụa cà phê; các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+     "daLoai": "Chú giải chi tiết 09.01 mục (2) gọi đích danh cà phê đã khử chất caffeine bằng cách ngâm hột nguyên liệu."
+    },
+    {
+     "bac": 6,
+     "chon": "090112",
+     "trich": "- - Đã khử chất caffeine:",
+     "daLoai": "Vào 09011 (- Cà phê, chưa rang:) vì mô tả ngâm hột nguyên liệu. Dưới 09011 (2 gạch), khớp 090112; loại 090111 (- - Chưa khử chất caffeine:)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cà phê chưa rang đã khử chất caffeine này là giống Arabica hoặc Robusta (0901.12.20) hay loại khác (0901.12.90)?",
+   "thieu": "giống cà phê (Arabica/Robusta hay loại khác)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0901:ct:4#cà phê đã rang (đã hoặc chưa khử chất ca",
+   "ketQua": "DUNG_HOI",
+   "ma": "0901",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0901",
+     "trich": "Cà phê, rang hoặc chưa rang, đã hoặc chưa khử chất caffeine; vỏ quả và vỏ lụa cà phê; các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+     "daLoai": "Chú giải chi tiết 09.01 mục (3) gọi đích danh cà phê đã rang (đã hoặc chưa khử chất caffeine) đã hoặc chưa xay, nghiền."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Cà phê đã rang này đã khử chất caffeine hay chưa (0901.21 hay 0901.22), đã xay/nghiền chưa và thuộc giống Arabica/Robusta hay loại khác?",
+   "thieu": "tình trạng khử caffeine, tình trạng xay/nghiền và giống cà phê"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0901:ct:5#vỏ quả và vỏ lụa cà phê",
+   "ketQua": "CHOT_8",
+   "ma": "09019010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0901",
+     "trich": "Cà phê, rang hoặc chưa rang, đã hoặc chưa khử chất caffeine; vỏ quả và vỏ lụa cà phê; các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+     "daLoai": "Chú giải chi tiết 09.01 mục (4) gọi đích danh Vỏ quả và vỏ lụa cà phê."
+    },
+    {
+     "bac": 6,
+     "chon": "090190",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0901 (1 gạch), loại 09011 (cà phê chưa rang) và 09012 (cà phê đã rang)."
+    },
+    {
+     "bac": 8,
+     "chon": "09019010",
+     "trich": "- - Vỏ quả và vỏ lụa cà phê",
+     "daLoai": "Dưới 090190 (2 gạch), khớp 09019010; loại 09019020 (- - Các chất thay thế có chứa cà phê)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0901:ct:6#các chất thay thế cà phê có chứa cà phê ",
+   "ketQua": "CHOT_8",
+   "ma": "09019020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0901",
+     "trich": "Cà phê, rang hoặc chưa rang, đã hoặc chưa khử chất caffeine; vỏ quả và vỏ lụa cà phê; các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+     "daLoai": "Chú giải chi tiết 09.01 mục (5) gọi đích danh Các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó."
+    },
+    {
+     "bac": 6,
+     "chon": "090190",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0901 (1 gạch), loại 09011 (cà phê chưa rang) và 09012 (cà phê đã rang)."
+    },
+    {
+     "bac": 8,
+     "chon": "09019020",
+     "trich": "- - Các chất thay thế có chứa cà phê",
+     "daLoai": "Dưới 090190 (2 gạch), khớp 09019020; loại 09019010 (- - Vỏ quả và vỏ lụa cà phê)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0904:ct:1#hạt tiêu thuộc chi piper",
+   "ketQua": "DUNG_HOI",
+   "ma": "0904",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0904",
+     "trich": "Hạt tiêu thuộc chi Piper; quả ớt thuộc chi Capsicum hoặc chi Pimenta, khô hoặc xay hoặc nghiền",
+     "daLoai": "Chú giải chi tiết 09.04 mục (1) gọi đích danh hạt tiêu thuộc chi Piper (trừ hạt tiêu Cubeb Piper cubeba thuộc nhóm 12.11 theo Chú giải 2 Chương 9)."
+    }
+   ],
+   "giaDinh": [
+    "không phải hạt tiêu Cubeb (Piper cubeba) thuộc nhóm 12.11"
+   ],
+   "cauHoi": "Hạt tiêu này chưa xay/nghiền (0904.11) hay đã xay/nghiền (0904.12), và là tiêu trắng, tiêu đen hay loại khác?",
+   "thieu": "tình trạng xay/nghiền và loại tiêu (trắng, đen hay khác)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0904:ct:8#các quả đã làm khô hoặc nghiền hoặc xay ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0904",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0904",
+     "trich": "Hạt tiêu thuộc chi Piper; quả ớt thuộc chi Capsicum hoặc chi Pimenta, khô hoặc xay hoặc nghiền",
+     "daLoai": "Chú giải chi tiết 09.04 mục (2) gọi đích danh các quả đã làm khô hoặc nghiền hoặc xay thuộc chi Capsicum hoặc chi Pimenta."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Quả ớt này đã làm khô chưa xay/nghiền (0904.21) hay đã xay/nghiền (0904.22), và thuộc chi Capsicum (chillies) hay chi Pimenta / loại khác?",
+   "thieu": "tình trạng xay/nghiền và chi thực vật"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0907:ct:2#quả đinh hương, (có vị và hương thơm đặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "0907",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0907",
+     "trich": "Đinh hương (cả quả, thân và cành)",
+     "daLoai": "Chú giải chi tiết 09.07 mục (1) gọi đích danh Quả đinh hương."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Quả đinh hương này chưa xay/nghiền (0907.10.00) hay đã xay/nghiền (0907.20.00)?",
+   "thieu": "tình trạng đã hay chưa xay/nghiền"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0907:ct:3#nụ và hoa đinh hương, hái trước khi hoa ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0907",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0907",
+     "trich": "Đinh hương (cả quả, thân và cành)",
+     "daLoai": "Chú giải chi tiết 09.07 mục (2) gọi đích danh Nụ và hoa đinh hương, hái trước khi hoa nở và phơi khô."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Nụ và hoa đinh hương này ở dạng nguyên chưa xay/nghiền (0907.10.00) hay đã xay/nghiền (0907.20.00)?",
+   "thieu": "tình trạng đã hay chưa xay/nghiền"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0907:ct:4#thân, cành nhỏ màu nâu nhạt, hương rất đ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0907",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0907",
+     "trich": "Đinh hương (cả quả, thân và cành)",
+     "daLoai": "Chú giải chi tiết 09.07 mục (3) gọi đích danh Thân, cành nhỏ màu nâu nhạt, hương rất đậm của hoa đinh hương."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Thân, cành nhỏ hoa đinh hương này chưa xay/nghiền (0907.10.00) hay đã xay/nghiền (0907.20.00)?",
+   "thieu": "tình trạng đã hay chưa xay/nghiền"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0908:ct:7#bạch đậu khấu loại to, hình tam giác, dà",
+   "ketQua": "CHOT_8",
+   "ma": "09083100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0908",
+     "trich": "Hạt nhục đậu khấu, vỏ nhục đậu khấu và bạch đậu khấu",
+     "daLoai": "Chú giải chi tiết 09.08 mục (c)(3) gọi đích danh Bạch đậu khấu loại to, hình tam giác, dài từ 27 đến 40 mm, và có vỏ cứng mầu nâu nhạt."
+    },
+    {
+     "bac": 6,
+     "chon": "090831",
+     "trich": "- - Chưa xay hoặc chưa nghiền",
+     "daLoai": "Trong 0908 (1 gạch), loại 09081 (hạt nhục đậu khấu) và 09082 (vỏ nhục đậu khấu), vào 09083 (- Bạch đậu khấu:). Dưới 09083 (2 gạch), mô tả dài 27-40 mm, có vỏ cứng nên khớp 090831; loại 090832 (- - Đã xay hoặc nghiền)."
+    },
+    {
+     "bac": 8,
+     "chon": "09083100",
+     "trich": "- - Chưa xay hoặc chưa nghiền",
+     "daLoai": "Dưới 090831 chỉ có duy nhất mã 09083100."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

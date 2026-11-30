@@ -1,0 +1,721 @@
+{
+ "goi": "g-006",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0703:ct:2#hành tây (gồm cả hành củ để trồng và hàn",
+   "ketQua": "DUNG_HOI",
+   "ma": "070310",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0703",
+     "trich": "Hành tây, hành, hẹ, tỏi, tỏi tây và các loại rau họ hành, tỏi khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.03 mục (1) gọi đích danh Hành tây (gồm cả hành củ để trồng và hành lá) và hành, hẹ; không thuộc 07.10 (đông lạnh), 07.11 (bảo quản tạm thời), 07.12 (khô)."
+    },
+    {
+     "bac": 6,
+     "chon": "070310",
+     "trich": "- Hành tây và hành, hẹ:",
+     "daLoai": "Dưới 0703 (1 gạch), khớp 070310; loại 070320 (- Tỏi:), 070390 (- Tỏi tây và các loại rau họ hành, tỏi khác:)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Mặt hàng này là hành tây (0703.10.1x) hay hành, hẹ (0703.10.2x), và có phải loại củ giống hay không?",
+   "thieu": "loại cụ thể (hành tây hay hành, hẹ) và có phải củ giống hay không"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0703:ct:3#tỏi",
+   "ketQua": "DUNG_HOI",
+   "ma": "070320",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0703",
+     "trich": "Hành tây, hành, hẹ, tỏi, tỏi tây và các loại rau họ hành, tỏi khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.03 mục (2) gọi đích danh Tỏi."
+    },
+    {
+     "bac": 6,
+     "chon": "070320",
+     "trich": "- Tỏi:",
+     "daLoai": "Dưới 0703 (1 gạch), khớp 070320; loại 070310 (hành tây, hành, hẹ), 070390 (tỏi tây và loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Tỏi này là củ giống (0703.20.10) hay loại khác (0703.20.90)?",
+   "thieu": "có phải củ giống hay không"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0703:ct:4#tỏi tây, hẹ tây và các loại rau họ hành,",
+   "ketQua": "DUNG_HOI",
+   "ma": "070390",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0703",
+     "trich": "Hành tây, hành, hẹ, tỏi, tỏi tây và các loại rau họ hành, tỏi khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.03 mục (3) gọi đích danh Tỏi tây, hẹ tây và các loại rau họ hành, tỏi khác."
+    },
+    {
+     "bac": 6,
+     "chon": "070390",
+     "trich": "- Tỏi tây và các loại rau họ hành, tỏi khác:",
+     "daLoai": "Dưới 0703 (1 gạch), loại 070310 (hành tây, hành, hẹ) và 070320 (tỏi)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Tỏi tây, hẹ tây hoặc rau họ hành tỏi này là củ giống (0703.90.10) hay loại khác (0703.90.90)?",
+   "thieu": "có phải củ giống hay không"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0704:ct:2#súp lơ và súp lơ xanh (ví dụ",
+   "ketQua": "DUNG_HOI",
+   "ma": "070410",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0704",
+     "trich": "Bắp cải, súp lơ (1), su hào, cải xoăn và cây họ bắp cải ăn được tương tự, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.04 mục (1) gọi đích danh Súp lơ và súp lơ xanh."
+    },
+    {
+     "bac": 6,
+     "chon": "070410",
+     "trich": "- Súp lơ (1) và súp lơ xanh:",
+     "daLoai": "Dưới 0704 (1 gạch), khớp 070410; loại 070420 (cải Bruc-xen), 070490 (loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Mặt hàng này là súp lơ (Cauliflower - 0704.10.10), đầu súp lơ xanh (headed broccoli - 0704.10.20) hay súp lơ xanh khác (0704.10.90)?",
+   "thieu": "loại súp lơ cụ thể"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0704:ct:3#cải bruc-xen",
+   "ketQua": "CHOT_8",
+   "ma": "07042000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0704",
+     "trich": "Bắp cải, súp lơ (1), su hào, cải xoăn và cây họ bắp cải ăn được tương tự, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.04 mục (2) gọi đích danh Cải Bruc-xen."
+    },
+    {
+     "bac": 6,
+     "chon": "070420",
+     "trich": "- Cải Bruc-xen",
+     "daLoai": "Dưới 0704 (1 gạch), khớp 070420; loại 070410 (súp lơ), 070490 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "07042000",
+     "trich": "- Cải Bruc-xen",
+     "daLoai": "Dưới 070420 chỉ có duy nhất mã 07042000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0704:ct:4#các loại khác dạng bắp thuộc chi brassic",
+   "ketQua": "DUNG_HOI",
+   "ma": "070490",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0704",
+     "trich": "Bắp cải, súp lơ (1), su hào, cải xoăn và cây họ bắp cải ăn được tương tự, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.04 mục (3) gọi đích danh các loại khác dạng bắp thuộc chi Brassica, bắp cải xoăn và su hào."
+    },
+    {
+     "bac": 6,
+     "chon": "070490",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0704 (1 gạch), loại 070410 (súp lơ và súp lơ xanh) và 070420 (cải Bruc-xen)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Mặt hàng này là bắp cải cuộn (0704.90.10), cải bẹ xanh (0704.90.20), bắp cải khác (0704.90.30) hay su hào/cải xoăn/loại khác (0704.90.90)?",
+   "thieu": "loại rau họ bắp cải cụ thể"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0705:ct:3#rau diếp xoăn rễ củ (cichorium intybus v",
+   "ketQua": "CHOT_8",
+   "ma": "07052100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0705",
+     "trich": "Rau diếp, xà lách (Lactuca sativa) và rau diếp xoăn (Cichorium spp.), tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.05 mục (1) gọi đích danh Rau diếp xoăn rễ củ (Cichorium intybus var. foliosum); không phải cây và rễ rau diếp xoăn (nhóm 06.01 hoặc 12.12)."
+    },
+    {
+     "bac": 6,
+     "chon": "070521",
+     "trich": "- - Rau diếp xoăn rễ củ (Cichorium intybus var. foliosum)",
+     "daLoai": "Trong 0705 (1 gạch), loại 07051 (- Rau diếp, xà lách:), vào 07052 (- Rau diếp xoăn:). Dưới 07052 (2 gạch), khớp 070521; loại 070529 (- - Loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "07052100",
+     "trich": "- - Rau diếp xoăn rễ củ (Cichorium intybus var. foliosum)",
+     "daLoai": "Dưới 070521 chỉ có duy nhất mã 07052100."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0705:ct:4#rau diếp mạ (cichorium endivia var",
+   "ketQua": "CHOT_8",
+   "ma": "07052900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0705",
+     "trich": "Rau diếp, xà lách (Lactuca sativa) và rau diếp xoăn (Cichorium spp.), tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.05 mục (2) gọi đích danh Rau diếp mạ (Cichorium endivia var.latifolia) thuộc nhóm 07.05."
+    },
+    {
+     "bac": 6,
+     "chon": "070529",
+     "trich": "- - Loại khác",
+     "daLoai": "Vào 07052 (- Rau diếp xoăn:), loại 07051 (- Rau diếp, xà lách:). Dưới 07052 (2 gạch), loại 070521 (Cichorium intybus var. foliosum)."
+    },
+    {
+     "bac": 8,
+     "chon": "07052900",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 070529 chỉ có duy nhất mã 07052900."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0705:ct:5#rau diếp xoăn cũng được biết đến như rau",
+   "ketQua": "CHOT_8",
+   "ma": "07052900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0705",
+     "trich": "Rau diếp, xà lách (Lactuca sativa) và rau diếp xoăn (Cichorium spp.), tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.05 mục (3) gọi đích danh Rau diếp xoăn cũng được biết đến như rau cúc đắng (Cichorium endivia var. crispa)."
+    },
+    {
+     "bac": 6,
+     "chon": "070529",
+     "trich": "- - Loại khác",
+     "daLoai": "Vào 07052 (- Rau diếp xoăn:), loại 07051. Dưới 07052 (2 gạch), loại 070521 (Cichorium intybus var. foliosum)."
+    },
+    {
+     "bac": 8,
+     "chon": "07052900",
+     "trich": "- - Loại khác",
+     "daLoai": "Dưới 070529 chỉ có duy nhất mã 07052900."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0708:ct:2#đậu hà lan (pisum sativum), gồm cả đậu h",
+   "ketQua": "CHOT_8",
+   "ma": "07081000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0708",
+     "trich": "Rau đậu, đã hoặc chưa bóc vỏ, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.08 mục (1) gọi đích danh Đậu Hà Lan (Pisum sativum), gồm cả đậu Hà Lan hạt xanh hoặc đậu làm thức ăn cho gia súc."
+    },
+    {
+     "bac": 6,
+     "chon": "070810",
+     "trich": "- Đậu Hà Lan (Pisum sativum)",
+     "daLoai": "Dưới 0708 (1 gạch), khớp 070810; loại 070820 (đậu hạt Vigna/Phaseolus), 070890 (rau đậu khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "07081000",
+     "trich": "- Đậu Hà Lan (Pisum sativum)",
+     "daLoai": "Dưới 070810 chỉ có duy nhất mã 07081000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0708:ct:3#đậu hạt (vigna spp",
+   "ketQua": "DUNG_HOI",
+   "ma": "070820",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0708",
+     "trich": "Rau đậu, đã hoặc chưa bóc vỏ, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.08 mục (2) gọi đích danh Đậu hạt (Vigna spp., Phaasseolus spp)."
+    },
+    {
+     "bac": 6,
+     "chon": "070820",
+     "trich": "- Đậu hạt (Vigna spp., Phaseolus spp.):",
+     "daLoai": "Dưới 0708 (1 gạch), khớp 070820; loại 070810 (đậu Hà Lan) và 070890 (rau đậu khác)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Đậu hạt này là đậu Pháp (0708.20.10), đậu dài (0708.20.20) hay loại đậu hạt khác như đậu Lima, đậu xanh, đậu tây, đậu bò (0708.20.90)?",
+   "thieu": "loại đậu hạt cụ thể"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:0708:ct:4#đậu tằm (vicia faba var",
+   "ketQua": "CHOT_8",
+   "ma": "07089000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0708",
+     "trich": "Rau đậu, đã hoặc chưa bóc vỏ, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.08 mục (3) gọi đích danh Đậu tằm (Vicia faba var. major), đậu ngựa và đậu dạ hương."
+    },
+    {
+     "bac": 6,
+     "chon": "070890",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 0708 (1 gạch), loại 070810 (Pisum sativum) và 070820 (Vigna spp., Phaseolus spp.)."
+    },
+    {
+     "bac": 8,
+     "chon": "07089000",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 070890 chỉ có duy nhất mã 07089000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:0708:ct:5#đậu hà lan loại nhỏ (garbanzos)",
+   "ketQua": "CHOT_8",
+   "ma": "07089000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0708",
+     "trich": "Rau đậu, đã hoặc chưa bóc vỏ, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.08 mục (4) gọi đích danh Đậu Hà Lan loại nhỏ (garbanzos)."
+    },
+    {
+     "bac": 6,
+     "chon": "070890",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 0708 (1 gạch), loại 070810 (Pisum sativum) và 070820 (Vigna spp., Phaseolus spp.)."
+    },
+    {
+     "bac": 8,
+     "chon": "07089000",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 070890 chỉ có duy nhất mã 07089000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:0708:ct:6#đậu lăng",
+   "ketQua": "CHOT_8",
+   "ma": "07089000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0708",
+     "trich": "Rau đậu, đã hoặc chưa bóc vỏ, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.08 mục (5) gọi đích danh Đậu lăng."
+    },
+    {
+     "bac": 6,
+     "chon": "070890",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 0708 (1 gạch), loại 070810 (Pisum sativum) và 070820 (Vigna spp., Phaseolus spp.)."
+    },
+    {
+     "bac": 8,
+     "chon": "07089000",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 070890 chỉ có duy nhất mã 07089000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:0708:ct:7#hạt guar",
+   "ketQua": "CHOT_8",
+   "ma": "07089000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0708",
+     "trich": "Rau đậu, đã hoặc chưa bóc vỏ, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.08 mục (6) gọi đích danh Hạt Guar."
+    },
+    {
+     "bac": 6,
+     "chon": "070890",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 0708 (1 gạch), loại 070810 (Pisum sativum) và 070820 (Vigna spp., Phaseolus spp.)."
+    },
+    {
+     "bac": 8,
+     "chon": "07089000",
+     "trich": "- Các loại rau đậu khác",
+     "daLoai": "Dưới 070890 chỉ có duy nhất mã 07089000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:0709:ct:10#quả bí ngô, rau bí, quả bí và quả bầu (c",
+   "ketQua": "CHOT_8",
+   "ma": "07099300",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chương 07.2 và chú giải chi tiết 07.09 mục (9) gọi đích danh Quả bí ngô, rau bí, quả bí và quả bầu (Cucurbita spp.)."
+    },
+    {
+     "bac": 6,
+     "chon": "070993",
+     "trich": "- - Quả bí ngô, quả bí và quả bầu (Cucurbita spp.)",
+     "daLoai": "Trong 0709 (1 gạch), vào 07099 (- Loại khác:). Dưới 07099 (2 gạch), khớp 070993; loại 070991 (hoa a-ti-sô), 070992 (ô liu), 070999 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "07099300",
+     "trich": "- - Quả bí ngô, quả bí và quả bầu (Cucurbita spp.)",
+     "daLoai": "Dưới 070993 chỉ có duy nhất mã 07099300."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:0709:ct:11#ôliu",
+   "ketQua": "CHOT_8",
+   "ma": "07099200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chương 07.2 và chú giải chi tiết 07.09 mục (10) gọi đích danh Ôliu."
+    },
+    {
+     "bac": 6,
+     "chon": "070992",
+     "trich": "- - Ô liu",
+     "daLoai": "Trong 0709 (1 gạch), vào 07099 (- Loại khác:). Dưới 07099 (2 gạch), khớp 070992; loại 070991 (a-ti-sô), 070993 (bí), 070999 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "07099200",
+     "trich": "- - Ô liu",
+     "daLoai": "Dưới 070992 chỉ có duy nhất mã 07099200."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:0709:ct:12#cây đại hoàng, rau các-đông ăn được, cây",
+   "ketQua": "CHOT_8",
+   "ma": "07099990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (11) gọi đích danh Cây đại hoàng, rau Các-đông ăn được, cây thì là, cây bạch hoa và cây chua me đất."
+    },
+    {
+     "bac": 6,
+     "chon": "070999",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong 0709 (1 gạch), loại 070920–070970, vào 07099 (- Loại khác:). Dưới 07099 (2 gạch), loại 070991 (hoa a-ti-sô), 070992 (ô liu), 070993 (bí)."
+    },
+    {
+     "bac": 8,
+     "chon": "07099990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 070999 (3 gạch), loại 07099910 (ngô ngọt) và 07099920 (đậu bắp)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:0709:ct:13#củ cải trắng và mướp tây",
+   "ketQua": "DUNG_HOI",
+   "ma": "070999",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (12) gọi đích danh Củ cải trắng và mướp tây."
+    },
+    {
+     "bac": 6,
+     "chon": "070999",
+     "trich": "- - Loại khác:",
+     "daLoai": "Vào 07099 (- Loại khác:); loại 070920–070970. Dưới 07099 (2 gạch), loại 070991 (a-ti-sô), 070992 (ô liu), 070993 (bí)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Mặt hàng này là mướp tây/đậu bắp (Okra - 0709.99.20) hay củ cải trắng (0709.99.90)?",
+   "thieu": "phân biệt giữa mướp tây (đậu bắp) và củ cải trắng"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:0709:ct:15#măng tre và giá đỗ",
+   "ketQua": "CHOT_8",
+   "ma": "07099990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (14) gọi đích danh Măng tre và giá đỗ."
+    },
+    {
+     "bac": 6,
+     "chon": "070999",
+     "trich": "- - Loại khác:",
+     "daLoai": "Vào 07099 (- Loại khác:); loại 070920–070970. Dưới 07099 (2 gạch), loại 070991 (a-ti-sô), 070992 (ô liu), 070993 (bí)."
+    },
+    {
+     "bac": 8,
+     "chon": "07099990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 070999 (3 gạch), loại 07099910 (ngô ngọt) và 07099920 (đậu bắp)."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:0709:ct:2#măng tây",
+   "ketQua": "CHOT_8",
+   "ma": "07092000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (1) gọi đích danh Măng tây."
+    },
+    {
+     "bac": 6,
+     "chon": "070920",
+     "trich": "- Măng tây",
+     "daLoai": "Dưới 0709 (1 gạch), khớp 070920; loại 070930, 070940, 07095, 070960, 070970, 07099."
+    },
+    {
+     "bac": 8,
+     "chon": "07092000",
+     "trich": "- Măng tây",
+     "daLoai": "Dưới 070920 chỉ có duy nhất mã 07092000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:0709:ct:3#cà tím",
+   "ketQua": "CHOT_8",
+   "ma": "07093000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chương 07.2 và chú giải chi tiết 07.09 mục (2) gọi đích danh Cà tím."
+    },
+    {
+     "bac": 6,
+     "chon": "070930",
+     "trich": "- Cà tím",
+     "daLoai": "Dưới 0709 (1 gạch), khớp 070930; loại 070920, 070940, 07095, 070960, 070970, 07099."
+    },
+    {
+     "bac": 8,
+     "chon": "07093000",
+     "trich": "- Cà tím",
+     "daLoai": "Dưới 070930 chỉ có duy nhất mã 07093000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:0709:ct:4#cần tây (trừ cần củ thuộc nhóm 07",
+   "ketQua": "CHOT_8",
+   "ma": "07094000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chi tiết 07.09 mục (3) gọi đích danh Cần tây (trừ cần củ thuộc nhóm 07.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "070940",
+     "trich": "- Cần tây trừ loại cần củ (celeriac)",
+     "daLoai": "Dưới 0709 (1 gạch), khớp 070940; loại 070920, 070930, 07095, 070960, 070970, 07099."
+    },
+    {
+     "bac": 8,
+     "chon": "07094000",
+     "trich": "- Cần tây trừ loại cần củ (celeriac)",
+     "daLoai": "Dưới 070940 chỉ có duy nhất mã 07094000."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:0709:ct:5#nấm (bao gồm cả nấm thuộc chi agaricus, ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0709",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chương 07.2 và chú giải chi tiết 07.09 mục (4) gọi đích danh Nấm và nấm cục."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh"
+   ],
+   "cauHoi": "Nấm này thuộc chi/loài nào: Agaricus (0709.51), Boletus (0709.52), Cantharellus (0709.53), nấm hương Lentinus edodes (0709.54), nấm Tùng Nhung (0709.55), nấm cục Tuber spp. (0709.56) hay loài nấm khác (0709.59)?",
+   "thieu": "chi/loài nấm cụ thể"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:0709:ct:6#quả thuộc chi capsicum hoặc chi pimenta,",
+   "ketQua": "DUNG_HOI",
+   "ma": "070960",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0709",
+     "trich": "Rau khác, tươi hoặc ướp lạnh",
+     "daLoai": "Chú giải chương 07.2 và chú giải chi tiết 07.09 mục (5) gọi đích danh quả thuộc chi Capsicum hoặc chi Pimenta (tươi hoặc ướp lạnh; nếu khô/xay/tán thuộc nhóm 09.04)."
+    },
+    {
+     "bac": 6,
+     "chon": "070960",
+     "trich": "- Quả ớt thuộc chi Capsicum hoặc chi Pimenta:",
+     "daLoai": "Dưới 0709 (1 gạch), khớp 070960; loại 070920, 070930, 070940, 07095, 070970, 07099."
+    }
+   ],
+   "giaDinh": [
+    "tươi hoặc ướp lạnh (chưa làm khô, xay hoặc tán)"
+   ],
+   "cauHoi": "Quả ớt này là quả ớt (chillies) thuộc chi Capsicum (0709.60.10) hay loại khác như quả thuộc chi Pimenta (0709.60.90)?",
+   "thieu": "chi thực vật (Capsicum chillies hay Pimenta/loại khác)"
+  }
+ ]
+}

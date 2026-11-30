@@ -1,0 +1,145 @@
+{
+ "goi": "g-026",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2402:ct:3#xì gà, xì gà xén hai đầu, xì gà nhỏ, có ",
+   "ketQua": "CHOT_8",
+   "ma": "24021000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2402",
+     "trich": "(1) Xì gà, xì gà xén hai đầu, xì gà nhỏ, có chứa lá thuốc lá.",
+     "daLoai": "24.04 (dùng để hút mà không cần đốt cháy), Chương 30 (thuốc lá điếu dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "240210",
+     "trich": "240210     - Xì gà, xì gà xén hai đầu và xì gà nhỏ, có chứa lá thuốc lá",
+     "daLoai": "2402.20 (- Thuốc lá điếu có chứa lá thuốc lá), 2402.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "24021000",
+     "trich": "24021000   - Xì gà, xì gà xén hai đầu và xì gà nhỏ, có chứa lá thuốc lá",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "dùng để hút bằng cách đốt cháy (không thuộc 24.04)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2402:ct:5#thuốc lá điếu có chứa lá thuốc lá",
+   "ketQua": "DUNG_HOI",
+   "ma": "240220",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2402",
+     "trich": "(2) Thuốc lá điếu có chứa lá thuốc lá",
+     "daLoai": "24.04 (dùng để hút mà không cần đốt cháy), Chương 30 (thuốc lá điếu dược phẩm)"
+    },
+    {
+     "bac": 6,
+     "chon": "240220",
+     "trich": "240220     - Thuốc lá điếu có chứa lá thuốc lá:",
+     "daLoai": "2402.10 (- Xì gà, xì gà xén hai đầu và xì gà nhỏ, có chứa lá thuốc lá), 2402.90 (- Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "dùng để hút bằng cách đốt cháy (không thuộc 24.04) và không phải thuốc lá điếu dược phẩm (Chương 30)"
+   ],
+   "cauHoi": "Thuốc lá điếu này là thuốc lá Bi-đi (Beedies) (2402.20.10), thuốc lá điếu có chứa thành phần từ đinh hương (2402.20.20), hay loại khác (2402.20.90)?",
+   "thieu": "Loại thuốc lá điếu cụ thể (Bi-đi, có chứa đinh hương hay loại khác)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2403:ct:3#lá thuốc lá để nhai, thường được ủ men v",
+   "ketQua": "CHOT_8",
+   "ma": "24039950",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2403",
+     "trich": "(2) Lá thuốc lá để nhai, thường được ủ men và tẩm rượu nhiều.",
+     "daLoai": "24.01 (lá thuốc lá chưa chế biến), 24.04 (chứa nicotin nạp vào cơ thể không chứa lá thuốc lá)"
+    },
+    {
+     "bac": 6,
+     "chon": "240399",
+     "trich": "240399     - - Loại khác:",
+     "daLoai": "2403.1 (lá thuốc lá để hút), 2403.91 (- - Thuốc lá \"thuần nhất\" hoặc \"hoàn nguyên\")"
+    },
+    {
+     "bac": 8,
+     "chon": "24039950",
+     "trich": "24039950   - - - Thuốc lá dạng nhai và dạng ngậm (sucking)",
+     "daLoai": "2403.99.10 (chiết xuất và tinh chất), 2403.99.30 (nguyên liệu thay thế lá thuốc lá), 2403.99.40 (thuốc lá bột để hít, ngậm), 2403.99.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2403:ct:4#lá thuốc lá để hít được ướp hương ít hoặ",
+   "ketQua": "CHOT_8",
+   "ma": "24039940",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2403",
+     "trich": "(3) Lá thuốc lá để hít được ướp hương ít hoặc nhiều.",
+     "daLoai": "24.04 (dùng để hút mà không cần đốt cháy hoặc không chứa lá thuốc lá)"
+    },
+    {
+     "bac": 6,
+     "chon": "240399",
+     "trich": "240399     - - Loại khác:",
+     "daLoai": "2403.1 (lá thuốc lá để hút), 2403.91 (- - Thuốc lá \"thuần nhất\" hoặc \"hoàn nguyên\")"
+    },
+    {
+     "bac": 8,
+     "chon": "24039940",
+     "trich": "24039940   - - - Thuốc lá bột để hít, ngậm, khô hoặc không khô (SEN)",
+     "daLoai": "2403.99.10 (chiết xuất), 2403.99.30 (nguyên liệu thay thế), 2403.99.50 (dạng nhai/ngậm), 2403.99.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "ở dạng bột để hít (snuff)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2403:ct:5#lá thuốc lá nén hoặc tẩm rượu, để sản xu",
+   "ketQua": "DUNG_HOI",
+   "ma": "240399",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2403",
+     "trich": "(4) Lá thuốc lá nén hoặc tẩm rượu, để sản xuất lá thuốc lá để hít.",
+     "daLoai": "24.01 (lá thuốc lá chưa chế biến chỉ sao tẩm nhẹ để bảo quản)"
+    },
+    {
+     "bac": 6,
+     "chon": "240399",
+     "trich": "240399     - - Loại khác:",
+     "daLoai": "2403.1 (lá thuốc lá để hút), 2403.91 (- - Thuốc lá \"thuần nhất\" hoặc \"hoàn nguyên\")"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Lá thuốc lá nén hoặc tẩm rượu này đã ở dạng bột để hít/ngậm (2403.99.40) hay chưa nghiền thành bột, chỉ là nguyên liệu chế biến để sản xuất thuốc lá hít (2403.99.90)?",
+   "thieu": "Trạng thái đã ở dạng bột để hít hay còn ở dạng lá nén/nguyên liệu chưa nghiền"
+  }
+ ]
+}

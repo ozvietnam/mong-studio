@@ -1,0 +1,733 @@
+{
+ "goi": "g-036",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2826:ct:18#canxi hexaflorosilicat (canxi florosilic",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Canxi hexaflorosilicat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2826:ct:19#đồng hexaflorosilicat (đồng florosilicat",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Đồng hexaflorosilicat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2826:ct:20#kẽm hexaflorosilicat (kẽm florosilicat) ",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Kẽm hexaflorosilicat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2826:ct:21#bari hexaflorosilicat (bari florosilicat",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Bari hexaflorosilicat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2826:ct:22#các loại florosilicat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Các loại florosilicat (của magie, nhôm, crom, sắt) thuộc nhóm 28.26 (loại trừ topaz tự nhiên thuộc Chương 71)."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là florosilicat nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2826:ct:26#floroborat",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Floroborat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là muối flo phức khác nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2826:ct:27#florosulphat",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Florosulphat thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là muối flo phức khác nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2826:ct:28#florophosphat, ví dụ, được điều chế từ m",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Florophosphat thuộc nhóm 28.26 (loại trừ khoáng wagnerite và amblygonite tự nhiên thuộc 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là muối flo phức khác nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2826:ct:29#florotantalate (thu được trong luyện tan",
+   "ketQua": "CHOT_8",
+   "ma": "28269000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Florotantalate thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282690",
+     "trich": "- Loại khác",
+     "daLoai": "Là muối flo phức khác nên loại '- Florua:' (2826.1) và '- Natri hexafloroaluminat (cryolit tổng hợp)' (2826.30)."
+    },
+    {
+     "bac": 8,
+     "chon": "28269000",
+     "trich": "- Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.90."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2826:ct:4#amoni florua",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Amoni florua thuộc nhóm 28.26 theo Chú giải 5 Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:' (loại 2826.30 và 2826.90), loại '- - Của nhôm' (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2826:ct:5#natri florua",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Natri florua thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:', loại '- - Của nhôm' (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2826:ct:6#nhôm florua (alf3)",
+   "ketQua": "CHOT_8",
+   "ma": "28261200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Nhôm florua thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282612",
+     "trich": "- - Của nhôm",
+     "daLoai": "Trong nhánh '- Florua:', loại '- - Loại khác' (2826.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261200",
+     "trich": "- - Của nhôm",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.12."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2826:ct:7#kali florua",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Kali florua thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:', loại '- - Của nhôm' (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2826:ct:8#canxi florua (caf2)",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Canxi florua nhân tạo thuộc nhóm 28.26 (loại trừ canxi florua tự nhiên thuộc nhóm 25.29)."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:', loại '- - Của nhôm' (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [
+    "là canxi florua điều chế nhân tạo (không phải khoáng florit tự nhiên thuộc 25.29)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2826:ct:9#crom triflorua (crf3",
+   "ketQua": "CHOT_8",
+   "ma": "28261900",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2826",
+     "trich": "Florua; florosilicat, floroaluminat và các loại muối flo phức khác",
+     "daLoai": "Crom triflorua thuộc nhóm 28.26."
+    },
+    {
+     "bac": 6,
+     "chon": "282619",
+     "trich": "- - Loại khác",
+     "daLoai": "Trong nhánh '- Florua:', loại '- - Của nhôm' (2826.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28261900",
+     "trich": "- - Loại khác",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2826.19."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2827:ct:10#nhôm clorua (alumi clorua) (alcl3)",
+   "ketQua": "CHOT_8",
+   "ma": "28273200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Nhôm clorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282732",
+     "trich": "- - Của nhôm",
+     "daLoai": "Trong nhánh '- Clorua khác:' (loại 2827.10, 2827.20, 2827.4, 2827.5, 2827.60), loại magiê (2827.31), niken (2827.35) và Loại khác (2827.39)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273200",
+     "trich": "- - Của nhôm",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.32."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2827:ct:11#sắt clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28273920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Sắt clorua (sắt II hoặc sắt III clorua) thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273920",
+     "trich": "- - - Của sắt",
+     "daLoai": "Loại của bari hoặc của coban (2827.39.10), của kẽm (2827.39.30) và Loại khác (2827.39.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2827:ct:14#coban diclorua (coban ii clorua) (cocl2",
+   "ketQua": "CHOT_8",
+   "ma": "28273910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Coban diclorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273910",
+     "trich": "- - - Của bari hoặc của coban",
+     "daLoai": "Loại của sắt (2827.39.20), của kẽm (2827.39.30) và Loại khác (2827.39.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2827:ct:15#niken diclorua (nicl2)",
+   "ketQua": "CHOT_8",
+   "ma": "28273500",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Niken diclorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282735",
+     "trich": "- - Của niken",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32) và Loại khác (2827.39)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273500",
+     "trich": "- - Của niken",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2827.35."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2827:ct:16#kẽm clorua (zncl2)",
+   "ketQua": "CHOT_8",
+   "ma": "28273930",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Kẽm clorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273930",
+     "trich": "- - - Của kẽm",
+     "daLoai": "Loại của bari/coban (2827.39.10), của sắt (2827.39.20) và Loại khác (2827.39.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2827:ct:17#thiếc clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28273990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Thiếc clorua (thiếc II hoặc thiếc IV clorua) thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải của bari/coban (2827.39.10), của sắt (2827.39.20) hay của kẽm (2827.39.30)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2827:ct:20#bari clorua (bacl2)",
+   "ketQua": "CHOT_8",
+   "ma": "28273910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Bari clorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273910",
+     "trich": "- - - Của bari hoặc của coban",
+     "daLoai": "Loại của sắt (2827.39.20), của kẽm (2827.39.30) và Loại khác (2827.39.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2827:ct:21#titan clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28273990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Titan clorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải của bari/coban (2827.39.10), của sắt (2827.39.20) hay của kẽm (2827.39.30)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2827:ct:22#crom clorua",
+   "ketQua": "CHOT_8",
+   "ma": "28273990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Crom clorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải của bari/coban (2827.39.10), của sắt (2827.39.20) hay của kẽm (2827.39.30)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2827:ct:25#mangan diclorua (mncl2)",
+   "ketQua": "CHOT_8",
+   "ma": "28273990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2827",
+     "trich": "Clorua, clorua oxit và clorua hydroxit; bromua và oxit bromua; iođua và iođua oxit",
+     "daLoai": "Mangan diclorua thuộc nhóm 28.27."
+    },
+    {
+     "bac": 6,
+     "chon": "282739",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Clorua khác:', loại magiê (2827.31), nhôm (2827.32), niken (2827.35)."
+    },
+    {
+     "bac": 8,
+     "chon": "28273990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải của bari/coban (2827.39.10), của sắt (2827.39.20) hay của kẽm (2827.39.30)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

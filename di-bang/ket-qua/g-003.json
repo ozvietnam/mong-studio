@@ -1,0 +1,224 @@
+{
+ "goi": "g-003",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0406:ct:2#pho mát tươi (kể cả pho mát chế biến từ ",
+   "ketQua": "DUNG_HOI",
+   "ma": "040610",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0406",
+     "trich": "Pho mát và curd",
+     "daLoai": "Chú giải chi tiết 04.06 mục (1) gọi đích danh pho mát tươi và curd; không thuộc 04.01–04.05."
+    },
+    {
+     "bac": 6,
+     "chon": "040610",
+     "trich": "- Pho mát tươi (chưa ủ chín hoặc chưa xử lý), kể cả pho mát whey, và curd:",
+     "daLoai": "Dưới 0406 (1 gạch), khớp 040610; loại 040620 (xát nhỏ/bột), 040630 (đã chế biến), 040640 (vân xanh), 040690 (loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng này là pho mát tươi (chưa ủ chín hoặc chưa xử lý, kể cả pho mát whey) hay curd?",
+   "thieu": "phân biệt giữa pho mát tươi và curd"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0406:ct:3#pho mát đã xát nhỏ hoặc đã làm thành bột",
+   "ketQua": "DUNG_HOI",
+   "ma": "040620",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0406",
+     "trich": "Pho mát và curd",
+     "daLoai": "Chú giải chi tiết 04.06 mục (2) gọi đích danh pho mát đã xát nhỏ hoặc đã làm thành bột."
+    },
+    {
+     "bac": 6,
+     "chon": "040620",
+     "trich": "- Pho mát đã xát nhỏ hoặc đã làm thành bột, của tất cả các loại:",
+     "daLoai": "Dưới 0406 (1 gạch), khớp 040620; loại 040610 (pho mát tươi/curd), 040630 (chưa xát nhỏ/bột), 040640 (vân xanh), 040690 (loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Pho mát đã xát nhỏ hoặc làm thành bột này đóng gói với trọng lượng cả bì trên 20 kg hay từ 20 kg trở xuống?",
+   "thieu": "trọng lượng cả bì của bao gói"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0406:ct:4#pho mát đã chế biến, còn gọi là pho mát ",
+   "ketQua": "DUNG_HOI",
+   "ma": "0406",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0406",
+     "trich": "Pho mát và curd",
+     "daLoai": "Chú giải chi tiết 04.06 mục (3) gọi đích danh pho mát đã chế biến."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Pho mát đã chế biến này ở dạng chưa xát nhỏ/chưa làm thành bột (0406.30) hay đã xát nhỏ/làm thành bột (0406.20)?",
+   "thieu": "trạng thái đã hay chưa xát nhỏ/làm thành bột"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0406:ct:5#pho mát vân xanh và pho mát khác có vân ",
+   "ketQua": "CHOT_8",
+   "ma": "04064000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0406",
+     "trich": "Pho mát và curd",
+     "daLoai": "Chú giải chi tiết 04.06 mục (4) gọi đích danh pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti."
+    },
+    {
+     "bac": 6,
+     "chon": "040640",
+     "trich": "- Pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti",
+     "daLoai": "Dưới 0406 (1 gạch), khớp đúng 040640; loại 040610 (tươi), 040620 (xát nhỏ/bột), 040630 (đã chế biến), 040690 (loại khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "04064000",
+     "trich": "- Pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti",
+     "daLoai": "Dưới 040640 chỉ có duy nhất mã 04064000."
+    }
+   ],
+   "giaDinh": [
+    "chưa xát nhỏ hoặc chưa làm thành bột"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0406:ct:6#pho mát mềm (ví dụ",
+   "ketQua": "CHOT_8",
+   "ma": "04069000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0406",
+     "trich": "Pho mát và curd",
+     "daLoai": "Chú giải chi tiết 04.06 mục (5) gọi đích danh pho mát mềm (ví dụ: Camembert, Brie)."
+    },
+    {
+     "bac": 6,
+     "chon": "040690",
+     "trich": "- Pho mát loại khác",
+     "daLoai": "Dưới 0406 (1 gạch), loại 040610 (pho mát tươi chưa ủ chín), 040620 (xát nhỏ/bột), 040630 (đã chế biến), 040640 (vân xanh)."
+    },
+    {
+     "bac": 8,
+     "chon": "04069000",
+     "trich": "- Pho mát loại khác",
+     "daLoai": "Dưới 040690 chỉ có duy nhất mã 04069000."
+    }
+   ],
+   "giaDinh": [
+    "chưa xát nhỏ hoặc chưa làm thành bột"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0406:ct:7#pho mát cứng vừa và pho mát cứng (ví dụ",
+   "ketQua": "CHOT_8",
+   "ma": "04069000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0406",
+     "trich": "Pho mát và curd",
+     "daLoai": "Chú giải chi tiết 04.06 mục (6) gọi đích danh pho mát cứng vừa và pho mát cứng (ví dụ: Cheddar, Gouda, Gruyère, Parmesan)."
+    },
+    {
+     "bac": 6,
+     "chon": "040690",
+     "trich": "- Pho mát loại khác",
+     "daLoai": "Dưới 0406 (1 gạch), loại 040610 (tươi), 040620 (xát nhỏ/bột), 040630 (đã chế biến), 040640 (vân xanh)."
+    },
+    {
+     "bac": 8,
+     "chon": "04069000",
+     "trich": "- Pho mát loại khác",
+     "daLoai": "Dưới 040690 chỉ có duy nhất mã 04069000."
+    }
+   ],
+   "giaDinh": [
+    "chưa xát nhỏ hoặc chưa làm thành bột"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0410:ct:3#trứng rùa",
+   "ketQua": "CHOT_8",
+   "ma": "04109020",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0410",
+     "trich": "Côn trùng và sản phẩm ăn được gốc động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "Chú giải chi tiết 04.10 mục (1) gọi đích danh Trứng rùa; không phải trứng gia cầm/chim (04.07, 04.08) và không phải dầu từ trứng rùa (15.06)."
+    },
+    {
+     "bac": 6,
+     "chon": "041090",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0410 (1 gạch), loại 041010 (- Côn trùng)."
+    },
+    {
+     "bac": 8,
+     "chon": "04109020",
+     "trich": "- - Trứng rùa",
+     "daLoai": "Dưới 041090 (2 gạch), khớp 04109020; loại 04109010 (tổ yến), 04109090 (loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp dùng làm thức ăn cho người, không phải dầu từ trứng rùa (nhóm 15.06)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0410:ct:5#tổ yến",
+   "ketQua": "CHOT_8",
+   "ma": "04109010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "0410",
+     "trich": "Côn trùng và sản phẩm ăn được gốc động vật, chưa được chi tiết hoặc ghi ở nơi khác",
+     "daLoai": "Chú giải chi tiết 04.10 mục (2) gọi đích danh Tổ yến."
+    },
+    {
+     "bac": 6,
+     "chon": "041090",
+     "trich": "- Loại khác:",
+     "daLoai": "Dưới 0410 (1 gạch), loại 041010 (- Côn trùng)."
+    },
+    {
+     "bac": 8,
+     "chon": "04109010",
+     "trich": "- - Tổ yến",
+     "daLoai": "Dưới 041090 (2 gạch), khớp 04109010; loại 04109020 (trứng rùa), 04109090 (loại khác)."
+    }
+   ],
+   "giaDinh": [
+    "thích hợp dùng làm thức ăn cho người"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "goi": "g-016",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1506:ct:3#mỡ của các loại ngựa, hà mã, gấu, thỏ, c",
+   "ketQua": "CHOT_8",
+   "ma": "15060000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1506",
+     "trich": "(1) Mỡ của các loại ngựa, hà mã, gấu, thỏ, cua đất, rùa v.v. (kể cả mỡ từ xương, xương tuỷ hoặc từ phế liệu của các động vật này).",
+     "daLoai": "15.01 (mỡ lợn, gia cầm), 15.02 (mỡ trâu bò, cừu, dê), 15.04 (mỡ cá hoặc động vật có vú ở biển)"
+    },
+    {
+     "bac": 6,
+     "chon": "150600",
+     "trich": "150600     Mỡ và dầu động vật khác và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "15060000",
+     "trich": "15060000   Mỡ và dầu động vật khác và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa thay đổi về mặt hóa học (15.16 hoặc 15.18)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1506:ct:9#dầu trứng rùa, có màu vàng nhạt, không m",
+   "ketQua": "CHOT_8",
+   "ma": "15060000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1506",
+     "trich": "(6) Dầu trứng rùa, có màu vàng nhạt, không mùi, dùng làm thực phẩm.",
+     "daLoai": "15.04 (dầu cá hoặc động vật có vú sống ở biển), 15.16/15.18 (đã thay đổi về mặt hóa học)"
+    },
+    {
+     "bac": 6,
+     "chon": "150600",
+     "trich": "150600     Mỡ và dầu động vật khác và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "15060000",
+     "trich": "15060000   Mỡ và dầu động vật khác và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa thay đổi về mặt hóa học"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1510:ct:8#dầu bã ô liu tinh chế",
+   "ketQua": "CHOT_8",
+   "ma": "15109090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1510",
+     "trich": "(1) Dầu bã ô liu tinh chế: có chỉ số axit tự do, tính theo axit oleic, không quá 0,3 gam trên 100 gam và các đặc tính khác tương ứng với các đặc tính được báo cáo trong Tiêu chuẩn Codex Alimentarus 33-1981 cho loại này.",
+     "daLoai": "15.09 (dầu ô liu không phải từ bã), 15.16 (dầu tái este hóa thu được từ dầu ô liu)"
+    },
+    {
+     "bac": 6,
+     "chon": "151090",
+     "trich": "151090     - Loại khác:",
+     "daLoai": "1510.10 (- Dầu bã ô liu (olive pomace oil) (1) thô)"
+    },
+    {
+     "bac": 8,
+     "chon": "15109090",
+     "trich": "15109090   - - Loại khác",
+     "daLoai": "1510.90.10 (- - Dầu thô), 1510.90.20 (- - Các phần phân đoạn của dầu chưa tinh chế)"
+    }
+   ],
+   "giaDinh": [
+    "không thay đổi cấu trúc glyceridic ban đầu (không phải dầu tái este hóa thuộc 15.16)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1515:ct:3#dầu hạt lanh, thu được từ hạt của cây la",
+   "ketQua": "DUNG_HOI",
+   "ma": "1515",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1515",
+     "trich": "(1) Dầu hạt lanh, thu được từ hạt của cây lanh (linum usitatissimum).",
+     "daLoai": "15.16 (đã hydro hóa/este hóa liên hợp/tái este hóa/elaiđin hóa), 15.18 (đã đun sôi, oxy hóa, polyme hóa...)"
+    }
+   ],
+   "giaDinh": [
+    "chưa thay đổi về mặt hóa học"
+   ],
+   "cauHoi": "Dầu hạt lanh ở trạng thái dầu thô (1515.11.00) hay đã tinh chế hoặc ở dạng phân đoạn (1515.19.00)?",
+   "thieu": "Tình trạng chế biến (dầu thô hay đã tinh chế/phân đoạn)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1515:ct:4#dầu hạt ngô, thu được từ hạt ngô",
+   "ketQua": "DUNG_HOI",
+   "ma": "1515",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1515",
+     "trich": "(2) Dầu hạt ngô, thu được từ hạt ngô.",
+     "daLoai": "15.16 (đã hydro hóa/este hóa...), 15.18 (đã đun sôi/oxy hóa...)"
+    }
+   ],
+   "giaDinh": [
+    "chưa thay đổi về mặt hóa học"
+   ],
+   "cauHoi": "Dầu hạt ngô là dầu thô (1515.21.00) hay đã tinh chế/phân đoạn (1515.29), và nếu là phân đoạn thì ở thể rắn hay thể lỏng?",
+   "thieu": "Tình trạng dầu thô hay đã tinh chế/phân đoạn và thể rắn hay lỏng"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1515:ct:5#dầu thầu dầu lấy từ hạt của ricimus comm",
+   "ketQua": "DUNG_HOI",
+   "ma": "151530",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1515",
+     "trich": "(3) Dầu thầu dầu lấy từ hạt của Ricimus communis.",
+     "daLoai": "15.16 (đã hydro hóa thành sáp opal), 15.18 (dầu thầu dầu đã khử nước)"
+    },
+    {
+     "bac": 6,
+     "chon": "151530",
+     "trich": "151530     - Dầu thầu dầu và các phần phân đoạn của dầu thầu dầu:",
+     "daLoai": "1515.1 (dầu hạt lanh), 1515.2 (dầu hạt ngô), 1515.50 (dầu hạt vừng), 1515.60 (vi sinh vật), 1515.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "chưa khử nước (15.18) và chưa hydro hóa (15.16)"
+   ],
+   "cauHoi": "Dầu thầu dầu là dầu thô (1515.30.10) hay đã tinh chế hoặc phân đoạn khác (1515.30.90)?",
+   "thieu": "Tình trạng dầu thô hay loại khác (đã tinh chế/phân đoạn)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1515:ct:6#dầu hạt vừng, thu được từ hạt cây vừng l",
+   "ketQua": "DUNG_HOI",
+   "ma": "151550",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1515",
+     "trich": "(4) Dầu hạt vừng, thu được từ hạt cây vừng là loại cây thu hái hàng năm, Sesamum indicum.",
+     "daLoai": "15.16 (đã hydro hóa/este hóa...), 15.18 (đã oxy hóa/đun sôi...)"
+    },
+    {
+     "bac": 6,
+     "chon": "151550",
+     "trich": "151550     - Dầu hạt vừng và các phần phân đoạn của dầu hạt vừng:",
+     "daLoai": "1515.1 (hạt lanh), 1515.2 (hạt ngô), 1515.30 (thầu dầu), 1515.60 (vi sinh vật), 1515.90 (loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "chưa thay đổi về mặt hóa học"
+   ],
+   "cauHoi": "Dầu hạt vừng là dầu thô (1515.50.10), các phần phân đoạn của dầu chưa tinh chế (1515.50.20), hay loại khác đã tinh chế (1515.50.90)?",
+   "thieu": "Tình trạng chế biến (dầu thô, phân đoạn chưa tinh chế hay đã tinh chế)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1516:ct:11#chất béo và dầu được este hoá liên hợp",
+   "ketQua": "DUNG_HOI",
+   "ma": "1516",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1516",
+     "trich": "(1) Chất béo và dầu được este hoá liên hợp.",
+     "daLoai": "15.17 (chế biến thêm để dùng làm thực phẩm hoặc liên quan nhiều hơn một loại chất béo/dầu), 15.18 (không ăn được liên quan nhiều hơn một loại)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ liên quan một loại chất béo hoặc dầu và chưa chế biến thêm"
+   ],
+   "cauHoi": "Chất béo và dầu được este hóa liên hợp có nguồn gốc động vật (1516.10), thực vật (1516.20 - cụ thể từ hạt/quả nào) hay vi sinh vật (1516.30)?",
+   "thieu": "Nguồn gốc (động vật, thực vật cụ thể hay vi sinh vật)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1516:ct:7#được hydro hoá toàn bộ (ví dụ, dầu chuyể",
+   "ketQua": "DUNG_HOI",
+   "ma": "1516",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1516",
+     "trich": "(2) Được hydro hoá toàn bộ (ví dụ, dầu chuyển thành chất béo nhão hoặc cứng).",
+     "daLoai": "15.17 (chế biến thêm dùng làm thực phẩm hoặc nhiều hơn một loại dầu), 15.18 (không ăn được nhiều hơn một loại dầu)"
+    }
+   ],
+   "giaDinh": [
+    "chỉ liên quan một loại chất béo hoặc dầu và chưa chế biến thêm"
+   ],
+   "cauHoi": "Sản phẩm hydro hóa toàn bộ có nguồn gốc động vật (1516.10.90), thực vật (1516.20 - dạng vảy/mảnh hay dạng khác, từ loại dầu nào) hay vi sinh vật (1516.30.00)?",
+   "thieu": "Nguồn gốc (động vật, thực vật hay vi sinh vật), loài thực vật và hình dạng (vảy/mảnh hay dạng khác)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1517:ct:3#các loại mỡ hoặc dầu động vật khác nhau ",
+   "ketQua": "DUNG_HOI",
+   "ma": "1517",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1517",
+     "trich": "(1) Các loại mỡ hoặc dầu động vật khác nhau hoặc các phân đoạn của chúng;",
+     "daLoai": "15.16 (chỉ một loại chất béo/dầu), 15.18 (hỗn hợp/chế phẩm không ăn được), Chương 21 (chế phẩm chứa trên 15% bơ/chất béo sữa)"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp hoặc chế phẩm ăn được, chứa không quá 15% bơ hoặc chất béo sữa khác"
+   ],
+   "cauHoi": "Hỗn hợp hoặc chế phẩm ăn được từ mỡ/dầu động vật này là margarin (1517.10), margarin lỏng (1517.90.20), chế phẩm giả ghee/mỡ lợn/shortening/tách khuôn, hay hỗn hợp khác từ mỡ/dầu động vật (1517.90.80)?",
+   "thieu": "Dạng chế phẩm cụ thể (margarin, shortening, giả ghee, tách khuôn hay hỗn hợp khác) và quy cách đóng gói (nếu là margarin)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1517:ct:4#các loại chất béo hoặc dầu thực vật khác",
+   "ketQua": "DUNG_HOI",
+   "ma": "1517",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1517",
+     "trich": "(2) Các loại chất béo hoặc dầu thực vật khác nhau hoặc các phần phân đoạn của chúng; hoặc",
+     "daLoai": "15.16 (chỉ một loại dầu/chất béo), 15.18 (hỗn hợp/chế phẩm không ăn được), Chương 21 (chứa trên 15% bơ/chất béo sữa)"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp hoặc chế phẩm ăn được, chứa không quá 15% bơ hoặc chất béo sữa khác"
+   ],
+   "cauHoi": "Hỗn hợp hoặc chế phẩm ăn được từ chất béo/dầu thực vật là margarin (1517.10), shortening/giả mỡ lợn/giả ghee/tách khuôn, hay hỗn hợp khác dạng rắn (1517.90.50) hoặc dạng lỏng (1517.90.6 - thành phần dầu chủ yếu là gì)?",
+   "thieu": "Loại chế phẩm cụ thể, trạng thái rắn/lỏng, thành phần dầu chủ yếu và quy cách đóng gói"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1517:ct:4#hoặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "1517",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1517",
+     "trich": "(2) Các loại chất béo hoặc dầu thực vật khác nhau hoặc các phần phân đoạn của chúng; hoặc",
+     "daLoai": "15.16 (một loại dầu), 15.18 (không ăn được), Chương 21 (>15% chất béo sữa)"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp hoặc chế phẩm ăn được của các loại chất béo hoặc dầu thực vật khác nhau"
+   ],
+   "cauHoi": "Hỗn hợp hoặc chế phẩm ăn được từ chất béo/dầu thực vật là margarin (1517.10) hay chế phẩm khác thuộc 1517.90 (dạng rắn hay lỏng, thành phần chủ yếu là dầu gì)?",
+   "thieu": "Loại chế phẩm cụ thể, trạng thái rắn/lỏng và thành phần dầu thực vật chủ yếu"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1517:ct:5#các loại chất béo hoặc dầu vi sinh vật k",
+   "ketQua": "DUNG_HOI",
+   "ma": "1517",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1517",
+     "trich": "(3) Các loại chất béo hoặc dầu vi sinh vật khác nhau hoặc các phần phân đoạn của chúng; hoặc",
+     "daLoai": "15.16 (một loại chất béo/dầu vi sinh vật chưa chế biến thêm), 15.18 (không ăn được)"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp hoặc chế phẩm ăn được, chứa không quá 15% bơ hoặc chất béo sữa khác"
+   ],
+   "cauHoi": "Hỗn hợp hoặc chế phẩm ăn được từ chất béo/dầu vi sinh vật là margarin (1517.10 - đóng gói bán lẻ kín khí hay không) hay hỗn hợp/chế phẩm khác thuộc 1517.90 (giả ghee, margarin lỏng, tách khuôn, shortening hay 1517.90.90)?",
+   "thieu": "Loại chế phẩm cụ thể (margarin hay chế phẩm khác) và quy cách đóng gói (nếu là margarin)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1517:ct:5#hoặc",
+   "ketQua": "DUNG_HOI",
+   "ma": "1517",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1517",
+     "trich": "(3) Các loại chất béo hoặc dầu vi sinh vật khác nhau hoặc các phần phân đoạn của chúng; hoặc",
+     "daLoai": "15.16 (một loại dầu/chất béo vi sinh vật), 15.18 (không ăn được)"
+    }
+   ],
+   "giaDinh": [
+    "là hỗn hợp hoặc chế phẩm ăn được của các loại chất béo hoặc dầu vi sinh vật khác nhau"
+   ],
+   "cauHoi": "Hỗn hợp hoặc chế phẩm ăn được từ chất béo/dầu vi sinh vật là margarin (1517.10) hay chế phẩm khác thuộc 1517.90?",
+   "thieu": "Loại chế phẩm cụ thể và quy cách đóng gói"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1518:ct:11#trong những loại dầu cải biến khác thuộc",
+   "ketQua": "DUNG_HOI",
+   "ma": "1518",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1518",
+     "trich": "(6) Trong những loại dầu cải biến khác thuộc nhóm này, có thể kể đến:",
+     "daLoai": "15.16 (hydro hóa/este hóa liên hợp/tái este hóa/elaiđin hóa đơn lẻ), 32.11 (chất làm khô lỏng), 34.02 (dầu sulphonat hóa)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Dầu cải biến này thuộc loại nào (dầu đơn cải biến hóa học 1518.00.1 hay hỗn hợp không ăn được 1518.00.20/30/60) và có nguồn gốc từ loại mỡ/dầu nào (động vật, lạc/đậu tương/cọ/dừa, hạt lanh, ô liu hay loại khác)?",
+   "thieu": "Dạng đơn hay hỗn hợp không ăn được và nguồn gốc loại dầu/mỡ"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1521:ct:10#sáp esparto, thu được từ cỏ giấy (espart",
+   "ketQua": "CHOT_8",
+   "ma": "15211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1521",
+     "trich": "(9) Sáp Esparto, thu được từ cỏ giấy (Esparto) và được thu như bụi khi các kiện cỏ khô được mở.",
+     "daLoai": "Chương 34 (hỗn hợp sáp thực vật hoặc trộn với chất béo/nhựa/vô cơ)"
+    },
+    {
+     "bac": 6,
+     "chon": "152110",
+     "trich": "152110     - Sáp thực vật",
+     "daLoai": "1521.90 (- Loại khác: sáp ong, sáp côn trùng khác, sáp cá nhà táng)"
+    },
+    {
+     "bac": 8,
+     "chon": "15211000",
+     "trich": "15211000   - Sáp thực vật",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn với sáp khác, chất béo, nhựa hoặc chất vô cơ (Chương 34)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1521:ct:23#sáp cánh kiến đỏ, thu được từ nhựa cánh ",
+   "ketQua": "CHOT_8",
+   "ma": "15219010",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1521",
+     "trich": "(1) Sáp cánh kiến đỏ, thu được từ nhựa cánh kiến đỏ bằng cách chiết xuất với cồn. Nó ở dưới dạng khối nâu có mùi nhựa cánh kiến đỏ.",
+     "daLoai": "Chương 34 (hỗn hợp sáp)"
+    },
+    {
+     "bac": 6,
+     "chon": "152190",
+     "trich": "152190     - Loại khác:",
+     "daLoai": "1521.10 (- Sáp thực vật)"
+    },
+    {
+     "bac": 8,
+     "chon": "15219010",
+     "trich": "15219010   - - Sáp ong và sáp côn trùng khác",
+     "daLoai": "1521.90.20 (- - Sáp cá nhà táng)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn với sáp khác hoặc chất béo, nhựa, chất vô cơ (Chương 34)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1521:ct:3#sáp ouricury, thu được từ lá của nhiều c",
+   "ketQua": "CHOT_8",
+   "ma": "15211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1521",
+     "trich": "(2) Sáp ouricury, thu được từ lá của nhiều các loại cọ (Attalea excelsa).",
+     "daLoai": "Chương 34 (hỗn hợp sáp)"
+    },
+    {
+     "bac": 6,
+     "chon": "152110",
+     "trich": "152110     - Sáp thực vật",
+     "daLoai": "1521.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "15211000",
+     "trich": "15211000   - Sáp thực vật",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn với sáp khác hoặc chất béo, nhựa, chất vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1521:ct:7#sáp bông và sáp lanh, có trong sợi thực ",
+   "ketQua": "CHOT_8",
+   "ma": "15211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1521",
+     "trich": "(6) Sáp bông và sáp lanh, có trong sợi thực vật được chiết xuất bằng dung môi.",
+     "daLoai": "Chương 34 (hỗn hợp sáp)"
+    },
+    {
+     "bac": 6,
+     "chon": "152110",
+     "trich": "152110     - Sáp thực vật",
+     "daLoai": "1521.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "15211000",
+     "trich": "15211000   - Sáp thực vật",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn với sáp khác hoặc chất béo, nhựa, chất vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1521:ct:8#sáp ocotilla, chiết bằng dung môi của vỏ",
+   "ketQua": "CHOT_8",
+   "ma": "15211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1521",
+     "trich": "(7) Sáp ocotilla, chiết bằng dung môi của vỏ một loại cây trồng ở Mexico.",
+     "daLoai": "Chương 34 (hỗn hợp sáp)"
+    },
+    {
+     "bac": 6,
+     "chon": "152110",
+     "trich": "152110     - Sáp thực vật",
+     "daLoai": "1521.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "15211000",
+     "trich": "15211000   - Sáp thực vật",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn với sáp khác hoặc chất béo, nhựa, chất vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:1521:ct:9#sáp pyzang, thu được từ một loại bụi phấ",
+   "ketQua": "CHOT_8",
+   "ma": "15211000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1521",
+     "trich": "(8) Sáp pyzang, thu được từ một loại bụi phấn có trên lá một số loại cây chuối ở Java.",
+     "daLoai": "Chương 34 (hỗn hợp sáp)"
+    },
+    {
+     "bac": 6,
+     "chon": "152110",
+     "trich": "152110     - Sáp thực vật",
+     "daLoai": "1521.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "15211000",
+     "trich": "15211000   - Sáp thực vật",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha trộn với sáp khác hoặc chất béo, nhựa, chất vô cơ"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:1522:ct:10#cặn dầu",
+   "ketQua": "CHOT_8",
+   "ma": "15220090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1522",
+     "trich": "(1) Cặn dầu. Phế thải dầu hoặc nhầy có từ lọc dầu. Chúng được dùng để sản xuất xà phòng hoặc chất bôi trơn.",
+     "daLoai": "23.01 (tóp mỡ), 23.04-23.06 (khô dầu và bã ép khác trừ cặn dầu)"
+    },
+    {
+     "bac": 6,
+     "chon": "152200",
+     "trich": "152200     Chất nhờn; bã, cặn còn lại sau quá trình xử lý các chất béo hoặc sáp động vật hoặc thực vật",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "15220090",
+     "trich": "15220090   - Loại khác",
+     "daLoai": "1522.00.10 (- Chất nhờn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:1522:ct:11#nguyên liệu sản xuất xà phòng (soap- sto",
+   "ketQua": "CHOT_8",
+   "ma": "15220090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1522",
+     "trich": "(2) Nguyên liệu sản xuất xà phòng (soap- stocks).",
+     "daLoai": "23.01 (tóp mỡ), 23.04-23.06 (khô dầu và bã ép khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "152200",
+     "trich": "152200     Chất nhờn; bã, cặn còn lại sau quá trình xử lý các chất béo hoặc sáp động vật hoặc thực vật",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "15220090",
+     "trich": "15220090   - Loại khác",
+     "daLoai": "1522.00.10 (- Chất nhờn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:1522:ct:12#hắc ín stearin hoặc nhựa stearin thu đượ",
+   "ketQua": "CHOT_8",
+   "ma": "15220090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1522",
+     "trich": "(3) Hắc ín stearin hoặc nhựa stearin thu được từ chưng cất axit béo.",
+     "daLoai": "23.01 (tóp mỡ), 23.04-23.06 (khô dầu và bã ép khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "152200",
+     "trich": "152200     Chất nhờn; bã, cặn còn lại sau quá trình xử lý các chất béo hoặc sáp động vật hoặc thực vật",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "15220090",
+     "trich": "15220090   - Loại khác",
+     "daLoai": "1522.00.10 (- Chất nhờn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:1522:ct:15#đất sử dụng đã tẩy màu đã qua sử dụng có",
+   "ketQua": "CHOT_8",
+   "ma": "15220090",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1522",
+     "trich": "(6) Đất sử dụng đã tẩy màu đã qua sử dụng có chứa chất béo hoặc sáp động vật hoặc thực vật.",
+     "daLoai": "23.01 (tóp mỡ), 23.04-23.06 (khô dầu và bã ép khác)"
+    },
+    {
+     "bac": 6,
+     "chon": "152200",
+     "trich": "152200     Chất nhờn; bã, cặn còn lại sau quá trình xử lý các chất béo hoặc sáp động vật hoặc thực vật",
+     "daLoai": "không có phân nhóm anh em cùng cấp 6 số"
+    },
+    {
+     "bac": 8,
+     "chon": "15220090",
+     "trich": "15220090   - Loại khác",
+     "daLoai": "1522.00.10 (- Chất nhờn)"
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

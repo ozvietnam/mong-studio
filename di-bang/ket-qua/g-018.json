@@ -1,0 +1,333 @@
+{
+ "goi": "g-018",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1702:ct:13#đường fructoza (c6h12o6) có nhiều, với g",
+   "ketQua": "DUNG_HOI",
+   "ma": "1702",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(4) Đường fructoza (C6H12O6) có nhiều, với glucoza, trong các loại quả ngọt và trong mật ong.",
+     "daLoai": "17.01 (đường mía/củ cải/sucroza tinh khiết), 21.06 (xirô đã pha hương liệu/chất màu)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha hương liệu hoặc chất màu (nếu ở dạng xirô)"
+   ],
+   "cauHoi": "Đường fructoza là loại tinh khiết về mặt hóa học (1702.50.00) hay dạng thương phẩm ở thể rắn hoặc dạng xirô (1702.60 nếu chứa trên 50% fructoza theo khối lượng chất khô, hoặc 1702.90 nếu đúng 50% fructoza)?",
+   "thieu": "Độ tinh khiết hóa học, hàm lượng fructoza ở thể khô và trạng thái (thể rắn hay xirô)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1702:ct:14#đường sucroza, thu được từ các nguồn khô",
+   "ketQua": "DUNG_HOI",
+   "ma": "1702",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(5) Đường sucroza, thu được từ các nguồn không phải là củ cải đường và mía đường.",
+     "daLoai": "17.01 (đường mía, đường củ cải và đường sucroza tinh khiết về mặt hóa học ở thể rắn)"
+    }
+   ],
+   "giaDinh": [
+    "không phải đường sucroza tinh khiết về mặt hóa học ở thể rắn (17.01)"
+   ],
+   "cauHoi": "Đường sucroza này thu được từ nguồn thực vật nào (cây thích 1702.20, cây họ cọ như đường sáp dừa 1702.90.51 hoặc cọ khác 1702.90.59, hay nguồn khác như cao lương ngọt/carob 1702.90.9), ở thể rắn hay xirô, và có pha hương liệu/chất màu không?",
+   "thieu": "Nguồn gốc thực vật, trạng thái vật lý (rắn hay xirô) và tình trạng pha hương liệu/chất màu"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1702:ct:20#xirô đường (simple syrup) thu được từ sự",
+   "ketQua": "DUNG_HOI",
+   "ma": "1702",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(1) Xirô đường (simple syrup) thu được từ sự hoà tan các loại đường của Chương này trong nước.",
+     "daLoai": "21.06 (xirô đường đã thêm hương liệu hoặc chất màu), 29.40 (dung dịch nước của đường tinh khiết hóa học trừ sucroza/lactoza/maltoza/glucoza/fructoza)"
+    }
+   ],
+   "giaDinh": [
+    "chưa thêm hương liệu hoặc chất màu (21.06)"
+   ],
+   "cauHoi": "Xirô đường được hòa tan từ loại đường nào (lactoza 1702.1, cây thích 1702.20, glucoza 1702.30/1702.40, fructoza 1702.60, mantoza 1702.90.1 hay sucroza/loại khác 1702.90.91)?",
+   "thieu": "Loại đường dùng để hòa tan và tỷ lệ hàm lượng fructoza ở thể khô (nếu có)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1702:ct:21#nước ép và xirô thu được trong quá trình",
+   "ketQua": "DUNG_HOI",
+   "ma": "170290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(2) Nước ép và xirô thu được trong quá trình chiết xuất đường từ mía đường, củ cải đường....",
+     "daLoai": "17.01 (đường thể rắn), 17.03 (mật thu được từ chiết xuất/tinh chế đường), 21.06 (xirô đã pha hương liệu/chất màu)"
+    },
+    {
+     "bac": 6,
+     "chon": "170290",
+     "trich": "170290     - Loại khác, kể cả đường nghịch chuyển và đường khác và hỗn hợp xirô đường có chứa hàm lượng fructoza là 50% tính theo khối lượng ở thể khô:",
+     "daLoai": "1702.1 (lactoza), 1702.20 (cây thích), 1702.30/1702.40 (glucoza), 1702.50/1702.60 (fructoza)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm hương liệu hoặc chất màu (21.06), không phải mật rỉ đường (17.03)"
+   ],
+   "cauHoi": "Sản phẩm là xirô đường (1702.90.91) hay nước ép mía/củ cải đường chưa cô thành xirô (1702.90.99)?",
+   "thieu": "Dạng sản phẩm cụ thể (xirô đường hay nước ép)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1702:ct:22#xirô vàng, dùng làm đồ uống hoặc làm thứ",
+   "ketQua": "CHOT_8",
+   "ma": "17029091",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(3) Xirô vàng, dùng làm đồ uống hoặc làm thức ăn có chứa đường sucroza và đường nghịch chuyển.",
+     "daLoai": "17.03 (mật thu được từ chiết xuất/tinh chế đường), 21.06 (xirô đã pha thêm hương liệu hoặc chất màu)"
+    },
+    {
+     "bac": 6,
+     "chon": "170290",
+     "trich": "170290     - Loại khác, kể cả đường nghịch chuyển và đường khác và hỗn hợp xirô đường có chứa hàm lượng fructoza là 50% tính theo khối lượng ở thể khô:",
+     "daLoai": "1702.1 (lactoza), 1702.20 (cây thích), 1702.30/1702.40 (glucoza và xirô glucoza), 1702.50/1702.60 (fructoza và xirô fructoza)"
+    },
+    {
+     "bac": 8,
+     "chon": "17029091",
+     "trich": "17029091   - - - Xi rô đường",
+     "daLoai": "1702.90.1 (mantoza), 1702.90.20 (mật ong nhân tạo), 1702.90.30 (đường đã pha hương liệu/màu), 1702.90.40 (caramen), 1702.90.5 (cây họ cọ); cùng cấp dưới 1702.90.9: 1702.90.99 (- - - Loại khác)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm hương liệu hoặc chất màu (21.06)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1702:ct:8#đường nghịch chuyển, thành phần chính củ",
+   "ketQua": "DUNG_HOI",
+   "ma": "170290",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(2) Đường nghịch chuyển, thành phần chính của mật ong tự nhiên.",
+     "daLoai": "21.06 (xirô đã thêm hương liệu hoặc chất màu)"
+    },
+    {
+     "bac": 6,
+     "chon": "170290",
+     "trich": "170290     - Loại khác, kể cả đường nghịch chuyển và đường khác và hỗn hợp xirô đường có chứa hàm lượng fructoza là 50% tính theo khối lượng ở thể khô:",
+     "daLoai": "1702.1 (lactoza), 1702.20 (cây thích), 1702.30/1702.40 (glucoza), 1702.50/1702.60 (fructoza, trừ đường nghịch chuyển)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha thêm hương liệu hoặc chất màu nếu ở dạng xirô"
+   ],
+   "cauHoi": "Đường nghịch chuyển ở dạng xirô đặc (1702.90.91) hay ở thể rắn (1702.90.99, hoặc 1702.90.30 nếu đã pha hương liệu/chất màu)?",
+   "thieu": "Trạng thái vật lý (thể rắn hay dạng xirô) và tình trạng pha hương liệu/chất màu"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1702:ct:9#đường glucoza, thường có tự nhiên trong ",
+   "ketQua": "DUNG_HOI",
+   "ma": "1702",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1702",
+     "trich": "(3) Đường glucoza, thường có tự nhiên trong trái cây và trong mật ong.",
+     "daLoai": "21.06 (xirô glucoza đã pha hương liệu/chất màu)"
+    }
+   ],
+   "giaDinh": [
+    "chưa pha hương liệu hoặc chất màu nếu ở dạng xirô"
+   ],
+   "cauHoi": "Đường glucoza ở thể rắn hay dạng xirô, và hàm lượng fructoza ở thể khô là bao nhiêu (dưới 20% thuộc 1702.30, từ 20% đến dưới 50% thuộc 1702.40, hay 50% thuộc 1702.90)?",
+   "thieu": "Hàm lượng fructoza ở thể khô và trạng thái vật lý (rắn hay xirô)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1704:ct:10#thạch trái cây và bột trái cây nhão được",
+   "ketQua": "DUNG_HOI",
+   "ma": "170490",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1704",
+     "trich": "(8) Thạch trái cây và bột trái cây nhão được đóng gói ở dạng kẹo đường.",
+     "daLoai": "18.06 (kẹo chứa cacao), 20.07 (mứt, thạch trái cây không đóng gói dạng kẹo đường)"
+    },
+    {
+     "bac": 6,
+     "chon": "170490",
+     "trich": "170490     - Loại khác:",
+     "daLoai": "1704.10 (- Kẹo cao su, đã hoặc chưa bọc đường)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa ca cao (18.06)"
+   ],
+   "cauHoi": "Kẹo thạch trái cây hoặc bột trái cây nhão có ở dạng dẻo và chứa gelatin (1704.90.91) hay không chứa gelatin (1704.90.99)?",
+   "thieu": "Thành phần có chứa gelatin và độ dẻo hay không"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1704:ct:15#các chế phẩm làm từ mật ong tự nhiên đượ",
+   "ketQua": "DUNG_HOI",
+   "ma": "170490",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1704",
+     "trich": "(10) Các chế phẩm làm từ mật ong tự nhiên được đóng gói dưới dạng kẹo đường (ví dụ: “halva”).",
+     "daLoai": "18.06 (có chứa ca cao)"
+    },
+    {
+     "bac": 6,
+     "chon": "170490",
+     "trich": "170490     - Loại khác:",
+     "daLoai": "1704.10 (- Kẹo cao su, đã hoặc chưa bọc đường)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa ca cao"
+   ],
+   "cauHoi": "Chế phẩm kẹo đường làm từ mật ong tự nhiên có ở dạng dẻo và chứa gelatin (1704.90.91) hay không (1704.90.99)?",
+   "thieu": "Thành phần có chứa gelatin và dạng kẹo dẻo hay không"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1704:ct:3#kẹo cao su có đường (kể cả kẹo cao su đư",
+   "ketQua": "CHOT_8",
+   "ma": "17041000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1704",
+     "trich": "(1) Kẹo cao su có đường (kể cả kẹo cao su được làm ngọt và các loại tương tự).",
+     "daLoai": "18.06 (có chứa ca cao), 21.06 (kẹo cao su dùng chất làm ngọt tổng hợp thay thế đường)"
+    },
+    {
+     "bac": 6,
+     "chon": "170410",
+     "trich": "170410     - Kẹo cao su, đã hoặc chưa bọc đường",
+     "daLoai": "1704.90 (- Loại khác)"
+    },
+    {
+     "bac": 8,
+     "chon": "17041000",
+     "trich": "17041000   - Kẹo cao su, đã hoặc chưa bọc đường",
+     "daLoai": "không có dòng anh em cùng cấp 8 số"
+    }
+   ],
+   "giaDinh": [
+    "chứa đường (không phải loại chỉ dùng chất làm ngọt tổng hợp thuộc 21.06), không chứa ca cao"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1704:ct:4#kẹo cứng (kể cả kẹo có chiết xuất từ mal",
+   "ketQua": "CHOT_8",
+   "ma": "17049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1704",
+     "trich": "(2) Kẹo cứng (kể cả kẹo có chiết xuất từ malt).",
+     "daLoai": "18.06 (có chứa ca cao), 21.06 (kẹo không đường dùng chất làm ngọt tổng hợp)"
+    },
+    {
+     "bac": 6,
+     "chon": "170490",
+     "trich": "170490     - Loại khác:",
+     "daLoai": "1704.10 (- Kẹo cao su, đã hoặc chưa bọc đường)"
+    },
+    {
+     "bac": 8,
+     "chon": "17049099",
+     "trich": "17049099   - - - Loại khác",
+     "daLoai": "1704.90.10 (- - Kẹo và viên ngậm ho), 1704.90.20 (- - Sô cô la trắng); dưới 1704.90.9: 1704.90.91 (- - - Dẻo, có chứa gelatin)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa ca cao",
+    "không phải kẹo và viên ngậm ho (1704.90.10)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1704:ct:6#bánh hạnh nhân",
+   "ketQua": "CHOT_8",
+   "ma": "17049099",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1704",
+     "trich": "(4) Bánh hạnh nhân.",
+     "daLoai": "18.06 (kẹo có chứa ca cao)"
+    },
+    {
+     "bac": 6,
+     "chon": "170490",
+     "trich": "170490     - Loại khác:",
+     "daLoai": "1704.10 (- Kẹo cao su, đã hoặc chưa bọc đường)"
+    },
+    {
+     "bac": 8,
+     "chon": "17049099",
+     "trich": "17049099   - - - Loại khác",
+     "daLoai": "1704.90.10 (- - Kẹo và viên ngậm ho), 1704.90.20 (- - Sô cô la trắng); dưới 1704.90.9: 1704.90.91 (- - - Dẻo, có chứa gelatin)"
+    }
+   ],
+   "giaDinh": [
+    "không chứa ca cao",
+    "không phải kẹo dẻo có chứa gelatin"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1704:ct:9#chiết xuất từ cam thảo (bánh, khối, que,",
+   "ketQua": "DUNG_HOI",
+   "ma": "170490",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "1704",
+     "trich": "(7) Chiết xuất từ cam thảo (bánh, khối, que, viên...) chứa trên 10% trọng lượng là đường sucroza. Tuy nhiên, khi được đóng gói ở dạng kẹo (có hoặc không có hương liệu), chiết xuất cam thảo thuộc nhóm này không tính đến tỷ lệ đường.",
+     "daLoai": "13.02 (chiết xuất cam thảo không đóng gói dạng kẹo và chứa không quá 10% đường sucroza), 18.06 (chứa ca cao)"
+    },
+    {
+     "bac": 6,
+     "chon": "170490",
+     "trich": "170490     - Loại khác:",
+     "daLoai": "1704.10 (- Kẹo cao su, đã hoặc chưa bọc đường)"
+    }
+   ],
+   "giaDinh": [
+    "chứa trên 10% đường sucroza hoặc được đóng gói ở dạng kẹo đường, không chứa ca cao"
+   ],
+   "cauHoi": "Kẹo chiết xuất cam thảo có phải là kẹo và viên ngậm ho (1704.90.10), kẹo dẻo có chứa gelatin (1704.90.91) hay loại khác (1704.90.99)?",
+   "thieu": "Công dụng (ngậm ho hay kẹo thường) và kết cấu/thành phần (dẻo có gelatin hay không)"
+  }
+ ]
+}

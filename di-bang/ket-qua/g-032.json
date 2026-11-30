@@ -1,0 +1,719 @@
+{
+ "goi": "g-032",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2811:ct:17#hydro bromua (hbr)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro bromua (dạng khí hoặc axit hydrobromic) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2811:ct:18#axit bromic (hbro3)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit bromic thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2811:ct:20#hydro iodua (hi)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro iodua (hoặc axit hydriodic) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2811:ct:22#axit periodic (hio4",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit periodic thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2811:ct:24#hydro sulphua (h2s)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro sulphua (axit sulphuahydric) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Không chứa oxy nên không thuộc nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:' (2811.2); trong '- Axit vô cơ khác:' không phải 2811.11 hay 2811.12."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2811:ct:25#axit peroxosunphuric (persunphuric axit)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit peroxosunphuric thuộc nhóm 28.11 (loại trừ từ nhóm 28.07 theo chú giải chi tiết 28.07(b))."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2811:ct:28#axit thionic",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Các axit thionic thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2811:ct:29#axit aminosulphonic (axit sulphamic) (so",
+   "ketQua": "CHOT_8",
+   "ma": "28111920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit aminosulphonic thuộc nhóm 28.11 (loại trừ từ nhóm 28.08)."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111920",
+     "trich": "- - - Axit aminosulphonic (axit sulphamic)",
+     "daLoai": "Loại Axit arsenic (2811.19.10) và Loại khác (2811.19.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2811:ct:30#lưu huỳnh dioxit (so2)",
+   "ketQua": "CHOT_8",
+   "ma": "28112920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Lưu huỳnh dioxit là hợp chất vô cơ chứa oxy của phi kim thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:' (loại nhánh axit 2811.1), không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112920",
+     "trich": "- - - Dioxit lưu huỳnh",
+     "daLoai": "Loại Diarsenic pentaoxit (2811.29.10) và Loại khác (2811.29.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2811:ct:33#lưu huỳnh trioxit (anhydrit sulphuric so",
+   "ketQua": "CHOT_8",
+   "ma": "28112990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Lưu huỳnh trioxit thuộc nhóm 28.11 (loại trừ từ nhóm 28.07 theo chú giải chi tiết 28.07(b))."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Diarsenic pentaoxit (2811.29.10) hay Dioxit lưu huỳnh (2811.29.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2811:ct:34#disulphua trioxit (s2o3)",
+   "ketQua": "CHOT_8",
+   "ma": "28112990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Disulphua trioxit là hợp chất vô cơ chứa oxy của phi kim thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Diarsenic pentaoxit (2811.29.10) hay Dioxit lưu huỳnh (2811.29.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2811:ct:36#hydro selenit (h2se)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro selenit thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Không chứa oxy nên thuộc nhánh '- Axit vô cơ khác:' (loại 2811.2), không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2811:ct:37#axit selenious (h2seo3) và anhydirt của ",
+   "ketQua": "DUNG_HOI",
+   "ma": "2811",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Cả axit selenious (H2SeO3) và anhydrit của nó (SeO2) đều thuộc nhóm 28.11."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng cụ thể là axit selenious (H2SeO3, thuộc nhánh axit vô cơ khác 2811.19.90) hay anhydrit của nó (SeO2, thuộc nhánh hợp chất chứa oxy khác của phi kim loại 2811.29.90)?",
+   "thieu": "dạng hợp chất cụ thể (axit H2SeO3 hay anhydrit/oxit SeO2)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2811:ct:38#axit selenious (h2seo4)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit selenious (H2SeO4) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2811:ct:42#hydro azit (hydrazoic axit) (hn3)",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro azit thuộc nhóm 28.11 (loại trừ từ nhóm 28.08; các muối azit của nó thuộc nhóm 28.50)."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Không chứa oxy nên thuộc nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2811:ct:43#dinitơ oxit (nitrous oxit) (n2o)",
+   "ketQua": "CHOT_8",
+   "ma": "28112990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Dinitơ oxit là oxit nitơ thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Diarsenic pentaoxit (2811.29.10) hay Dioxit lưu huỳnh (2811.29.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2811:ct:44#nitơ dioxit (nitroxyl, khí nitrơ, “nitơ ",
+   "ketQua": "CHOT_8",
+   "ma": "28112990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Nitơ dioxit là oxit nitơ thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Diarsenic pentaoxit (2811.29.10) hay Dioxit lưu huỳnh (2811.29.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2811:ct:46#axit photphinic (hypophosphorous axit) (",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit photphinic thuộc nhóm 28.11 (loại trừ từ nhóm 28.09 theo chú giải chi tiết 28.09(a))."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2811:ct:47#axit phosphonic (phosphorous axit) (h3po",
+   "ketQua": "CHOT_8",
+   "ma": "28111990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit phosphonic thuộc nhóm 28.11 (loại trừ từ nhóm 28.09 theo chú giải chi tiết 28.09(a))."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Axit arsenic (2811.19.10) hay Axit aminosulphonic (2811.19.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2811:ct:49#diasen trioxit (asenic sesquioxide, arse",
+   "ketQua": "CHOT_8",
+   "ma": "28112990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Diasen trioxit (As2O3) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Diarsenic pentaoxit (As2O5, 2811.29.10) hay Dioxit lưu huỳnh (2811.29.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2811:ct:5#hydro florua (hf)",
+   "ketQua": "CHOT_8",
+   "ma": "28111100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Hydro florua thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281111",
+     "trich": "- - Hydro florua (axit hydrofloric)",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', loại Hydro xyanua (2811.12) và Loại khác (2811.19)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111100",
+     "trich": "- - Hydro florua (axit hydrofloric)",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2811.11."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2811:ct:52#diasenic pentaoxit (as2o5)",
+   "ketQua": "CHOT_8",
+   "ma": "28112910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Diasenic pentaoxit (As2O5) thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112910",
+     "trich": "- - - Diarsenic pentaoxit",
+     "daLoai": "Loại Dioxit lưu huỳnh (2811.29.20) và Loại khác (2811.29.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2811:ct:53#axit asenic",
+   "ketQua": "CHOT_8",
+   "ma": "28111910",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Axit asenic thuộc nhóm 28.11."
+    },
+    {
+     "bac": 6,
+     "chon": "281119",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Axit vô cơ khác:', không phải Hydro florua (2811.11) hay Hydro xyanua (2811.12)."
+    },
+    {
+     "bac": 8,
+     "chon": "28111910",
+     "trich": "- - - Axit arsenic",
+     "daLoai": "Loại Axit aminosulphonic (2811.19.20) và Loại khác (2811.19.90)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2811:ct:57#carbon monoxit (co)",
+   "ketQua": "CHOT_8",
+   "ma": "28112990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Carbon monoxit thuộc nhóm 28.11 theo Chú giải 2(a) Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "281129",
+     "trich": "- - Loại khác:",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', không phải Carbon dioxit (2811.21) hay Silic dioxit (2811.22)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Không phải Diarsenic pentaoxit (2811.29.10) hay Dioxit lưu huỳnh (2811.29.20)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2811:ct:58#carbon dioxit (co2)",
+   "ketQua": "CHOT_8",
+   "ma": "28112100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2811",
+     "trich": "Axit vô cơ khác và các hợp chất vô cơ chứa oxy khác của các phi kim loại",
+     "daLoai": "Carbon dioxit thuộc nhóm 28.11 theo Chú giải 2(a) Chương 28."
+    },
+    {
+     "bac": 6,
+     "chon": "281121",
+     "trich": "- - Carbon dioxit",
+     "daLoai": "Trong nhánh '- Hợp chất vô cơ chứa oxy khác của phi kim loại:', loại Silic dioxit (2811.22) và Loại khác (2811.29)."
+    },
+    {
+     "bac": 8,
+     "chon": "28112100",
+     "trich": "- - Carbon dioxit",
+     "daLoai": "Không có phân nhóm chi tiết hơn dưới 2811.21."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}

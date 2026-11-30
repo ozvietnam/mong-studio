@@ -1,0 +1,725 @@
+{
+ "goi": "g-041",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2835:ct:19#amoni phosphat và polyphosphat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2835",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(1) nêu amoni phosphat và polyphosphat (trừ monoamoni phosphat và diamoni phosphat bị loại trừ sang nhóm 31.05). Chưa đủ dữ kiện để đi tiếp bậc 6 vì nhóm 28.35 tách riêng '- Phosphat:' (28352) và '- Polyphosphat:' (28353)."
+    }
+   ],
+   "giaDinh": [
+    "không phải monoamoni phosphat hoặc diamoni phosphat thuộc nhóm 31.05"
+   ],
+   "cauHoi": "Mặt hàng này là amoni phosphat (cụ thể là triamoni orthophosphat hay mono-/diamoni phosphat thuộc nhóm 31.05) hay amoni polyphosphat?",
+   "thieu": "loại hợp chất cụ thể (phosphat hay polyphosphat, và nếu là phosphat thì mono-, di- hay triamoni)"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2835:ct:25#natri phosphat và polyphosphat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2835",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(2) nêu natri phosphat và polyphosphat. Chưa thể chọn bậc 6 vì trong 28.35 tách riêng '- Phosphat:' (283522 mono-/dinatri, 28352910 trinatri) và '- Polyphosphat:' (283531 natri triphosphat, 28353910 tetranatri pyrophosphat, 28353990 loại khác)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "Mặt hàng này cụ thể là loại natri phosphat hay polyphosphat nào (mono-/dinatri phosphat, trinatri phosphat, natri triphosphat, tetranatri pyrophosphat, hay natri polyphosphat/metaphosphat khác)?",
+   "thieu": "tên hóa học cụ thể của natri phosphat hoặc polyphosphat"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2835:ct:36#kali phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "28352400",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Không bị loại trừ bởi chú giải Chương 28 hay chú giải 28.35; chú giải chi tiết 28.35 mục (C)(3) gọi đích danh kali phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "283524",
+     "trich": "- - Của kali",
+     "daLoai": "Ở bậc 1 gạch loại 283510 (phosphinat/phosphonat) và 28353 (polyphosphat), vào nhánh '- Phosphat:' (28352); ở bậc 2 gạch loại 283522 (mono-/dinatri), chọn đúng '- - Của kali'."
+    },
+    {
+     "bac": 8,
+     "chon": "28352400",
+     "trich": "- - Của kali",
+     "daLoai": "Phân nhóm 2835.24 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "là hợp chất hóa học xác định riêng biệt (không phải phân bón hỗn hợp Chương 31)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2835:ct:37#canxi phosphat",
+   "ketQua": "DUNG_HOI",
+   "ma": "2835",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(4) gọi đích danh canxi phosphat (trừ canxi phosphat tự nhiên nhóm 25.10 và dicanxi phosphat chứa từ 0,2% flo trở lên tính theo trọng lượng khô khan nhóm 31.03/31.05). Dưới '- Phosphat:' (28352), không xác định được là 283525 (canxi hydroorthophosphat / dicanxi phosphat) hay 283526 (các phosphat khác của canxi)."
+    }
+   ],
+   "giaDinh": [
+    "canxi phosphat nhân tạo (không phải canxi phosphat tự nhiên nhóm 25.10)"
+   ],
+   "cauHoi": "Canxi phosphat này là canxi hydroorthophosphat (dicanxi phosphat, và nếu đúng thì có dùng làm thức ăn chăn nuôi và hàm lượng flo có dưới 0,2% không) hay là monocanxi/tricanxi phosphat?",
+   "thieu": "dạng canxi phosphat cụ thể (dicanxi phosphat hay phosphat khác của canxi), hàm lượng flo và công dụng"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2835:ct:42#nhôm phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "28352990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(5) gọi đích danh nhôm phosphat (nhôm orthophosphat nhân tạo AlPO4); loại trừ wavellite tự nhiên thuộc nhóm 25.30."
+    },
+    {
+     "bac": 6,
+     "chon": "283529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283510 (phosphinat/phosphonat) và 28353 (polyphosphat), vào '- Phosphat:' (28352); ở bậc 2 gạch loại 283522 (mono-/dinatri), 283524 (kali), 283525 (dicanxi), 283526 (canxi khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28352990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283529 loại 28352910 (Của trinatri)."
+    }
+   ],
+   "giaDinh": [
+    "nhôm orthophosphat nhân tạo (không phải nhôm phosphat tự nhiên wavellite nhóm 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2835:ct:44#mangan phosphat (mn3(po4)2",
+   "ketQua": "CHOT_8",
+   "ma": "28352990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(6) gọi đích danh mangan phosphat (Mn3(PO4)2.7H2O)."
+    },
+    {
+     "bac": 6,
+     "chon": "283529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283510 (phosphinat/phosphonat) và 28353 (polyphosphat), vào '- Phosphat:' (28352); ở bậc 2 gạch loại 283522 (mono-/dinatri), 283524 (kali), 283525 (dicanxi), 283526 (canxi khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28352990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283529 loại 28352910 (Của trinatri)."
+    }
+   ],
+   "giaDinh": [
+    "không phải khoáng phosphat tự nhiên thuộc Chương 25 hoặc 26"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2835:ct:45#coban phosphat",
+   "ketQua": "CHOT_8",
+   "ma": "28352990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(7) gọi đích danh coban phosphat."
+    },
+    {
+     "bac": 6,
+     "chon": "283529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283510 (phosphinat/phosphonat) và 28353 (polyphosphat), vào '- Phosphat:' (28352); ở bậc 2 gạch loại 283522 (mono-/dinatri), 283524 (kali), 283525 (dicanxi), 283526 (canxi khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28352990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283529 loại 28352910 (Của trinatri)."
+    }
+   ],
+   "giaDinh": [
+    "không phải hỗn hợp hoặc chế phẩm màu thuộc Chương 32"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2835:ct:46#các phosphat khác",
+   "ketQua": "CHOT_8",
+   "ma": "28352990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2835",
+     "trich": "Phosphinat (hypophosphit), phosphonat (phosphit) và phosphat; polyphosphat, đã hoặc chưa xác định về mặt hóa học",
+     "daLoai": "Chú giải chi tiết 28.35 mục (C)(8) nêu các phosphat khác của bari, crom, kẽm, sắt, đồng."
+    },
+    {
+     "bac": 6,
+     "chon": "283529",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283510 (phosphinat/phosphonat) và 28353 (polyphosphat), vào '- Phosphat:' (28352); ở bậc 2 gạch loại 283522 (mono-/dinatri), 283524 (kali), 283525 (dicanxi), 283526 (canxi khác)."
+    },
+    {
+     "bac": 8,
+     "chon": "28352990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283529 loại 28352910 (Của trinatri)."
+    }
+   ],
+   "giaDinh": [
+    "là phosphat vô cơ tổng hợp (như bari, crom, kẽm, sắt, đồng phosphat), không phải khoáng phosphat tự nhiên Chương 25/26 hay đá quý Chương 71"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2836:ct:13#kali carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28364000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Không bị loại trừ bởi chú giải Chương 28; chú giải chi tiết 28.36 mục (A)(3) gọi đích danh kali carbonat (dikali carbonat và kali hydrocarbonat)."
+    },
+    {
+     "bac": 6,
+     "chon": "283640",
+     "trich": "- Kali carbonat",
+     "daLoai": "Loại 283620 (dinatri carbonat), 283630 (natri hydrocarbonat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28364000",
+     "trich": "- Kali carbonat",
+     "daLoai": "Phân nhóm 2836.40 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2836:ct:16#canxi carbonat kết tủa",
+   "ketQua": "DUNG_HOI",
+   "ma": "283650",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(4) gọi đích danh canxi carbonat kết tủa (loại trừ đá vôi tự nhiên/phấn Chương 25 và canxi carbonat phủ axit béo nhóm 38.24)."
+    },
+    {
+     "bac": 6,
+     "chon": "283650",
+     "trich": "- Canxi carbonat:",
+     "daLoai": "Loại 283620 (dinatri carbonat), 283630 (natri hydrocarbonat), 283640 (kali carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "canxi carbonat kết tủa chưa tráng phủ màng axit béo (không thuộc nhóm 38.24 và không phải đá vôi/phấn tự nhiên Chương 25)"
+   ],
+   "cauHoi": "Canxi carbonat kết tủa này là loại dùng cho thực phẩm hoặc dược phẩm (28365010) hay loại khác như dùng làm chất độn, mỹ phẩm (28365090)?",
+   "thieu": "công dụng/tiêu chuẩn chất lượng (dùng cho thực phẩm, dược phẩm hay loại khác)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2836:ct:18#bari carbonat kết tủa",
+   "ketQua": "CHOT_8",
+   "ma": "28366000",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(5) gọi đích danh bari carbonat kết tủa (loại trừ BaCO3 tự nhiên thuộc nhóm 25.11)."
+    },
+    {
+     "bac": 6,
+     "chon": "283660",
+     "trich": "- Bari carbonat",
+     "daLoai": "Loại 283620 (dinatri carbonat), 283630 (natri hydrocarbonat), 283640 (kali carbonat), 283650 (canxi carbonat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28366000",
+     "trich": "- Bari carbonat",
+     "daLoai": "Phân nhóm 2836.60 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "bari carbonat kết tủa nhân tạo (không phải BaCO3 tự nhiên nhóm 25.11)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2836:ct:20#chì carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369920",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(6) gọi đích danh chì carbonat nhân tạo (loại trừ cerussite tự nhiên thuộc nhóm 26.07)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660 (dinatri, natri hydrocarbonat, kali, canxi, bari), vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti carbonat), 283692 (stronti carbonat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369920",
+     "trich": "- - - Chì carbonat",
+     "daLoai": "Dưới 283699 loại 28369910 (Amoni carbonat thương phẩm)."
+    }
+   ],
+   "giaDinh": [
+    "chì carbonat nhân tạo (không phải cerussite tự nhiên nhóm 26.07)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2836:ct:25#liti carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369100",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(7) gọi đích danh liti carbonat."
+    },
+    {
+     "bac": 6,
+     "chon": "283691",
+     "trich": "- - Liti carbonat",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch chọn đúng '- - Liti carbonat'."
+    },
+    {
+     "bac": 8,
+     "chon": "28369100",
+     "trich": "- - Liti carbonat",
+     "daLoai": "Phân nhóm 2836.91 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2836:ct:26#stronti carbonat kết tủa",
+   "ketQua": "CHOT_8",
+   "ma": "28369200",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(8) gọi đích danh stronti carbonat kết tủa (loại trừ strontianite tự nhiên nhóm 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "283692",
+     "trich": "- - Stronti carbonat",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti carbonat), chọn đúng '- - Stronti carbonat'."
+    },
+    {
+     "bac": 8,
+     "chon": "28369200",
+     "trich": "- - Stronti carbonat",
+     "daLoai": "Phân nhóm 2836.92 chỉ có một mã 8 số duy nhất."
+    }
+   ],
+   "giaDinh": [
+    "stronti carbonat kết tủa nhân tạo (không phải strontianite tự nhiên nhóm 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2836:ct:28#bismut carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(9) gọi đích danh bismut carbonat nhân tạo (loại trừ bismutite tự nhiên nhóm 26.17)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "bismut carbonat nhân tạo (không phải bismutite tự nhiên nhóm 26.17)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2836:ct:30#magie carbonat kết tủa",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(10) gọi đích danh magie carbonat kết tủa (loại trừ magnesite tự nhiên nhóm 25.19)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "magie carbonat kết tủa nhân tạo (không phải magnesite tự nhiên nhóm 25.19)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2836:ct:32#mangan carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(11) gọi đích danh mangan carbonat nhân tạo (loại trừ rhodocrosite tự nhiên nhóm 26.02)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "mangan carbonat nhân tạo (không phải rhodocrosite tự nhiên nhóm 26.02)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2836:ct:34#sắt carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(12) gọi đích danh sắt carbonat nhân tạo (loại trừ siderite tự nhiên nhóm 26.01)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "sắt carbonat nhân tạo (không phải siderite tự nhiên nhóm 26.01)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2836:ct:36#coban carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(13) gọi đích danh coban carbonat."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2836:ct:37#niken carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(14) gọi đích danh niken carbonat nhân tạo (loại trừ zaratite tự nhiên nhóm 25.30)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "niken carbonat nhân tạo (không phải zaratite tự nhiên nhóm 25.30)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2836:ct:39#đồng carbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(15) gọi đích danh đồng carbonat nhân tạo (loại trừ malachite, azurite tự nhiên nhóm 26.03)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "đồng carbonat nhân tạo (không phải malachite hay azurite tự nhiên nhóm 26.03)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2836:ct:41#kẽm carbonat kết tủa",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (A)(16) gọi đích danh kẽm carbonat kết tủa (loại trừ smithsonite tự nhiên nhóm 26.08)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660, vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti), 283692 (stronti)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [
+    "kẽm carbonat kết tủa nhân tạo (không phải smithsonite tự nhiên nhóm 26.08)"
+   ],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2836:ct:44#natri peroxocarbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (B)(1) gọi đích danh natri peroxocarbonat."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660 (chỉ gồm các carbonat cụ thể, không phải peroxocarbonat), vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti carbonat), 283692 (stronti carbonat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2836:ct:45#kali peroxocarbonat",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (B)(2) gọi đích danh kali peroxocarbonat."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660 (chỉ gồm các carbonat cụ thể, không phải peroxocarbonat), vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti carbonat), 283692 (stronti carbonat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2836:ct:46#các loại peroxocarbonat khác, ví dụ, amo",
+   "ketQua": "CHOT_8",
+   "ma": "28369990",
+   "vet": [
+    {
+     "bac": 4,
+     "chon": "2836",
+     "trich": "Carbonat; peroxocarbonat (percarbonat); amoni carbonat thương phẩm có chứa amoni carbamat",
+     "daLoai": "Chú giải chi tiết 28.36 mục (B)(3) gọi đích danh các loại peroxocarbonat khác (ví dụ amoni hoặc bari peroxocarbonat)."
+    },
+    {
+     "bac": 6,
+     "chon": "283699",
+     "trich": "- - Loại khác:",
+     "daLoai": "Ở bậc 1 gạch loại 283620..283660 (các carbonat cụ thể), vào '- Loại khác:' (28369); ở bậc 2 gạch loại 283691 (liti carbonat), 283692 (stronti carbonat)."
+    },
+    {
+     "bac": 8,
+     "chon": "28369990",
+     "trich": "- - - Loại khác",
+     "daLoai": "Dưới 283699 loại 28369910 (amoni carbonat thương phẩm) và 28369920 (chì carbonat)."
+    }
+   ],
+   "giaDinh": [],
+   "cauHoi": "",
+   "thieu": ""
+  }
+ ]
+}
