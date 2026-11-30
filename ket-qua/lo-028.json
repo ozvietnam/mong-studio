@@ -1,0 +1,186 @@
+{
+  "lo": "lo-028",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8449:ct:9#máy dùng để sản xuất nỉ được gia cố",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy dùng để sản xuất nỉ được gia cố thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8451:ct:23#máy ngâm kiềm mà trong đó các sợi dệt ho",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy ngâm kiềm (hồ bóng bằng xô đa ăn mòn) thuộc các máy hoàn tất khác của nhóm 84.51 ở mã 84518000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8451:ct:25#máy nghiền quay",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy nghiền quay làm khép sợi dọc ngang và tạo phần nỉ trên bề mặt vải thuộc các máy hoàn tất khác ở 84518000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8451:ct:28#máy chải tuyết, được sử dụng để chải tuy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy chải tuyết bề mặt vải là máy hoàn tất khác thuộc nhóm 84.51 ở mã 84518000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8451:ct:29#máy dùng để đập mặt sau của vải dệt để l",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy đập mặt sau vải dệt để dựng lông bề mặt là máy hoàn tất khác thuộc 84518000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8451:ct:30#các máy tương tự được sử dụng trong việc",
+      "ketLuan": "SAI",
+      "maDung": "84518000",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy hoàn thiện các mặt hàng nhung gấm (cắt xén bề mặt lông vải) là máy hoàn tất thuộc 84518000, không phải máy cắt vải thuộc 84515000."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8451:ct:30#máy cắt để xén bề mặt của vải cho bằng p",
+      "ketLuan": "SAI",
+      "maDung": "84518000",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy cắt để xén bề mặt vải cho bằng phẳng sau khi chải lông là máy hoàn tất bề mặt thuộc 84518000, không phải máy cắt vải tấm thuộc 84515000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8451:ct:33#máy đốt dùng để loại bỏ lông của sợi dệt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy đốt lông loại bỏ lông sợi dệt hoặc mảnh vải là máy hoàn tất khác thuộc 84518000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8451:ct:35#máy mài bằng bột mài dùng để tạo ra bề m",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy mài bằng bột mài tạo bề mặt phẳng nhẵn trên vải thuộc 84518000."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8451:ct:38#máy căng vải dùng để khôi phục vải đến đ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy căng vải khôi phục độ rộng chuẩn của vải thuộc 84518000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8451:ct:48#máy và thiết bị (bàn",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy để quấn, tở (xả), gấp, cắt hoặc cắt hình răng cưa vải dệt",
+      "thieu": "",
+      "lyDo": "Máy và thiết bị dùng để gấp vải lanh đã là thuộc đúng phân nhóm 84515000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8451:ct:50#máy dùng để loại bỏ gôm ra khỏi vải trướ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy giặt, tẩy trắng hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Máy loại bỏ gôm khỏi vải trước khi tẩy trắng hoặc nhuộm thuộc nhóm máy giặt, tẩy trắng hoặc nhuộm ở 84514000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8451:ct:51#máy dùng để xử lý vải với nước xô-đa kiề",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy giặt, tẩy trắng hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Máy xử lý nấu kiềm vải trước khi tẩy trắng hoặc nhuộm thuộc phân nhóm 84514000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8451:ct:54#máy ngâm tẩm và kéo vải dệt của lốp hơi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy ngâm tẩm và kéo vải dệt của lốp hơi thuộc 84518000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8451:ct:55#máy đổ mực các băng mực dệt của máy chữ ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy đổ mực (ngâm tẩm) băng mực dệt máy chữ thuộc 84518000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8451:ct:56#máy phân chia việc hoàn thiện vải dệt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy hoàn thiện vải dệt khác thuộc 84518000."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8451:ct:57#máy nhồi vải, ví dụ, máy nhồi tĩnh điện",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy phủ/nhồi xơ tĩnh điện lên vải thuộc nhóm tráng phủ/hoàn tất khác ở 84518000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8451:ct:58#máy tạo nếp gấp trên vải",
+      "ketLuan": "SAI",
+      "maDung": "84518000",
+      "trichQuyetDinh": "- Máy khác",
+      "thieu": "",
+      "lyDo": "Máy tạo nếp gấp (dập ly) trên vải là máy hoàn tất thuộc 84518000, không phải máy gấp vải thuộc 84515000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8454:ct:14#máy đúc áp lực",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Lò thổi, nồi rót, khuôn đúc thỏi và máy đúc, dùng trong luyện kim hoặc đúc kim loại",
+      "thieu": "",
+      "lyDo": "Máy đúc áp lực dùng trong đúc kim loại thuộc 84543000."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8454:ct:16#kim loại này văng lên trên các thành khu",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "Lò thổi, nồi rót, khuôn đúc thỏi và máy đúc, dùng trong luyện kim hoặc đúc kim loại",
+      "thieu": "tên mặt hàng cụ thể (đoạn trích chỉ là mệnh đề mô tả quá trình kim loại lỏng, thiếu tên máy hoặc sản phẩm)",
+      "lyDo": "Tên mặt hàng chỉ là mệnh đề mô tả hiện tượng kim loại lỏng văng lên thành khuôn, không nêu rõ hàng hóa cần phân loại."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "lo": "lo-004",
-  "moHinh": "models/gemini-4-hydrogen",
+  "moHinh": "gemini-4-hydrogen",
   "ca": [
     {
       "stt": 1,
@@ -9,7 +9,7 @@
       "maDung": "",
       "trichQuyetDinh": "95082100   - - Tàu lượn siêu tốc",
       "thieu": "",
-      "lyDo": "Tàu lượn siêu tốc trong công viên giải trí khớp đích danh phân nhóm 9508.21 / mã 95082100."
+      "lyDo": "Tàu lượn siêu tốc khớp trực tiếp với mã 95082100."
     },
     {
       "stt": 2,
@@ -18,7 +18,7 @@
       "maDung": "",
       "trichQuyetDinh": "95082200   - - Đu quay, đánh đu và vòng quay ngựa gỗ",
       "thieu": "",
-      "lyDo": "Khớp đích danh phân nhóm 9508.22 / mã 95082200."
+      "lyDo": "Đu quay, đánh đu và vòng quay ngựa gỗ khớp trực tiếp với mã 95082200."
     },
     {
       "stt": 3,
@@ -27,7 +27,7 @@
       "maDung": "",
       "trichQuyetDinh": "95082300   - - Trò chơi xe đụng",
       "thieu": "",
-      "lyDo": "Khớp đích danh phân nhóm 9508.23 / mã 95082300."
+      "lyDo": "Xe đụng hoặc trò chơi xe đụng khớp trực tiếp với mã 95082300."
     },
     {
       "stt": 4,
@@ -36,7 +36,7 @@
       "maDung": "",
       "trichQuyetDinh": "95082500   - - Cầu trượt nước",
       "thieu": "",
-      "lyDo": "Cầu trượt nước thuộc trò chơi công viên giải trí/công viên nước khớp đích danh mã 95082500."
+      "lyDo": "Cầu trượt nước khớp trực tiếp với mã 95082500."
     },
     {
       "stt": 5,
@@ -44,8 +44,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "960110     - Ngà đã gia công và các vật phẩm bằng ngà:",
-      "thieu": "chất liệu của kim móc, kim đan (bằng ngà 96011090, xà cừ/đồi mồi 96019019, xương/sừng 96019099 hay vật liệu ngoài nhóm 96.01)",
-      "lyDo": "Nhóm 96.01 chia theo chất liệu (ngà ở 9601.10, xà cừ/đồi mồi ở 9601901, vỏ điệp giấy ở 9601902, vật liệu động vật khác ở 9601909); tên hàng chưa nêu chất liệu."
+      "thieu": "chất liệu cấu thành (ngà thuộc 96011090, xà cừ/đồi mồi thuộc 96019019, vỏ điệp giấy thuộc 96019029, xương/sừng thuộc 96019099, hay kim loại/plastic/gỗ ngoài nhóm 96.01)",
+      "lyDo": "Tên hàng 'Kim móc, kim đan' không nêu rõ chất liệu nên không thể xác định thuộc 96019099, các phân nhóm khác trong 96.01, hay ngoài Chương 96."
     },
     {
       "stt": 6,
@@ -54,7 +54,7 @@
       "maDung": "",
       "trichQuyetDinh": "96019091   - - - Hộp đựng xì gà hoặc thuốc lá điếu, bình đựng thuốc lá; đồ trang trí",
       "thieu": "",
-      "lyDo": "Sừng và gạc đã gia công dùng treo trang trí thuộc nhánh vật liệu động vật khác (9601909) và là đồ trang trí nên khớp mã 96019091."
+      "lyDo": "Sừng và gạc đã gia công dùng để trang trí không thuộc ngà/xà cừ/đồi mồi/vỏ điệp giấy nên vào 96019091."
     },
     {
       "stt": 7,
@@ -62,8 +62,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96020020   - Hộp đựng xì gà hoặc thuốc lá điếu, bình đựng thuốc lá; đồ trang trí",
-      "thieu": "công dụng/loại sản phẩm cụ thể (hộp đựng xì gà/thuốc lá hoặc đồ trang trí thuộc 96020020 hay sản phẩm khác thuộc 96020090)",
-      "lyDo": "Các vật phẩm đúc khuôn hoặc chạm trổ bằng sáp có thể là đồ trang trí (96020020) hoặc vật phẩm khác (96020090), tên hàng chưa đủ dữ kiện để phân biệt."
+      "thieu": "công dụng/loại vật phẩm (đồ trang trí hoặc hộp đựng thuốc lá thuộc 96020020 hay vật phẩm khác thuộc 96020090)",
+      "lyDo": "Chưa nêu rõ vật phẩm bằng sáp là đồ trang trí/hộp đựng thuốc lá (96020020) hay vật phẩm khác (96020090)."
     },
     {
       "stt": 8,
@@ -71,8 +71,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96020020   - Hộp đựng xì gà hoặc thuốc lá điếu, bình đựng thuốc lá; đồ trang trí",
-      "thieu": "công dụng/loại sản phẩm cụ thể (hộp đựng xì gà/thuốc lá hoặc đồ trang trí thuộc 96020020 hay bình chứa axit/sản phẩm khác thuộc 96020090)",
-      "lyDo": "Bình chứa axit fluo hydric bằng paraphin thuộc 96020090, nhưng tên hàng chỉ nêu bình chứa như ví dụ tiêu biểu trong khi sản phẩm đúc/chạm khắc paraphin nói chung có thể là đồ trang trí (96020020)."
+      "thieu": "loại sản phẩm cụ thể (bình chứa axit/sản phẩm công nghiệp thuộc 96020090 hay đồ trang trí thuộc 96020020)",
+      "lyDo": "Tên hàng nêu chung 'Các sản phẩm đúc hoặc chạm khắc bằng paraphin' (bình chứa axit là ví dụ), chưa đủ tách với đồ trang trí bằng paraphin (96020020)."
     },
     {
       "stt": 9,
@@ -80,8 +80,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96020020   - Hộp đựng xì gà hoặc thuốc lá điếu, bình đựng thuốc lá; đồ trang trí",
-      "thieu": "công dụng/loại sản phẩm cụ thể (đồ trang trí hoặc hộp thuốc lá thuộc 96020020 hay sản phẩm khác thuộc 96020090)",
-      "lyDo": "Chưa rõ sản phẩm đúc/chạm khắc bằng stearin là đồ trang trí (96020020) hay sản phẩm công dụng khác (96020090)."
+      "thieu": "công dụng/loại sản phẩm (đồ trang trí thuộc 96020020 hay sản phẩm khác thuộc 96020090)",
+      "lyDo": "Chưa nêu rõ sản phẩm bằng stearin là đồ trang trí (96020020) hay loại khác (96020090)."
     },
     {
       "stt": 10,
@@ -89,8 +89,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96020020   - Hộp đựng xì gà hoặc thuốc lá điếu, bình đựng thuốc lá; đồ trang trí",
-      "thieu": "công dụng/loại sản phẩm cụ thể (đồ trang trí/đồ giả hổ phách trang trí thuộc 96020020 hay sản phẩm khác thuộc 96020090)",
-      "lyDo": "Sản phẩm bằng côpan giả hổ phách có thể là đồ trang trí hoặc hộp đựng xì gà/thuốc lá (96020020) hoặc vật phẩm khác (96020090), chưa đủ dữ kiện chọn 96020090."
+      "thieu": "loại sản phẩm cụ thể (đồ trang trí thuộc 96020020, đồ trang sức giả thuộc 71.17 hay sản phẩm khác thuộc 96020090)",
+      "lyDo": "Sản phẩm chạm khắc bằng côpan (đồ giả hổ phách) chưa rõ là đồ trang trí (96020020), đồ trang sức giả (nhóm 71.17 theo Chú giải 1(c)) hay loại khác (96020090)."
     },
     {
       "stt": 11,
@@ -99,7 +99,7 @@
       "maDung": "",
       "trichQuyetDinh": "96032100   - - Bàn chải đánh răng, kể cả bàn chải dùng cho răng mạ",
       "thieu": "",
-      "lyDo": "Bàn chải răng và bàn chải đánh hàm răng giả khớp phân nhóm 9603.21 / mã 96032100."
+      "lyDo": "Bàn chải răng, kể cả bàn chải đánh hàm răng giả khớp trực tiếp với mã 96032100."
     },
     {
       "stt": 12,
@@ -108,25 +108,25 @@
       "maDung": "",
       "trichQuyetDinh": "96032900   - - Loại khác",
       "thieu": "",
-      "lyDo": "Chổi xoa bọt cạo râu thuộc phân nhóm 9603.2 nhưng không phải bàn chải đánh răng (9603.21) nên vào 96032900."
+      "lyDo": "Bàn chải xoa bọt cạo râu thuộc phân nhóm 9603.2 và không phải bàn chải đánh răng (96032100) nên thuộc 96032900."
     },
     {
       "stt": 13,
       "id": "nhom:9603:ct:28#bàn chải để thoa dầu cho vũ khí, xe đạp",
       "ketLuan": "SAI",
       "maDung": "96039040",
-      "trichQuyetDinh": "96039040   - - Bàn chải khác",
+      "trichQuyetDinh": "96035000   - Các loại bàn chải khác là các bộ phận của máy móc, dụng cụ hoặc xe",
       "thieu": "",
-      "lyDo": "Bàn chải cầm tay để thoa dầu cho vũ khí, xe đạp không phải là bộ phận gắn trên máy móc, dụng cụ hay xe (96035000), mà thuộc 96039040."
+      "lyDo": "Bàn chải cầm tay để thoa dầu cho vũ khí, xe đạp không phải bộ phận của máy móc/xe (96035000), mà là bàn chải khác thuộc 96039040."
     },
     {
       "stt": 14,
       "id": "nhom:9603:ct:30#bàn chải để lau con chữ in và thanh con ",
       "ketLuan": "SAI",
       "maDung": "96039040",
-      "trichQuyetDinh": "96039040   - - Bàn chải khác",
+      "trichQuyetDinh": "96035000   - Các loại bàn chải khác là các bộ phận của máy móc, dụng cụ hoặc xe",
       "thieu": "",
-      "lyDo": "Bàn chải lau con chữ máy đánh chữ là bàn chải cầm tay chứ không phải bộ phận cấu thành của máy (96035000), nên thuộc 96039040."
+      "lyDo": "Bàn chải để lau con chữ in/máy đánh chữ không phải bộ phận của máy móc (96035000), mà là bàn chải khác thuộc 96039040."
     },
     {
       "stt": 15,
@@ -135,16 +135,16 @@
       "maDung": "96039040",
       "trichQuyetDinh": "96039040   - - Bàn chải khác",
       "thieu": "",
-      "lyDo": "Dưới phân nhóm 9603.90 có mã riêng 96039040 cho 'Bàn chải khác', nên chọn mã quét 96039090 là sai."
+      "lyDo": "Bàn chải lau bugi, lau rửa các bộ phận trước khi hàn là bàn chải nên thuộc 96039040 (- - Bàn chải khác), không phải 96039090."
     },
     {
       "stt": 16,
       "id": "nhom:9603:ct:32#bàn chải rêu hoặc vỏ cây khô của cây hoặ",
-      "ketLuan": "SAI",
-      "maDung": "96039040",
-      "trichQuyetDinh": "960310     - Chổi và bàn chải, gồm các cành nhỏ hoặc các chất liệu từ thực vật khác buộc lại với nhau, có hoặc không có cán:",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "96031010   - - Bàn chải",
       "thieu": "",
-      "lyDo": "Mã 96031010 chỉ áp dụng cho bàn chải làm từ cành nhỏ/vật liệu thực vật buộc lại; bàn chải để cạo rêu và vỏ cây khô thuộc 96039040."
+      "lyDo": "Bàn chải bằng rêu hoặc vỏ cây khô thuộc phân nhóm 960310 và khớp trực tiếp với mã 96031010."
     },
     {
       "stt": 17,
@@ -153,7 +153,7 @@
       "maDung": "",
       "trichQuyetDinh": "96050000   Bộ đồ du lịch dùng cho vệ sinh cá nhân, bộ đồ khâu hoặc bộ đồ làm sạch giày dép hoặc quần áo",
       "thieu": "",
-      "lyDo": "Bộ đồ dùng du lịch cho vệ sinh cá nhân khớp duy nhất nhóm 96.05 / mã 96050000."
+      "lyDo": "Bộ đồ du lịch dùng cho vệ sinh cá nhân khớp trực tiếp với mã duy nhất 96050000 của nhóm 96.05."
     },
     {
       "stt": 18,
@@ -161,8 +161,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96063010   - - Bằng plastic",
-      "thieu": "chất liệu của khuôn cúc (bằng plastic thuộc 96063010 hay bằng gỗ, kim loại hoặc vật liệu khác thuộc 96063090)",
-      "lyDo": "Phân nhóm 9606.30 chia khuôn cúc/lõi khuy theo chất liệu bằng plastic (96063010) và loại khác (96063090); tên hàng chưa nêu chất liệu."
+      "thieu": "chất liệu của khuôn cúc (bằng plastic thuộc 96063010 hay bằng vật liệu khác thuộc 96063090)",
+      "lyDo": "Tên hàng chỉ ghi 'Khuôn cúc', không nêu chất liệu bằng plastic (96063010) hay kim loại/gỗ/vật liệu khác (96063090)."
     },
     {
       "stt": 19,
@@ -171,7 +171,7 @@
       "maDung": "",
       "trichQuyetDinh": "96082000   - Bút phớt và bút phớt có ruột khác và bút đánh dấu",
       "thieu": "",
-      "lyDo": "Bút phớt, bút phớt có ngòi xốp khác và bút đánh dấu khớp trực tiếp mã 96082000."
+      "lyDo": "Các bút phớt, bút phớt có ngòi xốp khác và bút đánh dấu khớp trực tiếp với mã 96082000."
     },
     {
       "stt": 20,
@@ -179,8 +179,8 @@
       "ketLuan": "KHONG_DU",
       "maDung": "",
       "trichQuyetDinh": "96083020   - - Bút máy",
-      "thieu": "loại bút cụ thể (bút máy thuộc 96083020 hay bút máy ngòi ống và loại khác thuộc 96083090)",
-      "lyDo": "Phân nhóm 9608.30 tách riêng bút máy (96083020) và loại khác (96083090); tên hàng gộp chung cả hai nên chưa đủ dữ kiện chọn 96083090."
+      "thieu": "loại bút cụ thể (bút máy thuộc 96083020 hay bút máy ngòi ống/bút khác thuộc 96083090)",
+      "lyDo": "Tên hàng gộp chung cả bút máy (96083020) và các loại bút khác (96083090), không thể chốt chung mã 96083090."
     }
   ]
 }

@@ -1,0 +1,186 @@
+{
+  "lo": "lo-011",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:1301:ct:23#nhựa mecca",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa mecca là nhựa tự nhiên thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:1301:ct:23#nhựa thapsia",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa thapsia là nhựa tự nhiên thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:1301:ct:24#nhựa gai dầu (canabis) (thô hoặc đã tinh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019030   - - Nhựa cây gai dầu",
+      "thieu": "",
+      "lyDo": "Nhựa gai dầu thu được từ cây gai dầu khớp trực tiếp với mã 13019030."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:1302:ct:10#chiết xuất và cồn của bất kỳ cây nào họ ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021920   - - - Chiết xuất và cồn thuốc của cây gai dầu",
+      "thieu": "",
+      "lyDo": "Chiết xuất và cồn của cây họ Cannabis khớp trực tiếp với mã 13021920."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:1302:ct:16#hoàng nà (nhựa độc curare), nước chiết x",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hoàng nà (nhựa độc curare) là chất chiết xuất thực vật thuộc nhóm 13.02, không thuộc các dòng chi tiết 130211-13021950 nên vào 13021990."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:1302:ct:20#\"manna\", nhựa ngọt, thể rắn thu được từ ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Manna là nhựa thực vật thuộc phân nhóm 1302.1, không thuộc các dòng chi tiết 130211-13021950 nên vào 13021990."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:1302:ct:22#chiết xuất nước thu được từ lõi cây cass",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Chiết xuất nước từ lõi cây cassia thuộc phân nhóm 1302.1 và vào mã 13021990."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:1302:ct:23#gôm \"kino\", một loại nhựa cô đặc của một",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm Kino dùng làm thuốc và thuộc da được gọi đích danh trong chú giải nhóm 13.02 và thuộc mã 13021990."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:1302:ct:27#chiết xuất từ vỏ hạt điều",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Chiết xuất từ vỏ hạt điều (chưa polyme hóa) thuộc nhóm 13.02 và vào mã 13021990."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:1302:ct:62#bột lá mầm từ hạt me (tamarindus indica)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13023990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Bột lá mầm từ hạt me thuộc phân nhóm 1302.3, không phải agar-agar, hạt minh quyết/guar hay tảo carrageen nên vào 13023990."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:1302:ct:7#chiết xuất từ hublong (hoa bia)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021300   - - Từ hoa bia (hublong)",
+      "thieu": "",
+      "lyDo": "Chiết xuất từ hoa bia (hublong) khớp trực tiếp với mã 13021300."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:1302:ct:9#chiết xuất từ rễ cây có chứa chất roteno",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13021940   - - - Nhựa và các chiết xuất thực vật từ hoa cúc hoặc rễ cây có chứa rotenone",
+      "thieu": "",
+      "lyDo": "Chiết xuất từ rễ cây chứa rotenone khớp trực tiếp với mã 13021940."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:1401:ct:8#rơm ngũ cốc, còn hoặc không còn bông, đã",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14019000   - Loại khác",
+      "thieu": "",
+      "lyDo": "Rơm ngũ cốc đã làm sạch/chuội/nhuộm thuộc nhóm 14.01 và không phải tre hay song mây nên thuộc 14019000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:1401:ct:9#vỏ trong (sợi vỏ) của một số loại cây đo",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14019000   - Loại khác",
+      "thieu": "",
+      "lyDo": "Vỏ trong của cây đoan dùng tết bện thuộc nhóm 14.01 và không phải tre hay song mây nên thuộc 14019000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:1404:ct:15#vỏ cây",
+      "ketLuan": "SAI",
+      "maDung": "14049020",
+      "trichQuyetDinh": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Theo chú giải [nhom:1404:ct:15], đây là các vỏ cây sồi, keo wattle, đước... dùng chủ yếu trong thuộc da hoặc nhuộm nên phải vào 14049020, không phải 14049099."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:1404:ct:16#rễ cây và các loại tương tự",
+      "ketLuan": "SAI",
+      "maDung": "14049020",
+      "trichQuyetDinh": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Rễ cây thiên thảo căn, hoàng liên gai, alkanet dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm thuộc mã 14049020, không phải Bông gòn (14049030)."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:1404:ct:17#quả, quả mọng và hạt",
+      "ketLuan": "SAI",
+      "maDung": "14049020",
+      "trichQuyetDinh": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Quả kha tử, vallonia, annatto, vỏ óc chó trong chú giải [nhom:1404:ct:17] dùng chủ yếu trong thuộc da hoặc nhuộm nên thuộc 14049020, không phải 14049099."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:1404:ct:20#thân cây, lá và hoa",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Thân cây, lá và hoa cây chàm, lá móng, tùng lam dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm thuộc mã 14049020."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:1404:ct:22#địa y",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Địa y nhuộm và quỳ dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm thuộc mã 14049020."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:1404:ct:29#quả dừa ngà, là hạt (“nut”) của một vài ",
+      "ketLuan": "SAI",
+      "maDung": "14049099",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Quả dừa ngà (ngà thực vật) không phải chùm không quả của cây cọ dầu (14049092), mà thuộc mã 14049099."
+    }
+  ]
+}

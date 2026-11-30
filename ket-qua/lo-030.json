@@ -1,0 +1,186 @@
+{
+  "lo": "lo-030",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8467:ct:21#dụng cụ đào tự động",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện",
+      "thieu": "nguồn động lực (khí nén, động cơ điện gắn liền hay động cơ khác)",
+      "lyDo": "Chỉ nêu dụng cụ đào tự động, không rõ chạy khí nén (8467.1), động cơ điện (8467.2) hay thủy lực/không dùng điện (8467.8)."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8467:ct:25#máy bơm mỡ hoạt động bằng khí nén dùng t",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Hoạt động bằng khí nén:",
+      "thieu": "",
+      "lyDo": "Máy bơm mỡ hoạt động bằng khí nén (không phải dạng quay) thuộc phân nhóm 84671900."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8468:ct:22#máy hàn ma sát",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy và thiết bị khác",
+      "thieu": "",
+      "lyDo": "Máy hàn ma sát thuộc nhóm 84.68 (không phải ống xì hay thiết bị dùng khí ga) nên vào mã 84688000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8470:ct:29#những máy này in lên trên phong bì một h",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "Máy tính và các máy ghi, tái tạo và hiển thị dữ liệu loại bỏ túi có chức năng tính toán; máy kế toán, máy đóng dấu bưu phí, máy bán vé và các loại máy tương tự, có gắn bộ phận tính toán; máy tính tiền",
+      "thieu": "tên mặt hàng cụ thể và thông tin có gắn bộ phận tính toán hay không",
+      "lyDo": "Đoạn trích chỉ là mệnh đề rời bắt đầu bằng 'những máy này...', không nêu tên máy hoàn chỉnh và không nêu có gắn bộ phận tính toán."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8470:ct:30#một số loại nhất định cũng dùng để in vé",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "Máy tính và các máy ghi, tái tạo và hiển thị dữ liệu loại bỏ túi có chức năng tính toán; máy kế toán, máy đóng dấu bưu phí, máy bán vé và các loại máy tương tự, có gắn bộ phận tính toán; máy tính tiền",
+      "thieu": "tên mặt hàng cụ thể và chức năng tính toán của máy",
+      "lyDo": "Mô tả chỉ là mệnh đề rời 'một số loại nhất định cũng dùng để in vé', thiếu tên máy và thông tin bộ phận tính toán (ngoài ra 84709010 là máy đóng dấu bưu phí)."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8470:ct:31#máy dùng trong các trường đua",
+      "ketLuan": "SAI",
+      "maDung": "84709090",
+      "trichQuyetDinh": "847090     - Loại khác:",
+      "thieu": "",
+      "lyDo": "Máy dùng trong trường đua phát hành vé và tổng cộng tiền đặt cược thuộc loại máy bán vé/tương tự ở 84709090, không phải máy tính tiền (84705000)."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8470:ct:8#bộ phận xuất thể hiện các kết quả dưới d",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "Bộ phận và phụ kiện (trừ vỏ, hộp đựng và các loại tương tự) chỉ dùng hoặc chủ yếu dùng với các máy thuộc các nhóm từ 84.70 đến 84.72",
+      "thieu": "",
+      "lyDo": "Bộ phận xuất hiển thị hoặc in kết quả đi rời không phải nguyên chiếc máy thuộc nhóm 84.70 (84709090), mà là bộ phận thuộc nhóm 84.73 hoặc thiết bị xuất riêng biệt."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8471:ct:46#bộ chuyển đổi tín hiệu",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ nhập hoặc bộ xuất, có hoặc không chứa bộ lưu trữ trong cùng một vỏ:",
+      "thieu": "",
+      "lyDo": "Bộ chuyển đổi tín hiệu là khối nhập/xuất của máy xử lý dữ liệu tự động thuộc 84716090."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8471:ct:59#đầu đọc từ tính",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "847190     - Loại khác:",
+      "thieu": "",
+      "lyDo": "Đầu đọc từ tính thuộc phân nhóm 84719090 (không phải máy đọc mã vạch, nhận dạng vân tay hay đầu đọc ký tự quang học)."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8472:ct:10#máy phân loại hoặc đếm tiền xu kim loại ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "847290     - Loại khác:",
+      "thieu": "",
+      "lyDo": "Máy phân loại hoặc đếm tiền xu kim loại (kể cả máy đếm và rút tiền giấy) không phải máy thanh toán tiền tự động ATM (84729010), mà thuộc 84729060 (điện) hoặc 84729090 (không điện)."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8472:ct:26#máy mở thư và máy đóng thư hoặc đóng dấu",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy phân loại hoặc gấp thư hoặc cho thư vào phong bì hoặc băng giấy, máy mở, gấp hoặc gắn kín và máy đóng dán tem hoặc hủy tem bưu chính",
+      "thieu": "",
+      "lyDo": "Máy mở thư và máy đóng thư hoặc đóng dấu thư thuộc đúng phân nhóm 84723000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8472:ct:27#máy đóng dấu hủy tem",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy phân loại hoặc gấp thư hoặc cho thư vào phong bì hoặc băng giấy, máy mở, gấp hoặc gắn kín và máy đóng dán tem hoặc hủy tem bưu chính",
+      "thieu": "",
+      "lyDo": "Máy đóng dấu hủy tem bưu chính thuộc phân nhóm 84723000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8472:ct:30#máy dùng để làm ướt giấy hoặc tem tráng ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy phân loại hoặc gấp thư hoặc cho thư vào phong bì hoặc băng giấy, máy mở, gấp hoặc gắn kín và máy đóng dán tem hoặc hủy tem bưu chính",
+      "thieu": "",
+      "lyDo": "Máy làm ướt giấy hoặc tem tráng keo (gắn kín thư/dán tem) thuộc 84723000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8472:ct:47#máy xử lý văn bản",
+      "ketLuan": "SAI",
+      "maDung": "84729050",
+      "trichQuyetDinh": "- - Máy xử lý văn bản",
+      "thieu": "",
+      "lyDo": "Máy xử lý văn bản có phân nhóm định danh riêng là 84729050, không phải máy thanh toán tiền tự động (84729010)."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8473:ct:11#đĩa mềm dùng để làm sạch ổ đĩa trong máy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.71:",
+      "thieu": "",
+      "lyDo": "Đĩa mềm làm sạch ổ đĩa máy xử lý dữ liệu tự động là phụ kiện của máy nhóm 84.71 (không phải tấm mạch in) nên thuộc 84733090."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8473:ct:4#thiết bị cấp giấy để cung cấp liên tục g",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện thích hợp dùng cho máy thuộc hai hoặc nhiều nhóm của các nhóm từ 84.70 đến 84.72:",
+      "thieu": "",
+      "lyDo": "Thiết bị cấp giấy dùng cho cả máy chữ (84.72) và máy kế toán (84.70) thuộc 84735090."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8473:ct:5#thiết bị giãn cách tự động dùng cho máy ",
+      "ketLuan": "SAI",
+      "maDung": "84735090",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện thích hợp dùng cho máy thuộc hai hoặc nhiều nhóm của các nhóm từ 84.70 đến 84.72:",
+      "thieu": "",
+      "lyDo": "Thiết bị giãn cách tự động dùng cho máy chữ (84.72) và máy kế toán (84.70) dùng cho từ hai nhóm trở lên trong 84.70-84.72, nên thuộc 84735090 chứ không phải 84734000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8473:ct:6#thiết bị lập danh sách để đi kèm với máy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.72",
+      "thieu": "",
+      "lyDo": "Thiết bị lập danh sách đi kèm máy in địa chỉ (nhóm 84.72) thuộc 84734000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8473:ct:7#thiết bị in phụ trợ dùng cho máy lập bản",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.71:",
+      "thieu": "",
+      "lyDo": "Thiết bị in phụ trợ dùng cho máy lập bảng thuộc phụ kiện của máy nhóm 84.71 ở 84733090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8473:ct:8#giá đỡ bản sao để gắn với máy chữ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.72",
+      "thieu": "",
+      "lyDo": "Giá đỡ bản sao gắn với máy chữ (nhóm 84.72) thuộc 84734000."
+    }
+  ]
+}

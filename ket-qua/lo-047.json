@@ -1,0 +1,186 @@
+{
+ "lo": "lo-047",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9029:ct:36#hệ thống ly tâm",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Đồng hồ chỉ tốc độ và máy đo tốc độ góc; máy hoạt nghiệm:",
+   "thieu": "tên thiết bị đầy đủ và phạm vi sử dụng (là đồng hồ tốc độ/máy đo tốc độ góc cho xe có động cơ 9029.20.10/20, loại khác 9029.20.90 hay bộ phận 9029.90.20)",
+   "lyDo": "Mô tả chỉ ghi \"Hệ thống ly tâm\" không nêu rõ là đồng hồ chỉ tốc độ/máy đo tốc độ góc hoàn chỉnh hay bộ phận, và có dùng cho xe có động cơ hay không."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9029:ct:38#hệ thống rung",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Đồng hồ chỉ tốc độ và máy đo tốc độ góc; máy hoạt nghiệm:",
+   "thieu": "tên thiết bị đầy đủ và phạm vi sử dụng (là đồng hồ tốc độ/máy đo tốc độ góc cho xe có động cơ 9029.20.10/20, loại khác 9029.20.90 hay bộ phận 9029.90.20)",
+   "lyDo": "Mô tả chỉ ghi \"Hệ thống rung\" chưa xác định được là đồng hồ chỉ tốc độ/máy đo tốc độ góc hoàn chỉnh hay bộ phận và đối tượng sử dụng."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9030:ct:11#các dụng cụ đo bức xạ của vũ trụ hoặc bứ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị để đo hoặc phát hiện các bức xạ ion hóa",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo bức xạ vũ trụ hoặc bức xạ ion hóa tương tự khớp trực tiếp với mã 90301000."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9030:ct:27#máy điện từ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị khác, để đo hoặc kiểm tra điện áp, dòng điện, điện trở hoặc công suất (trừ những dụng cụ và thiết bị để đo hoặc kiểm tra các vi mạch hoặc linh kiện bán dẫn):",
+   "thieu": "đại lượng điện được đo và đối tượng sử dụng (đa năng 9030.31, cho mạch in 9030.33.10, cho xe có động cơ 9030.33.30, đo điện trở 9030.33.40 hay loại khác 9030.33.90 / 9030.89.90)",
+   "lyDo": "Tên hàng \"Máy điện từ\" chỉ nêu nguyên lý cơ cấu đo, thiếu đại lượng đo và mục đích sử dụng để chốt mã 90303390."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9030:ct:28#dụng cụ sắt từ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Dụng cụ và thiết bị để đo hoặc kiểm tra điện áp, dòng điện, điện trở hoặc công suất của tấm mạch in/tấm dây in hoặc mạch in đã lắp ráp",
+   "thieu": "đại lượng đo, có thiết bị ghi hay không và đối tượng sử dụng (không có dữ kiện dùng cho tấm mạch in 9030.33.10 hay xe có động cơ 9030.33.30 hoặc loại khác)",
+   "lyDo": "Tên hàng \"Dụng cụ sắt từ\" chỉ nêu nguyên lý đo, thiếu thông số đại lượng đo và đối tượng sử dụng, đồng thời không có căn cứ xếp vào mã kiểm tra tấm mạch in 90303310."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9030:ct:29#dụng cụ điện động",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị khác, để đo hoặc kiểm tra điện áp, dòng điện, điện trở hoặc công suất (trừ những dụng cụ và thiết bị để đo hoặc kiểm tra các vi mạch hoặc linh kiện bán dẫn):",
+   "thieu": "đại lượng đo và đối tượng sử dụng (đa năng 9030.31, cho mạch in 9030.33.10, cho xe có động cơ 9030.33.30, loại khác 9030.33.90 hay đại lượng điện khác 9030.89.90)",
+   "lyDo": "Tên hàng \"Dụng cụ điện động\" chỉ là nguyên lý hoạt động, chưa nêu rõ đại lượng đo và nơi sử dụng để chọn mã 90303390."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9030:ct:30#dụng cụ cảm ứng",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị khác, để đo hoặc kiểm tra điện áp, dòng điện, điện trở hoặc công suất (trừ những dụng cụ và thiết bị để đo hoặc kiểm tra các vi mạch hoặc linh kiện bán dẫn):",
+   "thieu": "đại lượng đo, có thiết bị ghi hay không và mục đích sử dụng (điện áp/dòng/điện trở/công suất thuộc 9030.3 hay đại lượng điện khác thuộc 9030.8)",
+   "lyDo": "Tên hàng \"Dụng cụ cảm ứng\" chỉ nêu nguyên lý cơ cấu đo, thiếu đại lượng đo để phân biệt giữa phân nhóm 9030.3 và 9030.89."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9030:ct:31#dụng cụ cặp nhiệt ngẫu",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị khác, để đo hoặc kiểm tra điện áp, dòng điện, điện trở hoặc công suất (trừ những dụng cụ và thiết bị để đo hoặc kiểm tra các vi mạch hoặc linh kiện bán dẫn):",
+   "thieu": "đại lượng đo và cấu tạo (đo dòng/áp/công suất thuộc 9030.3 hay đại lượng khác thuộc 9030.8, có thiết bị ghi hay không)",
+   "lyDo": "Tên hàng \"Dụng cụ cặp nhiệt ngẫu\" chưa nêu rõ đại lượng điện được đo và có kèm thiết bị ghi hay không để chốt mã 90308990."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9030:ct:4#các thiết bị dò tìm có các buồng ion hoá",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị để đo hoặc phát hiện các bức xạ ion hóa",
+   "thieu": "",
+   "lyDo": "Thiết bị dò tìm có buồng ion hóa đo/phát hiện tia phóng xạ thuộc mã 90301000."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9030:ct:5#ống đếm geiger",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị để đo hoặc phát hiện các bức xạ ion hóa",
+   "thieu": "",
+   "lyDo": "Ống đếm Geiger dùng để đo hoặc phát hiện bức xạ ion hóa thuộc mã 90301000."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9031:ct:30#các thanh hình sin và các thanh hình sin",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Thanh hình sin kiểm tra góc thuộc dụng cụ đo lường kiểm tra khác (9031.80), không phải thiết bị kiểm tra cáp nên vào 90318090."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9031:ct:35#dây quả dọi",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dây quả dọi dùng để đo kiểm tra phương thẳng đứng thuộc phân nhóm 90318090."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9031:ct:36#các cầu thể kế để đo đường cong các bề m",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Cầu thể kế cơ học có 3 mũi nhọn và vít vi kế đo độ cong mặt cầu thuộc phân nhóm 90318090."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9031:ct:42#những thiết bị kiểm tra chất liệu vải nh",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ, thiết bị và máy khác:",
+   "thieu": "tên thiết bị kiểm tra chất liệu vải cụ thể sau chữ \"như\" và nguyên lý hoạt động (quang học thuộc 9031.49.90 hay cơ/điện tử thuộc 9031.80.90)",
+   "lyDo": "Tên hàng là tiêu đề mở đầu bị cắt cụt ở chữ \"như\", chưa nêu thiết bị cụ thể và nguyên lý kiểm tra để chốt 90318090."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9031:ct:43#các dụng cụ đo độ nhám và máy để kiểm tr",
+   "ketLuan": "SAI",
+   "maDung": "90318090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo độ nhám và kiểm tra tình trạng bề mặt không phải thiết bị kiểm tra cáp (90318010) mà thuộc dòng Loại khác 90318090."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9031:ct:47#các công cụ đo độ co của một mẫu kiểm tr",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công cụ kiểu compa đo độ co của mẫu đất sét nung thuộc dụng cụ kiểm tra khác 90318090."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9031:ct:50#các dụng cụ đo và kiểm tra liên tục độ d",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo kiểm tra liên tục độ dày tấm hoặc dải kim loại trên máy cán thuộc phân nhóm 90318090."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9031:ct:53#các dụng cụ chuyên dụng để kiểm tra đồng",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ chuyên dụng kiểm tra đồng hồ hoặc bộ phận đồng hồ thuộc phân nhóm 90318090."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9031:ct:75#các thước quang học để đo các độ lệch củ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Thước quang học đo độ lệch mặt phẳng thuộc dụng cụ kiểm tra quang học 9031.49, không dùng cho bán dẫn hay mạch in nên vào 90314990."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9032:ct:23#một thành phần nhạy cảm với những thay đ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Bộ ổn nhiệt",
+   "thieu": "cấu tạo đầy đủ sau chữ \"phụ thuộc vào\" và xác định là bộ ổn nhiệt hoàn chỉnh (9032.10.00) hay chỉ là bộ phận/cảm biến rời (9032.90.90 hoặc nhóm riêng theo Chú giải 2(a) Chương 90)",
+   "lyDo": "Mô tả bị cắt cụt và chỉ nêu một thành phần nhạy cảm nhiệt độ chứ chưa phải bộ ổn nhiệt hoàn chỉnh thuộc mã 90321000."
+  }
+ ]
+}

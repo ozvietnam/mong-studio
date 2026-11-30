@@ -1,0 +1,186 @@
+{
+  "lo": "lo-017",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:7110:ct:33#hợp kim vàng - bạc - paladi - đồng, - đồ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71102900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim vàng - bạc - paladi - đồng bán thành phẩm (dùng làm đồ trang sức) thuộc phân nhóm paladi (Chú giải 5(a) Chương 71), mã 71102900."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:7110:ct:33#lò xo công tắc điện",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "7110       Bạch kim, chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+      "thieu": "",
+      "lyDo": "Lò xo công tắc điện là bộ phận/sản phẩm thành phẩm (thuộc Chương 85 hoặc nhóm 71.15 tùy chất liệu và thiết kế), không phải bạch kim/paladi chưa gia công hoặc bán thành phẩm thuộc nhóm 71.10 (71102900)."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:7110:ct:34#hợp kim bạc - đồng - paladin, - hợp kim ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71102900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim bạc - đồng - paladi (hợp kim hàn đồng) ở dạng bán thành phẩm thuộc phân nhóm paladi mã 71102900."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:7110:ct:35#osimiridi (iridosmine), một hợp kim thiê",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71104110   - - - Dạng cục, thỏi, thanh đúc hoặc dạng bột",
+      "thieu": "",
+      "lyDo": "Osimiridi là hợp kim thiên nhiên chủ yếu chứa osmi và iridi ở dạng thô chưa gia công, thuộc mã 71104110."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:7301:ct:3#góc cọc cừ hoặc các mẩu góc, là những mặ",
+      "ketLuan": "SAI",
+      "maDung": "73011000",
+      "trichQuyetDinh": "73011000   - Cọc cừ",
+      "thieu": "",
+      "lyDo": "Góc cọc cừ hoặc các mẩu góc dùng để tạo góc cho cọc cừ (có thể làm bằng cách gấp hoặc tán đinh, không phải thép hình hàn 73012000) thuộc phân nhóm Cọc cừ 73011000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:7301:ct:4#các mặt cắt cọc cừ lắp ráp với ba hoặc b",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73011000   - Cọc cừ",
+      "thieu": "",
+      "lyDo": "Các mặt cắt cọc cừ lắp ráp với ba hoặc bốn cạnh để làm vách ngăn thuộc mã 73011000."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:7302:ct:11#chúng được làm kiên cố bởi các vít đầu v",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73029090   - - Loại khác",
+      "thieu": "tên mặt hàng cụ thể (\"chúng\" là mệnh đề bị tách rời khỏi đối tượng được nói tới)",
+      "lyDo": "Mặt hàng chỉ là mảnh câu 'chúng được làm kiên cố bởi các vít đầu vuông hoặc bu lông' bị tách rời, không nêu rõ là sản phẩm nào."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:7302:ct:11#gối ray (thường bằng gang đúc) được sử d",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73029090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gối ray được nêu đích danh ở nhóm 73.02 và không thuộc các phân nhóm ray, lưỡi ghi, thanh nối ray/tấm đế hay tà vẹt, nên thuộc 73029090."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:7302:ct:17#bệ đỡ và tà vẹt (ties) được sử dụng để c",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "73029010   - - Tà vẹt (dầm ngang)",
+      "thieu": "",
+      "lyDo": "Mục hàng gồm cả bệ đỡ (bedplate, thuộc 73029090) lẫn tà vẹt (ties, thuộc 73029010), nên gộp chung vào 73029010 là sai cho bệ đỡ."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:7302:ct:2#ray cho đường xe lửa hay đường xe điện l",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73021000   - Ray",
+      "thieu": "",
+      "lyDo": "Ray cho đường xe lửa hay đường xe điện thuộc phân nhóm Ray mã 73021000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:7302:ct:8#tà vẹt (dầm ngang) bằng sắt hoặc thép đư",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73029010   - - Tà vẹt (dầm ngang)",
+      "thieu": "",
+      "lyDo": "Tà vẹt (dầm ngang) bằng sắt hoặc thép khớp trực tiếp với mã 73029010."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:7313:ct:4#dây đai xoắn hoặc dây dẹt đơn",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73130000   Dây gai bằng sắt hoặc thép; dây đai xoắn hoặc dây đơn dẹt, có gai hoặc không có gai, và dây đôi xoắn, dùng làm hàng rào, bằng sắt hoặc thép",
+      "thieu": "",
+      "lyDo": "Dây đai xoắn hoặc dây dẹt đơn khớp trực tiếp mô tả của nhóm 73.13 với mã duy nhất 73130000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:7315:ct:4#xích truyền động sử dụng cho xe đạp, ô t",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "73151110   - - - Xích xe đạp hoặc xích xe mô tô",
+      "thieu": "",
+      "lyDo": "Xích xe đạp thuộc 73151110 (hoặc 73151210), không thuộc 73151191 (Loại khác); ngoài ra xích dùng cho ô tô hoặc máy móc chưa rõ là xích con lăn hay xích khác và độ dài mắt xích."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:7315:ct:5#các loại xích nâng, chuyển tải hoặc kéo,",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "73152000   - Xích trượt",
+      "thieu": "",
+      "lyDo": "Mã 73152000 chỉ bao gồm xích trượt, không bao gồm các loại xích nâng, chuyển tải hoặc kéo (thuộc phân nhóm 7315.8x tùy kiểu nối mắt xích)."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:7315:ct:6#xích đệm, xích cho các nút chặn ống thải",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73158990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Xích đệm, xích nút chặn bồn rửa/ống thải không phải xích khớp bản lề, xích trượt, xích nối chốt ren hay hàn, nên thuộc 73158990."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:7317:ct:13#chúng được phân loại trong nhóm này kể c",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73170020   - Ghim dập",
+      "thieu": "tên sản phẩm cụ thể (cụm \"chúng...\" bị tách rời; theo chú giải gốc \"chúng\" là đinh gấp thuộc 73170090 chứ không phải ghim dập 73170020)",
+      "lyDo": "Tên hàng chỉ là mệnh đề 'chúng được phân loại trong nhóm này kể cả ở dạng dài (trong dạng dải)' bị tách rời, không nêu sản phẩm là gì và cũng không có căn cứ xếp vào 73170020."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:7317:ct:14#đinh móc và đinh vành, là những loại có ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73170090   - Loại khác",
+      "thieu": "",
+      "lyDo": "Đinh móc và đinh vành không thuộc đinh dây, ghim dập hay đinh giữ ray/bàn chông, nên thuộc 73170090."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:7317:ct:15#đinh bấm các loại để vẽ, được dùng cho c",
+      "ketLuan": "SAI",
+      "maDung": "73170090",
+      "trichQuyetDinh": "73170090   - Loại khác",
+      "thieu": "",
+      "lyDo": "Đinh bấm dùng để vẽ không phải ghim dập (73170020) mà thuộc mã 73170090 - Loại khác (trừ loại có đầu bằng đồng)."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:7317:ct:16#đinh mũ chải cho các máy chải các sản ph",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73170090   - Loại khác",
+      "thieu": "",
+      "lyDo": "Đinh mũ chải cho máy chải sợi dệt không thuộc các dòng cụ thể của nhóm 73.17, nên thuộc 73170090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:7317:ct:3#dập nguội từ dây có chiều dầy theo yêu c",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73170010   - Đinh dây",
+      "thieu": "tên sản phẩm cụ thể (chỉ nêu công đoạn gia công \"Dập nguội từ dây...\", không nêu là đinh dây 73170010 hay đinh bấm 73170090)",
+      "lyDo": "Tên hàng chỉ là cụm mô tả phương pháp dập nguội từ dây bị tách rời, không nêu sản phẩm là đinh dây (73170010) hay đinh bấm (73170090)."
+    }
+  ]
+}

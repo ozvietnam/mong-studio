@@ -1,0 +1,186 @@
+{
+ "lo": "lo-041",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9010:ct:14#máy tách hoặc cắt phim (chẳng hạn cắt từ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy tách hoặc cắt phim thuộc phòng làm ảnh/điện ảnh (9010.50), không phải máy vẽ mạch PCB hay thiết bị biên tập/X-quang nên vào 90105090."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9010:ct:15#máy in ảnh và các máy thu nhỏ và phóng t",
+   "ketLuan": "SAI",
+   "maDung": "90105090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy in ảnh, thu nhỏ và phóng to của điện ảnh (máy in quang học) không phải thiết bị biên tập/ghi tựa đề hay plate maker (90105020) mà thuộc 90105090."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9010:ct:16#các máy hiệu ứng quang học",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy hiệu ứng quang học thuộc nhóm 90.10, phân nhóm 90105090."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9010:ct:17#các thiết bị điều khiển âm thanh để biên",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị biên tập và ghi tựa đề điện ảnh; thiết bị đọc X quang; máy chụp quang sử dụng cho quá trình tách màu ra phim; máy plate maker tự động",
+   "thieu": "",
+   "lyDo": "Thiết bị điều khiển âm thanh dùng để biên tập và đồng bộ hóa phim thuộc thiết bị biên tập điện ảnh mã 90105020."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9010:ct:19#các máy làm sạch phim",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy làm sạch phim thuộc nhóm 90.10, dòng Loại khác 90105090."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9010:ct:19#máy kết hợp làm sạch và xử lý phim",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy kết hợp làm sạch và xử lý phim thuộc phân nhóm 90105090."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9010:ct:19#máy làm sạch các âm bản",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy làm sạch âm bản thuộc phân nhóm 90105090."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9010:ct:21#máy dán (hoạt động bằng tay hoặc bằng bà",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy dán phim trong phòng làm ảnh/điện ảnh thuộc mã 90105090."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9010:ct:22#các bàn đồng bộ để dựng phim",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị biên tập và ghi tựa đề điện ảnh; thiết bị đọc X quang; máy chụp quang sử dụng cho quá trình tách màu ra phim; máy plate maker tự động",
+   "thieu": "",
+   "lyDo": "Bàn đồng bộ để dựng phim là thiết bị biên tập điện ảnh thuộc mã 90105020."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9010:ct:24#các máy đánh số các phiên bản phim bằng ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy đánh số phiên bản phim bằng đục lỗ thuộc phân nhóm 90105090."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9010:ct:25#các bàn dựng phim để thao tác các cuộn p",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị biên tập và ghi tựa đề điện ảnh; thiết bị đọc X quang; máy chụp quang sử dụng cho quá trình tách màu ra phim; máy plate maker tự động",
+   "thieu": "",
+   "lyDo": "Bàn dựng phim là thiết bị biên tập điện ảnh thuộc mã 90105020."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9010:ct:26#các thiết bị lồng phụ đề cho phim",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị biên tập và ghi tựa đề điện ảnh; thiết bị đọc X quang; máy chụp quang sử dụng cho quá trình tách màu ra phim; máy plate maker tự động",
+   "thieu": "",
+   "lyDo": "Thiết bị lồng phụ đề cho phim thuộc thiết bị ghi tựa đề điện ảnh mã 90105020."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9010:ct:27#các bộ nhìn dùng cho việc biên tập phim ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị biên tập và ghi tựa đề điện ảnh; thiết bị đọc X quang; máy chụp quang sử dụng cho quá trình tách màu ra phim; máy plate maker tự động",
+   "thieu": "",
+   "lyDo": "Bộ nhìn dùng cho việc biên tập phim điện ảnh thuộc thiết bị biên tập điện ảnh mã 90105020."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9011:ct:9#và gồm hoặc những loại thông dụng, hoặc ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Các loại kính hiển vi khác",
+   "thieu": "tên và loại kính hiển vi đầy đủ (kính hiển vi soi nổi 9011.10, kính xem vi ảnh/vi phim/vi chiếu 9011.20 hay loại khác 9011.80)",
+   "lyDo": "Tên hàng là mảnh mệnh đề cắt rời, không nêu loại kính hiển vi cụ thể để xác định phân nhóm trong 90.11."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9012:ct:4#một thiết bị phóng và gia tốc các điện t",
+   "ketLuan": "SAI",
+   "maDung": "90129000",
+   "trichQuyetDinh": "- Bộ phận và phụ kiện",
+   "thieu": "",
+   "lyDo": "Súng điện tử là bộ phận cấu thành của kính hiển vi điện tử, khi phân loại riêng thuộc phân nhóm bộ phận 90129000, không phải máy hoàn chỉnh 90121000."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9012:ct:7#các bơm này đôi khi tự kết nối với thiết",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "(a) Các bộ phận và phụ kiện là hàng hóa thuộc nhóm bất kỳ trong Chương này hoặc Chương 84, 85 hoặc 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33) trong mọi trường hợp được phân loại vào các nhóm riêng của chúng;",
+   "thieu": "",
+   "lyDo": "Bơm chân không là hàng hóa thuộc nhóm 84.14 nên theo Chú giải 2(a) Chương 90 phải xếp vào nhóm riêng (84.14), không thuộc bộ phận 90129000."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9012:ct:7#một thiết bị bơm chân không dùng để duy ",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "(a) Các bộ phận và phụ kiện là hàng hóa thuộc nhóm bất kỳ trong Chương này hoặc Chương 84, 85 hoặc 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33) trong mọi trường hợp được phân loại vào các nhóm riêng của chúng;",
+   "thieu": "",
+   "lyDo": "Thiết bị bơm chân không là hàng hóa thuộc nhóm 84.14; theo Chú giải 2(a) Chương 90 luôn xếp vào nhóm riêng của nó (84.14), không xếp vào 90129000."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9012:ct:9#các giá và bảng điều khiển gồm các cơ qu",
+   "ketLuan": "SAI",
+   "maDung": "90129000",
+   "trichQuyetDinh": "- Bộ phận và phụ kiện",
+   "thieu": "",
+   "lyDo": "Các giá và bảng điều khiển kiểm soát và điều chỉnh chùm điện tử là bộ phận/phụ kiện của kính hiển vi điện tử thuộc 90129000, không phải kính hoàn chỉnh 90121000."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9013:ct:14#cũng tương tự như các mặt hàng được cung",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Các bộ phận, thiết bị và dụng cụ khác:",
+   "thieu": "tên và bản chất cụ thể của mặt hàng có hệ thống quang học (không phải thiết bị xác định/sửa lỗi mạch in 9013.80.10, và chưa rõ thuộc 9013.80.90 hay nhóm khác như 90.31)",
+   "lyDo": "Tên hàng là mảnh câu cắt rời thiếu tên sản phẩm cụ thể, đồng thời mã 90138010 (thiết bị xác định và sửa lỗi mạch in) không phù hợp."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9013:ct:14#“những mắt kính gắn lên cửa” để nhìn ra ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Mắt kính gắn lên cửa để nhìn ra ngoài là dụng cụ quang học khác thuộc phân nhóm 90138090."
+  }
+ ]
+}

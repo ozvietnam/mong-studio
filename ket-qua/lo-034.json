@@ -1,0 +1,186 @@
+{
+ "lo": "lo-034",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8513:ct:8#đèn tín hiệu mật mã morse",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn tín hiệu mật mã morse xách tay thuộc nhóm 85.13, không phải đèn mũ thợ mỏ hoặc đèn thợ khai thác đá nên vào 85131090."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8513:ct:9#đèn an toàn thợ mỏ",
+   "ketLuan": "SAI",
+   "maDung": "85131030",
+   "trichQuyetDinh": "- - Đèn gắn trên mũ thợ mỏ và đèn thợ khai thác đá",
+   "thieu": "",
+   "lyDo": "Theo nguyên văn chú giải, đèn an toàn thợ mỏ thường được thiết kế để gắn với mũ của thợ mỏ nên thuộc 85131030, không thuộc 85131090."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8514:ct:17#lò nha khoa",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Lò luyện, nung và lò sấy gia nhiệt bằng điện trở:",
+   "thieu": "nguyên lý gia nhiệt của lò (điện trở thuộc 85141900, cảm ứng/điện môi thuộc 85142090, hồ quang plasma/chân không thuộc 85143290 hay loại khác thuộc 85143990)",
+   "lyDo": "Biểu thuế nhóm 85.14 phân chia bậc 6 số theo phương pháp gia nhiệt; tên hàng 'Lò nha khoa' không nêu cách gia nhiệt nên chưa đủ căn cứ chọn 85143990."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8514:ct:18#lò hỏa táng",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Để sản xuất tấm mạch in/tấm dây in hoặc tấm mạch in đã lắp ráp",
+   "thieu": "",
+   "lyDo": "Mã 85143910 chỉ dành cho lò để sản xuất tấm mạch in/tấm dây in, hoàn toàn sai cho lò hỏa táng (tùy nguyên lý gia nhiệt thuộc 85141900, 85142090 hoặc 85143990)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8514:ct:19#lò đốt chất phế thải",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Lò luyện, nung và lò sấy gia nhiệt bằng điện trở:",
+   "thieu": "nguyên lý gia nhiệt của lò (điện trở thuộc 85141900, cảm ứng/điện môi thuộc 85142090, hồ quang plasma/chân không thuộc 85143290 hay loại khác thuộc 85143990)",
+   "lyDo": "Tên hàng không nêu phương thức gia nhiệt nên không loại trừ được lò điện trở (85141900), cảm ứng/điện môi (85142090) hay plasma/chân không (85143290) để chọn 85143990."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8514:ct:26#máy sấy sơ bộ các vật liệu đúc tôi cứng ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị khác để xử lý nhiệt các vật liệu bằng cảm ứng điện hoặc tổn hao điện môi",
+   "thieu": "",
+   "lyDo": "Theo chú giải, đây là thiết bị làm nóng bằng điện môi tần số cao (ngoài lò luyện, nung và lò sấy) nên thuộc đúng 85144000."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8515:ct:28#hàn bằng tia lade",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy và thiết bị khác:",
+   "thieu": "",
+   "lyDo": "Máy hàn bằng tia laser thuộc nhóm 85.15, không thuộc hàn chảy, điện trở, hồ quang hay thiết bị xì nóng kim loại nên vào 85158090."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8515:ct:30#hàn bằng chùm tia sáng",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy và thiết bị khác:",
+   "thieu": "",
+   "lyDo": "Thiết bị hàn bằng chùm tia sáng thuộc phân nhóm máy và thiết bị khác 8515.80 và dòng 85158090."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8515:ct:33#hàn với khí được làm nóng bằng điện (hàn",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy và thiết bị khác:",
+   "thieu": "",
+   "lyDo": "Thiết bị hàn khí nóng bằng điện thuộc 8515.80 (không phải máy xì nóng kim loại/carbua 85158010) nên vào 85158090."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8515:ct:37#máy hàn cao tần",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy và thiết bị khác:",
+   "thieu": "",
+   "lyDo": "Máy hàn cao tần không thuộc hàn chảy, hàn điện trở hay hàn hồ quang nên thuộc 85158090."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8516:ct:16#thiết bị bức xạ điện",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại bức xạ giữ nhiệt",
+   "thieu": "",
+   "lyDo": "Thiết bị bức xạ điện dùng chất lỏng tuần hoàn (không phải loại bức xạ giữ nhiệt 85162100) thuộc dụng cụ làm nóng không gian khác 85162900."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8516:ct:17#các thiết bị nhiệt đối lưu",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Các thiết bị nhiệt đối lưu thuộc dụng cụ điện làm nóng không gian ngoài loại bức xạ giữ nhiệt nên vào 85162900."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8516:ct:21#thiết bị làm nóng động cơ để đặt dưới xe",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Điện trở đốt nóng bằng điện:",
+   "thieu": "",
+   "lyDo": "Thiết bị làm nóng động cơ ô tô bằng điện trở không dùng cho máy đúc/sắp chữ, lò công nghiệp hay thiết bị gia dụng nên thuộc 85168090."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8516:ct:26#thiết bị cuộn tóc và thiết bị uốn tóc cố",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dụng cụ làm tóc khác",
+   "thieu": "",
+   "lyDo": "Thiết bị cuộn tóc và uốn tóc cố định dùng điện thuộc phân nhóm 85163200 (- - Dụng cụ làm tóc khác)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8516:ct:27#thiết bị làm nóng kiểu kẹp tóc",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dụng cụ làm tóc khác",
+   "thieu": "",
+   "lyDo": "Thiết bị nhiệt điện làm nóng kiểu kẹp tóc thuộc 85163200 (- - Dụng cụ làm tóc khác)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8516:ct:28#máy làm khô tay",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy sấy làm khô tay",
+   "thieu": "",
+   "lyDo": "Máy làm khô tay nhiệt điện khớp đúng dòng 85163300."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8516:ct:3#thiết bị đun nước nóng trong đó nước đượ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại đun nước nóng tức thời hoặc đun nước nóng có dự trữ:",
+   "thieu": "",
+   "lyDo": "Thiết bị đun nước nóng tức thời (nước nóng lên khi chảy qua) không phải bình thủy điện gia dụng thuộc 85161019."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8516:ct:34#lò vi sóng",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Lò vi sóng",
+   "thieu": "",
+   "lyDo": "Lò vi sóng khớp đúng phân nhóm 85165000."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8516:ct:36#máy pha chè hoặc cà phê (bao gồm cả bình",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dụng cụ pha chè hoặc cà phê",
+   "thieu": "",
+   "lyDo": "Máy pha chè hoặc cà phê nhiệt điện gia dụng thuộc đúng 85167100."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8516:ct:38#bình ủ để làm nóng sữa, súp và các loại ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Bình ủ để làm nóng sữa, súp là dụng cụ nhiệt điện gia dụng khác ngoài dụng cụ pha chè/cà phê, lò nướng bánh và ấm đun nước nên thuộc 85167990."
+  }
+ ]
+}

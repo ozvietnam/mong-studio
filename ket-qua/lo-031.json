@@ -1,0 +1,186 @@
+{
+  "lo": "lo-031",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8475:ct:13#máy dùng để làm thủy tinh tấm bằng cách ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh:",
+      "thieu": "",
+      "lyDo": "Máy làm thủy tinh tấm bằng cách kéo dài các dải phẳng thuộc phân nhóm 84752900."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8475:ct:14#máy dùng để sản xuất thủy tinh nổi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh:",
+      "thieu": "",
+      "lyDo": "Máy sản xuất thủy tinh nổi thuộc phân nhóm 84752900."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8475:ct:17#máy làm chai, lọ, v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy để chế tạo hoặc gia công nóng thủy tinh hoặc đồ thủy tinh:",
+      "thieu": "",
+      "lyDo": "Máy làm chai, lọ thủy tinh thuộc phân nhóm 84752900."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8475:ct:26#các máy để sản xuất sợi quang học và phô",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy sản xuất sợi quang học và phôi tạo hình trước của chúng",
+      "thieu": "",
+      "lyDo": "Máy sản xuất sợi quang học và phôi của chúng thuộc đúng phân nhóm 84752100."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8477:ct:7#máy ép đặc biệt dùng để đúc bột nhựa dẻo",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - - Dùng cho plastic",
+      "thieu": "",
+      "lyDo": "Máy ép đặc biệt đúc bột nhựa dẻo nóng (loại tạo hình khác dùng cho plastic) thuộc 84775920."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8479:ct:102#chuông lặn hoặc bộ quần áo thợ lặn bằng ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - - Loại khác, không hoạt động bằng điện",
+      "thieu": "",
+      "lyDo": "Chuông lặn hoặc bộ quần áo thợ lặn bằng kim loại có cơ chế cơ khí không hoạt động bằng điện thuộc 84798970."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8479:ct:103#con quay thăng bằng hồi chuyển dùng cho ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "- - - Loại khác, hoạt động bằng điện:",
+      "thieu": "nguồn vận hành (hoạt động bằng điện hay không hoạt động bằng điện)",
+      "lyDo": "Mô tả con quay thăng bằng hồi chuyển không nêu rõ hoạt động bằng điện (84798969) hay không hoạt động bằng điện (84798970)."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8479:ct:112#máy làm mát không khí bằng cách cho bay ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy làm mát không khí bằng bay hơi",
+      "thieu": "",
+      "lyDo": "Máy làm mát không khí bằng bay hơi thuộc đúng mã 84796000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8479:ct:27#máy rung điện từ để gắn với các thiết bị",
+      "ketLuan": "SAI",
+      "maDung": "84798969",
+      "trichQuyetDinh": "- - - Loại khác, hoạt động bằng điện:",
+      "thieu": "",
+      "lyDo": "Máy rung điện từ hoạt động bằng điện thuộc 84798969, không phải máy bán hàng dịch vụ tự động (84798961)."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8479:ct:28#robot công nghiệp đa năng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Rô bốt công nghiệp, chưa được chi tiết hoặc ghi ở nơi khác",
+      "thieu": "",
+      "lyDo": "Robot công nghiệp đa năng thuộc đúng mã 84795000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8479:ct:53#trống bóc vỏ cây trong đó các khúc gỗ đư",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy ép dùng để sản xuất tấm, ván ép từ xơ sợi hoặc dăm gỗ hoặc từ các vật liệu bằng gỗ khác và các loại máy khác dùng để xử lý gỗ hoặc lie",
+      "thieu": "",
+      "lyDo": "Trống bóc vỏ cây thuộc các loại máy khác dùng để xử lý gỗ ở 84793000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8479:ct:54#máy ép đặc biệt dùng để liên kết những s",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy ép dùng để sản xuất tấm, ván ép từ xơ sợi hoặc dăm gỗ hoặc từ các vật liệu bằng gỗ khác và các loại máy khác dùng để xử lý gỗ hoặc lie",
+      "thieu": "",
+      "lyDo": "Máy ép liên kết sợi gỗ, mẩu gỗ, mùn cưa hoặc mùn lie thuộc 84793000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8479:ct:55#máy ép cứng gỗ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy ép dùng để sản xuất tấm, ván ép từ xơ sợi hoặc dăm gỗ hoặc từ các vật liệu bằng gỗ khác và các loại máy khác dùng để xử lý gỗ hoặc lie",
+      "thieu": "",
+      "lyDo": "Máy ép cứng gỗ thuộc phân nhóm 84793000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8479:ct:56#máy tẩm gỗ bằng áp lực",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy ép dùng để sản xuất tấm, ván ép từ xơ sợi hoặc dăm gỗ hoặc từ các vật liệu bằng gỗ khác và các loại máy khác dùng để xử lý gỗ hoặc lie",
+      "thieu": "",
+      "lyDo": "Máy tẩm gỗ bằng áp lực thuộc phân nhóm 84793000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8479:ct:91#máy phủ chất nhạy sáng lên nền trừ loại ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "- - Loại khác:",
+      "thieu": "",
+      "lyDo": "Máy phủ chất nhạy sáng lên nền không nằm trong các máy chuyên dùng thuộc 84798950, mà thuộc 84798969 (chạy điện) hoặc 84798970 (không chạy điện)."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8480:ct:15#khuôn đúc ép, trong đó kim loại nấu chảy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Loại phun hoặc nén",
+      "thieu": "",
+      "lyDo": "Khuôn đúc ép dùng cho kim loại nấu chảy dưới sức ép thuộc 84804100."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8480:ct:23#khuôn hình làm kính cho thợ tiện",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Khuôn đúc thủy tinh",
+      "thieu": "",
+      "lyDo": "Khuôn hình làm kính thuộc nhóm khuôn đúc thủy tinh 84805000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8480:ct:24#khuôn làm bằng thép hoặc gang, dùng để l",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "- Khuôn đúc thủy tinh",
+      "thieu": "",
+      "lyDo": "Thép hoặc gang là vật liệu chế tạo khuôn, còn khuôn phân loại theo vật liệu được đúc (thấu kính thủy tinh thuộc 84805000 hoặc plastic thuộc 8480.7), không vào 84804900."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8480:ct:29#khuôn để liên kết chất mài mòn thành đá ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Khuôn đúc khoáng vật",
+      "thieu": "",
+      "lyDo": "Khuôn liên kết chất mài mòn thành đá mài thuộc khuôn đúc khoáng vật ở 84806000."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8481:ct:18#khóa vòi điều khiển, khóa nổ và van đóng",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "848180     - Thiết bị khác:",
+      "thieu": "",
+      "lyDo": "Khóa vòi điều khiển, khóa nổ và van đóng dùng cho đồng hồ đo mức độ không phải vòi nước bằng đồng đường kính từ 2,5 cm trở xuống (84818098), mà thuộc 84818099 (hoặc 84818097 tùy vật liệu/khối lượng)."
+    }
+  ]
+}

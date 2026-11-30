@@ -1,6 +1,6 @@
 {
   "lo": "lo-006",
-  "moHinh": "models/gemini-4-hydrogen",
+  "moHinh": "gemini-4-hydrogen",
   "ca": [
     {
       "stt": 1,
@@ -9,7 +9,7 @@
       "maDung": "",
       "trichQuyetDinh": "96180000   Ma-nơ-canh dùng trong ngành may và các mô hình cơ thể khác; mô hình tự động và các vật trưng bày cử động được khác dùng cho cửa hàng may mặc",
       "thieu": "",
-      "lyDo": "Mô hình tự động và vật trưng bày cử động được dùng cho cửa hàng may mặc khớp đích danh mã duy nhất 96180000 của nhóm 96.18."
+      "lyDo": "Mô hình tự động và các vật trưng bày cử động được khác dùng cho cửa hàng may mặc khớp trực tiếp với mã duy nhất 96180000 của nhóm 96.18."
     }
   ]
 }

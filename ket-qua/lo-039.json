@@ -1,0 +1,186 @@
+{
+ "lo": "lo-039",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8712:ct:7#xe đạp hai bánh được lắp bộ đế thăng bằn",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Xe đạp được thiết kế dành cho trẻ em (SEN)",
+   "thieu": "khoảng cách tối đa giữa chỗ ngồi ở vị trí thấp nhất và bàn đạp ở điểm thấp nhất (không quá 43 cm theo SEN 8712.00.20 hay trên 43 cm)",
+   "lyDo": "Thiếu thông số kích thước theo SEN 8712.00.20 nên chưa đủ căn cứ quyết định giữa xe đạp trẻ em (87120020) và xe đạp khác (87120030)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8712:ct:8#các xe đạp đua",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Xe đạp đua",
+   "thieu": "",
+   "lyDo": "Các xe đạp đua khớp trực tiếp với mã 87120010."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8714:ct:12#cần đạp khởi động, các cần và khớp điều ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Của mô tô (kể cả xe gắn máy có bàn đạp (moped)):",
+   "thieu": "",
+   "lyDo": "Cần đạp khởi động là bộ phận của mô tô thuộc 8714.10, không thuộc các dòng 8714.10.10 đến 8714.10.70 nên vào 87141090."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8714:ct:21#các bộ phận bảo vệ quần áo, (trừ các lướ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Của mô tô (kể cả xe gắn máy có bàn đạp (moped)):",
+   "thieu": "loại xe sử dụng bộ phận/phụ kiện này (dùng cho mô tô/moped thuộc 8714.10 hay dùng cho xe đạp thuộc 8714.99)",
+   "lyDo": "Chắn xích, bộ phận bảo vệ quần áo, bàn để chân có thể dùng cho mô tô (87141090) hoặc cho xe đạp (8714.99), chưa đủ dữ kiện để phân loại."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8714:ct:22#các chân chống xe môtô",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Chân chống xe mô tô thuộc 8714.10 và không nằm trong các dòng chi tiết đầu nên vào 87141090."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8714:ct:23#các mui che cho xe scooter, các nắp che ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Mui che và nắp che bánh dự phòng cho xe scooter thuộc bộ phận/phụ kiện mô tô 87141090."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8715:ct:8#khung gầm và bộ phận của nó",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Xe đẩy trẻ em và bộ phận của chúng",
+   "thieu": "",
+   "lyDo": "Khung gầm và bộ phận của xe đẩy trẻ em thuộc nhóm 87.15 chỉ có một mã duy nhất 87150000."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8715:ct:9#bánh xe (đã hoặc chưa lắp lốp), và bộ ph",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Xe đẩy trẻ em và bộ phận của chúng",
+   "thieu": "",
+   "lyDo": "Bánh xe và bộ phận của xe đẩy trẻ em thuộc mã 87150000."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8716:ct:12#rơmoóc tự dỡ hàng để chở các hàng hóa kh",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Rơ-moóc và sơ mi rơ-moóc loại tự bốc hoặc dỡ hàng dùng trong nông nghiệp",
+   "thieu": "",
+   "lyDo": "Rơ-moóc tự dỡ hàng chở rơm cỏ, phân tro dùng trong nông nghiệp khớp đúng với mã 87162000."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8716:ct:13#các xe rơmoóc khác dùng để chở hàng như",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Rơ-moóc và sơ mi rơ-moóc khác dùng để vận chuyển hàng hóa:",
+   "thieu": "loại rơ-moóc chở hàng cụ thể (gắn xi téc 8716.31, dùng trong nông nghiệp 8716.39.40, tải trọng thiết kế trên 200 tấn 8716.39.91 hay loại khác 8716.39.99)",
+   "lyDo": "Tên hàng chỉ là tiêu đề mở đầu chưa nêu mặt hàng rơ-moóc cụ thể nên không thể chọn một mã 8 số dưới 8716.3."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8716:ct:26#các rơmoóc khác như",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Rơ-moóc và sơ mi rơ-moóc khác",
+   "thieu": "tên và công dụng cụ thể của rơ-moóc sau dấu hai chấm",
+   "lyDo": "Chuỗi tên hàng chỉ là tiêu đề cắt cụt \"Các Rơmoóc khác như\" chưa mô tả mặt hàng cụ thể nào."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8716:ct:35#xe thực phẩm, xe đẩy đồ ăn tự chọn (trừ ",
+   "ketLuan": "SAI",
+   "maDung": "87168090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe thực phẩm, xe đẩy đồ ăn tự chọn kiểu dùng trong nhà ga xe lửa không phải xe đẩy hàng dùng trong nhà máy hoặc phân xưởng (87168010) mà thuộc 87168090."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8716:ct:36#các xe đẩy tay ví dụ xe đổ rác",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Xe kéo và xe đẩy, xe kéo, xe đẩy bằng tay để chở hàng và các loại xe tương tự được vận hành bằng tay sử dụng trong các nhà máy hoặc phân xưởng, trừ xe cút kít",
+   "thieu": "nơi sử dụng của xe đẩy tay đổ rác (trong nhà máy/phân xưởng thuộc 8716.80.10 hay đô thị/nơi khác thuộc 8716.80.90)",
+   "lyDo": "Chưa rõ xe đẩy tay đổ rác có phải loại sử dụng trong nhà máy hoặc phân xưởng (87168010) hay dùng ngoài đô thị/nơi khác (87168090)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8716:ct:37#xe kéo tay chở người (rickshaw)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe kéo tay chở người (rickshaw) thuộc phân nhóm 8716.80, không phải xe chở hàng nhà máy/xưởng hay xe cút kít nên vào 87168090."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8716:ct:38#xe ba gác nhỏ có vách cách nhiệt dùng để",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe ba gác bán kem thuộc xe khác không có cơ cấu đẩy cơ khí, xếp đúng mã 87168090."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8716:ct:39#xe đẩy các kiểu để chở hàng",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Xe kéo và xe đẩy, xe kéo, xe đẩy bằng tay để chở hàng và các loại xe tương tự được vận hành bằng tay sử dụng trong các nhà máy hoặc phân xưởng, trừ xe cút kít",
+   "thieu": "cơ cấu vận hành và phạm vi sử dụng (vận hành bằng tay trong nhà máy/phân xưởng thuộc 8716.80.10 hay dùng ở nơi khác thuộc 8716.80.90)",
+   "lyDo": "Mô tả \"Xe đẩy các kiểu để chở hàng\" quá rộng, chưa xác định có dùng trong nhà máy hoặc phân xưởng (87168010) hay không (87168090)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8716:ct:40#xe trượt (kéo tay) dùng để chở gỗ ở vùng",
+   "ketLuan": "SAI",
+   "maDung": "87168090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe trượt kéo tay chở gỗ ở vùng núi không phải xe cút kít (87168020) mà thuộc mã 87168090."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8716:ct:49#xe tang",
+   "ketLuan": "SAI",
+   "maDung": "87168090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe tang không phải rơ-moóc gắn xi téc (87163100) mà là loại xe khác thuộc phân nhóm 87168090."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8716:ct:50#xe đua ngựa (sulkys)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe đua ngựa (sulkys) thuộc phân nhóm 8716.80, dòng Loại khác 87168090."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8716:ct:51#xe chở trẻ em, dùng lừa hoặc ngựa giống ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe chở trẻ em do lừa hoặc ngựa nhỏ kéo trong công viên thuộc phân nhóm 87168090."
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+  "lo": "lo-021",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8417:ct:5#lò dùng để nung chảy kim loại, kể cả lò ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84171000   - Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại",
+      "thieu": "",
+      "lyDo": "Lò nung chảy kim loại, kể cả lò nấu gang khớp trực tiếp mã 84171000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8417:ct:6#lò nung, tôi hoặc xử lý nhiệt tương tự c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84171000   - Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại",
+      "thieu": "",
+      "lyDo": "Lò nung, tôi hoặc xử lý nhiệt kim loại thuộc mã 84171000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8417:ct:7#lò xi măng hóa",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84171000   - Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại",
+      "thieu": "đối tượng xử lý nhiệt của lò (xử lý nhiệt/thấm cacbon kim loại thuộc 84171000 hay vật liệu khác thuộc 84178090)",
+      "lyDo": "Tên hàng chỉ ghi 'Lò xi măng hóa', không nêu rõ dùng để xử lý nhiệt kim loại (84171000) hay nung vật liệu khác (84178090)."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8417:ct:8#lò nướng bánh, kể cả bánh quy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84172000   - Lò nướng bánh, kể cả lò nướng bánh quy",
+      "thieu": "",
+      "lyDo": "Lò nướng bánh, kể cả bánh quy khớp trực tiếp mã 84172000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8417:ct:9#lò luyện than cốc",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84178090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lò luyện than cốc không dùng điện không thuộc lò xử lý quặng/kim loại, lò nướng bánh hay lò đốt rác thải, nên thuộc 84178090."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8418:ct:28#bộ phận làm bay hơi thu nhận năng lượng ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84189910   - - - Thiết bị làm bay hơi hoặc ngưng tụ",
+      "thieu": "",
+      "lyDo": "Bộ phận làm bay hơi của thiết bị làm lạnh/bơm nhiệt khớp mã 84189910."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8419:ct:28#thùng chứa, bình chứa",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "841989     - - Loại khác:",
+      "thieu": "cơ cấu gia nhiệt/làm lạnh, công dụng và nguồn điện (thuộc 841950, 841981, 84198919/84198920 hay 73.09 nếu không có cơ cấu lưu thông chất truyền nhiệt)",
+      "lyDo": "Tên hàng chỉ ghi 'Thùng chứa, bình chứa', không nêu có bộ phận lưu thông chất truyền nhiệt hay không, công dụng và nguồn điện để chọn đúng mã."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8419:ct:47#bồn ngâm và thùng nghiền có thiết bị làm",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "8419891    - - - Hoạt động bằng điện:",
+      "thieu": "nguồn năng lượng gia nhiệt (hoạt động bằng điện 84198919 hay không hoạt động bằng điện 84198920)",
+      "lyDo": "Chưa có thông tin bồn ngâm và thùng nghiền có thiết bị làm nóng hoạt động bằng điện (84198919) hay không hoạt động bằng điện (84198920)."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8420:ct:3#cán thành dạng tấm các nguyên liệu (bột ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84201090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy cán nguyên liệu (bột bánh, kẹo, bánh quy...) không dùng cho mạch in và không phải máy là/vắt gia đình, nên thuộc 84201090."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8420:ct:6#kết dính nhiều lớp vải",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84201090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy cán ép để kết dính nhiều lớp vải thuộc mã 84201090."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8421:ct:10#máy ly tâm dùng để lọc dầu, rượu vang, r",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84211990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy ly tâm lọc dầu, rượu vang, rượu mạnh không phải máy tách kem, máy làm khô quần áo hay máy dùng trong sản xuất đường, nên thuộc 84211990."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8421:ct:13#máy ly tâm nitơ hoá dùng trong sản xuất ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84211990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy ly tâm nitơ hóa dùng trong sản xuất bông thuốc nổ thuộc mã 84211990."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8421:ct:14#máy tách ly tâm trong nuôi trồng men",
+      "ketLuan": "SAI",
+      "maDung": "84211990",
+      "trichQuyetDinh": "84211990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy tách ly tâm trong nuôi trồng men không phải loại dùng trong sản xuất đường (84211910) mà thuộc 84211990 - Loại khác."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8421:ct:17#máy ly tâm dùng để tách huyết tương từ m",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84211990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy ly tâm tách huyết tương từ máu không thuộc các dòng cụ thể của phân nhóm 8421.1, nên thuộc 84211990."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8421:ct:18#máy ly tâm dùng để sấy khô chất kết tủa ",
+      "ketLuan": "SAI",
+      "maDung": "84211990",
+      "trichQuyetDinh": "84211990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy ly tâm sấy khô chất kết tủa phóng xạ không phải loại sử dụng trong sản xuất đường (84211910) mà thuộc 84211990."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8421:ct:19#máy ly tâm dùng để tách mật ong",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84211990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy ly tâm tách mật ong không thuộc máy tách kem, máy làm khô quần áo hay sản xuất đường, nên thuộc 84211990."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8421:ct:38#nến lọc dùng cho sản xuất sợi nhân tạo",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84212990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nến lọc dung dịch quay tròn dùng trong sản xuất sợi nhân tạo (lọc bằng chất liệu vải) thuộc 84212990."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8421:ct:39#thiết bị lọc dầu dùng cho động cơ đốt tr",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "84212950   - - - Loại khác, bộ lọc dầu",
+      "thieu": "",
+      "lyDo": "Thiết bị lọc dầu cho các loại máy công cụ khác không dùng cho động cơ đốt trong (thuộc 84212950, không thuộc 84212391); còn loại cho động cơ đốt trong cũng chưa rõ dùng cho máy 84.29/84.30, xe Chương 87 hay loại khác."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8421:ct:44#thiết bị ép lọc",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84212      - Máy và thiết bị lọc hoặc tinh chế chất lỏng:",
+      "thieu": "loại chất lỏng được lọc (nước 842121, đồ uống 842122, dùng cho sản xuất đường 84212920, lọc dầu 84212950 hay chất lỏng khác 84212990)",
+      "lyDo": "Chỉ nêu 'Thiết bị ép lọc', thiếu thông tin loại chất lỏng cần lọc để phân biệt giữa các phân nhóm 8421.21, 8421.22 và các dòng dưới 8421.29."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8421:ct:46#thiết bị lọc chân không gián đoạn",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84212      - Máy và thiết bị lọc hoặc tinh chế chất lỏng:",
+      "thieu": "loại chất lỏng được lọc (nước 842121, đồ uống 842122, sản xuất đường 84212920, lọc dầu 84212950 hay loại khác 84212990)",
+      "lyDo": "Chưa có thông tin chất lỏng được lọc nên chưa đủ căn cứ chọn 84212990 so với các phân nhóm lọc nước, đồ uống, đường hoặc dầu."
+    }
+  ]
+}

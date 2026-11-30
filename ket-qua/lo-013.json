@@ -1,0 +1,186 @@
+{
+  "lo": "lo-013",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:1521:ct:10#sáp esparto, thu được từ cỏ giấy (espart",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15211000   - Sáp thực vật",
+      "thieu": "",
+      "lyDo": "Sáp Esparto thu được từ cỏ giấy là sáp thực vật thuộc mã 15211000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:1521:ct:3#sáp ouricury, thu được từ lá của nhiều c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15211000   - Sáp thực vật",
+      "thieu": "",
+      "lyDo": "Sáp ouricury thu được từ lá cọ là sáp thực vật thuộc mã 15211000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:1521:ct:7#sáp bông và sáp lanh, có trong sợi thực ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15211000   - Sáp thực vật",
+      "thieu": "",
+      "lyDo": "Sáp bông và sáp lanh chiết xuất từ sợi thực vật là sáp thực vật thuộc mã 15211000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:1521:ct:8#sáp ocotilla, chiết bằng dung môi của vỏ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15211000   - Sáp thực vật",
+      "thieu": "",
+      "lyDo": "Sáp ocotilla chiết từ vỏ cây là sáp thực vật thuộc mã 15211000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:1521:ct:9#sáp pyzang, thu được từ một loại bụi phấ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15211000   - Sáp thực vật",
+      "thieu": "",
+      "lyDo": "Sáp pyzang thu được từ lá cây chuối là sáp thực vật thuộc mã 15211000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:1522:ct:11#nguyên liệu sản xuất xà phòng (soap- sto",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15220090   - Loại khác",
+      "thieu": "",
+      "lyDo": "Theo Chú giải 4 Chương 15, nguyên liệu sản xuất xà phòng thuộc nhóm 15.22 và không phải chất nhờn (15220010) nên vào 15220090."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:1522:ct:12#hắc ín stearin hoặc nhựa stearin thu đượ",
+      "ketLuan": "SAI",
+      "maDung": "15220090",
+      "trichQuyetDinh": "15220010   - Chất nhờn",
+      "thieu": "",
+      "lyDo": "Hắc ín stearin không phải chất nhờn (15220010), mà thuộc nhóm 15.22 ở mã 15220090."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:1522:ct:15#đất sử dụng đã tẩy màu đã qua sử dụng có",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15220090   - Loại khác",
+      "thieu": "",
+      "lyDo": "Đất tẩy màu đã qua sử dụng có chứa chất béo/sáp thuộc nhóm 15.22, không phải chất nhờn (15220010) nên vào 15220090."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:1602:ct:6#các chế phẩm từ tiết, trừ dồi đen (dồi t",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "16029020   - - Các chế phẩm từ tiết",
+      "thieu": "",
+      "lyDo": "Các chế phẩm từ tiết (trừ dồi tiết nhóm 16.01) khớp trực tiếp với mã 16029020."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:1603:ct:4#nước thịt ép thu được bằng cách ép thịt ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "16030010   - Từ thịt",
+      "thieu": "",
+      "lyDo": "Nước thịt ép từ thịt sống thuộc nhóm 16.03 và khớp với mã 16030010."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:1604:ct:6#trứng cá tầm muối",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "16043100   - - Trứng cá tầm muối",
+      "thieu": "",
+      "lyDo": "Trứng cá tầm muối khớp trực tiếp với mã 16043100."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:1604:ct:7#các sản phẩm thay thế trứng cá tầm muối",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "16043200   - - Sản phẩm thay thế trứng cá tầm muối",
+      "thieu": "",
+      "lyDo": "Các sản phẩm thay thế trứng cá tầm muối khớp trực tiếp với mã 16043200."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:1702:ct:14#đường sucroza, thu được từ các nguồn khô",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "17022000   - Đường từ cây thích (maple) và xirô từ cây thích",
+      "thieu": "nguồn thực vật cụ thể (cây thích thuộc 17022000, cây họ cọ thuộc 1702905, hay cao lương ngọt/carob thuộc 17029099)",
+      "lyDo": "Đường sucroza không từ mía/củ cải đường có thể thuộc 17022000 (cây thích), 1702905 (họ cọ) hoặc 17029099 (loại khác), chưa đủ dữ kiện chốt 17022000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:1702:ct:20#xirô đường (simple syrup) thu được từ sự",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "17029091   - - - Xi rô đường",
+      "thieu": "loại đường hòa tan (lactoza 17021, cây thích 17022000, glucoza 17023020/17024000, fructoza 17026020, mantoza 1702901 hay sucroza/loại khác 17029091)",
+      "lyDo": "Tên hàng chỉ ghi xirô hòa tan 'các loại đường của Chương này', không nêu rõ loại đường nào nên không thể chốt duy nhất vào 17029091."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:1702:ct:21#nước ép và xirô thu được trong quá trình",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "17029091   - - - Xi rô đường",
+      "thieu": "",
+      "lyDo": "Nước ép và xirô chiết xuất từ mía đường, củ cải đường thuộc phân nhóm 1702.90 và vào mã 17029091."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:1702:ct:22#xirô vàng, dùng làm đồ uống hoặc làm thứ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "17029091   - - - Xi rô đường",
+      "thieu": "",
+      "lyDo": "Xirô vàng chứa sucroza và đường nghịch chuyển thuộc phân nhóm 1702.90 và vào mã 17029091."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:1702:ct:9#đường glucoza, thường có tự nhiên trong ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "17023010   - - Glucoza",
+      "thieu": "",
+      "lyDo": "Đường glucoza (không chứa hoặc chứa dưới 20% fructoza) thuộc mã 17023010."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:1704:ct:15#các chế phẩm làm từ mật ong tự nhiên đượ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "17049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Các chế phẩm từ mật ong đóng gói dưới dạng kẹo đường (như halva) không thuộc các dòng riêng 170410-17049091 nên vào 17049099."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:1704:ct:3#kẹo cao su có đường (kể cả kẹo cao su đư",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "17041000   - Kẹo cao su, đã hoặc chưa bọc đường",
+      "thieu": "",
+      "lyDo": "Kẹo cao su có đường khớp trực tiếp với mã 17041000."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:1704:ct:6#bánh hạnh nhân",
+      "ketLuan": "SAI",
+      "maDung": "17049099",
+      "trichQuyetDinh": "17049020   - - Sô cô la trắng",
+      "thieu": "",
+      "lyDo": "Bánh hạnh nhân không phải sô cô la trắng (17049020), mà thuộc mã 17049099."
+    }
+  ]
+}

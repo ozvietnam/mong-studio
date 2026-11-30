@@ -1,0 +1,186 @@
+{
+  "lo": "lo-020",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8412:ct:27#hệ thống thủy lực, bao gồm một tập hợp c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84122100   - - Chuyển động tịnh tiến (xi lanh)",
+      "thieu": "",
+      "lyDo": "Hệ thống truyền động thủy lực có xi lanh tạo chuyển động tịnh tiến thuộc mã 84122100."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8412:ct:4#động cơ phản lực thuận dòng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84121000   - Động cơ phản lực trừ tua bin phản lực",
+      "thieu": "",
+      "lyDo": "Động cơ phản lực thuận dòng (không phải tua bin phản lực) thuộc mã 84121000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8412:ct:6#động cơ phản lực xung",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84121000   - Động cơ phản lực trừ tua bin phản lực",
+      "thieu": "",
+      "lyDo": "Động cơ phản lực xung (không phải tua bin phản lực) thuộc mã 84121000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8412:ct:9#động cơ tên lửa",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84121000   - Động cơ phản lực trừ tua bin phản lực",
+      "thieu": "",
+      "lyDo": "Động cơ tên lửa thuộc phân nhóm động cơ phản lực trừ tua bin phản lực mã 84121000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8413:ct:14#bơm bánh răng",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "841360     - Bơm hoạt động kiểu piston quay khác:",
+      "thieu": "chất lỏng được bơm và công dụng (có dùng cho động cơ đốt trong 841330 hay bơm nước 84136031/84136032/84136040 hay chất lỏng khác 84136090)",
+      "lyDo": "Chỉ nêu 'Bơm bánh răng', thiếu thông tin chất lỏng bơm (nước hay dầu/nhiên liệu) và công dụng (có dùng cho động cơ đốt trong không) để chọn mã."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8413:ct:26#bơm điện từ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "841381     - - Bơm:",
+      "thieu": "chất lỏng được bơm và lưu lượng (bơm nước lưu lượng đến 8.000 m³/h thuộc 84138113, trên 8.000 đến 13.000 m³/h thuộc 84138115 hay chất lỏng khác thuộc 84138119)",
+      "lyDo": "Thiếu thông tin chất lỏng được bơm (nước hay chất lỏng dẫn điện khác) và lưu lượng để phân biệt các dòng dưới 8413.81."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8413:ct:29#bơm nhũ (bơm nâng bằng khí)",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "841381     - - Bơm:",
+      "thieu": "",
+      "lyDo": "Bơm nhũ (bơm nâng bằng khí) là bơm thuộc phân nhóm 8413.81 (tùy chất lỏng bơm và lưu lượng để vào 84138113..84138119), không phải máy đẩy chất lỏng (84138220)."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8413:ct:30#các loại bơm, trong đó áp suất hơi nước ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "841381     - - Bơm:",
+      "thieu": "loại chất lỏng được bơm, lưu lượng và nguồn dẫn động điện hay không điện (để phân biệt 84138113, 84138114, 84138115 và 84138119)",
+      "lyDo": "Chưa rõ bơm dùng để bơm nước hay chất lỏng khác, cũng như lưu lượng và việc có hoạt động bằng điện hay không để chọn dòng chi tiết dưới 8413.81."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8416:ct:11#đầu đốt kết hợp",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84162000   - Đầu đốt cho lò luyện, nung khác, kể cả lò luyện, nung dùng nhiên liệu kết hợp",
+      "thieu": "",
+      "lyDo": "Đầu đốt kết hợp dùng cho lò luyện, nung khớp trực tiếp mã 84162000."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8416:ct:17#ghi lò cơ khí",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84163000   - Máy nạp nhiên liệu cơ khí, kể cả ghi lò, bộ phận xả tro xỉ và các bộ phận tương tự của chúng",
+      "thieu": "",
+      "lyDo": "Ghi lò cơ khí được nêu đích danh ở mã 84163000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8416:ct:5#đầu đốt dầu nặng (bình phun, xịt)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84161000   - Đầu đốt cho lò luyện, nung sử dụng nhiên liệu lỏng",
+      "thieu": "",
+      "lyDo": "Đầu đốt dầu nặng là đầu đốt sử dụng nhiên liệu lỏng, thuộc mã 84161000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8416:ct:7#đầu đốt than nghiền",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84162000   - Đầu đốt cho lò luyện, nung khác, kể cả lò luyện, nung dùng nhiên liệu kết hợp",
+      "thieu": "",
+      "lyDo": "Đầu đốt than nghiền (nhiên liệu rắn dạng bột) thuộc phân nhóm đầu đốt khác mã 84162000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8416:ct:9#đầu đốt khí ga",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84162000   - Đầu đốt cho lò luyện, nung khác, kể cả lò luyện, nung dùng nhiên liệu kết hợp",
+      "thieu": "",
+      "lyDo": "Đầu đốt khí ga (nhiên liệu khí) thuộc phân nhóm đầu đốt khác mã 84162000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8417:ct:10#lò đốt than từ gỗ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84178090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lò đốt than từ gỗ không phải lò xử lý quặng/kim loại, lò nướng bánh hay lò đốt rác thải, nên thuộc 84178090."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8417:ct:11#lò sản xuất xi măng, lò nung gạch và lò ",
+      "ketLuan": "SAI",
+      "maDung": "84178090",
+      "trichQuyetDinh": "84178090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lò sản xuất xi măng, lò nung gạch và lò nấu thạch cao không phải lò đốt rác thải (84178010) mà thuộc 84178090 - Loại khác."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8417:ct:12#lò nung dùng trong công nghiệp thủy tinh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84178090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lò nung trong công nghiệp thủy tinh, gốm sứ thuộc mã 84178090."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8417:ct:13#lò tráng men",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84178090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lò tráng men không dùng điện không thuộc các phân nhóm cụ thể của nhóm 84.17, nên thuộc 84178090."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8417:ct:15#lò dùng để hoả táng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84178090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lò dùng để hỏa táng không phải lò đốt rác thải hay lò nướng/luyện quặng kim loại, nên thuộc 84178090."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8417:ct:16#lò đốt rác và các thiết bị tương tự được",
+      "ketLuan": "SAI",
+      "maDung": "84178010",
+      "trichQuyetDinh": "84178010   - - Lò đốt rác thải",
+      "thieu": "",
+      "lyDo": "Lò đốt rác và thiết bị chuyên dùng để đốt chất thải khớp trực tiếp dòng 84178010 - Lò đốt rác thải, không thuộc 84178090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8417:ct:4#lò dùng để nung quặng hoặc quặng pirit",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84171000   - Lò luyện, nung và lò dùng để nung, nấu chảy hoặc xử lý nhiệt các loại quặng, quặng pirit hoặc kim loại",
+      "thieu": "",
+      "lyDo": "Lò dùng để nung quặng hoặc quặng pirit khớp trực tiếp với mô tả mã 84171000."
+    }
+  ]
+}

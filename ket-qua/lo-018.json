@@ -1,0 +1,186 @@
+{
+  "lo": "lo-018",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:7319:ct:20#ghim băng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73194010   - - Ghim băng",
+      "thieu": "",
+      "lyDo": "Ghim băng (bằng sắt hoặc thép) khớp trực tiếp với mã 73194010."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:7319:ct:21#các loại ghim thông thường",
+      "ketLuan": "SAI",
+      "maDung": "73194020",
+      "trichQuyetDinh": "73194020   - - Các loại ghim khác",
+      "thieu": "",
+      "lyDo": "Các loại ghim thông thường không phải ghim băng (73194010) mà thuộc mã 73194020."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:7319:ct:5#kim đan (các kim dài không có lỗ kim)",
+      "ketLuan": "SAI",
+      "maDung": "73199090",
+      "trichQuyetDinh": "73199090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Kim đan không phải kim khâu, kim mạng hoặc kim thêu (73199010) mà thuộc 73199090 - Loại khác."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:7319:ct:7#kim móc (kim được chuốt nhọn đầu thành m",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73199090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Kim móc không thuộc kim khâu, kim mạng hoặc kim thêu, nên thuộc 73199090."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:7319:ct:8#kim thêu, được sử dụng để xoi lỗ chân ki",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73199010   - - Kim khâu, kim mạng hoặc kim thêu",
+      "thieu": "",
+      "lyDo": "Kim thêu khớp tên gọi tại phân nhóm 73199010."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:7319:ct:9#kim đan lưới, được mài nhọn ở một hoặc c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73199090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Kim đan lưới không thuộc kim khâu, kim mạng hoặc kim thêu, nên thuộc 73199090."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:7321:ct:11#bếp dùng cồn hoặc các lò áp suất, bếp lò",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73211      - Dụng cụ nấu và dụng cụ hâm nóng dạng tấm:",
+      "thieu": "loại nhiên liệu của bếp cắm trại, bếp du lịch (dùng khí 73211100, nhiên liệu lỏng 73211200 hay nhiên liệu rắn 73211910)",
+      "lyDo": "Bếp dùng cồn/lò áp suất dùng nhiên liệu lỏng (73211200), nhưng 'bếp lò dùng cho cắm trại, bếp du lịch' chưa nêu rõ loại nhiên liệu để chốt 73211100, 73211200 hay 73211910."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:7321:ct:8#lò sưởi dầu và khí có kèm theo các phần ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "73218      - Dụng cụ khác:",
+      "thieu": "",
+      "lyDo": "Lò sưởi dầu và khí thuộc phân nhóm 7321.8 (73218100 cho loại dùng khí hoặc cả khí và nhiên liệu khác; 73218200 cho loại dùng nhiên liệu lỏng), không thuộc 73211100 (dụng cụ nấu và hâm nóng dạng tấm)."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:7323:ct:7#thùng rác, thùng xô, xô và thùng đựng th",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73239      - Loại khác:",
+      "thieu": "chất liệu cụ thể (gang đúc, thép không gỉ hay sắt/thép khác) và tình trạng tráng men hay chưa (để chọn 73239190, 73239200, 73239390, 73239400 hay 73239990)",
+      "lyDo": "Chưa có thông tin chất liệu (gang đúc, thép không gỉ hay sắt/thép khác) và việc có tráng men hay không để phân biệt các dòng cùng cấp dưới 7323.9."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:7326:ct:3#bàn đạp để trèo cây",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73261      - Đã được rèn hoặc dập, nhưng chưa được gia công tiếp:",
+      "thieu": "mức độ gia công (đã được gia công tiếp sau rèn/dập để vào 73269099 hay chưa gia công tiếp để vào 73261900)",
+      "lyDo": "Chưa rõ bàn đạp để trèo cây ở dạng mới rèn/dập chưa gia công tiếp (73261900) hay đã gia công hoàn thiện (73269099)."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:7326:ct:3#các vật bảo vệ giày hoặc bốt có hoặc khô",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "73261      - Đã được rèn hoặc dập, nhưng chưa được gia công tiếp:",
+      "thieu": "mức độ gia công (mới rèn/dập chưa gia công tiếp 73261900 hay đã gia công tiếp/gắn đầu nhọn 73269099)",
+      "lyDo": "Chưa rõ sản phẩm có ở dạng chưa gia công tiếp sau rèn/dập hay đã gắn đầu nhọn/gia công hoàn thiện (khi đó thuộc 73269099 chứ không phải 73261900)."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:7326:ct:3#máy thông gió phi cơ khí",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73269099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy thông gió phi cơ khí bằng sắt/thép đã gia công thành phẩm và không thuộc các dòng chi tiết khác của nhóm 73.26, nên thuộc 73269099."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:7326:ct:3#tấm chắn venetian",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "73269099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Tấm chắn Venetian bằng sắt/thép không thuộc sản phẩm bằng dây hay các dòng chi tiết khác của nhóm 73.26, nên thuộc 73269099."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:7616:ct:5#xích và các bộ phận của xích làm bằng nh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "76169990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Xích và bộ phận của xích bằng nhôm không thuộc các dòng chi tiết từ 7616.10 đến 7616.99.80, nên thuộc 76169990."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8302:ct:12#các loại khóa móc cửa có xích, chốt cửa",
+      "ketLuan": "SAI",
+      "maDung": "83024139",
+      "trichQuyetDinh": "83024139   - - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Khóa móc cửa có xích, chốt cửa không phải bản lề để móc khóa (Hasps - 83024131) mà thuộc mã 83024139."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8302:ct:15#các tấm mặt lỗ khóa và những tấm biển hi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "83024190   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Các tấm mặt lỗ khóa và biển hiệu nhỏ gắn trên cửa tòa nhà thuộc phân nhóm phụ kiện xây dựng khác mã 83024190."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8302:ct:18#các loại miếng bịt góc, tấm hoặc ke gia ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "83024190   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Miếng bịt góc, tấm hoặc ke gia cố cho cửa đi, cửa sổ, cửa chớp thuộc phụ kiện phù hợp cho xây dựng khác mã 83024190."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8302:ct:23#các loại đinh mũ (có 1 hoặc nhiều đầu nh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "83024290   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Đinh mũ bảo vệ chân đồ nội thất không phải bản lề để móc khóa, nên thuộc 83024290."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8302:ct:26#các loại khóa nắp (nắp móc) dùng cho tủ,",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "83024220   - - - Bản lề để móc khóa (Hasps)(SEN)",
+      "thieu": "",
+      "lyDo": "Khóa nắp (nắp móc/hasps) dùng cho tủ, hòm thuộc phân nhóm phụ kiện cho đồ nội thất mã 83024220."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8302:ct:29#các loại miếng bịt góc, tấm hoặc ke gia ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "83024999   - - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Miếng bịt góc, tấm hoặc ke gia cố cho rương, hòm, hộp nữ trang, vali thuộc phân nhóm phụ kiện khác mã 83024999."
+    }
+  ]
+}

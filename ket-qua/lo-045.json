@@ -1,0 +1,186 @@
+{
+ "lo": "lo-045",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9021:ct:15#băng giữ (bẹn, đùi, rốn, v",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "(b) Băng, đai hoặc các sản phẩm trợ giúp khác bằng vật liệu dệt, có tính đàn hồi được dùng làm dụng cụ để nâng hoặc giữ bộ phận cơ thể (ví dụ, đai nâng dùng cho phụ nữ có thai, băng nâng ngực, băng giữ bụng, băng nẹp khớp hoặc cơ) (Phần XI);",
+   "thieu": "chất liệu và cấu tạo (bằng vật liệu dệt đàn hồi thuộc Phần XI theo Chú giải 1(b) Chương 90, hay đai thoát vị chỉnh hình thuộc 9021.10.10 hoặc 9021.10.90)",
+   "lyDo": "Chưa rõ chất liệu để loại trừ Phần XI theo Chú giải 1(b) Chương 90; ngoài ra nếu là đai thoát vị chỉnh hình của 90.21 thì thuộc phân nhóm 9021.10 chứ không phải 90219000."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9021:ct:42#răng giả đặc, thường bằng sứ hay plastic",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Răng giả",
+   "thieu": "",
+   "lyDo": "Răng giả đặc bằng sứ hoặc nhựa polymer acrylic khớp đúng mã 90212100."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9021:ct:46#các loại răng khác như",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Bằng sắt hoặc thép",
+   "thieu": "tên chi tiết gắn nha khoa cụ thể và chất liệu (bằng sắt hoặc thép 9021.29.10, bằng titan 9021.29.20 hay loại khác 9021.29.90)",
+   "lyDo": "Tiêu đề bị cắt cụt \"Các loại răng khác như\" không nêu mặt hàng và chất liệu cụ thể để chọn giữa 90212910, 90212920 và 90212990."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9021:ct:57#các thiết bị điện tử để dẫn đường cho ng",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Loại khác",
+   "thieu": "",
+   "lyDo": "Thiết bị điện tử dẫn đường cho người mù bù đắp khuyết tật thị giác thuộc nhóm 90.21, phân nhóm Loại khác 90219000."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9022:ct:12#thiết bị để kiểm tra bằng phương pháp so",
+   "ketLuan": "SAI",
+   "maDung": "90221990",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Thiết bị soi tia X kiểm tra tiền giấy hay chứng từ không phải thiết bị kiểm tra điểm hàn nối trên tấm mạch in/tấm dây in (90221910) mà thuộc 90221990."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9022:ct:34#chất gắn thường là chì sợi/sợi chì để gắ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bộ phận và phụ kiện của thiết bị khác sử dụng tia X",
+   "thieu": "thiết bị gắn kèm (dùng cho ống đèn tia X thuộc 9022.90.20 hay dùng cho bom phóng xạ thuộc 9022.90.90)",
+   "lyDo": "Mô tả nêu cả ống đèn tia X (90229020) và bom phóng xạ dùng bức xạ ion hóa khác (90229090) nên chưa đủ căn cứ chọn một mã."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9022:ct:34#những thiết bị này đôi khi được gọi là \"",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bộ phận và phụ kiện của thiết bị khác sử dụng tia X",
+   "thieu": "tên phụ kiện đầy đủ và loại thiết bị bức xạ đi kèm (thiết bị tia X thuộc 9022.90.20 hay bom phóng xạ thuộc 9022.90.90)",
+   "lyDo": "Tên hàng là mảnh câu cắt rời thiếu tên phụ kiện và thiết bị đi kèm để phân biệt giữa 90229020 và 90229090."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9022:ct:35#dụng cụ chỉnh tâm sáng",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bộ phận và phụ kiện của thiết bị khác sử dụng tia X",
+   "thieu": "thiết bị sử dụng dụng cụ chỉnh tâm sáng (lắp vào ống đèn tia X thuộc 9022.90.20 hay bom chứa chất phóng xạ thuộc 9022.90.90)",
+   "lyDo": "Theo chú giải [nhom:9022:ct:35], dụng cụ chỉnh tâm sáng có thể lắp cho ống đèn tia X (90229020) hoặc bom chứa chất phóng xạ (90229090), nên chưa đủ dữ kiện để chốt 90229090."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9022:ct:5#khi mật độ hình ảnh bóng thay đổi sẽ biể",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác, sử dụng cho mục đích y học, phẫu thuật hoặc thú y",
+   "thieu": "tên máy đầy đủ và mục đích sử dụng (y học/phẫu thuật/thú y thuộc 9022.14.00, nha khoa 9022.13.00 hay công nghiệp 9022.19)",
+   "lyDo": "Tên hàng là mảnh câu cắt rời, thiếu tên thiết bị tia X và mục đích sử dụng cụ thể để xếp vào 90221400."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9023:ct:10#các hình mẫu quy hoạch đô thị, công trìn",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Các dụng cụ, máy và mô hình, được thiết kế cho mục đích trưng bày (ví dụ, dùng trong giáo dục hoặc triển lãm), không sử dụng được cho các mục đích khác",
+   "thieu": "",
+   "lyDo": "Hình mẫu quy hoạch đô thị, công trình kỷ niệm, nhà cửa dùng trưng bày thuộc mã 90230000."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9023:ct:11#các mô hình trưng bày thu nhỏ (máy bay, ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Các dụng cụ, máy và mô hình, được thiết kế cho mục đích trưng bày (ví dụ, dùng trong giáo dục hoặc triển lãm), không sử dụng được cho các mục đích khác",
+   "thieu": "",
+   "lyDo": "Các mô hình trưng bày thu nhỏ dùng trong triển lãm, giảng dạy thuộc mã 90230000."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9023:ct:12#bản đồ nổi (về các tỉnh, thành phố, các ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Các dụng cụ, máy và mô hình, được thiết kế cho mục đích trưng bày (ví dụ, dùng trong giáo dục hoặc triển lãm), không sử dụng được cho các mục đích khác",
+   "thieu": "",
+   "lyDo": "Bản đồ nổi dùng cho mục đích giảng dạy, trưng bày thuộc mã 90230000."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9023:ct:6#các mô hình mặt cắt ngang của những con ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Các dụng cụ, máy và mô hình, được thiết kế cho mục đích trưng bày (ví dụ, dùng trong giáo dục hoặc triển lãm), không sử dụng được cho các mục đích khác",
+   "thieu": "",
+   "lyDo": "Mô hình mặt cắt ngang của tàu, động cơ, đầu máy phục vụ giảng dạy thuộc mã 90230000."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9023:ct:7#các tủ kính, panel triển lãm, v",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Các dụng cụ, máy và mô hình, được thiết kế cho mục đích trưng bày (ví dụ, dùng trong giáo dục hoặc triển lãm), không sử dụng được cho các mục đích khác",
+   "thieu": "",
+   "lyDo": "Tủ kính, panel triển lãm dùng trưng bày mẫu nguyên liệu và giảng dạy thuộc mã 90230000."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9023:ct:9#các tiêu bản được chuẩn bị cho nghiên cứ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Các dụng cụ, máy và mô hình, được thiết kế cho mục đích trưng bày (ví dụ, dùng trong giáo dục hoặc triển lãm), không sử dụng được cho các mục đích khác",
+   "thieu": "",
+   "lyDo": "Tiêu bản chuẩn bị cho nghiên cứu kính hiển vi thuộc nhóm 90.23, mã 90230000."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9025:ct:10#nhiệt kế bằng thủy tinh, loại có một ống",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Chứa chất lỏng, để đọc trực tiếp",
+   "thieu": "",
+   "lyDo": "Nhiệt kế bằng thủy tinh có ống chứa đầy chất lỏng đọc trực tiếp khớp đúng mã 90251100."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9025:ct:12#nhiệt kế đo độ giãn nở hoặc áp suất, với",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Không hoạt động bằng điện",
+   "thieu": "",
+   "lyDo": "Nhiệt kế đo độ giãn nở/áp suất dùng ống Bourdon cơ học bằng kim loại không hoạt động bằng điện, thuộc 90251920."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9025:ct:14#nhiệt kế và hoả kế điện gồm",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Hoạt động bằng điện:",
+   "thieu": "công dụng của nhiệt kế/hỏa kế điện (dùng cho xe có động cơ thuộc 9025.19.11 hay loại khác thuộc 9025.19.19)",
+   "lyDo": "Tên hàng chỉ là tiêu đề mở đầu \"Nhiệt kế và hoả kế điện gồm\", không có căn cứ xác định có phải máy đo nhiệt độ dùng cho xe có động cơ (90251911) hay loại khác (90251919)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9025:ct:21#hoả kế lập phương trắc quang",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - - Loại khác",
+   "thieu": "",
+   "lyDo": "Hỏa kế lập phương trắc quang dùng đèn dây tóc chuẩn (hoạt động bằng điện), không dùng cho xe có động cơ nên vào 90251919."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9025:ct:35#khí áp kế đo độ cao không những dùng để ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ khác",
+   "thieu": "",
+   "lyDo": "Khí áp kế đo độ cao chỉ báo cả áp suất khí quyển và độ cao thuộc nhóm 90.25, phân nhóm Dụng cụ khác 90258000."
+  }
+ ]
+}

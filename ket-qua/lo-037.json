@@ -1,0 +1,186 @@
+{
+ "lo": "lo-037",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8529:ct:3#ăng ten các loại và các bộ phản xạ ăng t",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Ăng-ten và bộ phản xạ của ăng ten; các bộ phận sử dụng kèm:",
+   "thieu": "loại ăng-ten/bộ phản xạ (parabol cho MMDS, vệ tinh/lưỡng cực/roi cho thu hình-thanh hay loại khác) và thiết bị phát/thu đi kèm",
+   "lyDo": "Mô tả chỉ nêu chung ăng-ten các loại và bộ phản xạ phát và thu nên không đủ căn cứ chọn giữa 8529.10.2, 8529.10.30, 8529.10.93, 8529.10.94 và 8529.10.99."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8531:ct:13#các thiết bị điện báo trong phòng máy dù",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- Báo động chống trộm hoặc báo cháy và các thiết bị tương tự:",
+   "thieu": "",
+   "lyDo": "Thiết bị điện báo trong phòng máy tàu biển không phải báo động chống trộm hay báo cháy (8531.10); thuộc phân nhóm 8531.80 (85318090 hoặc 85318019 tùy cơ cấu báo hiệu)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8531:ct:20#bằng hiệu ứng điện dung",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Báo trộm",
+   "thieu": "",
+   "lyDo": "Theo chú giải nhóm, đây là thiết bị báo động gắn vào két bạc hoạt động bằng hiệu ứng điện dung khi tiếp xúc cơ thể người, thuộc 8531.10.10 (Báo trộm)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8531:ct:21#các thiết bị quang điện",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Báo trộm",
+   "thieu": "",
+   "lyDo": "Thiết bị báo động quang điện kích hoạt khi tia hồng ngoại bị gián đoạn theo chú giải là loại báo trộm, đúng mã 85311010."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8531:ct:24#các thiết bị hoạt động dựa trên sự giãn ",
+   "ketLuan": "SAI",
+   "maDung": "85311020",
+   "trichQuyetDinh": "- - Báo cháy",
+   "thieu": "",
+   "lyDo": "Thiết bị kích hoạt khi nhiệt độ tăng bất thường nhờ sự giãn nở là báo cháy (85311020), không phải báo khói (85311030)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8531:ct:26#các thiết bị hoạt động nhờ các tế bào qu",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Báo khói; chuông báo động cá nhân bỏ túi (còi rú)",
+   "thieu": "",
+   "lyDo": "Thiết bị quang điện kích hoạt khi tia sáng bị khói che khuất là thiết bị báo khói, đúng mã 85311030."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8533:ct:4#các đèn điện trở than, hình dáng giống đ",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- Điện trở than cố định, dạng kết hợp hoặc dạng màng:",
+   "thieu": "",
+   "lyDo": "Đèn điện trở than dùng sợi các-bon không phải điện trở than dạng kết hợp hoặc dạng màng (8533.10), mà thuộc điện trở cố định khác (85332100 hoặc 85332900 tùy công suất)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8539:ct:15#các đèn hơi thủy ngân",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bóng đèn hơi thủy ngân hoặc natri; bóng đèn ha-lo-gien kim loại",
+   "thieu": "",
+   "lyDo": "Đèn hơi thủy ngân (loại chiếu sáng, không phải đèn tia cực tím) khớp trực tiếp với mã 85393200."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8539:ct:17#các đèn halogen kim loại",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bóng đèn hơi thủy ngân hoặc natri; bóng đèn ha-lo-gien kim loại",
+   "thieu": "",
+   "lyDo": "Đèn halogen kim loại khớp trực tiếp với phân nhóm 85393200."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8539:ct:18#các đèn ống xenon và đèn ống chữ số",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn ống xenon và đèn ống chữ số thuộc bóng đèn phóng khác (8539.39), không phải ống huỳnh quang com-pắc hay CCFL nên vào 85393990."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8539:ct:37#điện cực kim loại cho bóng và ống đèn ph",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác, dùng cho đèn của xe có động cơ",
+   "thieu": "mục đích sử dụng của đèn phóng điện (dùng cho đèn của xe có động cơ thuộc 8539.90.20 hay loại khác thuộc 8539.90.90)",
+   "lyDo": "Chưa rõ điện cực kim loại này dùng cho bóng đèn phóng của xe có động cơ (85399020) hay cho các bóng và ống đèn phóng khác (85399090)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8540:ct:14#các ống điện tử và các đèn điện tử khác",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Đèn điện tử và ống điện tử của máy thu hoặc máy khuếch đại",
+   "thieu": "công dụng cụ thể (dùng cho máy thu hoặc máy khuếch đại thuộc 8540.81.00 hay loại khác thuộc 8540.89.00)",
+   "lyDo": "Chú giải [nhom:8540:ct:14] nêu cả bộ khuếch đại lẫn bộ dò và thiết bị quét hình nên chưa đủ căn cứ chọn giữa 85408100 và 85408900."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8540:ct:5#các đèn điện tử và ống điện tử chỉnh lưu",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn điện tử và ống điện tử chỉnh lưu thuộc nhóm 85.40 theo Chú giải 2 Chương 85, không thuộc 8540.1 đến 8540.81 nên vào 85408900."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8540:ct:6#các ống tia catốt",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Ống tia ca-tốt khác",
+   "thieu": "loại ống tia ca-tốt (ống đèn hình vô tuyến/màn hình video thuộc 8540.1, ống hiển thị dữ liệu/đồ họa thuộc 8540.40 hay ống tia ca-tốt khác thuộc 8540.60)",
+   "lyDo": "Tên hàng chỉ nêu chung các ống tia catốt, chưa đủ dữ kiện để loại trừ 8540.1 và 8540.40 trước khi xếp vào 85406000."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8541:ct:38#varactors (hoặc đi-ốt dung kháng thay đổ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Đi-ốt, trừ đi-ốt cảm quang hoặc đi-ốt phát quang (LED)",
+   "thieu": "",
+   "lyDo": "Varactor là đi-ốt dung kháng thay đổi, thuộc phân nhóm đi-ốt 85411000."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8541:ct:40#các thiết bị có hiệu ứng \"gunn\"",
+   "ketLuan": "SAI",
+   "maDung": "85411000",
+   "trichQuyetDinh": "- Đi-ốt, trừ đi-ốt cảm quang hoặc đi-ốt phát quang (LED)",
+   "thieu": "",
+   "lyDo": "Thiết bị có hiệu ứng Gunn (đi-ốt Gunn) được xếp trong nhóm đi-ốt thuộc phân nhóm 85411000, không phải thiết bị bán dẫn khác 85415900."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8541:ct:68#gói đi-ốt phát quang (led)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Đi-ốt phát quang (LED)",
+   "thieu": "",
+   "lyDo": "Gói đi-ốt phát quang (LED) thuộc nhóm 85.41 theo Chú giải 12(a)(ii) Chương 85, đúng mã 85414100."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8541:ct:73#cụm đi-ốt phát quang (led)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Đi-ốt phát quang (LED)",
+   "thieu": "",
+   "lyDo": "Cụm đi-ốt phát quang (LED) chưa tích hợp mạch cấp/điều khiển nguồn thuộc phân nhóm 85414100."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8543:ct:13#đôi khi chúng được kết hợp với bộ khuyếc",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy và thiết bị khác:",
+   "thieu": "tên thiết bị đầy đủ, khả năng kết nối mạng của bộ trộn âm thanh số (8543.70.60 hay 8543.70.90) và có chuyên dùng cho điện ảnh (nhóm 90.10) hay không",
+   "lyDo": "Tên hàng là mảnh mệnh đề cắt rời và thiếu thông tin kết nối mạng hoặc chuyên dùng điện ảnh để chốt 85437090."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8543:ct:14#các bộ giảm nhiễu, dùng cùng các máy ghi",
+   "ketLuan": "SAI",
+   "maDung": "85437090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Bộ giảm nhiễu dùng cùng máy ghi âm không phải máy tách bụi, khử tĩnh điện hay đóng rắn UV cho mạch PCB (85437040) mà thuộc 85437090."
+  }
+ ]
+}

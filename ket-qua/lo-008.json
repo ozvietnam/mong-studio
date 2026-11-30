@@ -1,0 +1,186 @@
+{
+  "lo": "lo-008",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:0511:ct:10#trứng , sẹ và bọc trứng cá, không dùng l",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "05119110   - - - Sẹ và bọc trứng",
+      "thieu": "dạng mặt hàng cụ thể (sẹ và bọc trứng thuộc 05119110 hay trứng cá rời không dùng làm thực phẩm thuộc 05119190)",
+      "lyDo": "Tên hàng gộp chung cả trứng cá, sẹ và bọc trứng cá; mã 05119110 chỉ dành cho sẹ và bọc trứng, còn trứng cá không phải Artemia thuộc 05119190."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:0511:ct:25#trứng tằm",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05119920   - - - Trứng tằm",
+      "thieu": "",
+      "lyDo": "Trứng tằm thuộc nhóm 05.11 và khớp trực tiếp với mã 05119920."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:0511:ct:26#trứng kiến",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05119990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Trứng kiến không thuộc sản phẩm thủy sản (051191) hay các dòng riêng 05119910-05119930 nên thuộc 05119990."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:0511:ct:28#mẩu vụn và phế liệu tương tự, của da và ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "(b) Da hoặc da sống (kể cả da lông), trừ các hàng hoá thuộc nhóm 05.05 và các đầu mẩu và phế liệu tương tự từ da hoặc da sống thô thuộc nhóm 05.11 (Chương 41 hoặc 43);",
+      "thieu": "",
+      "lyDo": "Theo Chú giải 1(b) Chương 5, đầu mẩu và phế liệu từ da hoặc da sống thô thuộc nhóm 05.11 và vào mã 05119990."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:0511:ct:3#phôi động vật, ở dạng đông lạnh để cấy v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05119990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Phôi động vật đông lạnh không phải tinh dịch (05111000/05119910) hay sản phẩm thủy sản nên vào mã 05119990."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:0511:ct:34#bọt biển thiên nhiên có nguồn gốc động v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05119930   - - - Bọt biển thiên nhiên",
+      "thieu": "",
+      "lyDo": "Bọt biển thiên nhiên có nguồn gốc động vật khớp trực tiếp với mã 05119930."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:0602:ct:4#rễ sống của cây",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "06029090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Rễ sống của cây thuộc nhóm 06.02 và không thuộc các dòng chi tiết từ 060210 đến 06029060 nên thuộc 06029090."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:0602:ct:5#cành ghép (mắt ghép hoặc chồi)",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "060210     - Cành giâm và cành ghép không có rễ:",
+      "thieu": "tình trạng rễ (có rễ hay không có rễ) và loài cây (cây phong lan thuộc 06021010, cây cao su thuộc 06021020 hay loại khác thuộc 06021090)",
+      "lyDo": "Tên hàng chỉ là 'cành ghép (mắt ghép hoặc chồi)', không nêu rõ thuộc cây phong lan nên không đủ căn cứ chốt vào mã 06021010."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:0602:ct:5#cành giâm và chồi gốc",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "060210     - Cành giâm và cành ghép không có rễ:",
+      "thieu": "tình trạng rễ (không có rễ thuộc 060210 hay có rễ thuộc 060290) và loài cây (phong lan, cao su hay loại khác)",
+      "lyDo": "Tên hàng 'cành giâm và chồi gốc' chưa nêu rõ đã có rễ hay chưa có rễ và thuộc loài cây nào (phong lan, cao su hay loại khác) để chốt mã 06021090."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:0602:ct:6#hệ sợi nấm gồm đám thể sợi nấm, đã hoặc ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "06029090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hệ sợi nấm thuộc nhóm 06.02, không thuộc các dòng riêng 060210-06029060 nên thuộc 06029090."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:0705:ct:3#rau diếp xoăn rễ củ (cichorium intybus v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07052100   - - Rau diếp xoăn rễ củ (Cichorium intybus var. foliosum)",
+      "thieu": "",
+      "lyDo": "Rau diếp xoăn rễ củ (Cichorium intybus var. foliosum) khớp trực tiếp với mã 07052100."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:0705:ct:4#rau diếp mạ (cichorium endivia var",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07052900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Rau diếp mạ (Cichorium endivia var. latifolia) thuộc rau diếp xoăn 0705.2 và không phải Cichorium intybus var. foliosum (07052100) nên thuộc 07052900."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:0705:ct:5#rau diếp xoăn cũng được biết đến như rau",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07052900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Rau cúc đắng (Cichorium endivia var. crispa) thuộc rau diếp xoăn 0705.2 và không phải 07052100 nên thuộc 07052900."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:0708:ct:2#đậu hà lan (pisum sativum), gồm cả đậu h",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07081000   - Đậu Hà Lan (Pisum sativum)",
+      "thieu": "",
+      "lyDo": "Đậu Hà Lan (Pisum sativum) tươi hoặc ướp lạnh khớp trực tiếp với mã 07081000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:0708:ct:4#đậu tằm (vicia faba var",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07089000   - Các loại rau đậu khác",
+      "thieu": "",
+      "lyDo": "Đậu tằm (Vicia faba) và đậu dạ hương không phải Pisum sativum (070810) hay Vigna/Phaseolus spp. (070820) nên thuộc 07089000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:0708:ct:5#đậu hà lan loại nhỏ (garbanzos)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07089000   - Các loại rau đậu khác",
+      "thieu": "",
+      "lyDo": "Đậu Hà Lan loại nhỏ (garbanzos) không thuộc chi Pisum, Vigna hay Phaseolus nên thuộc 07089000."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:0709:ct:10#quả bí ngô, rau bí, quả bí và quả bầu (c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07099300   - - Quả bí ngô, quả bí và quả bầu (Cucurbita spp.)",
+      "thieu": "",
+      "lyDo": "Quả bí ngô, quả bí và quả bầu (Cucurbita spp.) khớp trực tiếp với mã 07099300."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:0709:ct:12#cây đại hoàng, rau các-đông ăn được, cây",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07099990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Cây đại hoàng, rau các-đông, cây thì là, cây bạch hoa và cây chua me đất thuộc nhóm 07.09 và không có dòng riêng trước 07099990 nên vào 07099990."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:0709:ct:13#củ cải trắng và mướp tây",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "07099910   - - - Ngô ngọt",
+      "thieu": "",
+      "lyDo": "Mã 07099910 dành cho Ngô ngọt, hoàn toàn sai đối với củ cải trắng (thuộc 07099990 hoặc nhóm 07.06) và mướp tây/đậu bắp (07099920 nếu là okra, hoặc 07099990)."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:0709:ct:15#măng tre và giá đỗ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07099990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Măng tre và giá đỗ tươi hoặc ướp lạnh thuộc nhóm 07.09 và vào mã 07099990."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "lo": "lo-023",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8428:ct:52#các máy đảo phôi, lật phôi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84289090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy đảo phôi, lật phôi không thuộc thang máy, băng tải hay các dòng máy cụ thể khác của nhóm 84.28, nên thuộc 84289090."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8431:ct:10#thanh cắt, xích và cần dùng cho máy cắt ",
+      "ketLuan": "SAI",
+      "maDung": "84314990",
+      "trichQuyetDinh": "84314990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Thanh cắt, xích và cần dùng cho máy cắt than (thuộc nhóm 84.30) là bộ phận thuộc phân nhóm 8431.49 (84314990), không phải của xe nâng hàng nhóm 84.27 (84312010)."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8431:ct:13#gầu xúc và cần xúc cho máy xúc, các than",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "843141     - - Gầu xúc, xẻng xúc, gầu ngoạm và gầu kẹp:",
+      "thieu": "",
+      "lyDo": "Cần xúc và thang gầu dùng cho máy xúc không phải gầu xúc/xẻng xúc (thuộc 8431.49 chứ không thuộc 84314190); ngay cả gầu xúc cũng cần rõ có dùng cho nhóm 84.26 (84314110) hay 84.29/84.30 (84314190)."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8431:ct:9#trống dùng cho tời ngang hoặc tời dọc",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "843110     - Của máy thuộc nhóm 84.25:",
+      "thieu": "",
+      "lyDo": "Tời ngang hoặc tời dọc thuộc nhóm 84.25 nên trống dùng cho chúng thuộc phân nhóm 8431.10 (84311013 nếu chạy điện hoặc 84311022 nếu không chạy điện), không thuộc nhóm 84.26 (84314910)."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8432:ct:18#máy gieo hạt, máy trồng cây và máy cấy, ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84323      - Máy gieo hạt, máy trồng cây và máy cấy:",
+      "thieu": "phương thức gieo trồng (trực tiếp không cần xới đất no-till thuộc 84323100 hay loại khác thuộc 84323900)",
+      "lyDo": "Chưa có thông tin máy gieo hạt, trồng cây và cấy có phải loại trực tiếp không cần xới đất (84323100) hay loại khác (84323900)."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8432:ct:20#máy rắc phân bón và máy rải phân hữu cơ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "84324100   - - Máy rải phân hữu cơ",
+      "thieu": "",
+      "lyDo": "Mục hàng gồm cả máy rắc phân bón (84324200) lẫn máy rải phân hữu cơ (84324100), nên chọn một mã 84324200 là thiếu chính xác cho máy rải phân hữu cơ."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8432:ct:24#máy để dọn cỏ, cây bụi, rạ, rễ, v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84328010   - - Dùng trong nông nghiệp hoặc làm vườn",
+      "thieu": "",
+      "lyDo": "Máy dọn cỏ, cây bụi, rạ, rễ dùng trong nông nghiệp hoặc làm vườn thuộc mã 84328010."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8432:ct:26#máy cán, chủ yếu được dùng để cuốn đất",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84328010   - - Dùng trong nông nghiệp hoặc làm vườn",
+      "thieu": "",
+      "lyDo": "Máy cán dùng để cuốn đất trong nông nghiệp hoặc làm vườn thuộc mã 84328010."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8432:ct:27#máy tỉa cây (ví dụ máy tách củ cải đường",
+      "ketLuan": "SAI",
+      "maDung": "84328010",
+      "trichQuyetDinh": "84328010   - - Dùng trong nông nghiệp hoặc làm vườn",
+      "thieu": "",
+      "lyDo": "Máy tỉa cây (tách củ cải đường) dùng trong nông nghiệp thuộc mã 84328010, không phải máy cán cho bãi cỏ hoặc sân thể thao (84328020)."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8432:ct:28#máy để tỉa cành hoặc cuống của cây để cắ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84328010   - - Dùng trong nông nghiệp hoặc làm vườn",
+      "thieu": "",
+      "lyDo": "Máy tỉa cành hoặc cuống cây dùng trong nông nghiệp hoặc làm vườn thuộc mã 84328010."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8433:ct:10#máy phơi cỏ (ví dụ, với dĩa (càng, cào) ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84333000   - Máy dọn cỏ khô khác",
+      "thieu": "",
+      "lyDo": "Máy phơi cỏ (đảo cỏ khô) thuộc phân nhóm máy dọn cỏ khô khác mã 84333000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8433:ct:11#cào cỏ khô, thường có một hàng răng bán ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84333000   - Máy dọn cỏ khô khác",
+      "thieu": "",
+      "lyDo": "Cào cỏ khô thuộc phân nhóm máy dọn cỏ khô khác mã 84333000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8433:ct:12#máy cào cỏ phơi, máy cào luống cỏ thành ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84333000   - Máy dọn cỏ khô khác",
+      "thieu": "",
+      "lyDo": "Máy cào cỏ phơi, cào luống cỏ, cào bó thuộc phân nhóm máy dọn cỏ khô khác mã 84333000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8433:ct:13#máy bó và xe lăn bó, để thu lượm và bó c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84334000   - Máy đóng bó, bánh (kiện) rơm hoặc cỏ khô, kể cả máy nâng (thu dọn) các kiện đã được đóng",
+      "thieu": "",
+      "lyDo": "Máy bó và xe lăn bó thu lượm, bó cỏ khô hoặc rạ khớp trực tiếp mã 84334000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8433:ct:14#máy gặt đập liên hợp, máy này lần lượt g",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335100   - - Máy gặt đập liên hợp",
+      "thieu": "",
+      "lyDo": "Máy gặt đập liên hợp khớp trực tiếp mã 84335100."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8433:ct:15#máy cắt, máy hái, máy thu hoạch và máy b",
+      "ketLuan": "SAI",
+      "maDung": "84335990",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy cắt, máy hái, máy thu hoạch và máy bóc vỏ ngô không phải máy hái bông (cotton - 84335920) mà thuộc mã 84335990."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8433:ct:16#xe tự chất tải có gắn sẵn thiết bị thu h",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Xe tự chất tải có thiết bị thu hoạch cỏ, ngô thuộc phân nhóm máy thu hoạch khác mã 84335990."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8433:ct:17#máy hái bông",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335920   - - - Máy hái bông (cotton)",
+      "thieu": "",
+      "lyDo": "Máy hái bông khớp trực tiếp mã 84335920."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8433:ct:18#máy thu hoạch lanh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy thu hoạch lanh thuộc phân nhóm máy thu hoạch khác mã 84335990."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8433:ct:19#máy thu hoạch nho (được kéo hoặc tự hành",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy thu hoạch nho thuộc phân nhóm máy thu hoạch khác mã 84335990."
+    }
+  ]
+}

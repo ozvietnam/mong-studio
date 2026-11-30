@@ -1,0 +1,186 @@
+{
+ "lo": "lo-036",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8518:ct:6#các micro than",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Micro có dải tần số từ 300 Hz đến 3.400 Hz, với đường kính không quá 10 mm và cao không quá 3 mm, dùng trong viễn thông",
+   "thieu": "dải tần số (300-3.400 Hz), kích thước (đường kính <= 10 mm, cao <= 3 mm) và mục đích dùng trong viễn thông",
+   "lyDo": "Nhóm 8518.10 chia micro theo dải tần số, kích thước và công dụng viễn thông (85181011) hay loại khác (85181019); tên hàng chỉ nêu 'Các micro than' nên chưa đủ căn cứ chọn 85181019."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8519:ct:21#máy hát/máy quay đĩa (record player)",
+   "ketLuan": "SAI",
+   "maDung": "85198920",
+   "trichQuyetDinh": "- - Máy quay đĩa (record players) có hoặc không có loa",
+   "thieu": "",
+   "lyDo": "Mã 85193000 chỉ áp dụng cho đầu quay đĩa (turntable) không có bộ khuếch đại và không có loa; máy hát/máy quay đĩa (record player) có bộ khuếch đại và loa nêu tại chú giải thuộc 85198920."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8519:ct:22#thiết bị ghi âm phim chiếu bóng mà nó gh",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - - Loại dùng cho điện ảnh hoặc phát thanh",
+   "thieu": "",
+   "lyDo": "Thiết bị ghi âm phim chiếu bóng dùng phương pháp quang điện là thiết bị công nghệ quang học dùng cho điện ảnh, thuộc 85198191."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8522:ct:10#kim đầu đọc có hoặc không gắn xaphia và ",
+   "ketLuan": "SAI",
+   "maDung": "85229099",
+   "trichQuyetDinh": "- Cụm đầu đọc - ghi",
+   "thieu": "",
+   "lyDo": "Kim đầu đọc là bộ phận rời, không phải cụm đầu đọc - ghi (pick-up cartridges, 85221000) và không thuộc các dòng chi tiết khác của 8522.90, nên vào 85229099."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8522:ct:11#thiết bị tạo rãnh",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Thiết bị tạo rãnh dùng cho máy thu/ghi đĩa thuộc bộ phận khác của nhóm 85.22 nên vào 85229099."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8522:ct:12#đồ nội thất có thiết kế và cấu trúc đặc ",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Bộ phận và phụ kiện khác của thiết bị ghi hoặc tái tạo âm thanh dùng trong điện ảnh",
+   "thieu": "",
+   "lyDo": "Đồ nội thất thiết kế đặc biệt cho thiết bị ghi/tái tạo âm thanh nói chung chưa rõ dùng cho điện ảnh (85229091), phân nhóm 8519.81/85.21 (85229093) hay loại khác (85229099), nên gán 85229091 là sai."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8522:ct:14#các mũi kim từ",
+   "ketLuan": "SAI",
+   "maDung": "85229093",
+   "trichQuyetDinh": "- - - Bộ phận và phụ kiện khác của hàng hóa thuộc phân nhóm 8519.81 hoặc nhóm 85.21",
+   "thieu": "",
+   "lyDo": "Theo chú giải, các mũi kim từ là phụ trợ chuyên dụng cho thiết bị thu/tái tạo âm thanh bằng từ tính (thuộc phân nhóm 8519.81), nên phải vào 85229093 thay vì 85229099."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8522:ct:14#mặt chia mức chỉ vị trí đạt được trong v",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Bộ phận và phụ kiện khác của hàng hóa thuộc phân nhóm 8519.81 hoặc nhóm 85.21",
+   "thieu": "",
+   "lyDo": "Mặt chia mức chỉ vị trí đọc dùng cho thiết bị thu/tái tạo âm thanh bằng từ tính (phân nhóm 8519.81) thuộc 85229093."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8522:ct:15#thiết bị chân không để giữ băng từ tiếp ",
+   "ketLuan": "SAI",
+   "maDung": "85229093",
+   "trichQuyetDinh": "- - - Bộ phận và phụ kiện khác của hàng hóa thuộc phân nhóm 8519.81 hoặc nhóm 85.21",
+   "thieu": "",
+   "lyDo": "Theo chú giải, đây là bộ phận của thiết bị ghi và tái tạo hình ảnh (nhóm 85.21), nên thuộc 85229093 chứ không phải thiết bị âm thanh dùng trong điện ảnh (85229091)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8522:ct:15#thiết bị cuộn băng…",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Bộ phận và phụ kiện khác của hàng hóa thuộc phân nhóm 8519.81 hoặc nhóm 85.21",
+   "thieu": "",
+   "lyDo": "Thiết bị cuộn băng nêu tại chú giải là bộ phận phụ trợ của thiết bị ghi và tái tạo hình ảnh (nhóm 85.21), thuộc 85229093."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8522:ct:4#hệ thống đọc quang học bằng tia lade",
+   "ketLuan": "SAI",
+   "maDung": "85229093",
+   "trichQuyetDinh": "- - - Bộ phận và phụ kiện khác của hàng hóa thuộc phân nhóm 8519.81 hoặc nhóm 85.21",
+   "thieu": "",
+   "lyDo": "Hệ thống đọc quang học bằng tia laser (dùng cho thiết bị đọc quang học thuộc 8519.81 hoặc 85.21) không phải cụm đầu đọc - ghi đĩa hát (pick-up cartridges, 85221000) mà thuộc 85229093."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8522:ct:5#đầu đọc âm thanh bằng từ (đầu từ) được d",
+   "ketLuan": "SAI",
+   "maDung": "85229050",
+   "trichQuyetDinh": "- - Đầu đọc hình hoặc âm thanh, kiểu từ tính; đầu và thanh xoá từ",
+   "thieu": "",
+   "lyDo": "Đầu đọc âm thanh bằng từ được định danh trực tiếp ở mã 85229050 (- - Đầu đọc hình hoặc âm thanh, kiểu từ tính; đầu và thanh xoá từ), không phải 85221000."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8522:ct:7#đầu đọc âm thanh quang điện",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- Cụm đầu đọc - ghi",
+   "thieu": "",
+   "lyDo": "Đầu đọc âm thanh quang điện không phải cụm đầu đọc - ghi (pick-up cartridges, 85221000) mà thuộc phân nhóm 8522.90 (tùy dùng trong điện ảnh thuộc 85229091, phân nhóm 8519.81 thuộc 85229093 hay loại khác thuộc 85229099)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8522:ct:8#thiết bị để cuộn băng hoặc để nhả băng",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Cơ cấu ghi hoặc đọc băng video hoặc audio và đĩa compact",
+   "thieu": "",
+   "lyDo": "Thiết bị chỉ dùng để cuộn hoặc nhả băng (gồm 2 giá đỡ trục và truyền động quay) không phải cơ cấu ghi hoặc đọc băng (85229040), mà thuộc bộ phận khác ở 8522.90 (85229091, 85229093 hoặc 85229099 tùy thiết bị chính)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8522:ct:9#cần máy đĩa hát, mâm đỡ mặt quay đĩa hát",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Cần máy đĩa hát và mâm đỡ mặt quay đĩa hát là bộ phận của máy quay đĩa (không thuộc điện ảnh, 8519.81 hay 85.21) nên vào 85229099."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8525:ct:10#hoặc",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Camera truyền hình, camera kỹ thuật số và camera ghi hình ảnh:",
+   "thieu": "tên mặt hàng cụ thể và thông số camera (tốc độ cao, chịu bức xạ, nhìn ban đêm hay loại thường)",
+   "lyDo": "Mục hàng chỉ là từ nối 'hoặc' tách rời khỏi câu chú giải, hoàn toàn không đủ thông tin để định danh mặt hàng hay chọn 85258920."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8526:ct:12#các máy thu phát ra đa",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Ra đa, loại dùng trên mặt đất, hoặc trang bị trên máy bay dân dụng, hoặc chỉ dùng cho tàu thuyền đi biển",
+   "thieu": "nơi lắp đặt/mục đích sử dụng (dùng trên mặt đất, máy bay dân dụng, tàu thuyền đi biển thuộc 85261010 hay dùng cho bóng thám không/mục đích khác thuộc 85261090)",
+   "lyDo": "Chú giải nêu máy thu phát ra đa dùng cả trên máy bay và trong bóng thám không, trong khi 8526.10 tách 85261010 (mặt đất, máy bay dân dụng, tàu biển) và 85261090 (loại khác) nên chưa đủ dữ kiện chọn 85261090."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8526:ct:14#các thiết bị radio để kích nổ mìn hoặc đ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị điều khiển từ xa bằng sóng vô tuyến",
+   "thieu": "",
+   "lyDo": "Thiết bị radio để kích nổ mìn hoặc điều khiển máy móc từ xa thuộc đúng 85269200."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8526:ct:6#rađa khí tượng dò tìm các đám mây hình t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Ra đa, loại dùng trên mặt đất, hoặc trang bị trên máy bay dân dụng, hoặc chỉ dùng cho tàu thuyền đi biển",
+   "thieu": "",
+   "lyDo": "Ra đa khí tượng đặt trên mặt đất (hoặc máy bay dân dụng/tàu biển) dùng theo dõi bão và bóng bay khí tượng thuộc 85261010."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8527:ct:6#radio catset bỏ túi (xem chú giải phân n",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Radio cát sét loại bỏ túi",
+   "thieu": "",
+   "lyDo": "Radio cassette bỏ túi khớp đúng dòng 85271200."
+  }
+ ]
+}

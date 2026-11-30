@@ -1,0 +1,186 @@
+{
+  "lo": "lo-026",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8442:ct:24#ống in được chạm khắc hoặc khắc axit",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84425000   - Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)",
+      "thieu": "",
+      "lyDo": "Ống in được chạm khắc hoặc khắc axit khớp trực tiếp mã 84425000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8442:ct:27#đá in litô nhẵn hoặc nổi hạt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84425000   - Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)",
+      "thieu": "",
+      "lyDo": "Đá in litô đã được làm nhẵn hoặc nổi vân hạt khớp trực tiếp mã 84425000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8442:ct:30#bản gốc bằng nhựa hoặc kim loại để dùng ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84425000   - Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)",
+      "thieu": "",
+      "lyDo": "Bản gốc bằng nhựa hoặc kim loại dùng cho máy in offset thuộc mã 84425000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8443:ct:23#máy in dọc, trước khi dệt, in một mẫu vẽ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84431900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy in dọc in mẫu lên tấm sợi dọc (sử dụng bộ phận in nhóm 84.42, không phải in offset/letterpress/flexo/ống đồng) thuộc 84431900."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8443:ct:54#bộ phận cấp giấy tự động, được sử dụng c",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "84439930   - - - Bộ phận cung cấp giấy; bộ phận sắp xếp giấy",
+      "thieu": "",
+      "lyDo": "Bộ phận cấp giấy tự động cho máy in từng tờ thuộc 84439100 (nếu dùng cho máy in 8443.1) hoặc 84439930 (nếu dùng cho máy in 8443.3), không thuộc 84439990."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8443:ct:60#máy mạ đồng dùng trong công nghiệp in",
+      "ketLuan": "SAI",
+      "maDung": "84439100",
+      "trichQuyetDinh": "84439100   - - Bộ phận và phụ kiện của máy in sử dụng các bộ phận in như khuôn in (bát chữ), ống in và các bộ phận in khác của nhóm 84.42",
+      "thieu": "",
+      "lyDo": "Máy mạ đồng dùng cho tờ giấy sau khi in là thiết bị phụ trợ/phụ kiện của máy in thuộc mã 84439100, không phải bản thân máy in 84431900."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8445:ct:22#hộp kéo sợi, chải sợi, v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84451300   - - Máy ghép cúi hoặc máy sợi thô",
+      "thieu": "",
+      "lyDo": "Hộp kéo sợi, chải sợi kéo cúi và ghép cúi thuộc phân nhóm máy ghép cúi hoặc máy sợi thô mã 84451300."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8445:ct:23#máy chải kỹ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84451200   - - Máy chải kỹ",
+      "thieu": "",
+      "lyDo": "Máy chải kỹ khớp trực tiếp mã 84451200."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8448:ct:16#thiết bị con thoi quay",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84484990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Thiết bị con thoi quay của máy dệt thuộc phân nhóm phụ kiện máy dệt khác mã 84484990."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8448:ct:20#bộ phận thay đổi ống cuộn chỉ tự động ch",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84484990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Bộ phận thay ống cuộn chỉ tự động cho máy dệt không phải lược/go/khung go hay thoi, nên thuộc 84484990."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8448:ct:22#bộ bảo vệ sợi dọc của máy mắc sợi dọc, m",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "84483900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy mắc sợi dọc và máy hồ sợi dọc thuộc nhóm 84.45 nên bộ bảo vệ sợi dọc dùng cho chúng thuộc 84483900 (hoặc máy phụ trợ 844819), chỉ loại dùng cho máy dệt kim (84.47) mới thuộc 84485900."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8448:ct:24#màn và thiết bị đập (cánh đập) của thiết",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "84483200   - - Của máy chuẩn bị xơ sợi dệt, trừ kim chải",
+      "thieu": "",
+      "lyDo": "Màn và cánh đập của thiết bị mở, thiết bị đập (máy chuẩn bị xơ sợi dệt nhóm 84.45) thuộc mã 84483200 (còn của máy khâu cơ khí thuộc 84.52), không thuộc bộ phận máy nhóm 84.47 (84485900)."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8448:ct:32#giá dùng để giữ cuộn sợi trong khi mắc s",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "844819     - - Loại khác:",
+      "thieu": "nguồn năng lượng vận hành (hoạt động bằng điện thuộc 84481910 hay không hoạt động bằng điện thuộc 84481920)",
+      "lyDo": "Chưa rõ giá giữ cuộn sợi khi mắc sợi dọc là loại hoạt động bằng điện (84481910) hay không hoạt động bằng điện (84481920)."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8448:ct:33#con suốt và bánh đà con suốt của khung x",
+      "ketLuan": "SAI",
+      "maDung": "84483300",
+      "trichQuyetDinh": "84483300   - - Cọc sợi, gàng, nồi và khuyên",
+      "thieu": "",
+      "lyDo": "Con suốt và bánh đà con suốt của khung xe sợi là bộ phận của máy thuộc nhóm 84.45, khớp mã 84483300, không thuộc bộ phận máy nhóm 84.44 (84482000)."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8448:ct:35#bàn chải của máy chải kỹ",
+      "ketLuan": "SAI",
+      "maDung": "84483200",
+      "trichQuyetDinh": "84483200   - - Của máy chuẩn bị xơ sợi dệt, trừ kim chải",
+      "thieu": "",
+      "lyDo": "Bàn chải của máy chải kỹ là bộ phận của máy chuẩn bị xơ sợi dệt nhưng không phải kim chải (84483100), nên thuộc 84483200."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8448:ct:40#trục sợi dọc, mà từ trục đó các sợi dọc ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84484990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Trục sợi dọc dùng trong khi dệt thuộc phân nhóm bộ phận máy dệt khác mã 84484990."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8448:ct:41#lược dệt (kể cả bàn chải kỹ to có thể đi",
+      "ketLuan": "SAI",
+      "maDung": "84484200",
+      "trichQuyetDinh": "84484200   - - Lược dệt, go và khung go",
+      "thieu": "",
+      "lyDo": "Lược dệt khớp trực tiếp mã 84484200 - Lược dệt, go và khung go, không thuộc 84481920."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8448:ct:42#khung mà trong đó go của máy dệt được gắ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84484200   - - Lược dệt, go và khung go",
+      "thieu": "",
+      "lyDo": "Khung để gắn go của máy dệt (khung go) khớp trực tiếp mã 84484200."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8448:ct:48#móc jacquard",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84484990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Móc Jacquard là bộ phận của máy phụ trợ cho máy dệt, thuộc mã 84484990."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8448:ct:50#bộ phận trượt, bàn chải, thanh trượt, v",
+      "ketLuan": "SAI",
+      "maDung": "84485900",
+      "trichQuyetDinh": "84485900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy sản xuất tuyn, máy ren và máy thêu thuộc nhóm 84.47, nên bộ phận của chúng thuộc mã 84485900, không phải bộ phận của máy nhóm 84.44 (84482000)."
+    }
+  ]
+}

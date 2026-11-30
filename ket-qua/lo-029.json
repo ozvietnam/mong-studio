@@ -1,0 +1,186 @@
+{
+  "lo": "lo-029",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8454:ct:17#máy đúc liên tục",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Lò thổi, nồi rót, khuôn đúc thỏi và máy đúc, dùng trong luyện kim hoặc đúc kim loại",
+      "thieu": "",
+      "lyDo": "Máy đúc liên tục dùng trong luyện kim hoặc đúc kim loại thuộc 84543000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8455:ct:16#mannesmann hoặc máy tương tự dùng để tạo",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy cán ống",
+      "thieu": "",
+      "lyDo": "Máy cán Mannesmann tạo lỗ trên thanh kim loại thành ống nhám là máy cán ống thuộc 84551000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8455:ct:19#máy cán kiểu tỏa tròn dùng để cán thành ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy cán ống",
+      "thieu": "",
+      "lyDo": "Máy cán kiểu tỏa tròn dùng để cán thành các ống thép đúc thuộc 84551000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8456:ct:30#máy mài, cắt ba via các loại bánh răng k",
+      "ketLuan": "SAI",
+      "maDung": "84569090",
+      "trichQuyetDinh": "845690     - Loại khác:",
+      "thieu": "",
+      "lyDo": "Máy gia công bằng sự phân hủy anot (cực dương) là quy trình điện hóa thuộc 84569090, không phải phương pháp phóng điện (84563000)."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8460:ct:14#máy mài khôn và mài rà dùng để tạo ra bề",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy mài khôn hoặc máy mài rà",
+      "thieu": "",
+      "lyDo": "Máy mài khôn và mài rà thuộc đúng phân nhóm 84604000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8460:ct:3#đĩa đánh bóng làm từ cacbít kim loại, th",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "8460       Máy công cụ dùng để mài bavia, mài sắc, mài nhẵn, mài khôn, mài rà, đánh bóng hoặc bằng cách khác để gia công hoàn thiện kim loại hoặc gốm kim loại bằng các loại đá mài, vật liệu mài hoặc các chất đánh bóng, trừ các loại máy cắt răng, mài răng hoặc gia công hoàn thiện bánh răng thuộc nhóm 84.61",
+      "thieu": "",
+      "lyDo": "Đĩa đánh bóng bằng cacbít kim loại, thép, gỗ, nỉ, dệt hoặc da không phải là máy công cụ của nhóm 84.60 (mà là đĩa/dụng cụ gắn lên máy, thuộc các nhóm ngoài lô tùy vật liệu)."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8461:ct:29#máy chạm khắc, trừ những loại được xếp v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "846190     - Loại khác:",
+      "thieu": "",
+      "lyDo": "Máy chạm khắc kim loại/gốm kim loại (trừ loại thuộc nhóm 84.59 hoặc 84.60) thuộc 84619090."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8461:ct:9#máy chuốt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Máy chuốt",
+      "thieu": "",
+      "lyDo": "Máy chuốt gia công kim loại thuộc đúng mã 84613000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8465:ct:17#máy lắp ráp",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy uốn hoặc máy lắp ráp",
+      "thieu": "",
+      "lyDo": "Máy lắp ráp dùng gia công gỗ hoặc vật liệu cứng tương tự thuộc 84659400."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8465:ct:23#máy đục mộng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy khoan hoặc đục mộng:",
+      "thieu": "",
+      "lyDo": "Máy đục mộng thuộc phân nhóm máy khoan hoặc đục mộng (loại khác, không phải máy khoan mạch in) ở 84659590."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8465:ct:24#máy xẻ, dập nổi, chia nhỏ, xén và cắt mỏ",
+      "ketLuan": "SAI",
+      "maDung": "84659600",
+      "trichQuyetDinh": "- - Máy xẻ, lạng hoặc máy bóc tách",
+      "thieu": "",
+      "lyDo": "Máy xẻ, chia nhỏ, xén và cắt mỏng thuộc phân nhóm 84659600, không phải máy thực hiện nhiều nguyên công không cần thay dụng cụ (84651000)."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8465:ct:34#máy móc bóc vỏ gỗ (máy tróc vỏ gỗ, v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy xẻ, lạng hoặc máy bóc tách",
+      "thieu": "",
+      "lyDo": "Máy bóc vỏ gỗ (trừ loại phun tia nước nhóm 84.24 và trống bóc vỏ nhóm 84.79) thuộc 84659600."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8465:ct:35#máy khoan mắt gỗ để chế biến gỗ (ví dụ, ",
+      "ketLuan": "SAI",
+      "maDung": "84659590",
+      "trichQuyetDinh": "- - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy khoan mắt gỗ để chế biến gỗ không phải máy khoan sản xuất tấm mạch in (84659510) mà thuộc 84659590."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8465:ct:44#máy dùng để đục mộng hoặc khoan các tà v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy khoan hoặc đục mộng:",
+      "thieu": "",
+      "lyDo": "Máy đục mộng hoặc khoan tà vẹt đường sắt thuộc 84659590."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8465:ct:50#máy dùng để gia công cây liễu gai, mây",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy xẻ, lạng hoặc máy bóc tách",
+      "thieu": "",
+      "lyDo": "Máy bóc vỏ, chẻ, gia công cây liễu gai, mây thuộc phân nhóm 84659600."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8465:ct:6#máy cưa các loại",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Máy cưa:",
+      "thieu": "",
+      "lyDo": "Máy cưa các loại gia công gỗ (trừ loại khắc vạch mạch in) thuộc 84659190."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8466:ct:11#phụ kiện gắn thêm để cắt rãnh, để tiện c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Đầu chia độ và những bộ phận phụ trợ chuyên dùng khác dùng cho máy",
+      "thieu": "",
+      "lyDo": "Phụ kiện gắn thêm để cắt rãnh, tiện cầu là bộ phận phụ trợ chuyên dùng cho máy công cụ thuộc 84663000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8466:ct:13#dụng cụ gắn thêm để hoàn thiện bề mặt dù",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Đầu chia độ và những bộ phận phụ trợ chuyên dùng khác dùng cho máy",
+      "thieu": "",
+      "lyDo": "Dụng cụ gắn thêm để hoàn thiện bề mặt là bộ phận phụ trợ chuyên dùng cho máy công cụ thuộc 84663000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8467:ct:12#bào, dưỡng, bàn máp và các thiết bị tươn",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện",
+      "thieu": "nguồn động lực (hoạt động bằng khí nén, có động cơ điện gắn liền hay động cơ khác)",
+      "lyDo": "Chưa nêu nguồn động lực của bào, dưỡng cầm tay nên không thể phân biệt giữa 8467.1 (khí nén), 8467.2 (điện) và 8467.8 (loại khác)."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8467:ct:19#máy đầm nền, dụng cụ tháo lõi của các má",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "Dụng cụ cầm tay, hoạt động bằng khí nén, thủy lực hoặc có gắn động cơ dùng điện hoặc không dùng điện",
+      "thieu": "nguồn động lực (khí nén, động cơ điện gắn liền hay thủy lực/không dùng điện)",
+      "lyDo": "Chưa có thông tin về nguồn động lực của máy đầm nền, dụng cụ tháo lõi và rung khuôn đúc nên chưa chọn được phân nhóm cấp 6 số."
+    }
+  ]
+}

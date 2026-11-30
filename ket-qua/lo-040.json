@@ -1,0 +1,186 @@
+{
+ "lo": "lo-040",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8716:ct:52#xe giao hàng các kiểu",
+   "ketLuan": "SAI",
+   "maDung": "87168090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe giao hàng các kiểu (loại xe ngựa/xe không động cơ) không phải xe đẩy hàng bằng tay dùng trong nhà máy hoặc phân xưởng (87168010) mà thuộc 87168090."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8716:ct:52#xe mui cứng tháo rời",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe mui cứng tháo rời thuộc phân nhóm 8716.80, dòng Loại khác 87168090."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8716:ct:53#xe đẩy hàng các loại, bao gồm cả xe có t",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Xe kéo và xe đẩy, xe kéo, xe đẩy bằng tay để chở hàng và các loại xe tương tự được vận hành bằng tay sử dụng trong các nhà máy hoặc phân xưởng, trừ xe cút kít",
+   "thieu": "cơ cấu kéo/đẩy và nơi sử dụng (vận hành bằng tay trong nhà máy hoặc phân xưởng thuộc 8716.80.10 hay loại khác thuộc 8716.80.90)",
+   "lyDo": "Mô tả chưa nêu rõ xe đẩy hàng có thùng lật này vận hành bằng tay trong nhà máy/phân xưởng (87168010) hay là xe kéo/đẩy dùng ở nơi khác (87168090)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8716:ct:54#xe trượt",
+   "ketLuan": "SAI",
+   "maDung": "87168090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe trượt không phải xe đẩy hàng bằng tay dùng trong nhà máy/phân xưởng (87168010) mà thuộc mã 87168090."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8716:ct:72#các thiết bị móc nối",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dùng cho xe rơ-moóc và sơ mi rơ-moóc:",
+   "thieu": "loại rơ-moóc sử dụng thiết bị móc nối (dùng cho hàng hóa thuộc 8716.20 vào mã 8716.90.13 hay loại rơ-moóc khác vào mã 8716.90.19)",
+   "lyDo": "Chưa rõ thiết bị móc nối dùng cho rơ-moóc tự bốc dỡ nông nghiệp thuộc 8716.20 (87169013) hay cho rơ-moóc khác (87169019)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8716:ct:9#rơmoóc loại nhà lưu động (rơmoóc du lịch",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Rơ-moóc và sơ mi rơ-moóc loại nhà lưu động, dùng làm nhà ở hoặc cắm trại",
+   "thieu": "",
+   "lyDo": "Rơ-moóc nhà lưu động dùng làm nhà ở hoặc cắm trại khớp đúng mã 87161000."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9001:ct:17#gương được tạo thành bởi nhiều bộ phận q",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Sử dụng cho máy ảnh hoặc máy quay phim hoặc máy chiếu",
+   "thieu": "thiết bị sử dụng gương quang học (dùng cho máy ảnh, máy quay phim, máy chiếu thuộc 9001.90.10 hay kính thiên văn, kính hiển vi, y tế thuộc 9001.90.90)",
+   "lyDo": "Chú giải [nhom:9001:ct:17] nêu gương dùng cho cả thiết bị chiếu (90019010) lẫn kính viễn vọng, kính hiển vi, y tế (90019090) nên chưa đủ dữ kiện chọn một mã."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9001:ct:18#các bộ lọc màu (ví dụ, cho máy ảnh)",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Sử dụng cho máy ảnh hoặc máy quay phim hoặc máy chiếu",
+   "thieu": "thiết bị sử dụng cụ thể của bộ lọc màu (cho máy ảnh/máy quay phim/máy chiếu thuộc 9001.90.10 hay dụng cụ khác thuộc 9001.90.90)",
+   "lyDo": "\"Ví dụ, cho máy ảnh\" chỉ là ví dụ minh họa, chưa khẳng định bộ lọc màu chỉ dùng cho máy ảnh/quay phim/chiếu (90019010) hay mục đích khác (90019090)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9001:ct:19#các thành phần phân cực (dùng cho kính h",
+   "ketLuan": "SAI",
+   "maDung": "90019090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Các thành phần phân cực dùng cho kính hiển vi hoặc dụng cụ khoa học khác là bộ phận quang học chưa lắp ráp thuộc 90019090, không phải vật liệu phân cực dạng tấm và lá (90012000)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9001:ct:19#kính dùng để xem phim điện ảnh không gia",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- Vật liệu phân cực dạng tấm và lá",
+   "thieu": "",
+   "lyDo": "Không thuộc vật liệu phân cực dạng tấm và lá (90012000); nếu là thành phần phân cực chưa lắp ráp thuộc 90019090, còn kính xem phim 3D hoàn chỉnh thuộc nhóm 90.04."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9002:ct:4#các bộ lọc phân cực cho kính hiển vi hay",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Bộ lọc phân cực đã lắp ráp dùng cho kính hiển vi hoặc phân cực kế thuộc 9002.20, không dùng cho máy ảnh hay máy chiếu nên vào 90022090."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9002:ct:9#các thấu kính có khung được xác định rõ ",
+   "ketLuan": "SAI",
+   "maDung": "90029090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Thấu kính có khung là phụ kiện của bàn quang học không phải vật kính (9002.1) mà thuộc nhóm bộ phận quang học đã lắp ráp khác 90029090."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9005:ct:6#kính viễn vọng phản xạ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dụng cụ thiên văn, trừ dụng cụ thiên văn vô tuyến",
+   "thieu": "",
+   "lyDo": "Theo chú giải [nhom:9005:ct:6], kính viễn vọng phản xạ dùng chủ yếu trong thiên văn nên thuộc 90058010."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9006:ct:12#các máy chụp ảnh toàn cảnh, dùng để chụp",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy ảnh loại khác:",
+   "thieu": "khổ phim sử dụng (35 mm thuộc 9006.53, dưới 35 mm thuộc 9006.59.1 hay tấm kẽm/phim cỡ khác thuộc 9006.59.90) và cấu tạo SLR hay không",
+   "lyDo": "Thiếu thông số khổ phim và kiểu ngắm qua thấu kính (SLR) nên không thể xác định giữa phân nhóm 9006.53 và 9006.59."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9006:ct:18#các máy ảnh có hộp không thấm nước để ch",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy ảnh được thiết kế đặc biệt để dùng dưới nước, để thám không (aerial survey) hoặc dùng trong y tế hoặc trong phẫu thuật nội tạng; máy ảnh đối chiếu dùng cho ngành pháp y hoặc khoa học hình sự",
+   "thieu": "",
+   "lyDo": "Máy ảnh thiết kế dùng dưới nước khớp trực tiếp với mã 90063000."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9006:ct:22#các máy ảnh đối chiếu dùng trong mục đíc",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy ảnh được thiết kế đặc biệt để dùng dưới nước, để thám không (aerial survey) hoặc dùng trong y tế hoặc trong phẫu thuật nội tạng; máy ảnh đối chiếu dùng cho ngành pháp y hoặc khoa học hình sự",
+   "thieu": "",
+   "lyDo": "Máy ảnh đối chiếu dùng trong pháp y hoặc tội phạm khớp đúng mã 90063000."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9006:ct:39#đèn flash máy ảnh dạng rời",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị đèn chớp và đèn flash máy ảnh:",
+   "thieu": "nguyên lý phát sáng (loại dùng đèn phóng điện \"điện tử\" thuộc 9006.61.00 hay bóng đốt/loại khác thuộc 9006.69.00)",
+   "lyDo": "Tên hàng chỉ nêu đèn flash máy ảnh dạng rời, chưa rõ có dùng đèn phóng điện (\"điện tử\") thuộc 90066100 hay loại khác thuộc 90066900."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9006:ct:44#các đèn hộp - chớp",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn hộp - chớp (flashcubes) không phải loại đèn phóng điện điện tử nên thuộc 90066900."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9006:ct:46#đèn chiếu để chụp ảnh chạy bằng pin",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn chiếu chụp ảnh chạy bằng pin thuộc thiết bị đèn chớp/flash loại khác 90066900."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9010:ct:13#máy tráng phim tự động hoặc không",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy và thiết bị sử dụng cho việc tráng tự động phim hoặc giấy ảnh (kể cả điện ảnh) dạng cuộn hoặc dùng cho việc phơi sáng tự động các phim đã tráng lên các cuộn giấy ảnh",
+   "thieu": "máy hoạt động tự động cho phim dạng cuộn (9010.10.00) hay không tự động (9010.50.90)",
+   "lyDo": "Mô tả gộp cả loại tự động (90101000) và không tự động (90105090), lại không nêu rõ có dùng cho phim dạng cuộn hay không."
+  }
+ ]
+}

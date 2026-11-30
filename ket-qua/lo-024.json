@@ -1,0 +1,186 @@
+{
+  "lo": "lo-024",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8433:ct:20#máy để thu hoạch rau (dùng cho các loại ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy thu hoạch rau (đỗ, cà chua...) không thuộc các dòng riêng dưới 8433.5, nên thuộc 84335990."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8433:ct:21#máy đào khoai tây (kiểu lưỡi cày, cuốc d",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335300   - - Máy thu hoạch sản phẩm củ hoặc rễ",
+      "thieu": "",
+      "lyDo": "Máy đào khoai tây là máy thu hoạch sản phẩm củ hoặc rễ, thuộc mã 84335300."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8433:ct:23#máy thu hoạch thức ăn cho gia súc",
+      "ketLuan": "SAI",
+      "maDung": "84335990",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy thu hoạch thức ăn cho gia súc không phải máy hái bông (cotton - 84335920) mà thuộc mã 84335990."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8433:ct:24#máy lay và rung cây",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy lay và rung cây dùng thu hoạch thuộc phân nhóm máy thu hoạch khác mã 84335990."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8433:ct:27#máy tách vỏ ra khỏi bắp ngô",
+      "ketLuan": "SAI",
+      "maDung": "84335990",
+      "trichQuyetDinh": "84335990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy tách vỏ ra khỏi bắp ngô là máy thu hoạch/bóc vỏ (không phải máy đập hạt 84335200), thuộc mã 84335990."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8433:ct:27#máy đập ngô",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84335200   - - Máy đập khác",
+      "thieu": "",
+      "lyDo": "Máy đập ngô (không phải máy gặt đập liên hợp) thuộc phân nhóm máy đập khác mã 84335200."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8433:ct:8#máy cắt (kể cả những máy cắt cỏ chạy bằn",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84332000   - Máy cắt cỏ khác, kể cả các thanh cắt lắp vào máy kéo",
+      "thieu": "",
+      "lyDo": "Máy cắt dùng để cắt cỏ khô (không phải máy cắt cỏ cho bãi cỏ/công viên/sân thể thao) thuộc mã 84332000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8434:ct:20#máy làm bơ liên hợp",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84342000   - Máy chế biến sữa",
+      "thieu": "",
+      "lyDo": "Máy làm bơ liên hợp là máy chế biến sữa thuộc mã 84342000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8434:ct:25#máy ép pho mát (ví dụ loại cơ khí, khí n",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84342000   - Máy chế biến sữa",
+      "thieu": "",
+      "lyDo": "Máy ép pho mát thuộc phân nhóm máy chế biến sữa mã 84342000."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8438:ct:102#máy gọt hoa quả thuộc họ cam quýt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84386000   - Máy chế biến hoa quả, quả hạch hoặc rau",
+      "thieu": "",
+      "lyDo": "Máy gọt hoa quả họ cam quýt thuộc mã 84386000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8438:ct:103#dụng cụ bóc vỏ hóa học",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84386000   - Máy chế biến hoa quả, quả hạch hoặc rau",
+      "thieu": "",
+      "lyDo": "Thiết bị bóc vỏ hoa quả hoặc rau bằng hóa chất thuộc mã 84386000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8438:ct:11#máy trộn bột nhào hoặc bột bánh ngọt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy trộn bột nhào hoặc bột bánh ngọt là máy làm bánh thuộc mã 84381000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8438:ct:126#máy bóc vỏ hạt cà phê (kiểu trục, đĩa ho",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "8438801    - - Máy xát vỏ cà phê:",
+      "thieu": "nguồn dẫn động (hoạt động bằng điện thuộc 84388011 hay không hoạt động bằng điện thuộc 84388012)",
+      "lyDo": "Tên hàng chưa nêu máy bóc vỏ hạt cà phê hoạt động bằng điện (84388011) hay không hoạt động bằng điện (84388012)."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8438:ct:127#máy chiết xuất, loại có con lăn có đinh ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "8438809    - - Loại khác:",
+      "thieu": "",
+      "lyDo": "Máy chiết xuất tinh dầu từ cam thuộc phân nhóm 8438.80 (84388091 nếu hoạt động bằng điện hoặc 84388092 nếu không bằng điện), không thuộc máy chế biến hoa quả/quả hạch/rau 84386000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8438:ct:14#máy cắt lát bánh mì, bánh ngọt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy cắt lát bánh mì, bánh ngọt thuộc nhóm máy làm bánh mã 84381000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8438:ct:16#máy cắt, tạo hình, cưa hoặc làm đầy bánh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy cắt, tạo hình, cưa hoặc làm đầy bánh bích quy, bánh ngọt thuộc mã 84381000."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8438:ct:17#máy cán bánh để định số lượng nhất định ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy cán chia bột bánh nhào thuộc phân nhóm máy làm bánh mã 84381000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8438:ct:23#máy trộn để chế biến bột mì macaroni dạn",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy trộn chế biến bột mì macaroni dạng nhão thuộc mã 84381000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8438:ct:25#máy ép đùn liên tục mì macaroni, spaghet",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy ép đùn liên tục mì macaroni, spaghetti thuộc mã 84381000."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8438:ct:27#máy xoắn mì macaroni, mì sợi, v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84381000   - Máy làm bánh và máy để sản xuất mỳ macaroni, spaghetti hoặc các sản phẩm tương tự",
+      "thieu": "",
+      "lyDo": "Máy xoắn mì macaroni, mì sợi thuộc phân nhóm 84381000."
+    }
+  ]
+}

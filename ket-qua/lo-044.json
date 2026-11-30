@@ -1,0 +1,186 @@
+{
+ "lo": "lo-044",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9018:ct:39#panh - xơ (thanh quản, niệu đạo, thực qu",
+   "ketLuan": "SAI",
+   "maDung": "90189090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Panh - xơ (thanh quản, niệu đạo, thực quản, tử cung) không phải thiết bị tia cực tím hoặc tia hồng ngoại (90182000) mà thuộc 90189090."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9018:ct:43#ghim bấm dùng trong phẫu thuật để đóng k",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Ghim bấm phẫu thuật đóng kín vết mổ thuộc thiết bị và dụng cụ y tế khác 90189090."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9018:ct:47#dụng cụ đo tỷ lệ trao đổi hô hấp (để xác",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo tỷ lệ trao đổi hô hấp dùng thăm dò chức năng sinh lý thuộc 9018.1, không thuộc các mục 9018.11–9018.14 nên vào 90181900."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9018:ct:48#máy đo áp lực động mạch, huyết áp kế và ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy đo áp lực động mạch, huyết áp kế và dao động kế kiểm tra thông số sinh lý thuộc 90181900."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9018:ct:49#phế dung kế (để xác định dung lượng của ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Phế dung kế thăm dò chức năng hô hấp thuộc phân nhóm 90181900."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9018:ct:51#thước đo khung chậu",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Thước đo khung chậu dùng trong y tế/sản khoa thuộc phân nhóm 90189090."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9018:ct:53#dụng cụ phẫu thuật như khoan trephine ch",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ nhãn khoa khác",
+   "thieu": "",
+   "lyDo": "Khoan trephine giác mạc và dụng cụ mổ giác mạc là dụng cụ nhãn khoa thuộc mã 90185000."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9018:ct:54#banh mắt",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ nhãn khoa khác",
+   "thieu": "",
+   "lyDo": "Banh mắt là dụng cụ nhãn khoa thuộc mã 90185000."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9018:ct:54#dụng cụ chẩn đoán như kính soi đáy mắt",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ nhãn khoa khác",
+   "thieu": "",
+   "lyDo": "Kính soi đáy mắt là thiết bị nhãn khoa thuộc mã 90185000."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9018:ct:54#nhãn áp kế (để đo áp lực máu trong nhãn ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ nhãn khoa khác",
+   "thieu": "",
+   "lyDo": "Nhãn áp kế đo áp lực nhãn cầu là dụng cụ nhãn khoa thuộc mã 90185000."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9018:ct:74#banh má hay môi, đè lưỡi, kẹp kéo lưỡi",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Banh má hay môi, đè lưỡi, kẹp kéo lưỡi không phải đèn sợi quang đeo trên đầu (90189010); thuộc 90184900 nếu chuyên dùng nha khoa hoặc 90189090 nếu dùng y tế chung."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9018:ct:74#găng tay của các bác sĩ phẫu thuật (nối ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "Thiết bị và dụng cụ dùng cho ngành y, phẫu thuật, nha khoa hoặc thú y, kể cả thiết bị ghi biểu đồ nhấp nháy, thiết bị điện y học khác và thiết bị kiểm tra thị lực",
+   "thieu": "chất liệu của mặt hàng \"găng tay\" (nếu găng tay cao su thuộc Chương 40, còn bọc ngón kim loại và banh miệng nha khoa thuộc 9018.49.00 hoặc y tế chung 9018.90.90)",
+   "lyDo": "Mô tả gộp hai mặt hàng và ghi \"găng tay của các bác sĩ phẫu thuật\" mà không rõ chất liệu cũng như phạm vi nha khoa hay phẫu thuật chung."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9018:ct:77#các dụng cụ để đào và thông răng",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ đào và thông răng dùng trong nha khoa thuộc phân nhóm 90184900."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9018:ct:77#các loại kìm chuyên dùng cho nha sĩ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Kìm chuyên dùng cho nha sĩ thuộc dụng cụ nha khoa khác 90184900."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9018:ct:77#thìa nạo",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:",
+   "thieu": "chuyên khoa sử dụng thìa nạo (dùng trong nha khoa thuộc 9018.49.00 hay phẫu thuật/sản phụ khoa nói chung thuộc 9018.90.90)",
+   "lyDo": "Tên hàng chỉ ghi chung \"thìa nạo\" không nêu chuyên dùng cho nha khoa nên chưa đủ căn cứ phân biệt giữa 90184900 và 90189090."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9018:ct:77#đục và chuỳ để cắt hàm hoặc xoang hàm",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đục và chùy cắt hàm hoặc xoang hàm thuộc dụng cụ nha khoa 90184900."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9018:ct:78#các dụng cụ chuyên dụng để cọ rửa lợi ha",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ chuyên dụng cọ rửa lợi hay ổ răng thuộc phân nhóm nha khoa 90184900."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9018:ct:78#dụng cụ nạo cao răng, dụng cụ nạo và nạy",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ nạo cao răng, nạo và nạy men răng thuộc phân nhóm nha khoa 90184900."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9018:ct:79#các loại ống thông dò",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:",
+   "thieu": "chuyên khoa sử dụng của ống thông dò (dùng trong nha khoa thuộc 9018.49.00 hay phẫu thuật/y tế chung thuộc 9018.39.90 hoặc 9018.90.90)",
+   "lyDo": "Tên hàng chỉ nêu chung \"Các loại ống thông dò\", chưa xác định có chuyên dùng nha khoa (90184900) hay thuộc 90183990."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9018:ct:79#kim (chích ap-xe, tiêm dưới da, khâu, đặ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Kim tiêm bằng kim loại và kim khâu vết thương",
+   "thieu": "loại kim và chất liệu cụ thể (kim tiêm bằng kim loại và kim khâu thuộc 9018.32.00 hay kim đặt bông/chích áp-xe nha khoa thuộc 9018.49.00)",
+   "lyDo": "Mô tả gộp cả kim tiêm dưới da, kim khâu (90183200 nếu bằng kim loại) với kim đặt bông và chích áp-xe dùng trong nha khoa (90184900)."
+  }
+ ]
+}

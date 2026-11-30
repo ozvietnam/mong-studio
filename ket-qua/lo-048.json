@@ -1,0 +1,24 @@
+{
+ "lo": "lo-048",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9032:ct:29#một tang trống, đĩa hoặc bất cứ một cơ c",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "(a) Các bộ phận và phụ kiện là hàng hóa thuộc nhóm bất kỳ trong Chương này hoặc Chương 84, 85 hoặc 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33) trong mọi trường hợp được phân loại vào các nhóm riêng của chúng;",
+   "thieu": "",
+   "lyDo": "Đây chỉ là cơ cấu đặt sẵn nhiệt độ danh định (một bộ phận), không phải bộ ổn nhiệt hoàn chỉnh (90321000); tùy cấu tạo mà thuộc nhóm riêng theo Chú giải 2(a) hoặc bộ phận 90329090 theo Chú giải 2(b)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9032:ct:45#thiết bị đo bằng điện nói chung thuộc cá",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "Dụng cụ và thiết bị điều chỉnh hoặc điều khiển tự động",
+   "thieu": "tên thiết bị cụ thể, số hiệu nhóm đầy đủ bị cắt sau \"nhóm 90\" và xác định xem là thiết bị đo thuộc nhóm 90.25/90.26/90.30 hay bộ điều chỉnh tự động thuộc 90.32",
+   "lyDo": "Tên hàng bị cắt cụt ở \"nhóm 90\" và đề cập thiết bị đo bằng điện thuộc nhóm khác chứ không đủ căn cứ xếp vào mã 90328939."
+  }
+ ]
+}

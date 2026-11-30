@@ -1,0 +1,186 @@
+{
+  "lo": "lo-015",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:4805:ct:7#giấy nỉ và bìa nỉ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48055000   - Giấy nỉ và bìa nỉ",
+      "thieu": "",
+      "lyDo": "Giấy nỉ và bìa nỉ khớp trực tiếp với mã 48055000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:4805:ct:8#giấy thấm",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "480593     - - Có định lượng từ 225 g/m2 trở lên:",
+      "thieu": "định lượng giấy tính theo g/m2 (từ 150 g/m2 trở xuống thuộc 48059190, trên 150 đến dưới 225 g/m2 thuộc 48059290, hay từ 225 g/m2 trở lên thuộc 48059320)",
+      "lyDo": "Tên hàng chỉ ghi 'Giấy thấm', không nêu định lượng từ 225 g/m2 trở lên nên không đủ căn cứ chốt vào mã 48059320."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:4808:ct:10#giấy và bìa được rập nổi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48089030   - - Đã rập nổi",
+      "thieu": "",
+      "lyDo": "Giấy và bìa được rập nổi (trừ nhóm 48.03 và không phải giấy kraft làm chun/nhăn) khớp trực tiếp với mã 48089030."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:4808:ct:12#giấy và bìa đục lỗ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48089090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Giấy và bìa đục lỗ (không tạo sóng, không làm chun/nhăn, không rập nổi) thuộc mã 48089090."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:4808:ct:3#giấy và bìa đã tạo sóng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48081000   - Giấy và bìa sóng, đã hoặc chưa đục lỗ",
+      "thieu": "",
+      "lyDo": "Giấy và bìa đã tạo sóng khớp trực tiếp với mã 48081000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:4808:ct:6#giấy đã làm chun hoặc làm nhăn",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "48084000   - Giấy kraft, đã làm chun hoặc làm nhăn, có hoặc không rập nổi hoặc đục lỗ",
+      "thieu": "loại bột giấy/chất liệu (giấy kraft thuộc 48084000 hay giấy khác không phải kraft thuộc 48089020)",
+      "lyDo": "Tên hàng chỉ ghi 'Giấy đã làm chun hoặc làm nhăn', chưa nêu rõ là giấy kraft (48084000) hay giấy khác (48089020)."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:4813:ct:4#dạng ống có kích thước của một điếu thuố",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48131000   - Dạng tập hoặc cuốn sẵn thành ống",
+      "thieu": "",
+      "lyDo": "Giấy cuốn thuốc lá điếu cuốn sẵn dạng ống khớp trực tiếp với mã 48131000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:4814:ct:6#có bề mặt không bằng phẳng do sự hợp nhấ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48149000   - Loại khác",
+      "thieu": "",
+      "lyDo": "Giấy dán tường ingrain gắn mảnh gỗ/rơm (không tráng phủ lớp plastic) thuộc nhóm 48.14 và vào mã 48149000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:4816:ct:14#giấy chuyển nhiệt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48169040   - - Giấy chuyển nhiệt",
+      "thieu": "",
+      "lyDo": "Giấy chuyển nhiệt thuộc nhóm 48.16 khớp trực tiếp với mã 48169040."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:4816:ct:18#giấy cho giấy nến nhân bản và giấy nến n",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "48169050   - - Loại khác, dạng cuộn có chiều rộng trên 15 cm nhưng không quá 36 cm",
+      "thieu": "quy cách đóng gói và kích thước (dạng cuộn rộng trên 15 cm đến 36 cm thuộc 48169050 hay dạng tờ/cuộn khổ khác thuộc 48169090)",
+      "lyDo": "Tên hàng không nêu dạng cuộn rộng trên 15 cm đến không quá 36 cm hay dạng tờ/khổ khác để phân biệt giữa 48169050 và 48169090."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:4816:ct:22#giấy cho tấm in ofset và tấm in offset",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48169030   - - Tấm in offset",
+      "thieu": "",
+      "lyDo": "Tấm in offset bằng giấy khớp trực tiếp với mã 48169030."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:4820:ct:10#các mặt hàng văn phòng phẩm khác như tập",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48209000   - Loại khác",
+      "thieu": "",
+      "lyDo": "Tập giấy thấm và các vật phẩm văn phòng khác thuộc nhóm 48.20 (ngoài các dòng 482010-482050) vào mã 48209000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:4820:ct:4#vở bài tập",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48202000   - Vở bài tập",
+      "thieu": "",
+      "lyDo": "Vở bài tập khớp trực tiếp với mã 48202000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:4820:ct:7#biểu mẫu thương mại nhiều liên",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48204000   - Biểu mẫu thương mại và tập giấy ghi chép có chèn giấy than",
+      "thieu": "",
+      "lyDo": "Biểu mẫu thương mại nhiều liên khớp trực tiếp với mã 48204000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:4820:ct:9#album để mẫu hay để các bộ sưu tập khác ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48205000   - Album để mẫu hoặc để bộ sưu tập",
+      "thieu": "",
+      "lyDo": "Album để mẫu hoặc để bộ sưu tập khớp trực tiếp với mã 48205000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:4823:ct:10#đĩa số đã được in, trừ dạng hình chữ nhậ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "4823402    - - Dùng cho máy điện ghi trong ngành y:",
+      "thieu": "mục đích sử dụng (dùng cho máy điện ghi trong ngành y thuộc 48234021/48234029 hay thiết bị tự ghi khác thuộc 48234090)",
+      "lyDo": "Tên hàng chỉ nêu 'cho thiết bị tự ghi', chưa nêu rõ có dùng cho máy điện ghi trong ngành y (4823402) hay không nên chưa thể chốt 48234090."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:4823:ct:12#khay, bát, đĩa, cốc, chén và các vật phẩ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "48236100   - - Từ tre (bamboo)",
+      "thieu": "nguyên liệu bột giấy (từ tre thuộc 48236100 hay từ nguyên liệu khác thuộc 48236900)",
+      "lyDo": "Phân nhóm 4823.6 tách riêng sản phẩm từ tre (48236100) và loại khác (48236900), nhưng tên hàng chỉ ghi 'bằng giấy hoặc bìa'."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:4823:ct:13#các sản phẩm bằng bột giấy được đúc khuô",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48237000   - Các sản phẩm đúc hoặc nén bằng bột giấy",
+      "thieu": "",
+      "lyDo": "Các sản phẩm bằng bột giấy được đúc khuôn hoặc nén khớp trực tiếp với mã 48237000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:4823:ct:17#giấy đã tạo hình làm túi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48239096   - - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+      "thieu": "",
+      "lyDo": "Giấy đã tạo hình làm túi là giấy đã cắt thành hình không phải hình chữ nhật hoặc hình vuông nên thuộc mã 48239096."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:4823:ct:17#nắp lọ mứt",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "48239096   - - - Loại khác, đã cắt thành hình trừ hình chữ nhật hoặc hình vuông",
+      "thieu": "hình dạng cắt (cắt hình tròn/khác hình chữ nhật và hình vuông thuộc 48239096 hay hình chữ nhật/hình vuông thuộc 48239099)",
+      "lyDo": "Tên hàng chỉ ghi 'nắp lọ mứt', chưa rõ hình dạng cắt là hình tròn/hình khác (48239096) hay hình vuông/chữ nhật (48239099)."
+    }
+  ]
+}

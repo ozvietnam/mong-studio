@@ -1,0 +1,186 @@
+{
+  "lo": "lo-014",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:1704:ct:9#chiết xuất từ cam thảo (bánh, khối, que,",
+      "ketLuan": "SAI",
+      "maDung": "17049099",
+      "trichQuyetDinh": "17049020   - - Sô cô la trắng",
+      "thieu": "",
+      "lyDo": "Chiết xuất từ cam thảo đóng gói dạng kẹo hoặc chứa trên 10% sucroza không phải sô cô la trắng (17049020), mà thuộc mã 17049099."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:1802:ct:3#vỏ cứng, vỏ lụa được tách ra trong quá t",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "18020000   Vỏ quả, vỏ hạt, vỏ lụa và phế liệu ca cao khác",
+      "thieu": "",
+      "lyDo": "Vỏ cứng, vỏ lụa ca cao tách khi rang xay thuộc nhóm 18.02 với mã duy nhất 18020000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:1802:ct:4#phôi mầm ca cao, thu được khi cho hạt ca",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "18020000   Vỏ quả, vỏ hạt, vỏ lụa và phế liệu ca cao khác",
+      "thieu": "",
+      "lyDo": "Phôi mầm ca cao thuộc nhóm 18.02 với mã duy nhất 18020000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:1802:ct:5#bụi cacao",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "18020000   Vỏ quả, vỏ hạt, vỏ lụa và phế liệu ca cao khác",
+      "thieu": "",
+      "lyDo": "Bụi cacao thu được từ việc làm sạch vỏ thuộc nhóm 18.02 với mã duy nhất 18020000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:1802:ct:5#thu được từ việc làm sạch vỏ trong máy p",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "18020000   Vỏ quả, vỏ hạt, vỏ lụa và phế liệu ca cao khác",
+      "thieu": "tên mặt hàng cụ thể (cụm từ mô tả quá trình tách rời khỏi 'Bụi cacao', không nêu là phế liệu cacao hay nguyên liệu khác)",
+      "lyDo": "Tên hàng chỉ là mệnh đề phụ 'thu được từ việc làm sạch vỏ trong máy phân loại', không đủ dữ kiện xác định bản chất hàng hóa."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:1802:ct:5#thường tỷ lệ chất béo có trong chúng đủ ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "18020000   Vỏ quả, vỏ hạt, vỏ lụa và phế liệu ca cao khác",
+      "thieu": "tên mặt hàng cụ thể (câu giải thích tính chất tách rời khỏi 'Bụi cacao')",
+      "lyDo": "Tên hàng chỉ là mệnh đề giải thích về tỷ lệ chất béo bị tách rời khỏi chú giải bụi cacao, không phải tên mặt hàng."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:1901:ct:22#các chế phẩm là hỗn hợp của bột trứng, s",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "19019031   - - - Chứa sữa (SEN)",
+      "thieu": "mục đích sử dụng (dùng cho trẻ sơ sinh/trẻ nhỏ 190110/1901901, làm bánh 190120, hay loại khác), thành phần cơ bản và hàm lượng ca cao (dưới 5% hay dưới 40%)",
+      "lyDo": "Hỗn hợp bột trứng, sữa bột, chiết xuất malt và bột cacao chưa nêu rõ hàm lượng ca cao, thành phần chính (sữa hay malt) và công dụng nên chưa thể chốt 19019031."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:1901:ct:26#các sản phẩm có tên gọi “knödel”, “klöss",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "19019099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Các sản phẩm Knödel, Klösse, Nockerln từ bột ngũ cốc thuộc nhóm 19.01 và không thuộc các dòng riêng 190110-19019091 nên vào 19019099."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:1905:ct:17#bánh nướng không bột (ví dụ, bánh trứng ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "19059050   - - Các loại bánh không bột",
+      "thieu": "",
+      "lyDo": "Bánh nướng không bột (như bánh trứng đường) khớp trực tiếp với mã 19059050."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:1905:ct:18#bánh xèo và bánh crêpe",
+      "ketLuan": "SAI",
+      "maDung": "19059090",
+      "trichQuyetDinh": "19059030   - - Bánh ga tô (cakes)",
+      "thieu": "",
+      "lyDo": "Bánh xèo và bánh crêpe không phải bánh ga tô (19059030), mà thuộc mã 19059090."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:1905:ct:4#bánh mì thường, thường chỉ gồm có bột ng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "19059090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Bánh mì thường thuộc nhóm 19.05 và không thuộc các dòng chi tiết 190510-19059080 nên vào 19059090."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:1905:ct:5#bánh mỳ có thêm gluten, dùng cho người m",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "19059090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Bánh mỳ có thêm gluten thuộc nhóm 19.05 và không thuộc các dòng chi tiết 190510-19059080 nên vào 19059090."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:1905:ct:6#bánh không men hoặc matzos (không cho bộ",
+      "ketLuan": "SAI",
+      "maDung": "19059090",
+      "trichQuyetDinh": "19051000   - Bánh mì giòn",
+      "thieu": "",
+      "lyDo": "Bánh không men hoặc matzos không phải bánh mì giòn (19051000), mà thuộc mã 19059090."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:2004:ct:4#ngô ngọt còn nguyên bắp hoặc dạng hạt, c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "20049090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Ngô ngọt, cà rốt, đậu hà lan đông lạnh đóng gói với bơ/nước xốt thuộc nhóm 20.04, không phải khoai tây (200410) hay chế phẩm cho trẻ sơ sinh (20049010) nên vào 20049090."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:2004:ct:5#các sản phẩm “knödel”, “klösse”, “nocker",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "20041000   - Khoai tây",
+      "thieu": "",
+      "lyDo": "Các sản phẩm Knödel, Klösse, Nockerln chế biến từ bột khoai tây đông lạnh thuộc nhóm 20.04 và vào mã 20041000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:3404:ct:21#các loại sáp polyalkylene (ví dụ, sáp po",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "34049090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Sáp polyalkylene (như sáp polyetylen) không phải từ polyetylen glycol (34042000) hay than non (34049010) nên vào 34049090."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:3404:ct:24#các loại sáp glycol polyethylene (poly(o",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "34042000   - Từ poly(oxyetylen) (polyetylen glycol)",
+      "thieu": "",
+      "lyDo": "Các loại sáp glycol polyethylene (Poly(oxyethylene)) khớp trực tiếp với mã 34042000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:3405:ct:7#bột làm sạch có chứa hỗn hợp của cát ngh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "34054000   - Bột nhão và bột khô để cọ rửa và các chế phẩm cọ rửa khác",
+      "thieu": "",
+      "lyDo": "Bột làm sạch từ cát mịn, cacbonat natri và xà phòng khớp trực tiếp với mã 34054000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:4803:ct:3#tấm xenlulo và màng xơ sợi xenlulo",
+      "ketLuan": "SAI",
+      "maDung": "48030030",
+      "trichQuyetDinh": "48030030   - Tấm xenlulo hoặc màng xơ sợi xenlulo",
+      "thieu": "",
+      "lyDo": "Tấm xenlulo và màng xơ sợi xenlulo thuộc nhóm 48.03 có mã riêng là 48030030, không phải 48030090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:4805:ct:6#giấy lọc và bìa lọc (kể cả giấy cho túi ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "48054000   - Giấy lọc và bìa lọc",
+      "thieu": "",
+      "lyDo": "Giấy lọc và bìa lọc không tráng ở dạng cuộn hoặc tờ khớp trực tiếp với mã 48054000."
+    }
+  ]
+}

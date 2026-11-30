@@ -1,0 +1,186 @@
+{
+  "lo": "lo-007",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:0106:ct:4#cá voi, cá nục heo và cá heo (động vật c",
+      "ketLuan": "SAI",
+      "maDung": "01061210",
+      "trichQuyetDinh": "01061210   - - - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)",
+      "thieu": "",
+      "lyDo": "Cá voi, cá heo thuộc bộ Cetacea phải vào mã 01061210, không phải mã 01061220 (dành cho hải cẩu, sư tử biển, hải mã thuộc phân bộ Pinnipedia)."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:0106:ct:4#hải cẩu, sư tử biển và hải mã (con moóc)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "01061220   - - - Hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)",
+      "thieu": "",
+      "lyDo": "Hải cẩu, sư tử biển và hải mã thuộc phân bộ Pinnipedia khớp trực tiếp với mô tả của mã 01061220."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:0106:ct:4#lợn biển và cá nược (động vật có vú thuộ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "01061210   - - - Cá voi, cá heo chuột và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)",
+      "thieu": "",
+      "lyDo": "Lợn biển và cá nược thuộc bộ Sirenia khớp trực tiếp với mô tả của mã 01061210."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:0106:ct:8#chim săn mồi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "01063100   - - Chim săn mồi",
+      "thieu": "",
+      "lyDo": "Chim săn mồi sống thuộc nhóm 01.06 và khớp trực tiếp với mã 01063100."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:0406:ct:4#pho mát đã chế biến, còn gọi là pho mát ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "04063000   - Pho mát đã chế biến, chưa xát nhỏ hoặc chưa làm thành bột",
+      "thieu": "trạng thái dạng sản phẩm (chưa xát nhỏ hoặc chưa làm thành bột thuộc 04063000 hay đã xát nhỏ hoặc làm thành bột thuộc 040620)",
+      "lyDo": "Tên hàng chỉ ghi 'Pho mát đã chế biến', chưa nêu rõ đã xát nhỏ/làm thành bột (040620 áp dụng cho tất cả các loại) hay chưa xát nhỏ/chưa làm thành bột (04063000)."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:0406:ct:5#pho mát vân xanh và pho mát khác có vân ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "04064000   - Pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti",
+      "thieu": "",
+      "lyDo": "Pho mát vân xanh và pho mát khác có vân sản xuất từ men Penicillium roqueforti khớp trực tiếp với mô tả của mã 04064000."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:0406:ct:6#pho mát mềm (ví dụ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "04069000   - Pho mát loại khác",
+      "thieu": "tình trạng ủ chín và dạng vật lý (pho mát tươi chưa ủ chín 04061010, đã xát nhỏ/bột 040620, đã chế biến 04063000 hay pho mát loại khác 04069000)",
+      "lyDo": "Tên hàng chỉ nêu 'Pho mát mềm', chưa đủ dữ kiện loại trừ pho mát mềm tươi (04061010) hoặc dạng đã xát nhỏ/bột (040620) trước khi vào dòng còn lại 04069000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:0406:ct:7#pho mát cứng vừa và pho mát cứng (ví dụ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "040620     - Pho mát đã xát nhỏ hoặc đã làm thành bột, của tất cả các loại:",
+      "thieu": "dạng vật lý (chưa xát nhỏ/làm thành bột thuộc 04069000 hay đã xát nhỏ/làm thành bột thuộc 040620)",
+      "lyDo": "Pho mát cứng (như Parmesan, Cheddar) nếu ở dạng đã xát nhỏ hoặc làm thành bột sẽ thuộc 040620, chưa đủ dữ kiện để chốt chắc chắn vào 04069000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:0410:ct:3#trứng rùa",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "04109020   - - Trứng rùa",
+      "thieu": "",
+      "lyDo": "Trứng rùa ăn được thuộc nhóm 04.10 và khớp trực tiếp với mã 04109020."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:0410:ct:5#tổ yến",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "04109010   - - Tổ yến",
+      "thieu": "",
+      "lyDo": "Tổ yến thuộc nhóm 04.10 và khớp trực tiếp với mã 04109010."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:0504:ct:3#dạ múi khế (của bê, dê non, v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05040000   Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+      "thieu": "",
+      "lyDo": "Dạ múi khế của động vật (trừ cá) chưa làm chín thuộc nhóm 05.04 với mã duy nhất 05040000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:0504:ct:4#lòng và dạ cỏ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05040000   Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+      "thieu": "",
+      "lyDo": "Lòng và dạ cỏ (chưa làm chín) thuộc nhóm 05.04 với mã duy nhất 05040000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:0504:ct:5#màng ruột già chưa được xử lý, bao phía ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05040000   Ruột, bong bóng và dạ dày động vật (trừ cá), nguyên dạng và các mảnh của chúng, tươi, ướp lạnh, đông lạnh, muối, ngâm nước muối, làm khô hoặc hun khói",
+      "thieu": "",
+      "lyDo": "Màng ruột già của bò hoặc cừu thuộc nhóm 05.04 với mã duy nhất 05040000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:0505:ct:2#da và các bộ phận khác của chim và gia c",
+      "ketLuan": "SAI",
+      "maDung": "05059090",
+      "trichQuyetDinh": "05059090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Da và các bộ phận khác của chim và gia cầm có lông vũ (như đầu, cánh) không phải lông vũ rời của vịt, ngan (05059010), mà thuộc 05059090."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:0507:ct:11#toàn phần hay một phần của mai",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05079020   - - Mai động vật họ rùa",
+      "thieu": "",
+      "lyDo": "Toàn phần hay một phần mai động vật họ rùa thuộc nhóm 05.07 và khớp với mã 05079020."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:0507:ct:4#ngà voi, sừng hà mã, sừng con moóc (hải ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05071000   - Ngà; bột và phế liệu từ ngà",
+      "thieu": "",
+      "lyDo": "Theo Chú giải 3 Chương 5, ngà voi, sừng hà mã, sừng hải mã, kỳ lân biển và răng nanh lợn lòi đực đều được coi là ngà nên thuộc 05071000."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:0507:ct:5#sừng tê giác",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "3. Trong toàn bộ Danh mục này, ngà voi, sừng hà mã, sừng con moóc (hải mã), sừng kỳ lân biển và răng nanh lợn lòi đực, sừng tê giác và răng của các loài động vật đều được coi là \"ngà\".",
+      "thieu": "",
+      "lyDo": "Theo Chú giải 3 Chương 5, sừng tê giác được coi là ngà nên thuộc mã 05071000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:0507:ct:6#răng của tất cả động vật trên cạn hoặc đ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "3. Trong toàn bộ Danh mục này, ngà voi, sừng hà mã, sừng con moóc (hải mã), sừng kỳ lân biển và răng nanh lợn lòi đực, sừng tê giác và răng của các loài động vật đều được coi là \"ngà\".",
+      "thieu": "",
+      "lyDo": "Theo Chú giải 3 Chương 5, răng của các loài động vật được coi là ngà nên thuộc mã 05071000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:0508:ct:4#san hô, chưa xử lý, hoặc chỉ loại bỏ lớp",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05080090   - Loại khác",
+      "thieu": "",
+      "lyDo": "San hô chưa xử lý thuộc nhóm 05.08 và không phải mai, vỏ động vật thân mềm/giáp xác/da gai (05080020) nên vào 05080090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:0510:ct:8#mật, đã hoặc chưa làm khô (chất chiết từ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "05100000   Long diên hương, hương hải ly, chất xạ hương (từ cầy hương và hươu xạ); côn trùng cánh cứng cantharides; mật, đã hoặc chưa được làm khô; các tuyến và các sản phẩm động vật khác dùng để điều chế dược phẩm, tươi, ướp lạnh, đông lạnh hoặc bảo quản tạm thời dưới hình thức khác",
+      "thieu": "",
+      "lyDo": "Mật đã hoặc chưa làm khô khớp trực tiếp với mã duy nhất 05100000 của nhóm 05.10."
+    }
+  ]
+}

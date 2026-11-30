@@ -1,0 +1,186 @@
+{
+  "lo": "lo-009",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:0709:ct:4#cần tây (trừ cần củ thuộc nhóm 07",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07094000   - Cần tây trừ loại cần củ (celeriac)",
+      "thieu": "",
+      "lyDo": "Cần tây (trừ cần củ thuộc nhóm 07.06) khớp trực tiếp với mã 07094000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:0709:ct:5#nấm (bao gồm cả nấm thuộc chi agaricus, ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "07095920   - - - Nấm cục trừ loại Tuber spp.",
+      "thieu": "",
+      "lyDo": "Tên hàng liệt kê nhiều loại nấm và nấm cục (Agaricus 07095100, Boletus 07095200, Cantharellus 07095300, Shiitake 07095400, Tùng Nhung 07095500, Tuber spp. 07095600), hoàn toàn không phải mã 07095920 (nấm cục trừ Tuber spp.)."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:0709:ct:7#rau chân vịt, kể cả rau chân vịt new zea",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07097000   - Rau chân vịt, rau chân vịt New Zealand, rau chân vịt lê (rau chân vịt trồng trong vườn)",
+      "thieu": "",
+      "lyDo": "Rau chân vịt, rau chân vịt New Zealand và rau chân vịt lê khớp trực tiếp với mã 07097000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:0709:ct:8#hoa a-ti-sô",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "07099100   - - Hoa a-ti-sô",
+      "thieu": "",
+      "lyDo": "Hoa a-ti-sô tươi hoặc ướp lạnh khớp trực tiếp với mã 07099100."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:0709:ct:9#ngô ngọt (zea mays var",
+      "ketLuan": "SAI",
+      "maDung": "07099910",
+      "trichQuyetDinh": "07099910   - - - Ngô ngọt",
+      "thieu": "",
+      "lyDo": "Ngô ngọt (Zea mays var. saccharata) có mã riêng 07099910, không được xếp vào mã còn lại 07099990."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:0805:ct:10#quả bưởi (bao gồm cả bưởi chùm)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08054000   - Bưởi chùm (Grapefruit) và bưởi (pomelos)",
+      "thieu": "",
+      "lyDo": "Quả bưởi và bưởi chùm tươi hoặc khô khớp trực tiếp với mã 08054000."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:0805:ct:12#quả thanh yên, quất vàng và cam bergamot",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08059000   - Loại khác",
+      "thieu": "",
+      "lyDo": "Quả thanh yên, quất vàng (kumquat) và cam bergamot thuộc chi cam quýt ngoài cam, quýt, bưởi, chanh nên vào mã 08059000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:0805:ct:3#cam/quýt mandarin các loại (kể cả quýt t",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08052100   - - Quả quýt các loại (kể cả quất)",
+      "thieu": "",
+      "lyDo": "Cam/quýt mandarin (kể cả tangerine và satsuma) thuộc mã 08052100."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:0810:ct:3#quả dâu tây",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08101000   - Quả dâu tây",
+      "thieu": "",
+      "lyDo": "Quả dâu tây tươi khớp trực tiếp với mã 08101000."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:0810:ct:4#quả mâm xôi, dâu tằm và dâu đỏ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08102000   - Quả mâm xôi (Raspberries, blackberries), dâu tằm và dâu đỏ (loganberries)",
+      "thieu": "",
+      "lyDo": "Quả mâm xôi, dâu tằm và dâu đỏ tươi khớp trực tiếp với mã 08102000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:0810:ct:5#quả lý gai và quả lý chua đen, trắng hoặ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08103000   - Quả lý gai và quả lý chua, đen, trắng hoặc đỏ",
+      "thieu": "",
+      "lyDo": "Quả lý gai và quả lý chua đen, trắng hoặc đỏ tươi khớp trực tiếp với mã 08103000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:0810:ct:7#quả ki-wi (actinidia chinensis planch, h",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08105000   - Quả kiwi",
+      "thieu": "",
+      "lyDo": "Quả kiwi tươi khớp trực tiếp với mã 08105000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:0810:ct:8#quả sầu riêng (durio zibethinus)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08106000   - Quả sầu riêng",
+      "thieu": "",
+      "lyDo": "Quả sầu riêng tươi khớp trực tiếp với mã 08106000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:0810:ct:9#quả hồng vàng (kakis)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "08107000   - Quả hồng (Persimmons)",
+      "thieu": "",
+      "lyDo": "Quả hồng vàng (kakis) tươi khớp trực tiếp với mã 08107000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:0901:ct:5#vỏ quả và vỏ lụa cà phê",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "09019010   - - Vỏ quả và vỏ lụa cà phê",
+      "thieu": "",
+      "lyDo": "Vỏ quả và vỏ lụa cà phê khớp trực tiếp với mã 09019010."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:0901:ct:6#các chất thay thế cà phê có chứa cà phê ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "09019020   - - Các chất thay thế có chứa cà phê",
+      "thieu": "",
+      "lyDo": "Các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó khớp trực tiếp với mã 09019020."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:0907:ct:2#quả đinh hương, (có vị và hương thơm đặc",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "09071000   - Chưa xay hoặc chưa nghiền",
+      "thieu": "tình trạng chế biến (chưa xay/chưa nghiền thuộc 09071000 hay đã xay/nghiền thuộc 09072000)",
+      "lyDo": "Nhóm 09.07 tách theo trạng thái chưa xay/nghiền (09071000) và đã xay/nghiền (09072000), nhưng tên hàng chưa nêu rõ trạng thái này."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:0907:ct:3#nụ và hoa đinh hương, hái trước khi hoa ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "09072000   - Đã xay hoặc nghiền",
+      "thieu": "tình trạng chế biến (chưa xay/chưa nghiền thuộc 09071000 hay đã xay/nghiền thuộc 09072000)",
+      "lyDo": "Tên hàng chỉ nêu nụ và hoa đinh hương phơi khô, chưa nêu rõ đã xay/nghiền (09072000) hay còn nguyên chưa xay/nghiền (09071000)."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:0907:ct:4#thân, cành nhỏ màu nâu nhạt, hương rất đ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "09071000   - Chưa xay hoặc chưa nghiền",
+      "thieu": "tình trạng chế biến (chưa xay/chưa nghiền thuộc 09071000 hay đã xay/nghiền thuộc 09072000)",
+      "lyDo": "Thân, cành nhỏ đinh hương chưa nêu rõ ở dạng nguyên chưa xay/nghiền (09071000) hay đã xay/nghiền (09072000)."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:0908:ct:7#bạch đậu khấu loại to, hình tam giác, dà",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "09083100   - - Chưa xay hoặc chưa nghiền",
+      "thieu": "",
+      "lyDo": "Bạch đậu khấu loại to dài 27-40 mm còn vỏ cứng là dạng nguyên hạt chưa xay hoặc chưa nghiền nên thuộc mã 09083100."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "lo": "lo-025",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8438:ct:49#máy tạo bánh và đổ khuôn, thường kèm các",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "843820     - Máy sản xuất mứt kẹo, ca cao hoặc sô cô la:",
+      "thieu": "sản phẩm được tạo khuôn (bánh quy/bánh ngọt thuộc 84381000 hay thanh sô cô la/ca cao/mứt kẹo thuộc 84382010/84382020) và nguồn điện nếu thuộc 8438.20",
+      "lyDo": "Cụm 'Máy tạo bánh và đổ khuôn... làm nóng trong phần đổ khuôn và làm lạnh các khuôn' chưa nêu rõ tạo khuôn bánh (84381000) hay sô cô la/ca cao/mứt kẹo (84382010/84382020)."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8438:ct:61#thiết bị khuếch tán để chiết xuất nước t",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "843830     - Máy sản xuất đường:",
+      "thieu": "nguồn năng lượng vận hành (hoạt động bằng điện thuộc 84383010 hay không hoạt động bằng điện thuộc 84383020)",
+      "lyDo": "Thiết bị khuếch tán chiết xuất nước củ cải đường chưa nêu có hoạt động bằng điện (84383010) hay không (84383020)."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8438:ct:74#máy tán mạch nha",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84384000   - Máy sản xuất bia",
+      "thieu": "",
+      "lyDo": "Máy tán mạch nha là máy sản xuất bia thuộc mã 84384000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8438:ct:75#thùng ủ với điều kiện chúng chứa đựng nh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84384000   - Máy sản xuất bia",
+      "thieu": "",
+      "lyDo": "Thùng ủ mạch nha có bộ khuấy cơ khí và không có bộ phận làm nóng là máy sản xuất bia thuộc mã 84384000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8438:ct:84#máy mổ và máy xử lý các bước tiếp theo d",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84385000   - Máy chế biến thịt gia súc hoặc gia cầm",
+      "thieu": "",
+      "lyDo": "Máy mổ và xử lý động vật thuộc phân nhóm máy chế biến thịt gia súc hoặc gia cầm mã 84385000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8438:ct:86#máy cắt hoặc chặt thịt để chia nhỏ thịt ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84385000   - Máy chế biến thịt gia súc hoặc gia cầm",
+      "thieu": "",
+      "lyDo": "Máy cắt hoặc chặt thịt súc vật thuộc mã 84385000."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8438:ct:89#máy băm hoặc thái nhỏ thịt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84385000   - Máy chế biến thịt gia súc hoặc gia cầm",
+      "thieu": "",
+      "lyDo": "Máy băm hoặc thái nhỏ thịt thuộc mã 84385000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8438:ct:92#máy thái lát thịt hoặc thịt lợn muối",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84385000   - Máy chế biến thịt gia súc hoặc gia cầm",
+      "thieu": "",
+      "lyDo": "Máy thái lát thịt hoặc thịt lợn muối thuộc mã 84385000."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8439:ct:5#máy nghiền giấy loại hoặc bìa",
+      "ketLuan": "SAI",
+      "maDung": "84391000",
+      "trichQuyetDinh": "84391000   - Máy chế biến bột giấy từ vật liệu sợi xenlulô",
+      "thieu": "",
+      "lyDo": "Máy nghiền giấy loại hoặc bìa dùng để chế biến bột giấy thuộc mã 84391000, không phải máy hoàn thiện giấy hoặc bìa (84393000)."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8439:ct:7#máy nghiền tre và máy cắt rơm đặc biệt đ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84391000   - Máy chế biến bột giấy từ vật liệu sợi xenlulô",
+      "thieu": "",
+      "lyDo": "Máy nghiền tre và cắt rơm để chế biến bột giấy làm giấy thuộc mã 84391000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8439:ct:8#máy cắt mẩu gỗ và máy phân loại gỗ vụn b",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84391000   - Máy chế biến bột giấy từ vật liệu sợi xenlulô",
+      "thieu": "",
+      "lyDo": "Máy cắt mẩu gỗ và phân loại gỗ vụn dùng trong chế biến bột giấy thuộc mã 84391000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8439:ct:9#máy nghiền gỗ khúc",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84391000   - Máy chế biến bột giấy từ vật liệu sợi xenlulô",
+      "thieu": "",
+      "lyDo": "Máy nghiền gỗ khúc để chế biến bột giấy thuộc mã 84391000."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8441:ct:10#máy khác dùng để làm hộp bằng bìa giấy v",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84413000   - Máy làm thùng bìa, hộp, hòm, thùng hình ống, hình trống hoặc đồ chứa tương tự, trừ loại máy sử dụng phương pháp đúc khuôn",
+      "thieu": "",
+      "lyDo": "Máy làm hộp bằng bìa giấy và hộp khác (không đúc khuôn) khớp mã 84413000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8441:ct:12#máy làm thành các tách, hộp đựng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84413000   - Máy làm thùng bìa, hộp, hòm, thùng hình ống, hình trống hoặc đồ chứa tương tự, trừ loại máy sử dụng phương pháp đúc khuôn",
+      "thieu": "",
+      "lyDo": "Máy tạo tách, hộp đựng bằng giấy sáp (khâu/dán rìa, không đúc khuôn) thuộc mã 84413000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8441:ct:6#máy làm túi giấy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84412000   - Máy làm túi, bao hoặc phong bì",
+      "thieu": "",
+      "lyDo": "Máy làm túi giấy khớp trực tiếp mã 84412000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8441:ct:7#máy làm phong bì (cắt, gấp, kẻ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84412000   - Máy làm túi, bao hoặc phong bì",
+      "thieu": "",
+      "lyDo": "Máy làm phong bì khớp trực tiếp mã 84412000."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8441:ct:8#máy gấp hộp bằng bìa",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84413000   - Máy làm thùng bìa, hộp, hòm, thùng hình ống, hình trống hoặc đồ chứa tương tự, trừ loại máy sử dụng phương pháp đúc khuôn",
+      "thieu": "",
+      "lyDo": "Máy gấp hộp bằng bìa khớp phân nhóm làm thùng bìa, hộp mã 84413000."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8442:ct:10#máy dùng để chế tạo tấm in bằng việc tái",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84423000   - Máy, thiết bị và dụng cụ",
+      "thieu": "",
+      "lyDo": "Máy chế tạo tấm in bằng cách quét tài liệu và khắc lên tấm nhựa thuộc mã 84423000."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8442:ct:11#máy dùng để khắc axit tấm hoặc ống in",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84423000   - Máy, thiết bị và dụng cụ",
+      "thieu": "",
+      "lyDo": "Máy khắc axit tấm hoặc ống in thuộc phân nhóm máy, thiết bị chế tạo bản/ống in mã 84423000."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8442:ct:21#khuôn in bản chạm nổi hoặc bản khắc được",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84425000   - Khuôn in (bát chữ), ống in và các bộ phận in khác; khuôn in, ống in và đá in ly tô, được chuẩn bị cho các mục đích in (ví dụ, đã được làm phẳng, nổi vân hạt hoặc đánh bóng)",
+      "thieu": "",
+      "lyDo": "Khuôn in bản chạm nổi hoặc bản khắc khớp trực tiếp mã 84425000."
+    }
+  ]
+}

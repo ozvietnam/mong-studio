@@ -1,0 +1,186 @@
+{
+  "lo": "lo-010",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:1008:ct:4#kê, hạt tròn màu vàng rơm và bao gồm các",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "10082100   - - Hạt giống",
+      "thieu": "mục đích sử dụng (hạt giống thuộc 10082100 hay loại khác thuộc 10082900)",
+      "lyDo": "Tên hàng chỉ nêu 'Kê, hạt tròn màu vàng rơm...', chưa cho biết là hạt giống (10082100) hay loại khác (10082900)."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:1008:ct:5#hạt cây thóc chim, là hạt có màu rơm, bó",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "10083000   - Hạt cây thóc chim (họ lúa)",
+      "thieu": "",
+      "lyDo": "Hạt cây thóc chim (họ lúa) khớp trực tiếp với mã 10083000."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:1104:ct:7#hai đầu được làm khá tròn",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "11042920   - - - Của lúa mạch",
+      "thieu": "loại ngũ cốc cụ thể (yến mạch 11042200, ngô 11042300, lúa mạch 11042920 hay ngũ cốc khác 11042990)",
+      "lyDo": "Tên hàng chỉ là cụm từ rời 'hai đầu được làm khá tròn' mô tả hạt xát tròn (chủ yếu của lúa đại mạch nhưng không chỉ riêng lúa mạch), thiếu tên loại ngũ cốc."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:1301:ct:19#gôm anacardium (gôm từ cây đào lộn hột)",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm Anacardium là gôm tự nhiên thuộc nhóm 13.01, không phải gôm Ả rập, nhựa cây gai dầu hay nhựa cánh kiến đỏ nên vào 13019090."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:1301:ct:19#gôm basra",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm Basra là gôm tự nhiên thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:1301:ct:19#gôm tragacanth (thu được từ một số cây h",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm tragacanth là gôm tự nhiên thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:1301:ct:19#gôm ấn độ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm Ấn Độ là gôm tự nhiên thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:1301:ct:21#gôm nhựa cây côri",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm nhựa cây côri thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:1301:ct:21#nhựa copal (của ấn độ, braxin, cônggô…),",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa copal thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:1301:ct:21#nhựa cây song máu rồng",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa cây song máu rồng thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:1301:ct:21#nhựa damar, nhựa mastic",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa damar và nhựa mastic thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:1301:ct:21#nhựa elemi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa elemi thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:1301:ct:21#nhựa trắc bách diệp",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa trắc bách diệp thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:1301:ct:22#gôm a ngùy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm a ngùy thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:1301:ct:22#gôm amôniac",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm amôniac thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:1301:ct:22#gôm cây đại kích, gôm galbanum, gôm cây ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm cây đại kích, gôm galbanum, gôm cây xương khô thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:1301:ct:22#gôm gút hay gôm campuchia",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Gôm gút hay gôm campuchia thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:1301:ct:22#nhựa hương hay hương trầm, nhựa thơm, nh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "13019090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nhựa hương, nhựa thơm, nhựa acaroid thuộc nhóm 13.01, không thuộc các dòng riêng 130120-13019040 nên vào 13019090."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:1301:ct:23#nhựa bôm tôhe, peru, canada, copaihu",
+      "ketLuan": "SAI",
+      "maDung": "13019090",
+      "trichQuyetDinh": "13019030   - - Nhựa cây gai dầu",
+      "thieu": "",
+      "lyDo": "Nhựa bôm tôhe, peru, canada, copaihu không phải nhựa cây gai dầu (13019030), mà thuộc mã 13019090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:1301:ct:23#nhựa cây bồ đề (thể rắn hay lỏng)",
+      "ketLuan": "SAI",
+      "maDung": "13019090",
+      "trichQuyetDinh": "13019030   - - Nhựa cây gai dầu",
+      "thieu": "",
+      "lyDo": "Nhựa cây bồ đề không phải nhựa cây gai dầu (13019030), mà thuộc mã 13019090."
+    }
+  ]
+}

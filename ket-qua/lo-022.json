@@ -1,0 +1,186 @@
+{
+  "lo": "lo-022",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8421:ct:63#tháp lọc hoặc hấp thu khí",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84213990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Tháp lọc hoặc hấp thu khí để tinh chế khí thuộc thiết bị lọc/tinh chế khí khác, không thuộc bộ lọc động cơ hay máy lọc không khí, nên thuộc 84213990."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8421:ct:9#máy tách kem và máy lọc ly tâm dùng tron",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "84211100   - - Máy tách kem",
+      "thieu": "",
+      "lyDo": "Máy tách kem thuộc 84211100, nhưng 'máy lọc ly tâm dùng trong xử lý sữa' không phải máy tách kem mà thuộc 84211990."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8422:ct:5#máy đóng và hàn nắp đồ hộp (kể cả loại h",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84223000   - Máy rót, đóng kín, đóng nắp, làm kín hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai, lọ, ống và các đồ chứa tương tự; máy nạp ga cho đồ uống",
+      "thieu": "",
+      "lyDo": "Máy đóng và hàn nắp đồ hộp khớp trực tiếp với mô tả phân nhóm 84223000."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8422:ct:5#máy đóng, làm kín nút, máy đóng nút lie ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84223000   - Máy rót, đóng kín, đóng nắp, làm kín hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai, lọ, ống và các đồ chứa tương tự; máy nạp ga cho đồ uống",
+      "thieu": "",
+      "lyDo": "Máy đóng, làm kín nút, đóng nút lie hoặc chụp nắp chai lọ thuộc mã 84223000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8422:ct:7#máy dán nhãn, kể cả loại gồm các chức nă",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84223000   - Máy rót, đóng kín, đóng nắp, làm kín hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai, lọ, ống và các đồ chứa tương tự; máy nạp ga cho đồ uống",
+      "thieu": "",
+      "lyDo": "Máy dán nhãn vào chai, lon, hộp, đồ chứa thuộc mã 84223000."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8422:ct:8#máy nạp ga cho các loại đồ uống",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84223000   - Máy rót, đóng kín, đóng nắp, làm kín hoặc dán nhãn vào các chai, lon, hộp, túi hoặc đồ chứa khác; máy bọc chai, lọ, ống và các đồ chứa tương tự; máy nạp ga cho đồ uống",
+      "thieu": "",
+      "lyDo": "Máy nạp ga cho đồ uống khớp trực tiếp phân nhóm 84223000."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8424:ct:19#các súng thủy lực, được thiết kế để tách",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84243000   - Máy phun bắn hơi nước hoặc cát và các loại máy phun bắn tia tương tự",
+      "thieu": "",
+      "lyDo": "Súng thủy lực bắn tia nước áp lực cao để tách khoáng chất thuộc phân nhóm máy phun bắn tia tương tự mã 84243000."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8425:ct:15#hệ tời ngang dùng cho máy kéo",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84253      - Tời ngang; tời dọc:",
+      "thieu": "nguồn dẫn động (chạy bằng động cơ điện thuộc 84253100 hay dẫn động khác như cơ khí/thủy lực thuộc 84253900)",
+      "lyDo": "Tên hàng 'Hệ tời ngang dùng cho máy kéo' chưa nêu rõ tời chạy bằng động cơ điện (84253100) hay loại khác (84253900)."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8425:ct:23#kích xách tay dùng cho xe ô tô",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84254      - Kích; tời nâng xe:",
+      "thieu": "cơ cấu truyền động của kích (dùng thủy lực thuộc 84254290, hoạt động bằng điện thuộc 84254910 hay cơ khí bằng tay thuộc 84254920)",
+      "lyDo": "Chưa rõ kích xách tay dùng cho ô tô là loại thủy lực (84254290), điện (84254910) hay cơ khí (84254920)."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8425:ct:25#hệ thống kích loại gắn trong gara sửa xe",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84254100   - - Hệ thống kích tầng dùng trong ga ra",
+      "thieu": "",
+      "lyDo": "Hệ thống kích gắn cố định dùng trong gara sửa xe khớp trực tiếp mã 84254100."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8425:ct:26#các kích được sử dụng trong cơ cấu lật d",
+      "ketLuan": "SAI",
+      "maDung": "84254210",
+      "trichQuyetDinh": "84254210   - - - Kích nâng dùng cho cơ cấu tự đổ của xe tải",
+      "thieu": "",
+      "lyDo": "Kích thủy lực dùng trong cơ cấu lật của xe chở hàng khớp dòng riêng 84254210 (Kích nâng dùng cho cơ cấu tự đổ của xe tải), không thuộc 84254290."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8425:ct:28#các loại kích nâng đường ray",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84254      - Kích; tời nâng xe:",
+      "thieu": "cơ cấu hoạt động của kích (thủy lực thuộc 84254290, điện thuộc 84254910 hay cơ khí không dùng điện thuộc 84254920)",
+      "lyDo": "Chưa có thông tin kích nâng đường ray dùng thủy lực (84254290), điện (84254910) hay cơ khí (84254920)."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8426:ct:27#cần trục vận tải, đặt cố định hoặc chạy ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84261990   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Cần trục vận tải thuộc phân nhóm 8426.19 và không phải cầu trục hay cổng trục, nên thuộc 84261990."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8426:ct:32#cần trục tháp",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84262000   - Cần trục tháp",
+      "thieu": "",
+      "lyDo": "Cần trục tháp khớp trực tiếp mã 84262000."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8426:ct:35#cáp vận tải và cần trục cáp, được lắp đặ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84269900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Cáp vận tải và cần trục cáp không tự hành và không thuộc các phân nhóm cụ thể 8426.1–8426.4 hay 8426.91, nên thuộc 84269900."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8426:ct:8#các máy được lắp trên máy kéo",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "84269100   - - Thiết kế để nâng xe cơ giới đường bộ",
+      "thieu": "loại máy nâng/cần trục cụ thể lắp trên máy kéo và tính chất tự hành hay không (để chọn 84264100, 84264900 hay 84269900)",
+      "lyDo": "Chỉ nêu 'Các máy được lắp trên máy kéo' quá chung chung, không đủ dữ kiện chọn mã và không khớp mô tả 'Thiết kế để nâng xe cơ giới đường bộ' của 84269100."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8428:ct:14#tời nâng, gồm có một tời ngang lắp trên ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "8428103    - - Thang máy (lift):",
+      "thieu": "",
+      "lyDo": "Tời nâng gồm tời ngang lắp trên giá đỡ hai hoặc ba chân không phải thang máy (lift) thuộc 84281039 (thuộc 84289090 nếu xét trong nhóm 84.28, hoặc nhóm 84.25 nếu là hệ tời/tời ngang)."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8428:ct:15#cần trục khoan dầu dùng để nâng các ống ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "84289090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Cần trục khoan dầu dùng để nâng ống khoan trong giàn khoan thuộc nhóm 84.28, phân nhóm máy khác 84289090."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8428:ct:34#các thiết bị dùng piston thủy lực để đẩy",
+      "ketLuan": "SAI",
+      "maDung": "84289030",
+      "trichQuyetDinh": "84289030   - - Thiết bị đẩy xe goòng trong hầm mỏ, thanh ngang xe goòng hoặc đầu máy, thiết bị lật toa xe và các thiết bị giữ xe goòng chạy đường sắt tương tự",
+      "thieu": "",
+      "lyDo": "Thiết bị đẩy toa chở khoáng trong hầm mỏ khớp trực tiếp mô tả 'Thiết bị đẩy xe goòng trong hầm mỏ...' ở mã 84289030, không thuộc 84289090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8428:ct:50#máy nạp hoạt động kiểu nhồi hoặc đẩy dùn",
+      "ketLuan": "SAI",
+      "maDung": "84289090",
+      "trichQuyetDinh": "84289090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Máy nạp kiểu nhồi hoặc đẩy dùng cho lò Siemens Martin không phải tời nâng kiểu gầu nâng (84281040) mà thuộc mã 84289090."
+    }
+  ]
+}

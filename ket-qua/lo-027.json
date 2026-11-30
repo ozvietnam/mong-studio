@@ -1,0 +1,186 @@
+{
+  "lo": "lo-027",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:8448:ct:51#thanh trượt của máy dệt kim",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.47 hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Thanh trượt của máy dệt kim là bộ phận của máy thuộc nhóm 84.47 (phân nhóm 8448.5), không thuộc phân nhóm 8448.3 của máy nhóm 84.45."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:8448:ct:52#ống bọc kéo sợi bằng nhựa",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.44 hoặc các máy phụ trợ của chúng",
+      "thieu": "nhóm máy mà ống bọc kéo sợi dùng cho (máy nhóm 84.44 hay máy nhóm 84.45)",
+      "lyDo": "Chỉ nêu ống bọc kéo sợi bằng nhựa, chưa rõ dùng cho máy thuộc nhóm 84.44 (84482000) hay máy thuộc nhóm 84.45 (8448.3)."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:8448:ct:54#tấm kim loại của máy dệt kim, ví dụ",
+      "ketLuan": "SAI",
+      "maDung": "84485100",
+      "trichQuyetDinh": "- - Platin tạo vòng (sinker), kim dệt và các chi tiết tạo vòng khác",
+      "thieu": "",
+      "lyDo": "Tấm kim loại hỗ trợ kim tạo thành mũi khâu của máy dệt kim thuộc phân nhóm 84485100 (của máy nhóm 84.47), không phải 84483900."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:8448:ct:57#tấm kim loại và các móc nối treo của đĩa",
+      "ketLuan": "SAI",
+      "maDung": "84483200",
+      "trichQuyetDinh": "- - Của máy chuẩn bị xơ sợi dệt, trừ kim chải",
+      "thieu": "",
+      "lyDo": "Tấm kim loại, móc nối treo của đĩa và răng của bàn chải kỹ là bộ phận của máy chuẩn bị xơ sợi dệt (trừ kim chải), thuộc 84483200 chứ không phải 84483100."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:8448:ct:58#tamplet của máy dệt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy dệt (khung cửi) hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Tamplet của máy dệt là bộ phận của máy dệt (không phải lược, go, khung go hay thoi) nên thuộc 84484990."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:8448:ct:59#hộp con thoi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy dệt (khung cửi) hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Hộp con thoi là bộ phận của máy dệt (không phải bản thân con thoi hay lược/go) nên thuộc 84484990."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:8448:ct:61#các móc nối của máy thêu bằng kim móc ( ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- - Platin tạo vòng (sinker), kim dệt và các chi tiết tạo vòng khác",
+      "thieu": "",
+      "lyDo": "Các móc nối tạo mũi của máy thêu bằng kim móc (nhóm 84.47) thuộc chi tiết tạo vòng khác ở 84485100."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:8448:ct:64#kim và khung thêu của máy thêu",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy thuộc nhóm 84.47 hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Máy thêu thuộc nhóm 84.47 (phân nhóm 8448.5, khung thêu vào 84485900), không thuộc máy nhóm 84.44 (84482000)."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:8448:ct:67#kim, tấm kim loại, \"dao\" và griff dung c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy dệt (khung cửi) hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Kim, tấm kim loại, dao và griff dùng cho đầu tay kéo (dobbie) hoặc Jacquard là bộ phận của máy phụ trợ máy dệt nên thuộc 84484990."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:8448:ct:68#ngăn chứa (hộp nâng, hộp quay",
+      "ketLuan": "SAI",
+      "maDung": "84484990",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy dệt (khung cửi) hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Ngăn chứa của máy thay thoi tự động là bộ phận của cơ cấu phụ trợ dùng cho máy dệt (khung cửi), thuộc 84484990 chứ không phải 84482000."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:8448:ct:70#lamellae (tấm kim loại mỏng) của bộ bảo ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "- Bộ phận và phụ kiện của máy dệt (khung cửi) hoặc máy phụ trợ của chúng:",
+      "thieu": "",
+      "lyDo": "Lamellae của bộ bảo vệ sợi dọc tự động (cơ cấu tự dừng dùng cho máy dệt) thuộc 84484990."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:8448:ct:8#giá đỡ hoặc khung đỡ trục sợi dọc",
+      "ketLuan": "SAI",
+      "maDung": "84481920",
+      "trichQuyetDinh": "- Máy phụ trợ dùng cho các loại máy thuộc nhóm 84.44, 84.45, 84.46 hoặc 84.47:",
+      "thieu": "",
+      "lyDo": "Giá đỡ hoặc khung đỡ trục sợi dọc là thiết bị phụ trợ đứng độc lập dùng trong quá trình hồ, cuộn, dệt (phân nhóm 8448.19, không hoạt động bằng điện 84481920), không phải 84484990."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:8449:ct:14#máy dùng để tạo phớt lông động vật thành",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy tạo phớt lông động vật thành hình mũ thuộc nhóm 84.49, nhóm này chỉ có một mã duy nhất là 84490000."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:8449:ct:16#máy ép con lăn để hoàn thiện nỉ hóa cho ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy ép con lăn để hoàn thiện nỉ hóa cho các hình mũ thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:8449:ct:17#máy kéo căng mà trên đó hình mũ được gia",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy kéo căng hình mũ làm từ phớt/nỉ thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:8449:ct:18#máy tạo vành mũ, bằng cách đưa các gờ, c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy tạo vành mũ phớt thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:8449:ct:19#máy đánh bóng, máy mà loại bỏ lông thừa ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy đánh bóng hoàn tất hình mũ phớt thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:8449:ct:20#máy đốt lông dùng để đốt lông ra khỏi bề",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy đốt lông hoàn tất hình mũ phớt thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:8449:ct:23#máy ép cát",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy ép túi cát nóng hoàn tất hình mũ nỉ thuộc nhóm 84.49 (84490000)."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:8449:ct:7#máy chà xà phòng dùng để xát xà phòng lê",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "Máy dùng để sản xuất hoặc hoàn tất phớt hoặc các sản phẩm không dệt dạng mảnh hoặc dạng hình, kể cả máy làm mũ phớt; cốt làm mũ",
+      "thieu": "",
+      "lyDo": "Máy chà xà phòng lên tấm nỉ tạo hình thuộc nhóm 84.49 (84490000)."
+    }
+  ]
+}

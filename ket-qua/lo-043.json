@@ -1,0 +1,186 @@
+{
+ "lo": "lo-043",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9017:ct:21#thước chữ v và chữ x để đỡ các chi tiết ",
+   "ketLuan": "SAI",
+   "maDung": "90172090",
+   "trichQuyetDinh": "- Dụng cụ vẽ, vạch mức hoặc dụng cụ tính toán toán học khác:",
+   "thieu": "",
+   "lyDo": "Khối chữ V và chữ X đỡ chi tiết hình ống là dụng cụ hỗ trợ vạch mức cơ khí thuộc 90172090, không phải thước (90172010)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9017:ct:31#com pa trượt (có vạch, mặt số hay com pa",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thước micromet, thước cặp và dụng cụ đo có thể điều chỉnh được",
+   "thieu": "",
+   "lyDo": "Com pa trượt (thước cặp) đo đường kính, độ dày, chiều sâu khớp đúng mã 90173000."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9017:ct:32#dụng cụ đo, có cơ cấu điều chỉnh",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thước micromet, thước cặp và dụng cụ đo có thể điều chỉnh được",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo có cơ cấu điều chỉnh khớp trực tiếp với mã 90173000."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9017:ct:35#các thước thanh (có hay không chia độ, t",
+   "ketLuan": "SAI",
+   "maDung": "90178000",
+   "trichQuyetDinh": "- Các dụng cụ khác",
+   "thieu": "",
+   "lyDo": "Thước thanh và thước dây là dụng cụ đo chiều dài dùng tay thuộc phân nhóm 90178000, không thuộc nhóm dụng cụ vẽ/vạch mức/tính toán 9017.20 (90172010)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9017:ct:37#thước chia độ (thước trong học tập, v",
+   "ketLuan": "SAI",
+   "maDung": "90178000",
+   "trichQuyetDinh": "- Các dụng cụ khác",
+   "thieu": "",
+   "lyDo": "Thước chia độ (kể cả thước chữ V đo đường kính vật cong và dụng cụ đo thẳng đứng theo chú giải) là dụng cụ đo chiều dài dùng tay thuộc 90178000, không phải 90172010."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9017:ct:38#dụng cụ đo biểu đồ (thước đo đường cong)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các dụng cụ khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo biểu đồ (thước đo đường cong trên bản đồ) là dụng cụ đo chiều dài dùng tay khác thuộc 90178000."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9017:ct:38#những dụng cụ nhỏ, có hay không có mặt s",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các dụng cụ khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ nhỏ đo khoảng cách trên bản đồ, sơ đồ là dụng cụ đo chiều dài dùng tay thuộc mã 90178000."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9018:ct:100#dụng cụ và đồ dùng cho vú",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Ống thông",
+   "thieu": "tên dụng cụ cụ thể (ống thông núm vú thuộc 9018.39.10, dụng cụ mở núm vú thuộc 9018.39.90/9018.90.90 hay thiết bị điều trị bệnh sốt sản thuộc 9018.90.90)",
+   "lyDo": "Mô tả gộp nhiều mặt hàng thú y gồm cả ống thông núm vú, dụng cụ mở núm vú và dụng cụ điều trị bệnh sốt sản nên không thể chốt riêng mã ống thông 90183910."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9018:ct:102#dụng cụ và đồ chuyên dụng cho đỡ đẻ",
+   "ketLuan": "SAI",
+   "maDung": "90189090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ và đồ chuyên dụng cho đỡ đẻ trong thú y (kẹp, móc, máy đỡ bò đẻ...) không phải đèn sợi quang đeo trên đầu (90189010) mà thuộc 90189090."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9018:ct:111#máy điện chẩn đoán, bao gồm",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị điện chẩn đoán (kể cả thiết bị kiểm tra thăm dò chức năng hoặc kiểm tra thông số sinh lý):",
+   "thieu": "loại máy điện chẩn đoán cụ thể (điện tim 9018.11, siêu âm 9018.12, cộng hưởng từ 9018.13, ghi biểu đồ nhấp nháy 9018.14 hay loại khác 9018.19)",
+   "lyDo": "Tên hàng chỉ là tiêu đề mở đầu bị cắt cụt \"Máy điện chẩn đoán, bao gồm\", chưa nêu thiết bị cụ thể để chọn mã 8 số dưới 9018.1."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9018:ct:124#các máy điều trị dùng điện",
+   "ketLuan": "SAI",
+   "maDung": "90189031",
+   "trichQuyetDinh": "- - - Dụng cụ và thiết bị phẫu thuật điện tử hoặc y học điện tử",
+   "thieu": "",
+   "lyDo": "Các máy điều trị dùng điện thuộc dụng cụ và thiết bị phẫu thuật điện tử hoặc y học điện tử (90189031), không phải đèn sợi quang đeo trên đầu (90189010)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9018:ct:128#máy khử rung tim dùng để phục hồi nhịp đ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Dụng cụ và thiết bị phẫu thuật điện tử hoặc y học điện tử",
+   "thieu": "",
+   "lyDo": "Máy khử rung tim bằng dòng điện là thiết bị y học điện tử thuộc phân nhóm 90189031."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9018:ct:131#chúng thường được lắp trên xe đẩy và thư",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ khác:",
+   "thieu": "tên thiết bị đầy đủ (mảnh câu cắt rời từ mô tả lồng ấp nhân tạo cho trẻ em, hoàn toàn không phải đèn sợi quang đeo đầu 9018.90.10)",
+   "lyDo": "Tên hàng là mảnh mệnh đề cắt rời chưa nêu tên lồng ấp nhân tạo cho trẻ em; ngoài ra mã 90189010 cũng sai so với thực chất đoạn chú giải."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9018:ct:27#kim (sử dụng cho khâu vết mổ, nối vết th",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Kim tiêm bằng kim loại và kim khâu vết thương",
+   "thieu": "",
+   "lyDo": "Kim khâu vết mổ, tiêm chủng, lấy máu, tiêm dưới da thuộc phân nhóm 90183200."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9018:ct:29#dùi chọc (để chích hút)(lấy mật, nhiều m",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Dùi chọc để chích hút (trocar) thuộc phân nhóm 9018.39 nhưng không phải ống thông (90183910) nên vào 90183990."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9018:ct:31#ống (dây) thông (tuyến tiền liệt, bọng đ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Ống thông",
+   "thieu": "",
+   "lyDo": "Ống (dây) thông dùng trong y tế khớp trực tiếp với mã 90183910."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9018:ct:32#banh (soi mũi, miệng, thanh quản, âm đạo",
+   "ketLuan": "SAI",
+   "maDung": "90189090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Banh soi mũi, miệng, thanh quản, âm đạo, trực tràng không phải bộ theo dõi tĩnh mạch (90189020) mà thuộc mã 90189090."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9018:ct:33#gương và gương phản xạ (để khám mắt, tha",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Gương và gương phản xạ y tế không phải đèn sợi quang đeo trên đầu (90189010); loại khám mắt thuộc 90185000 còn loại khám thanh quản, tai thuộc 90189090."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9018:ct:34#kéo, kẹp, kìm nhổ răng, dao cắt đục máng",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- Các thiết bị và dụng cụ khác, dùng trong nha khoa:",
+   "thieu": "",
+   "lyDo": "Mô tả gồm các dụng cụ phẫu thuật nói chung (kéo, kẹp, búa, cưa, dao, thìa nạo, dao phết thuộc 90189090) lẫn kìm nhổ răng (90184900), không thể gom toàn bộ vào mã nha khoa 90184900."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9018:ct:35#ống thông dò, ống thông đường tiểu, ống ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Ống thông",
+   "thieu": "loại dụng cụ cụ thể trong cụm liệt kê (ống thông thuộc 9018.39.10 hay ống thông dò và ống hút thuộc 9018.39.90 hoặc 9018.90.90)",
+   "lyDo": "Cụm gộp nhiều dụng cụ khác mã (ống thông, ống thông dò, ống hút) nên chưa đủ căn cứ áp chung một mã ống thông 90183910."
+  }
+ ]
+}

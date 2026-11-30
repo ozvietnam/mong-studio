@@ -1,0 +1,186 @@
+{
+ "lo": "lo-032",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8481:ct:27#khoá vòi của các thiết bị đường biển và ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác, điều khiển bằng tay, khối lượng dưới 3 kg, đã được xử lý bề mặt hoặc làm bằng thép không gỉ hoặc niken",
+   "thieu": "loại van/cơ cấu (van bi, van cổng, van nhiều cửa, van khí nén), chất liệu, đường kính trong và cách vận hành",
+   "lyDo": "Nhóm 84.81 hợp lý nhưng trong phân nhóm 8481.80 chia rất chi tiết theo loại van, chất liệu, đường kính trong và khối lượng/cách điều khiển nên chưa đủ dữ kiện chọn 84818099."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8481:ct:29#van chai nước sô đa",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Van cho chai chất lỏng có ga; van cho bộ phận rót bia hoạt động bằng ga:",
+   "thieu": "",
+   "lyDo": "Van chai nước sô đa thuộc nhóm riêng '- - Van cho chai chất lỏng có ga; van cho bộ phận rót bia hoạt động bằng ga:' (84818041 nếu bằng plastic đường kính trong 1-2,5 cm hoặc 84818049), không phải 84818099."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8481:ct:32#vòi của máy đóng chai, được thiết kế để ",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - - - Vòi nước bằng đồng hoặc hợp kim đồng, có đường kính trong từ 2,5 cm trở xuống",
+   "thieu": "",
+   "lyDo": "Đây là vòi của máy đóng chai tự động, không phải vòi nước bằng đồng hoặc hợp kim đồng có đường kính trong từ 2,5 cm trở xuống (84818098); tùy chất liệu và kích thước có thể thuộc 84818094-84818096 hoặc 84818099."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8482:ct:14#bi của ổ bi bằng đồng, đồng thiếc, plast",
+   "ketLuan": "SAI",
+   "maDung": "84829100",
+   "trichQuyetDinh": "- - Bi, kim và đũa",
+   "thieu": "",
+   "lyDo": "Bi của ổ bi là bộ phận của ổ bi chứ không phải ổ bi hoàn chỉnh (84821000), nên thuộc phân nhóm bộ phận 84829100 (- - Bi, kim và đũa)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8482:ct:15#kim hoặc con lăn dùng cho ổ bi, bất kỳ d",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bi, kim và đũa",
+   "thieu": "",
+   "lyDo": "Kim hoặc con lăn dùng cho ổ bi thuộc nhóm 84.82, phân nhóm bộ phận 8482.9 và dòng 8 số 84829100 (- - Bi, kim và đũa)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8482:ct:16#vòng, lồng cố định, ống lót cố định",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Vòng, lồng cố định, ống lót cố định là bộ phận của ổ bi/ổ đũa ngoài bi, kim và đũa nên thuộc 84829900."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8483:ct:11#tay quay và trục khuỷu",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Trục cam và trục khuỷu dùng cho động cơ xe của Chương 87:",
+   "thieu": "loại máy hoặc động cơ sử dụng (nhóm 84.29/84.30, động cơ xe Chương 87, động cơ máy thủy hay loại khác)",
+   "lyDo": "Phân nhóm 8483.10 tách dòng 8 số theo công dụng dùng cho máy 84.29/84.30, xe Chương 87, máy thủy hoặc loại khác; tên hàng không nêu mục đích sử dụng nên chưa thể chọn 84831090."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8483:ct:33#hộp số là một cơ cấu gồm rất nhiều các b",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30",
+   "thieu": "loại máy hoặc phương tiện sử dụng (tàu thuyền, máy nhóm 84.29/84.30, động cơ xe Chương 87 hay loại khác)",
+   "lyDo": "Phân nhóm 8483.40 chia các dòng 8 số theo đối tượng sử dụng (tàu thuyền, nhóm 84.29/84.30, động cơ xe Chương 87, loại khác) nên chưa đủ căn cứ chọn 84834090."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8483:ct:33#vì vậy tốc độ truyền động có thể thay đổ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dùng cho máy thuộc nhóm 84.29 hoặc 84.30",
+   "thieu": "tên mặt hàng đầy đủ và loại máy/phương tiện sử dụng (tàu thuyền, nhóm 84.29/84.30, động cơ xe Chương 87 hay loại khác)",
+   "lyDo": "Đây chỉ là mảnh câu mô tả tách rời, không nêu rõ tên hàng và cũng không có dữ kiện dùng cho máy thuộc nhóm 84.29 hoặc 84.30 để chọn 84834030."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8483:ct:35#biến mô thủy lực, bao gồm cả bộ chuyển đ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Dùng cho động cơ của xe của Chương 87",
+   "thieu": "loại máy hoặc phương tiện sử dụng (tàu thuyền, nhóm 84.29/84.30, động cơ xe Chương 87 hay loại khác)",
+   "lyDo": "Biến mô thủy lực thuộc 8483.40 nhưng chưa biết dùng cho tàu thuyền (84834020), máy 84.29/84.30 (84834030), động cơ xe Chương 87 (84834040) hay loại khác (84834090)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8483:ct:9#trục nối (hoặc trục khớp), bao gồm hai h",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Ly hợp và khớp nối trục (kể cả khớp nối vạn năng)",
+   "thieu": "",
+   "lyDo": "Trục nối gồm hai hoặc nhiều trục nối bằng bi và khớp nối là khớp nối trục/khớp nối vạn năng thuộc phân nhóm 8483.60 (chỉ có một mã 8 số 84836000)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8485:ct:4#máy công nghệ stereolithography tạo lớp ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Bằng lắng đọng plastic hoặc cao su",
+   "thieu": "",
+   "lyDo": "Theo Chú giải 10 Chương 84 và nguyên văn chú giải nhóm 84.85 (sử dụng nhựa photopolyme hoặc plastic), máy stereolithography thuộc 84852000."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8486:ct:37#thiết bị xử lý các tấm bán dẫn mỏng đã đ",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị xử lý các tấm bán dẫn mỏng đã được phơi sáng hiện ảnh:",
+   "thieu": "",
+   "lyDo": "Thiết bị xử lý các tấm bán dẫn mỏng đã được phơi sáng hiện ảnh thuộc phân nhóm 8486205 (84862051 nếu khắc đánh dấu/khắc vạch hoặc 84862059 nếu loại khác), không thuộc 84864090."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8486:ct:48#thiết bị sấy khô bằng phương pháp xoay l",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy làm khô bằng phương pháp quay ly tâm để chế tạo tấm bán dẫn mỏng",
+   "thieu": "phương pháp sấy (quay ly tâm thuộc 84861020 hay thiết bị sấy khô khác thuộc 84861090)",
+   "lyDo": "Tên hàng gộp cả thiết bị sấy khô quay ly tâm (84861020) và các thiết bị sấy khô khác (84861090) nên chưa đủ căn cứ gán riêng 84861020."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8486:ct:50#thiết bị cấy ion để pha thêm phụ gia",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Máy cấy ghép ion cho quá trình xử lý vật liệu bán dẫn",
+   "thieu": "",
+   "lyDo": "Thiết bị cấy ion để pha thêm phụ gia trong sản xuất bán dẫn khớp đúng dòng 84862021."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8486:ct:52#thiết bị kết tủa khí hóa và thiết bị kết",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Thiết bị kết tủa khí hóa dùng cho ngành sản xuất bán dẫn",
+   "thieu": "loại thiết bị kết tủa cụ thể (kết tủa khí hóa thuộc 84862011 hay kết tủa vật lý thuộc 84862013)",
+   "lyDo": "Tên hàng nêu cả thiết bị kết tủa khí hóa (84862011) và thiết bị kết tủa vật lý (84862013) nên không thể chỉ chọn 84862013."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8486:ct:7#máy cưa lát mỏng, tạo tấm bán dẫn mỏng t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy và thiết bị để cắt khối bán dẫn đơn tinh thể thành các lớp, hoặc cưa miếng mỏng đơn tinh thể thành các chip",
+   "thieu": "",
+   "lyDo": "Máy cưa lát mỏng từ khối hoặc vật liệu bán dẫn đơn tinh thể khớp đúng mô tả của 84861040."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8486:ct:8#máy nghiền, mài và đánh bóng, chuẩn bị t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy mài, đánh bóng và phủ dùng trong chế tạo tấm bán dẫn mỏng",
+   "thieu": "",
+   "lyDo": "Máy nghiền, mài và đánh bóng chuẩn bị tấm bán dẫn mỏng thuộc đúng dòng 84861050."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8504:ct:17#thiết bị biến đổi bán dẫn, dựa trên nguy",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Bộ chỉnh lưu khác",
+   "thieu": "",
+   "lyDo": "Thiết bị biến đổi bán dẫn dựa trên nguyên lý dẫn điện một chiều là bộ chỉnh lưu (thuộc 85044030 hoặc 85044019 nếu dùng cho máy xử lý dữ liệu tự động/viễn thông), không thuộc 85044090."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8505:ct:11#phanh điện từ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các khớp nối, ly hợp và phanh hoạt động bằng điện từ",
+   "thieu": "",
+   "lyDo": "Phanh điện từ được nêu đích danh tại nhóm 85.05 và chỉ có một mã 8 số tương ứng là 85052000."
+  }
+ ]
+}

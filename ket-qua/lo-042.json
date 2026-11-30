@@ -1,0 +1,186 @@
+{
+ "lo": "lo-042",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9013:ct:15#các kính ngắm và các bộ ngắm bằng khúc x",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Kính ngắm để lắp vào vũ khí; kính tiềm vọng",
+   "thieu": "",
+   "lyDo": "Kính ngắm và bộ ngắm dùng cho vũ khí ở dạng riêng lẻ thuộc nhóm 90.13 theo Chú giải 4 Chương 90, khớp đúng mã 90131010."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9013:ct:17#ống nội soi sợi quang học dùng trong côn",
+   "ketLuan": "SAI",
+   "maDung": "90138090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Ống nội soi sợi quang học dùng trong công nghiệp không phải thiết bị quang học xác định và sửa lỗi cho tấm mạch in (90138010) mà thuộc dòng Loại khác 90138090."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9013:ct:19#các kính vạn hoa, trừ các kính vạn hoa đ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Các kính vạn hoa (trừ kính vạn hoa đồ chơi thuộc Chương 95) thuộc nhóm 90.13, phân nhóm Loại khác 90138090."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9013:ct:20#các kính ngắm tiềm vọng khuếch đại quang",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Kính ngắm để lắp vào vũ khí; kính tiềm vọng",
+   "thieu": "",
+   "lyDo": "Kính ngắm tiềm vọng dùng cho tàu ngầm hoặc xe tăng thuộc nhóm 90.13 theo Chú giải 4 Chương 90, đúng mã 90131010."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9014:ct:20#các mach kế, để chỉ ra tỷ lệ giữa vận tố",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ dẫn đường hàng không hoặc hàng hải (trừ la bàn)",
+   "thieu": "",
+   "lyDo": "Mach kế chỉ ra tỷ lệ vận tốc máy bay thuộc thiết bị dẫn đường hàng không của mã 90142000."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9015:ct:18#đồ hình tọa độ, những loại được sử dụng ",
+   "ketLuan": "SAI",
+   "maDung": "90154000",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ quan trắc ảnh",
+   "thieu": "",
+   "lyDo": "Đồ hình tọa độ sử dụng cùng dụng cụ khôi phục, máy ghi vẽ địa hình lập thể là thiết bị quan trắc ảnh thuộc 90154000, không phải thiết bị quan trắc sóng vô tuyến và gió điện từ (90158010)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9015:ct:24#chúng chủ yếu gồm một cái phao và bộ phậ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị và dụng cụ khác:",
+   "thieu": "tên thiết bị đầy đủ và công dụng của dụng cụ có phao và bộ phận ghi (dùng cho thủy văn sông hồ thuộc 9015.80.90 hay đo mức chất lỏng nhóm 90.26)",
+   "lyDo": "Tên hàng là mảnh câu cắt rời thiếu đối tượng và công dụng cụ thể nên chưa đủ căn cứ chốt mã 90158090."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9015:ct:25#các máy đo lưu tốc thủy học dùng để đo t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy đo lưu tốc thủy học đo tốc độ dòng chảy sông, kênh thuộc 9015.80, dòng Loại khác 90158090."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9015:ct:26#các dụng cụ ghi sóng lừng hay thủy triều",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ ghi sóng lừng hay thủy triều dùng cho hải dương/thủy văn học thuộc phân nhóm 90158090."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9015:ct:32#phong kế, tức là các dụng cụ khí tượng h",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Phong kế đo tốc độ gió (dạng rôto cốc, chong chóng gió) thuộc dụng cụ khí tượng học khác 90158090."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9015:ct:34#các dụng cụ đo sự bay hơi (loại piche, c",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ đo sự bay hơi dùng trong khí tượng học thuộc phân nhóm 90158090."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9015:ct:35#đồng hồ đo ánh sáng mặt trời (các loại b",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đồng hồ đo ánh sáng mặt trời dùng trong khí tượng học thuộc mã 90158090."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9015:ct:36#máy trắc vân, để xác định tốc độ và hướn",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy trắc vân xác định tốc độ và hướng mây dùng trong khí tượng học thuộc mã 90158090."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9015:ct:43#các máy kinh vĩ dùng để ghi lại các vị t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy kinh vĩ và tốc kế góc (máy toàn đạc -tacheometers)",
+   "thieu": "",
+   "lyDo": "Máy kinh vĩ theo dõi vị trí khí cầu thám trắc khớp trực tiếp với mã 90152000."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9015:ct:51#dụng cụ để đo độ dốc của lỗ khoan",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Dụng cụ địa vật lý đo độ dốc lỗ khoan thuộc nhóm 90.15, phân nhóm Loại khác 90158090."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9016:ct:7#cân thử nghiệm, để phân tích kim loại qu",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Cân với độ nhậy 5cg (50mg) hoặc chính xác hơn, có hoặc không có quả cân",
+   "thieu": "",
+   "lyDo": "Cân thử nghiệm phân tích kim loại quý có độ nhạy từ 5cg trở lên thuộc mã duy nhất của nhóm là 90160000."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9016:ct:8#cân đá quý, chia thành ca-ra",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Cân với độ nhậy 5cg (50mg) hoặc chính xác hơn, có hoặc không có quả cân",
+   "thieu": "",
+   "lyDo": "Cân đá quý chia thành ca-ra có độ nhạy từ 5cg trở lên thuộc mã 90160000."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9017:ct:15#khuôn trổ, những dụng cụ kẻ vẽ chuyên dụ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Khuôn trổ chuyên dụng dùng kẻ vẽ thuộc 9017.20, không phải thước hay máy vẽ nên vào 90172090."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9017:ct:18#dụng cụ vạch đường song song (của thợ gi",
+   "ketLuan": "SAI",
+   "maDung": "90172090",
+   "trichQuyetDinh": "- Dụng cụ vẽ, vạch mức hoặc dụng cụ tính toán toán học khác:",
+   "thieu": "",
+   "lyDo": "Dụng cụ vạch đường song song (dụng cụ vạch dấu của thợ gia công kim loại, thợ mộc) có chia độ thuộc dụng cụ vạch mức khác 90172090, không phải thước (90172010)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9017:ct:19#mũi nhọn để vạch đường và dùi để đánh dấ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Mũi nhọn vạch đường và dùi đánh dấu là dụng cụ vạch mức thuộc phân nhóm 90172090."
+  }
+ ]
+}

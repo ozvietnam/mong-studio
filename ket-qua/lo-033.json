@@ -1,0 +1,186 @@
+{
+ "lo": "lo-033",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8505:ct:7#mâm cặp, kẹp bằng nam châm điện hoặc bằn",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Loại khác, kể cả các bộ phận:",
+   "thieu": "",
+   "lyDo": "Mâm cặp, kẹp bằng nam châm thuộc nhóm 85.05, không phải nam châm vĩnh cửu, ly hợp/phanh, nam châm MRI hay đầu nâng điện từ nên vào 85059090."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8505:ct:9#các khớp nối và ly hợp điện từ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các khớp nối, ly hợp và phanh hoạt động bằng điện từ",
+   "thieu": "",
+   "lyDo": "Các khớp nối và ly hợp điện từ thuộc đúng phân nhóm 85052000."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8509:ct:12#các thiết bị để phun chất làm bóng lên s",
+   "ketLuan": "SAI",
+   "maDung": "85098090",
+   "trichQuyetDinh": "- - Máy đánh bóng sàn nhà",
+   "thieu": "",
+   "lyDo": "Đây là thiết bị phun chất làm bóng lên sàn trước khi đánh bóng chứ không phải máy đánh bóng sàn nhà (85098010), nên thuộc 85098090 (- - Loại khác)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8509:ct:13#các thiết bị hủy rác trong nhà bếp",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị tiêu hủy chất thải nhà bếp",
+   "thieu": "",
+   "lyDo": "Thiết bị hủy rác trong nhà bếp khớp đúng mô tả dòng 85098020."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8509:ct:14#máy bóc vô, máy cắt miếng, máy cắt",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy bóc vỏ, cắt miếng rau củ gia dụng không phải máy nghiền/trộn/ép (8509.40), máy đánh bóng sàn hay máy hủy rác nên thuộc 85098090."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8509:ct:16#máy mài và làm sạch dao",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy mài và làm sạch dao gia dụng thuộc nhóm thiết bị khác 850980 và dòng 85098090."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8509:ct:17#bàn chải đánh răng chạy bằng điện",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Bàn chải đánh răng chạy bằng điện là thiết bị cơ điện gia dụng khác thuộc 85098090."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8509:ct:18#các máy tạo ẩm và hút (khử) ẩm không khí",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy tạo ẩm và hút ẩm không khí gia dụng thuộc nhóm thiết bị khác 850980 và dòng 85098090."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8509:ct:7#máy xay và trộn thực phẩm, ví dụ, xay th",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy nghiền và trộn thức ăn; máy ép quả hoặc rau",
+   "thieu": "",
+   "lyDo": "Máy xay và trộn thực phẩm gia dụng thuộc đúng phân nhóm 85094000."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8509:ct:7#máy xay đa chức năng (dùng cho cà phê, g",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy nghiền và trộn thức ăn; máy ép quả hoặc rau",
+   "thieu": "",
+   "lyDo": "Máy xay thực phẩm đa chức năng gia dụng thuộc đúng phân nhóm 85094000."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8509:ct:8#các máy ép trái cây, ép rau",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy nghiền và trộn thức ăn; máy ép quả hoặc rau",
+   "thieu": "",
+   "lyDo": "Các máy ép trái cây, ép rau thuộc đúng phân nhóm 85094000."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8512:ct:17#cần gạt nước, bao gồm cần gạt nước kép, ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Cái gạt nước, gạt và chống tạo sương và tuyết",
+   "thieu": "",
+   "lyDo": "Cần gạt nước chạy bằng động cơ điện cho xe thuộc đúng phân nhóm 85124000."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8512:ct:18#gạt và chống tạo sương và tuyết",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Cái gạt nước, gạt và chống tạo sương và tuyết",
+   "thieu": "",
+   "lyDo": "Thiết bị gạt và chống tạo sương và tuyết chạy điện cho xe thuộc đúng 85124000."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8512:ct:4#các hộp đựng ắc quy, gắn với công tắc, c",
+   "ketLuan": "SAI",
+   "maDung": "85129010",
+   "trichQuyetDinh": "- - Của hàng hóa thuộc phân nhóm 8512.10",
+   "thieu": "",
+   "lyDo": "Theo nguyên văn chú giải, hộp đựng ắc quy này dùng cho đèn của xe đạp (thuộc phân nhóm 8512.10), nên bộ phận của nó thuộc 85129010, không phải 85129020."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8512:ct:5#đèn rọi",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Thiết bị chiếu sáng hoặc tạo tín hiệu trực quan chưa lắp ráp",
+   "thieu": "trạng thái lắp ráp (chưa lắp ráp thuộc 85122020 hay đã lắp ráp) và loại xe sử dụng (xe máy thuộc 85122091 hay loại khác thuộc 85122099)",
+   "lyDo": "Chỉ có từ 'đèn rọi', chưa rõ đã lắp ráp hay chưa và dùng cho xe máy hay xe khác nên chưa thể chọn 85122099."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8512:ct:6#đèn chiếu sáng biển số xe",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Dùng cho xe máy",
+   "thieu": "trạng thái lắp ráp (chưa lắp ráp thuộc 85122020 hay đã lắp ráp) và loại xe sử dụng (xe máy thuộc 85122091 hay xe khác thuộc 85122099)",
+   "lyDo": "Chưa nêu đèn chiếu sáng biển số xe ở dạng đã lắp ráp hay chưa lắp ráp và dùng cho xe máy hay xe có động cơ khác nên chưa đủ căn cứ chọn 85122099."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8513:ct:11#đèn pin dạng đặc biệt có hình dạng súng,",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn pin dạng đặc biệt có chức năng chính cấp ánh sáng thuộc nhóm 85.13, không phải đèn thợ mỏ/khai thác đá nên vào 85131090."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8513:ct:12#đèn đọc sách lắp với một kẹp hoặc tương ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Đèn đọc sách xách tay hoạt động bằng nguồn điện riêng thuộc nhóm 85.13 và dòng 85131090."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8513:ct:5#các đèn bỏ túi",
+   "ketLuan": "SAI",
+   "maDung": "85131090",
+   "trichQuyetDinh": "- - Đèn gắn trên mũ thợ mỏ và đèn thợ khai thác đá",
+   "thieu": "",
+   "lyDo": "Đèn bỏ túi không phải là đèn gắn trên mũ thợ mỏ hay đèn thợ khai thác đá (85131030), nên phải phân loại vào 85131090 (- - Loại khác)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8513:ct:6#các đèn cầm tay khác (bao gồm các loại c",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Các đèn cầm tay xách tay khác không phải đèn mũ thợ mỏ/khai thác đá thuộc 85131090."
+  }
+ ]
+}

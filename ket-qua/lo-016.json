@@ -1,0 +1,186 @@
+{
+  "lo": "lo-016",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:4823:ct:19#đăng ten và đồ thêu giấy",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "48239094   - - - Tấm xenlulo và màng xơ sợi xenlulo, được tạo màu hoặc tạo vân toàn bộ",
+      "thieu": "",
+      "lyDo": "Đăng ten và đồ thêu giấy không phải tấm xenlulo/màng xơ sợi xenlulo tạo màu toàn bộ (48239094), mà thuộc 48239096 (nếu cắt thành hình khác chữ nhật/vuông) hoặc 48239099."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:4823:ct:22#thẻ phẳng được tạo hình cho việc quấn sợ",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "48239094   - - - Tấm xenlulo và màng xơ sợi xenlulo, được tạo màu hoặc tạo vân toàn bộ",
+      "thieu": "",
+      "lyDo": "Thẻ phẳng tạo hình để quấn sợi (thuộc 48239096 hoặc 48239099) và tờ tạo khuôn đựng trứng (thuộc 48237000 nếu từ bột giấy đúc) hoàn toàn không phải 48239094."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:5602:ct:5#hoặc",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "56021000   - Phớt, nỉ xuyên kim và vải khâu đính",
+      "thieu": "tên mặt hàng cụ thể (\"hoặc\" chỉ là từ nối bị tách rời khỏi chú giải, không phải mặt hàng)",
+      "lyDo": "Tên hàng chỉ là từ 'hoặc' bị tách rời, hoàn toàn không xác định được sản phẩm để phân loại."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:5605:ct:3#sợi làm bằng vật liệu dệt bất kỳ (bao gồ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "56050000   Sợi trộn kim loại, có hoặc không quấn bọc, là loại sợi dệt, hoặc dải hoặc dạng tương tự thuộc nhóm 54.04 hoặc 54.05, được kết hợp với kim loại ở dạng dây, dải hoặc bột hoặc phủ bằng kim loại",
+      "thieu": "",
+      "lyDo": "Sợi từ vật liệu dệt được bọc kim loại thuộc nhóm 56.05 với mã duy nhất 56050000."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:5608:ct:1#tấm lưới được thắt nút bằng sợi xe, chão",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "56081      - Từ vật liệu dệt nhân tạo:",
+      "thieu": "chất liệu dệt (từ vật liệu dệt nhân tạo thuộc 56081990 hay từ vật liệu dệt khác thuộc 56089090)",
+      "lyDo": "Tên hàng không nêu rõ lưới được làm từ vật liệu dệt nhân tạo (56081990) hay vật liệu dệt tự nhiên (56089090)."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:7110:ct:19#cuộn dây buồng đốt",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "7110       Bạch kim, chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+      "thieu": "chất liệu và mức độ gia công (bán thành phẩm hợp kim bạch kim-rodi thuộc 71101900 hay bộ phận hoàn chỉnh thuộc Chương 84/85)",
+      "lyDo": "Tên hàng bị tách rời chỉ còn 'cuộn dây buồng đốt', không nêu rõ chất liệu hợp kim bạch kim hay ở dạng bán thành phẩm (71.10) hay thành phẩm (Phần XVI)."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:7110:ct:19#các thành phần trong công nghiệp thủy ti",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "7110       Bạch kim, chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+      "thieu": "chất liệu và dạng sản phẩm (bán thành phẩm hợp kim bạch kim thuộc 71101900 hay lưới chất xúc tác thành phẩm thuộc nhóm 71.15)",
+      "lyDo": "Cụm từ 'các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác' thiếu thông tin chất liệu và có thể là sản phẩm hoàn chỉnh thuộc nhóm 71.15 thay vì bán thành phẩm 71101900."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:7110:ct:19#hợp kim bạch kim - rodi, -dây cặp nhiệt ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71101900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim bạch kim - rodi ở dạng bán thành phẩm (dây cặp nhiệt điện) thuộc phân nhóm bạch kim (Chú giải 5(a) Chương 71), mã 71101900."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:7110:ct:19#máy dệt sợi tổng hợp",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "máy móc, các thiết bị cơ khí hoặc hàng điện tử, hoặc các bộ phận của chúng, thuộc Phần XVI.",
+      "thieu": "",
+      "lyDo": "Máy dệt sợi tổng hợp là máy móc thuộc Phần XVI (Chương 84 theo Chú giải 3(k) Chương 71), không phải bạch kim bán thành phẩm nhóm 71.10 (71101900)."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:7110:ct:20#hợp kim bạch kim - iridi, - các công tắc",
+      "ketLuan": "SAI",
+      "maDung": "71101900",
+      "trichQuyetDinh": "[chuong:71:cg:5:a] (a) Một hợp kim có chứa 2% trở lên, tính theo khối lượng, là bạch kim thì được coi là một hợp kim của bạch kim;",
+      "thieu": "",
+      "lyDo": "Theo Chú giải 5(a) Chương 71, hợp kim bạch kim - iridi (có từ 2% bạch kim/platin trở lên) được coi là hợp kim của bạch kim (71101900), không phải của iridi (71104900)."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:7110:ct:20#kim khâu dưới da",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "[chuong:71:cg:3:l] (l) Các sản phẩm thuộc Chương 90, 91 hoặc 92 (dụng cụ khoa học, đồng hồ thời gian và đồng hồ cá nhân, nhạc cụ);",
+      "thieu": "",
+      "lyDo": "Kim khâu dưới da là dụng cụ y tế thuộc Chương 90 (nhóm 90.18, bị loại trừ bởi Chú giải 3(l) Chương 71), không thuộc nhóm 71.10 (71101900)."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:7110:ct:20#đồ trang sức",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "7110       Bạch kim, chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+      "thieu": "",
+      "lyDo": "Đồ trang sức là sản phẩm hoàn chỉnh (thuộc nhóm 71.13 hoặc 71.17 tùy chất liệu), không thuộc nhóm 71.10 (bạch kim chưa gia công hoặc bán thành phẩm, mã 71104900)."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:7110:ct:21#hợp kim bạch kim - ruteni, - các công tắ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71101900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim bạch kim - ruteni bán thành phẩm thuộc phân nhóm bạch kim (Chú giải 5(a) Chương 71), mã 71101900."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:7110:ct:22#hợp kim bạch kim -đồng, (nhiều nhất là 5",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71101900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim bạch kim - đồng (tối đa 5% đồng, phần còn lại là bạch kim) bán thành phẩm thuộc phân nhóm bạch kim mã 71101900."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:7110:ct:23#các dây mồi bằng tia lửa",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "7110       Bạch kim, chưa gia công hoặc ở dạng bán thành phẩm, hoặc dạng bột",
+      "thieu": "chất liệu hợp kim và mức độ gia công (dạng dây bán thành phẩm bạch kim thuộc 71101900 hay bộ phận đánh lửa thuộc Chương 85)",
+      "lyDo": "Tên hàng tách rời chỉ ghi 'các dây mồi bằng tia lửa', thiếu thông tin chất liệu bạch kim và dạng bán thành phẩm để phân vào 71101900."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:7110:ct:26#màng khuyếch tán hydro",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "71102900   - - Loại khác",
+      "thieu": "chất liệu hợp kim và mức độ gia công (bán thành phẩm hợp kim paladi-bạc thuộc 71102900 hay thiết bị lọc/khuếch tán thuộc Phần XVI)",
+      "lyDo": "Tên hàng tách rời chỉ ghi 'màng khuyếch tán hydro', không nêu rõ làm từ paladi và ở dạng bán thành phẩm nên chưa đủ căn cứ chốt 71102900."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:7110:ct:27#hợp kim paladi - đồng, - công tắc điện, ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71102900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim paladi - đồng bán thành phẩm thuộc phân nhóm paladi mã 71102900."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:7110:ct:28#hợp kim paladi - nhôm, - dây cầu chì",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71102900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim paladi - nhôm bán thành phẩm dạng dây cầu chì thuộc phân nhóm paladi mã 71102900."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:7110:ct:30#hợp kim iridi - osmi, - đầu bút",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71104900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim iridi - osmi bán thành phẩm thuộc phân nhóm iridi, osmi và ruteni mã 71104900."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:7110:ct:31#hợp kim iriđi - vonfram, - dây tóc nhiệt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "71104900   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hợp kim iridi - vonfram bán thành phẩm thuộc phân nhóm iridi, osmi và ruteni mã 71104900."
+    }
+  ]
+}

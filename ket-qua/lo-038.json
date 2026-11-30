@@ -1,0 +1,186 @@
+{
+ "lo": "lo-038",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8543:ct:16#các thiết bị đồng bộ, được dùng khi một ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Thiết bị đồng bộ dùng cho các máy phát cấp nguồn vào mạch chung thuộc nhóm 85.43, không thuộc các dòng chi tiết từ 8543.70.10 đến 8543.70.60 nên vào 85437090."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8543:ct:28#máy cung cấp năng lượng cho hàng rào điệ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy cung cấp năng lượng cho hàng rào điện",
+   "thieu": "",
+   "lyDo": "Mặt hàng khớp nguyên văn với dòng mô tả của mã 85437010."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8545:ct:23#các anot, các điện cực lưới và tấm chắn ",
+   "ketLuan": "SAI",
+   "maDung": "85459000",
+   "trichQuyetDinh": "- Loại khác",
+   "thieu": "",
+   "lyDo": "Các anot, điện cực lưới và tấm chắn cho đèn điện tử chỉnh lưu thuộc nhóm sản phẩm graphit/carbon khác dùng cho kỹ thuật điện (85459000), không phải điện cực 8545.19."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8545:ct:25#các đĩa và các tấm điện trở dùng trong c",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Loại khác",
+   "thieu": "",
+   "lyDo": "Đĩa và tấm điện trở carbon dùng trong bộ điều chỉnh điện áp tự động thuộc phân nhóm 85459000."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8545:ct:26#các tiếp xúc hoặc các điện cực carbon kh",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Loại khác",
+   "thieu": "",
+   "lyDo": "Các tiếp xúc và điện cực carbon khác (ngoài điện cực lò/công nghiệp 8545.1 và chổi than 8545.20) thuộc 85459000."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8703:ct:3#các phương tiện được thiết kế đặc biệt đ",
+   "ketLuan": "SAI",
+   "maDung": "87031090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe thiết kế đặc biệt chạy trên tuyết không phải xe chơi gôn (87031010) mà thuộc dòng Loại khác 87031090 dưới phân nhóm 8703.10."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8703:ct:3#xe chơi golf và các phương tiện tương tự",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Xe chơi gôn (kể cả xe golf buggies) và các loại xe tương tự",
+   "thieu": "",
+   "lyDo": "Xe chơi golf và các phương tiện tương tự khớp trực tiếp với mã 87031010."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8705:ct:15#xe chụp x quang di động",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Xe làm sạch đường; xe hút bùn, bể phốt; xe y tế lưu động; xe phun tưới các loại",
+   "thieu": "",
+   "lyDo": "Xe chụp X quang di động kèm phòng khám, phòng tối theo chú giải là xe y tế lưu động thuộc mã 87059050."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8705:ct:19#các xe rađa",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe rađa thuộc nhóm 87.05, không nằm trong các nhóm chi tiết từ 8705.10 đến 8705.90.60 nên xếp vào 87059090."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8705:ct:19#xe thu phát điện báo, điện báo sóng vô t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe thu phát điện báo, vô tuyến thuộc nhóm 87.05, phân nhóm Loại khác 87059090."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8705:ct:23#xe làm bánh di động được trang bị đầy đủ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe làm bánh di động trang bị thiết bị chế biến là xe chuyên dùng thuộc 87059090."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8705:ct:6#xe tải dùng để rửa đường, rãnh lề đường,",
+   "ketLuan": "SAI",
+   "maDung": "87059050",
+   "trichQuyetDinh": "- - Xe làm sạch đường; xe hút bùn, bể phốt; xe y tế lưu động; xe phun tưới các loại",
+   "thieu": "",
+   "lyDo": "Xe rửa đường, quét đường, tưới đường thuộc mã 87059050, không phải xe điều chế chất nổ di động (87059060)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8705:ct:7#xe ủi tuyết và xe thổi tuyết, có trang b",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Xe ủi tuyết và xe thổi tuyết trang bị thiết bị chuyên dụng thuộc phân nhóm 87059090."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8709:ct:19#bánh xe, đã hoặc chưa có lốp",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các bộ phận",
+   "thieu": "",
+   "lyDo": "Bánh xe của xe vận chuyển thuộc nhóm 87.09 xếp vào phân nhóm bộ phận 87099000."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8709:ct:20#bộ ly hợp",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các bộ phận",
+   "thieu": "",
+   "lyDo": "Bộ ly hợp dùng cho xe vận chuyển thuộc nhóm 87.09 xếp vào mã 87099000."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8709:ct:21#hộp số, bộ vi sai",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các bộ phận",
+   "thieu": "",
+   "lyDo": "Hộp số, bộ vi sai dùng cho xe thuộc nhóm 87.09 xếp vào mã 87099000."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8709:ct:22#trục xe",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các bộ phận",
+   "thieu": "",
+   "lyDo": "Trục xe dùng cho xe vận chuyển thuộc nhóm 87.09 xếp vào mã 87099000."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8709:ct:23#tay lái hoặc các cần lái",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Các bộ phận",
+   "thieu": "",
+   "lyDo": "Tay lái hoặc các cần lái của xe thuộc nhóm 87.09 xếp vào mã 87099000."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8710:ct:19#các xích được chế tạo đặc biệt dùng cho ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Xe tăng và các loại xe chiến đấu bọc thép khác, loại cơ giới, có hoặc không lắp kèm vũ khí, và bộ phận của các loại xe này",
+   "thieu": "",
+   "lyDo": "Xích chế tạo đặc biệt cho xe tăng là bộ phận của xe thuộc nhóm 87.10, đúng mã 87100000."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8710:ct:20#các bánh xe đặc biệt dùng cho ô tô bọc t",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "Xe tăng và các loại xe chiến đấu bọc thép khác, loại cơ giới, có hoặc không lắp kèm vũ khí, và bộ phận của các loại xe này",
+   "thieu": "",
+   "lyDo": "Bánh xe đặc biệt dùng cho ô tô bọc thép là bộ phận của xe thuộc nhóm 87.10, đúng mã 87100000."
+  }
+ ]
+}

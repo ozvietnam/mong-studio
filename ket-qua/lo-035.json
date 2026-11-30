@@ -1,0 +1,186 @@
+{
+ "lo": "lo-035",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8516:ct:39#máy làm bánh crep",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Máy làm bánh crep thuộc phân nhóm dụng cụ nhiệt điện khác 8516.7 và dòng 85167990."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8516:ct:40#máy làm bánh quế",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Máy làm bánh quế thuộc phân nhóm dụng cụ nhiệt điện khác 8516.7 và dòng 85167990."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8516:ct:41#máy sấy đĩa và máy hâm nóng thức ăn",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Máy sấy đĩa và máy hâm nóng thức ăn thuộc dụng cụ nhiệt điện khác 85167990."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8516:ct:42#chảo rán và chảo chao dầu mỡ (chảo sâu)",
+   "ketLuan": "SAI",
+   "maDung": "85167990",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Chảo rán điện và chảo chao dầu mỡ không phải nồi nấu hay bếp/vỉ nướng của 8516.60 mà thuộc nhóm dụng cụ nhiệt điện khác 85167990."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8516:ct:45#máy làm sữa chua và pho mát",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Máy làm sữa chua và pho mát thuộc dụng cụ nhiệt điện gia dụng khác 85167990."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8516:ct:46#thiết bị khử trùng trước khi bảo quản",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Thiết bị khử trùng gia dụng trước khi bảo quản thuộc dụng cụ nhiệt điện khác 85167990."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8516:ct:47#thiết bị làm bắp rang bơ",
+   "ketLuan": "SAI",
+   "maDung": "85167990",
+   "trichQuyetDinh": "- - - Ấm đun nước",
+   "thieu": "",
+   "lyDo": "Mã 85167910 chỉ dành cho ấm đun nước; thiết bị làm bắp rang bơ phải vào 85167990 (- - - Loại khác)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8516:ct:48#thiết bị sấy khô mặt và các thiết bị tươ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Thiết bị sấy khô mặt gia dụng thuộc dụng cụ nhiệt điện khác 85167990."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8516:ct:50#giá để khăn và các thanh làm nóng các kh",
+   "ketLuan": "SAI",
+   "maDung": "85167990",
+   "trichQuyetDinh": "- - - Ấm đun nước",
+   "thieu": "",
+   "lyDo": "Giá để khăn và thanh làm nóng khăn không phải ấm đun nước (85167910), nên thuộc 85167990 (- - - Loại khác)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8516:ct:51#thiết bị làm nóng giường",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ nhiệt điện khác:",
+   "thieu": "",
+   "lyDo": "Thiết bị làm nóng giường (loại thuộc nhóm 85.16, trừ chăn/đệm thuộc Chú giải 1(a) Chương 85) vào 85167990."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8516:ct:53#nồi hơi rửa không có cơ chế cơ khí",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại đun nước nóng tức thời hoặc đun nước nóng có dự trữ:",
+   "thieu": "",
+   "lyDo": "Nồi hơi rửa (đun nước nóng) không có cơ chế cơ khí thuộc phân nhóm 8516.10 và dòng 85161019."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8516:ct:6#nồi đun nước nóng bằng điện cực trong đó",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại đun nước nóng tức thời hoặc đun nước nóng có dự trữ:",
+   "thieu": "",
+   "lyDo": "Nồi đun nước nóng bằng điện cực thuộc phân nhóm 8516.10 (không phải kiểu nhúng hay bình thủy điện gia dụng) nên vào 85161019."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8517:ct:12#thiết bị chọn quay số, mà cho phép người",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - - Dùng cho điện thoại hoặc điện báo hữu tuyến",
+   "thieu": "",
+   "lyDo": "Bộ chọn quay số (nút nhấn/bàn phím/quay tròn) là bộ phận của bộ điện thoại hữu tuyến thuộc phân nhóm 8517.79 và dòng 85177991."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8517:ct:22#điện thoại vệ tinh",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác",
+   "thieu": "",
+   "lyDo": "Điện thoại vệ tinh là điện thoại dùng cho mạng không dây (ngoài điện thoại thông minh và điện thoại hữu tuyến kèm tay cầm không dây) thuộc 85171400."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8517:ct:34#thiết bị nhận tin nhắn (ví dụ thiết bị n",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến:",
+   "thieu": "",
+   "lyDo": "Thiết bị nhận tin nhắn/tín hiệu điện báo đánh chữ (có thể kết hợp máy thu-phát) thuộc phân nhóm 8517.62 (như 85176249, 85176292 hoặc 85176299 tùy truyền hữu tuyến hay vô tuyến), không thuộc 85176900."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8517:ct:37#bảng chuyển mạch và tổng đài tự động",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Thiết bị chuyển mạch điện báo hoặc điện thoại",
+   "thieu": "",
+   "lyDo": "Bảng chuyển mạch và tổng đài tự động là thiết bị chuyển mạch điện thoại/điện báo thuộc 85176230."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8517:ct:43#tổng đài và trạm điện thoại không tự độn",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Thiết bị chuyển mạch điện báo hoặc điện thoại",
+   "thieu": "",
+   "lyDo": "Tổng đài và trạm điện thoại không tự động là thiết bị chuyển mạch điện thoại thuộc 85176230."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8517:ct:57#thẻ giao diện mạng (ví dụ thẻ giao diện ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - - Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ định tuyến và các thiết bị tương tự khác được thiết kế chỉ để kết nối với máy xử lý dữ liệu tự động thuộc nhóm 84.71",
+   "thieu": "",
+   "lyDo": "Thẻ giao diện mạng (như card Ethernet) được thiết kế để kết nối với máy xử lý dữ liệu tự động thuộc nhóm 84.71 nên vào 85176243."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8517:ct:58#modem (kết hợp điều biến-giải biến)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - - Bộ điều chế/giải điều chế (modems) kể cả loại sử dụng cáp nối và dạng thẻ cắm",
+   "thieu": "",
+   "lyDo": "Modem khớp đúng phân nhóm 85176241."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8517:ct:7#thiết bị phát, một micro mà chuyển đổi c",
+   "ketLuan": "SAI",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Thiết bị truyền dẫn khác:",
+   "thieu": "",
+   "lyDo": "Đây là bộ phận micro (ống nói) của máy điện thoại chuyển sóng âm thành dòng điều biến, thuộc bộ phận của bộ điện thoại (nhóm 8517.79 như 85177991/85177992) hoặc micro (nhóm 85.18), không phải thiết bị truyền dẫn 85176269."
+  }
+ ]
+}

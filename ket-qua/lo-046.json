@@ -1,0 +1,186 @@
+{
+ "lo": "lo-046",
+ "moHinh": "gemini-4-hydrogen",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9025:ct:57#thiết bị ghi nhiệt độ - độ ẩm, các thiết",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ khác",
+   "thieu": "",
+   "lyDo": "Thiết bị kết hợp nhiệt kế, ẩm kế, khí áp kế (nhiệt ẩm kế, khí áp-nhiệt-ẩm kế) thuộc phân nhóm Dụng cụ khác 90258000."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9027:ct:29#các máy dò khói điện tử, dùng cho lò nun",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Thiết bị phân tích khí hoặc khói",
+   "thieu": "",
+   "lyDo": "Máy dò khói điện tử dùng cho lò nung, lò đốt là thiết bị phân tích khói thuộc mã 90271000."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9027:ct:4#dụng cụ phân tích bản ảnh để phân tích á",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị khác sử dụng bức xạ quang học (tia cực tím, tia có thể nhìn thấy được, tia hồng ngoại)",
+   "thieu": "",
+   "lyDo": "Dụng cụ phân tích ánh sáng phân cực sử dụng bức xạ quang học (không phải quang phổ kế 9027.30) thuộc mã 90275000."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9027:ct:43#dụng cụ xác định độ xốp hoặc độ thấm (đố",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - - Loại khác",
+   "thieu": "",
+   "lyDo": "Máy đo độ xốp hoặc độ thấm thuộc nhóm 90.27, không phải lộ sáng kế (90278910) hay khối phổ kế (90278100) nên vào 90278990."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9027:ct:66#dụng cụ và thiết bị dùng trong phòng thí",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Dụng cụ và thiết bị khác:",
+   "thieu": "loại thiết bị và nguyên lý phân tích cụ thể (quang phổ kế 9027.30, sắc ký 9027.20, quang học 9027.50, khối phổ kế 9027.81, lộ sáng kế 9027.89.10 hay loại khác 9027.89.90)",
+   "lyDo": "Mô tả quá rộng chỉ nêu thiết bị xét nghiệm chẩn đoán in vitro trong phòng thí nghiệm lâm sàng, chưa đủ dữ kiện loại trừ 9027.10–9027.89.10 để chọn 90278990."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9027:ct:8#các phổ kế để đo bước sóng của các tia p",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- Quang phổ kế, ảnh phổ và quang phổ ký sử dụng bức xạ quang học (tia cực tím, tia có thể nhìn thấy được, tia hồng ngoại)",
+   "thieu": "",
+   "lyDo": "Phổ kế đo bước sóng phổ phát xạ hoặc hấp thụ khớp trực tiếp với mã 90273000."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9027:ct:84#việc kết hợp các bộ phận thủy tinh với c",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "(e) Hàng hóa thuộc nhóm 70.07, 70.08, 70.11, 70.14, 70.15 hoặc 70.17;",
+   "thieu": "tên dụng cụ phân tích hoặc đo lường cụ thể (câu chỉ là quy tắc phân loại phân biệt với đồ thủy tinh thí nghiệm nhóm 70.17)",
+   "lyDo": "Đoạn trích không mô tả một mặt hàng cụ thể nào mà chỉ là nguyên tắc phân biệt giữa nhóm 70.17 và nhóm 90.27."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9028:ct:40#công tơ trần (chỉ lượng năng lượng tiêu ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy đếm ki-lô-oát giờ",
+   "thieu": "",
+   "lyDo": "Công tơ trần đo lượng điện năng tiêu thụ vượt mức trần là máy đếm ki-lô-oát giờ thuộc 90283010."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9028:ct:43#công tơ phản lực",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ phản lực đo điện năng phản kháng (không phải máy đếm ki-lô-oát giờ 90283010) thuộc 90283090."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9028:ct:45#công tơ dòng một chiều (công tơ đo theo ",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- - Máy đếm ki-lô-oát giờ",
+   "thieu": "đại lượng đo của công tơ một chiều (loại đo theo Oát/giờ - kWh thuộc 9028.30.10 hay đo theo Vôn/giờ, Ampe/giờ thuộc 9028.30.90)",
+   "lyDo": "Mô tả gộp cả công tơ đo Oát/giờ (90283010) và công tơ đo Vôn/giờ, Ampe/giờ (90283090) nên không đủ căn cứ chọn một mã."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9028:ct:8#công tơ ẩm",
+   "ketLuan": "SAI",
+   "maDung": "90281090",
+   "trichQuyetDinh": "- Thiết bị đo khí:",
+   "thieu": "",
+   "lyDo": "Công tơ ẩm (công tơ khí kiểu ướt) theo chú giải [nhom:9028:ct:8] là thiết bị đo khí thuộc 90281090, không phải công tơ nước (90282020)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9029:ct:10#công tơ đo lượng sản xuất",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ đo lượng sản xuất thuộc 9029.10, không phải máy đếm cây số tính tiền taxi (90291020) nên vào 90291090."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9029:ct:15#công tơ đếm giờ làm việc cho máy, môtơ, ",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ đếm giờ làm việc cho máy, mô tơ thuộc phân nhóm 90291090."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9029:ct:17#công tơ nhập",
+   "ketLuan": "SAI",
+   "maDung": "90291090",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ nhập (máy đếm xung) không phải máy đếm cây số để tính tiền taxi (90291020) mà thuộc mã 90291090."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9029:ct:19#công tơ bi-a",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ bi-a thuộc nhóm 90.29, phân nhóm Loại khác 90291090."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9029:ct:23#đồng hồ tính tiền xe taxi (máy đếm cây s",
+   "ketLuan": "SAI",
+   "maDung": "90291020",
+   "trichQuyetDinh": "- - Máy đếm cây số để tính tiền taxi",
+   "thieu": "",
+   "lyDo": "Đồng hồ tính tiền xe taxi khớp nguyên văn với mã 90291020, không thuộc dòng Loại khác 90291090."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9029:ct:25#công tơ hành trình (công tơ cây số)",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ hành trình (công tơ cây số không tính tiền taxi) thuộc mã 90291090."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9029:ct:27#lộ trình kế (cũng gọi là thước đếm bước,",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Lộ trình kế (thước đếm bước, công tơ bước) thuộc phân nhóm 90291090."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9029:ct:29#công tơ cầm tay",
+   "ketLuan": "DUNG",
+   "maDung": "",
+   "trichQuyetDinh": "- - Loại khác",
+   "thieu": "",
+   "lyDo": "Công tơ cầm tay (máy đếm số lượng cầm tay) thuộc phân nhóm 90291090."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9029:ct:34#hệ thống đo thời gian",
+   "ketLuan": "KHONG_DU",
+   "maDung": "",
+   "trichQuyetDinh": "- Máy đếm vòng quay, máy đếm sản lượng, máy đếm cây số để tính tiền taxi, máy đếm dặm, máy đo bước và máy tương tự:",
+   "thieu": "cơ cấu và chức năng cụ thể của hệ thống đo thời gian (máy đếm giờ làm việc 9029.10.90, đồng hồ chỉ tốc độ/hành trình có ghi thời gian 9029.20 hay thiết bị đo thời gian Chương 91)",
+   "lyDo": "Mô tả \"Hệ thống đo thời gian\" quá chung, chưa đủ căn cứ xác định thuộc 90291090 hay sang 9029.20 hoặc Chương 91."
+  }
+ ]
+}

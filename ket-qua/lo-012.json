@@ -1,0 +1,186 @@
+{
+  "lo": "lo-012",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:1404:ct:31#các loại hạt (\"nut\") tương tự của một số",
+      "ketLuan": "SAI",
+      "maDung": "14049099",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hạt của các loại cây cọ khác (như quả hạch Tahiti, Pamira) không phải chùm không quả của cây cọ dầu (14049092), mà thuộc mã 14049099."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:1404:ct:32#hạt của cây cọ sợi",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hạt của cây cọ sợi thuộc nhóm 14.04 và không thuộc các dòng riêng 140420-14049092 nên vào 14049099."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:1404:ct:32#hạt của cây sậy họ canna indica (hạt cà ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hạt của cây sậy họ Canna indica thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:1404:ct:32#quả chà là",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hạt/quả chà là dùng chạm khắc/làm tràng hạt nêu tại chú giải nhóm 14.04 thuộc mã 14049099."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:1404:ct:33#vỏ quả dừa",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Vỏ quả dừa thuộc nhóm 14.04 (không phải vỏ hạt cọ 14049091) nên vào mã 14049099."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:1404:ct:42#rong lươn (ví dụ, zostera marina), một l",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Rong lươn dùng nhồi đệm thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:1404:ct:49#chùy hoa gạo, cây ngũ cốc dùng làm chổi ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Chùy hoa gạo, cây ngũ cốc dùng làm chổi đã bỏ hạt thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:1404:ct:51#rễ của cỏ băng, một loài cây thuộc họ lú",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Rễ cỏ băng dùng làm bàn chải thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:1404:ct:53#xơ gomuti lấy từ arenga saccharifera hoặ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Xơ Gomuti thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:1404:ct:61#cỏ alfa, nếu không được chế biến cho mục",
+      "ketLuan": "SAI",
+      "maDung": "14049099",
+      "trichQuyetDinh": "14049091   - - - Vỏ hạt cọ",
+      "thieu": "",
+      "lyDo": "Cỏ alfa không phải vỏ hạt cọ (14049091), mà thuộc mã 14049099."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:1404:ct:65#bột quả dừa ngà, bột quả cọ đum, bột vỏ ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Bột quả dừa ngà, bột quả cọ đum, bột vỏ trái dừa thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:1404:ct:67#ngọn lắc gai, kể cả loại đã chế biến dùn",
+      "ketLuan": "SAI",
+      "maDung": "14049099",
+      "trichQuyetDinh": "14042000   - Xơ của cây bông",
+      "thieu": "",
+      "lyDo": "Ngọn lắc gai không phải xơ của cây bông (14042000), mà thuộc mã 14049099."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:1404:ct:70#lá trầu, là lá màu xanh, tươi của loại c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "14049099   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Lá trầu xanh tươi thuộc nhóm 14.04 và vào mã 14049099."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:1404:ct:71#vỏ cây quilaia (vỏ cây xà phòng (\"soap b",
+      "ketLuan": "SAI",
+      "maDung": "14049099",
+      "trichQuyetDinh": "14049020   - - Loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm",
+      "thieu": "",
+      "lyDo": "Vỏ cây Quilaia (vỏ cây xà phòng) không phải loại dùng chủ yếu trong công nghệ thuộc da hoặc nhuộm (14049020), mà thuộc mã 14049099."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:1506:ct:3#mỡ của các loại ngựa, hà mã, gấu, thỏ, c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15060000   Mỡ và dầu động vật khác và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+      "thieu": "",
+      "lyDo": "Mỡ của ngựa, hà mã, gấu, thỏ, rùa... thuộc nhóm 15.06 với mã duy nhất 15060000."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:1506:ct:9#dầu trứng rùa, có màu vàng nhạt, không m",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15060000   Mỡ và dầu động vật khác và các phần phân đoạn của chúng, đã hoặc chưa tinh chế, nhưng không thay đổi về mặt hóa học",
+      "thieu": "",
+      "lyDo": "Dầu trứng rùa thuộc nhóm 15.06 với mã duy nhất 15060000."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:1510:ct:8#dầu bã ô liu tinh chế",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15109090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Dầu bã ô liu tinh chế không phải dầu thô (15101000/15109010) hay phân đoạn chưa tinh chế (15109020) nên vào 15109090."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:1517:ct:3#các loại mỡ hoặc dầu động vật khác nhau ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15179080   - - Của hỗn hợp hoặc chế phẩm từ mỡ hoặc dầu động vật hoặc từ các phần phân đoạn của chúng",
+      "thieu": "",
+      "lyDo": "Hỗn hợp ăn được của các loại mỡ hoặc dầu động vật khác nhau khớp trực tiếp với mã 15179080."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:1517:ct:5#các loại chất béo hoặc dầu vi sinh vật k",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "15179090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Hỗn hợp ăn được của chất béo hoặc dầu vi sinh vật thuộc nhóm 15.17 và không có dòng riêng trước 15179090 nên vào 15179090."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:1517:ct:5#hoặc",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "15179090   - - Loại khác",
+      "thieu": "tên mặt hàng cụ thể (\"hoặc\" chỉ là từ nối bị tách rời khỏi chú giải, không phải mặt hàng)",
+      "lyDo": "Tên hàng chỉ là từ 'hoặc' bị tách rời, hoàn toàn không xác định được mặt hàng để phân loại."
+    }
+  ]
+}
