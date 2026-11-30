@@ -1,0 +1,94 @@
+{
+ "goi": "g-008",
+ "thuVien": "thu-vien/08-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0805:ct:10#quả bưởi (bao gồm cả bưởi chùm)",
+   "ten": "Quả bưởi (bao gồm cả bưởi chùm)",
+   "nhom": "0805",
+   "nguon": "nhom:0805:ct:10",
+   "chuGiai": "(4) Quả bưởi (bao gồm cả bưởi chùm)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0805:ct:12#quả thanh yên, quất vàng và cam bergamot",
+   "ten": "Quả thanh yên, quất vàng và cam bergamot",
+   "nhom": "0805",
+   "nguon": "nhom:0805:ct:12",
+   "chuGiai": "(6) Quả thanh yên, quất vàng và cam bergamot,..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0805:ct:2#cam, ngọt hoặc đắng (cam đắng)",
+   "ten": "Cam, ngọt hoặc đắng (cam đắng)",
+   "nhom": "0805",
+   "nguon": "nhom:0805:ct:2",
+   "chuGiai": "(1) Cam, ngọt hoặc đắng (cam đắng)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0805:ct:3#cam/quýt mandarin các loại (kể cả quýt t",
+   "ten": "Cam/quýt mandarin các loại (kể cả quýt tangerine và quýt satsuma)",
+   "nhom": "0805",
+   "nguon": "nhom:0805:ct:3",
+   "chuGiai": "(2) Cam/quýt mandarin các loại (kể cả quýt tangerine và quýt satsuma). Cam/quýt mandarin các loại có thể được chia thành các loại hoặc nhóm chính sau đây:"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0805:ct:9#cam nhỏ (clementines), quýt wilking và c",
+   "ten": "Cam nhỏ (Clementines), quýt wilking và các loại quả lai tương tự thuộc chi cam quýt",
+   "nhom": "0805",
+   "nguon": "nhom:0805:ct:9",
+   "chuGiai": "(3) Cam nhỏ (Clementines), quýt wilking và các loại quả lai tương tự thuộc chi cam quýt."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0810:ct:3#quả dâu tây",
+   "ten": "Quả dâu tây",
+   "nhom": "0810",
+   "nguon": "nhom:0810:ct:3",
+   "chuGiai": "(1) Quả dâu tây."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0810:ct:4#quả mâm xôi, dâu tằm và dâu đỏ",
+   "ten": "Quả mâm xôi, dâu tằm và dâu đỏ",
+   "nhom": "0810",
+   "nguon": "nhom:0810:ct:4",
+   "chuGiai": "(2) Quả mâm xôi, dâu tằm và dâu đỏ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0810:ct:5#quả lý gai và quả lý chua đen, trắng hoặ",
+   "ten": "Quả lý gai và quả lý chua đen, trắng hoặc đỏ",
+   "nhom": "0810",
+   "nguon": "nhom:0810:ct:5",
+   "chuGiai": "(3) Quả lý gai và quả lý chua đen, trắng hoặc đỏ."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0810:ct:7#quả ki-wi (actinidia chinensis planch, h",
+   "ten": "Quả Ki-wi (Actinidia chinensis Planch, hoặc Actinidia deliciosa)",
+   "nhom": "0810",
+   "nguon": "nhom:0810:ct:7",
+   "chuGiai": "(5) Quả Ki-wi (Actinidia chinensis Planch, hoặc Actinidia deliciosa)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0810:ct:8#quả sầu riêng (durio zibethinus)",
+   "ten": "Quả sầu riêng (Durio zibethinus)",
+   "nhom": "0810",
+   "nguon": "nhom:0810:ct:8",
+   "chuGiai": "(6) Quả sầu riêng (Durio zibethinus)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0810:ct:9#quả hồng vàng (kakis)",
+   "ten": "Quả hồng vàng (kakis)",
+   "nhom": "0810",
+   "nguon": "nhom:0810:ct:9",
+   "chuGiai": "(7) Quả hồng vàng (kakis)."
+  }
+ ]
+}

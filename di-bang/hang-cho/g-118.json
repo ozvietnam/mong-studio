@@ -1,0 +1,126 @@
+{
+ "goi": "g-118",
+ "thuVien": "thu-vien/58-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5804:ct:28#hàng ren teneriffe, được làm theo cách g",
+   "ten": "Hàng ren Teneriffe, được làm theo cách giống như hàng ren mũi kim",
+   "nhom": "5804",
+   "nguon": "nhom:5804:ct:28",
+   "chuGiai": "(1) Hàng ren Teneriffe, được làm theo cách giống như hàng ren mũi kim."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5804:ct:29#được làm trên một gối (pillow) hoặc làm ",
+   "ten": "được làm trên một gối (pillow) hoặc làm bằng máy",
+   "nhom": "5804",
+   "nguon": "nhom:5804:ct:29",
+   "chuGiai": "(2) Kiểu trang trí Lacet, hàng ren kim có những bộ phận nhất định thu được bằng cách sử dụng dây tết Lacet; được làm trên một gối (pillow) hoặc làm bằng máy."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5804:ct:30#hàng ren thêu, tương tự như hàng ren móc",
+   "ten": "Hàng ren thêu, tương tự như hàng ren móc nhưng có mẫu tròn và thắt nút bằng con thoi",
+   "nhom": "5804",
+   "nguon": "nhom:5804:ct:30",
+   "chuGiai": "(3) Hàng ren thêu, tương tự như hàng ren móc nhưng có mẫu tròn và thắt nút bằng con thoi."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5806:ct:21#các loại nhãn dệt, phù hiệu dệt và các s",
+   "ten": "Các loại nhãn dệt, phù hiệu dệt và các sản phẩm tương tự dạng dải (nhóm 58",
+   "nhom": "5806",
+   "nguon": "nhom:5806:ct:21",
+   "chuGiai": "(1) Các loại nhãn dệt, phù hiệu dệt và các sản phẩm tương tự dạng dải (nhóm 58.07 hoặc 58.08)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5806:ct:22#các loại bấc đèn, lò, bật lửa, nến hoặc ",
+   "ten": "Các loại bấc đèn, lò, bật lửa, nến hoặc các loại tương tự (nhóm 59",
+   "nhom": "5806",
+   "nguon": "nhom:5806:ct:22",
+   "chuGiai": "(2) Các loại bấc đèn, lò, bật lửa, nến hoặc các loại tương tự (nhóm 59.08)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:5806:ct:23#các loại ống dẫn bằng hàng dệt, hoặc các",
+   "ten": "Các loại ống dẫn bằng hàng dệt, hoặc các loại ống tương tự (nhóm 59",
+   "nhom": "5806",
+   "nguon": "nhom:5806:ct:23",
+   "chuGiai": "(3) Các loại ống dẫn bằng hàng dệt, hoặc các loại ống tương tự (nhóm 59.09)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:5806:ct:24#băng tải hoặc băng truyền hoặc băng đai ",
+   "ten": "Băng tải hoặc băng truyền hoặc băng đai (nhóm 59",
+   "nhom": "5806",
+   "nguon": "nhom:5806:ct:24",
+   "chuGiai": "(4) Băng tải hoặc băng truyền hoặc băng đai (nhóm 59.10)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:5807:ct:5#chúng không là hàng thêu",
+   "ten": "Chúng không là hàng thêu",
+   "nhom": "5807",
+   "nguon": "nhom:5807:ct:5",
+   "chuGiai": "(1) Chúng không là hàng thêu. Các dòng chữ (câu khắc) hoặc các hoa văn trên các loại nhãn, phù hiệu được phân loại ở đây phần lớn được sản xuất bằng việc dệt (thường là dệt nổi (broché) hoặc in ấn."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:5808:ct:19#dây thừng milan và dây thừng tương tự",
+   "ten": "Dây thừng milan và dây thừng tương tự",
+   "nhom": "5808",
+   "nguon": "nhom:5808:ct:19",
+   "chuGiai": "(2) Dây thừng milan và dây thừng tương tự:"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:5808:ct:24#vải dệt thoi khổ hẹp với các tua (đã rạc",
+   "ten": "Vải dệt thoi khổ hẹp với các tua (đã rạch hoặc đã cắt) được dệt thành mép của chúng",
+   "nhom": "5808",
+   "nguon": "nhom:5808:ct:24",
+   "chuGiai": "(3) Vải dệt thoi khổ hẹp với các tua (đã rạch hoặc đã cắt) được dệt thành mép của chúng."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:5808:ct:31#các dải trang trí thành phẩm khác ở dạng",
+   "ten": "Các dải trang trí thành phẩm khác ở dạng chiếc",
+   "nhom": "5808",
+   "nguon": "nhom:5808:ct:31",
+   "chuGiai": "(4) Các dải trang trí thành phẩm khác ở dạng chiếc. Nhóm này cũng bao gồm nhiều sản phẩm có bề rộng, hẹp khác nhau có độ dài phù hợp để sử dụng trang trí quần áo, trang trí nội thất,..."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:5808:ct:37#các bó đơn giản của sợi dệt được gấp hoặ",
+   "ten": "Các bó đơn giản của sợi dệt được gấp hoặc buộc bằng các đầu mút treo lỏng",
+   "nhom": "5808",
+   "nguon": "nhom:5808:ct:37",
+   "chuGiai": "(2) Các bó đơn giản của sợi dệt được gấp hoặc buộc bằng các đầu mút treo lỏng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:5808:ct:38#các lõi có màu ôliu hoặc lõi hình quả (b",
+   "ten": "Các lõi có màu ôliu hoặc lõi hình quả (bằng gỗ, bằng giấy",
+   "nhom": "5808",
+   "nguon": "nhom:5808:ct:38",
+   "chuGiai": "(3) Các lõi có màu ôliu hoặc lõi hình quả (bằng gỗ, bằng giấy,...) được bọc bằng các chất liệu dệt, đôi khi bằng một lõi mở cho phép để sử dụng như một vòng trượt."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:5808:ct:5#các dải bện hình dẹt hoặc hình ống",
+   "ten": "Các dải bện hình dẹt hoặc hình ống",
+   "nhom": "5808",
+   "nguon": "nhom:5808:ct:5",
+   "chuGiai": "(1) Các dải bện hình dẹt hoặc hình ống."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:5810:ct:22#dạng chiếc hay dạng dải với độ rộng khác",
+   "ten": "Dạng chiếc hay dạng dải với độ rộng khác nhau",
+   "nhom": "5810",
+   "nguon": "nhom:5810:ct:22",
+   "chuGiai": "(1) Dạng chiếc hay dạng dải với độ rộng khác nhau. Dạng chiếc hay dạng dải này có một loạt các mẫu thêu giống nhau, bất kể có hay không có ý định cho việc tách rời sau đó để tạo ra các sản phẩm hoàn thiện (ví dụ, các dải nhãn thêu để làm nhãn các loại quần áo, hoặc các mảnh đã thêu tại những khoảng cách bình thường đã tính phải cắt và tạo thành các dải yếm)."
+  }
+ ]
+}

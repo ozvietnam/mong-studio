@@ -1,0 +1,206 @@
+{
+ "goi": "g-192",
+ "thuVien": "thu-vien/86-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8606:ct:13#các toa cho đường sắt khổ hẹp các loại",
+   "ten": "Các toa cho đường sắt khổ hẹp các loại",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:13",
+   "chuGiai": "(11) Các toa cho đường sắt khổ hẹp các loại."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8606:ct:14#xe goòng trong hầm mỏ",
+   "ten": "Xe goòng trong hầm mỏ",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:14",
+   "chuGiai": "(12) Xe goòng trong hầm mỏ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8606:ct:15#các xe đẩy dùng cho vận chuyển đường ray",
+   "ten": "Các xe đẩy dùng cho vận chuyển đường ray, rầm",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:15",
+   "chuGiai": "(13) Các xe đẩy dùng cho vận chuyển đường ray, rầm,..."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8606:ct:16#toa hàng có gắn ray, để chuyên chở các r",
+   "ten": "Toa hàng có gắn ray, để chuyên chở các rơ moóc đường ray",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:16",
+   "chuGiai": "(14) Toa hàng có gắn ray, để chuyên chở các rơ moóc đường ray."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8606:ct:17#toa xe và toa hàng được thiết kế đặc biệ",
+   "ten": "Toa xe và toa hàng được thiết kế đặc biệt để chuyên chở các sản phẩm phóng xạ ở mức độ cao",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:17",
+   "chuGiai": "(15) Toa xe và toa hàng được thiết kế đặc biệt để chuyên chở các sản phẩm phóng xạ ở mức độ cao."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8606:ct:3#toa xe xitec và tương tự (ví dụ, toa bồn",
+   "ten": "Toa xe xitec và tương tự (ví dụ, toa bồn, toa thùng chứa)",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:3",
+   "chuGiai": "(1) Toa xe xitec và tương tự (ví dụ, toa bồn, toa thùng chứa)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8606:ct:4#các toa tàu và toa chở hàng được cách nh",
+   "ten": "Các toa tàu và toa chở hàng được cách nhiệt hoặc được làm lạnh",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:4",
+   "chuGiai": "(2) Các toa tàu và toa chở hàng được cách nhiệt hoặc được làm lạnh."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8606:ct:5#các toa tàu và toa chở hàng bốc dỡ tự độ",
+   "ten": "Các toa tàu và toa chở hàng bốc dỡ tự động (toa tự đổ, toa có phễu tiếp nhận hàng",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:5",
+   "chuGiai": "(3) Các toa tàu và toa chở hàng bốc dỡ tự động (toa tự đổ, toa có phễu tiếp nhận hàng...)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8606:ct:6#toa sàn rất thấp để vận chuyển thiết bị ",
+   "ten": "Toa sàn rất thấp để vận chuyển thiết bị nặng",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:6",
+   "chuGiai": "(4) Toa sàn rất thấp để vận chuyển thiết bị nặng"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8606:ct:7#toa chở gỗ cây",
+   "ten": "Toa chở gỗ cây",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:7",
+   "chuGiai": "(5) Toa chở gỗ cây"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8606:ct:8#các toa bồn có chất liệu gốm sứ",
+   "ten": "Các toa bồn có chất liệu gốm sứ",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:8",
+   "chuGiai": "(6) Các toa bồn có chất liệu gốm sứ..., các bồn dùng vận chuyển hoá chất."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8606:ct:9#toa chở ngựa",
+   "ten": "Toa chở ngựa",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:9",
+   "chuGiai": "(7) Toa chở ngựa"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8607:ct:13#bộ giảm va",
+   "ten": "Bộ giảm va",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:13",
+   "chuGiai": "(6) Bộ giảm va"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8607:ct:14#móc nối toa (ví dụ, móc, vít hoặc dây xí",
+   "ten": "Móc nối toa (ví dụ, móc, vít hoặc dây xích, bánh răng kéo)",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:14",
+   "chuGiai": "(7) Móc nối toa (ví dụ, móc, vít hoặc dây xích, bánh răng kéo); một số thiết bị móc toa có thể là tự động."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8607:ct:14#một số thiết bị móc toa có thể là tự độn",
+   "ten": "một số thiết bị móc toa có thể là tự động",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:14",
+   "chuGiai": "(7) Móc nối toa (ví dụ, móc, vít hoặc dây xích, bánh răng kéo); một số thiết bị móc toa có thể là tự động."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8607:ct:15#các khung và các bộ phận cấu thành chúng",
+   "ten": "Các khung và các bộ phận cấu thành chúng (xà dọc, dầm ngang, ổ trục dẫn",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:15",
+   "chuGiai": "(8) Các khung và các bộ phận cấu thành chúng (xà dọc, dầm ngang, ổ trục dẫn...); các khối khung đúc nguyên khối."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8607:ct:16#các chi tiết nối hành lang và chi tiết c",
+   "ten": "Các chi tiết nối hành lang và chi tiết các bậc lên xuống",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:16",
+   "chuGiai": "(9) Các chi tiết nối hành lang và chi tiết các bậc lên xuống."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8607:ct:18#các ống gắn các đầu nối dừng cho hệ thốn",
+   "ten": "Các ống gắn các đầu nối dừng cho hệ thống phanh hoặc hệ thống gia nhiệt",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:18",
+   "chuGiai": "(11) Các ống gắn các đầu nối dừng cho hệ thống phanh hoặc hệ thống gia nhiệt."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8607:ct:19#các thiết bị giảm chấn thủy lực dùng cho",
+   "ten": "Các thiết bị giảm chấn thủy lực dùng cho các giá chuyển hướng",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:19",
+   "chuGiai": "(12) Các thiết bị giảm chấn thủy lực dùng cho các giá chuyển hướng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8607:ct:6#các trục thẳng hoặc trục khủy, đã hoặc c",
+   "ten": "Các trục thẳng hoặc trục khủy, đã hoặc chưa được lắp ráp",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:6",
+   "chuGiai": "(2) Các trục thẳng hoặc trục khủy, đã hoặc chưa được lắp ráp."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8607:ct:7#bánh xe và các bộ phận của chúng (ốp bán",
+   "ten": "Bánh xe và các bộ phận của chúng (ốp bánh, vành kim loại…",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:7",
+   "chuGiai": "(3) Bánh xe và các bộ phận của chúng (ốp bánh, vành kim loại….)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8607:ct:9#các thiết bị phanh các loại, bao gồm",
+   "ten": "Các thiết bị phanh các loại, bao gồm",
+   "nhom": "8607",
+   "nguon": "nhom:8607:ct:9",
+   "chuGiai": "(5) Các thiết bị phanh các loại, bao gồm:"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8608:ct:15#thiết bị hộp tín hiệu",
+   "ten": "Thiết bị hộp tín hiệu",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:15",
+   "chuGiai": "(1) Thiết bị hộp tín hiệu. Một thiết bị hoàn chỉnh bao gồm một số cần điều khiển với bánh truyền động, cần, dây dẫn v.v... được lắp trên một khung. Trong hầu hết các trường hợp các thiết bị liên khóa với nhau để kết hợp ngăn chặn các tín hiệu hoặc các ghi tàu được đặt trái ngược nhau."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8608:ct:16#các cột tín hiệu, đĩa tín hiệu, bảng tín",
+   "ten": "Các cột tín hiệu, đĩa tín hiệu, bảng tín hiệu báo tàu hoặc các giàn tín hiệu",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:16",
+   "chuGiai": "(2) Các cột tín hiệu, đĩa tín hiệu, bảng tín hiệu báo tàu hoặc các giàn tín hiệu."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8608:ct:18#các thiết bị bên cạnh đường ray (ví dụ, ",
+   "ten": "Các thiết bị bên cạnh đường ray (ví dụ, khung mặt đất",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:18",
+   "chuGiai": "(4) Các thiết bị bên cạnh đường ray (ví dụ, khung mặt đất... của cần, bàn đạp, tay quay hay các loại khác ) để vận hành các ghi, các tín hiệu..."
+  }
+ ]
+}

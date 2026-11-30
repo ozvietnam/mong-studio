@@ -1,0 +1,110 @@
+{
+ "goi": "g-194",
+ "thuVien": "thu-vien/87-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8703:ct:3#các phương tiện được thiết kế đặc biệt đ",
+   "ten": "Các phương tiện được thiết kế đặc biệt để chạy trên tuyết",
+   "nhom": "8703",
+   "nguon": "nhom:8703:ct:3",
+   "chuGiai": "(1) Các phương tiện được thiết kế đặc biệt để chạy trên tuyết; xe chơi golf và các phương tiện tương tự"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8703:ct:3#xe chơi golf và các phương tiện tương tự",
+   "ten": "xe chơi golf và các phương tiện tương tự",
+   "nhom": "8703",
+   "nguon": "nhom:8703:ct:3",
+   "chuGiai": "(1) Các phương tiện được thiết kế đặc biệt để chạy trên tuyết; xe chơi golf và các phương tiện tương tự"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8703:ct:6#các phương tiện khác",
+   "ten": "Các phương tiện khác",
+   "nhom": "8703",
+   "nguon": "nhom:8703:ct:6",
+   "chuGiai": "(2) Các phương tiện khác"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8704:ct:16#xe ô tô tự bốc hàng được trang bị các tờ",
+   "ten": "Xe ô tô tự bốc hàng được trang bị các tời kéo, các thiết bị nâng, v",
+   "nhom": "8704",
+   "nguon": "nhom:8704:ct:16",
+   "chuGiai": "(3) Xe ô tô tự bốc hàng được trang bị các tời kéo, các thiết bị nâng, v.v… nhưng chúng được thiết kế chủ yếu cho việc chuyên chở."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8705:ct:15#xe chụp x quang di động",
+   "ten": "Xe chụp X quang di động",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:15",
+   "chuGiai": "(12) Xe chụp X quang di động: ví dụ được lắp kèm phòng khám, phòng tối và thiết bị đồng bộ để chụp X quang."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8705:ct:18#xe phát thanh lưu động",
+   "ten": "Xe phát thanh lưu động",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:18",
+   "chuGiai": "(15) Xe phát thanh lưu động."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8705:ct:19#các xe rađa",
+   "ten": "các xe rađa",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:19",
+   "chuGiai": "(16) Xe thu phát điện báo, điện báo sóng vô tuyến hoặc điện thoại sóng vô tuyến; các xe rađa."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8705:ct:19#xe thu phát điện báo, điện báo sóng vô t",
+   "ten": "Xe thu phát điện báo, điện báo sóng vô tuyến hoặc điện thoại sóng vô tuyến",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:19",
+   "chuGiai": "(16) Xe thu phát điện báo, điện báo sóng vô tuyến hoặc điện thoại sóng vô tuyến; các xe rađa."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8705:ct:20#xe có trang bị máy tính tự động xác định",
+   "ten": "Xe có trang bị máy tính tự động xác định kết quả thi đấu tại các cuộc đua",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:20",
+   "chuGiai": "(17) Xe có trang bị máy tính tự động xác định kết quả thi đấu tại các cuộc đua."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8705:ct:23#xe làm bánh di động được trang bị đầy đủ",
+   "ten": "Xe làm bánh di động được trang bị đầy đủ thiết bị (thùng nhào bột, lò nướng v",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:23",
+   "chuGiai": "(20) Xe làm bánh di động được trang bị đầy đủ thiết bị (thùng nhào bột, lò nướng v.v ...); xe nhà bếp."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8705:ct:25#ngân hàng, thư viện và phòng trưng bày l",
+   "ten": "Ngân hàng, thư viện và phòng trưng bày lưu động để giới thiệu hàng hóa",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:25",
+   "chuGiai": "(22) Ngân hàng, thư viện và phòng trưng bày lưu động để giới thiệu hàng hóa."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8705:ct:6#xe tải dùng để rửa đường, rãnh lề đường,",
+   "ten": "Xe tải dùng để rửa đường, rãnh lề đường, đường băng sân bay v",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:6",
+   "chuGiai": "(4) Xe tải dùng để rửa đường, rãnh lề đường, đường băng sân bay v.v… (ví dụ như xe quét đường, xe tưới đường, xe tưới quét và hút bùn bể phốt)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8705:ct:7#xe ủi tuyết và xe thổi tuyết, có trang b",
+   "ten": "Xe ủi tuyết và xe thổi tuyết, có trang bị thiết bị chuyên dụng",
+   "nhom": "8705",
+   "nguon": "nhom:8705:ct:7",
+   "chuGiai": "(5) Xe ủi tuyết và xe thổi tuyết, có trang bị thiết bị chuyên dụng; ví dụ những xe cơ giới được chế tạo chuyên để dọn tuyết và thường được trang bị tua bin, cánh quạt, v.v ... được dẫn động bởi động cơ của xe hoặc một động cơ riêng."
+  }
+ ]
+}

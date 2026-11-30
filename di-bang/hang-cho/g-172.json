@@ -1,0 +1,134 @@
+{
+ "goi": "g-172",
+ "thuVien": "thu-vien/84-7.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8467:ct:29#các dụng cụ khắc, trảm trổ",
+   "ten": "Các dụng cụ khắc, trảm trổ",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:29",
+   "chuGiai": "(21) Các dụng cụ khắc, trảm trổ."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8467:ct:9#máy khoan, máy taro hoặc máy doa lỗ",
+   "ten": "Máy khoan, máy taro hoặc máy doa lỗ",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:9",
+   "chuGiai": "(1) Máy khoan, máy taro hoặc máy doa lỗ"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8468:ct:22#máy hàn ma sát",
+   "ten": "Máy hàn ma sát",
+   "nhom": "8468",
+   "nguon": "nhom:8468:ct:22",
+   "chuGiai": "(2) Máy hàn ma sát."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8470:ct:29#máy in dấu đã trả tem bưu điện",
+   "ten": "Máy in dấu đã trả tem bưu điện",
+   "nhom": "8470",
+   "nguon": "nhom:8470:ct:29",
+   "chuGiai": "(1) Máy in dấu đã trả tem bưu điện; những máy này in lên trên phong bì một họa tiết thay thế vào chỗ tem thư. Máy này có một thiết bị ghi tổng một chiều cho phép cộng tổng số tiền bưu phí đã in. Ngoài ra, máy này có thể được sử dụng để in ấn khác trên phong bì (ví dụ, khẩu hiệu quảng cáo)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8470:ct:29#những máy này in lên trên phong bì một h",
+   "ten": "những máy này in lên trên phong bì một họa tiết thay thế vào chỗ tem thư",
+   "nhom": "8470",
+   "nguon": "nhom:8470:ct:29",
+   "chuGiai": "(1) Máy in dấu đã trả tem bưu điện; những máy này in lên trên phong bì một họa tiết thay thế vào chỗ tem thư. Máy này có một thiết bị ghi tổng một chiều cho phép cộng tổng số tiền bưu phí đã in. Ngoài ra, máy này có thể được sử dụng để in ấn khác trên phong bì (ví dụ, khẩu hiệu quảng cáo)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8470:ct:30#một số loại nhất định cũng dùng để in vé",
+   "ten": "một số loại nhất định cũng dùng để in vé",
+   "nhom": "8470",
+   "nguon": "nhom:8470:ct:30",
+   "chuGiai": "(2) Máy phát hành vé được sử dụng để phát hành vé (ví dụ, vé xem phim, vé tàu hỏa) đồng thời ghi dữ liệu và tổng các khoản tiền liên quan; một số loại nhất định cũng dùng để in vé."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8470:ct:31#máy dùng trong các trường đua",
+   "ten": "Máy dùng trong các trường đua",
+   "nhom": "8470",
+   "nguon": "nhom:8470:ct:31",
+   "chuGiai": "(3) Máy dùng trong các trường đua. Những máy này dùng để phát hành vé, ghi lại và tổng cộng số lượng tiền đặt cược và trong một số máy phức hợp nhất định còn tính cả tỷ lệ cược."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8470:ct:6#bộ nhập dữ liệu thủ công (cái chặn hoặc ",
+   "ten": "Bộ nhập dữ liệu thủ công (cái chặn hoặc con trỏ, bàn phím, v",
+   "nhom": "8470",
+   "nguon": "nhom:8470:ct:6",
+   "chuGiai": "(1) Bộ nhập dữ liệu thủ công (cái chặn hoặc con trỏ, bàn phím, v.v.. ). Tuy nhiên, các máy này có thể bao gồm các thiết bị phụ trợ để nhập tự động các dữ liệu lặp lại hoặc đặt sẵn (đầu đọc phiếu hoặc băng đục lỗ, băng từ,v.v.. )"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8470:ct:8#bộ phận xuất thể hiện các kết quả dưới d",
+   "ten": "Bộ phận xuất thể hiện các kết quả dưới dạng hiển thị trên màn hình hoặc in ra",
+   "nhom": "8470",
+   "nguon": "nhom:8470:ct:8",
+   "chuGiai": "(3) Bộ phận xuất thể hiện các kết quả dưới dạng hiển thị trên màn hình hoặc in ra. “Máy in\" tích hợp thiết bị để in ra kết quả và đôi khi cũng là dữ liệu ban đầu. Tuy nhiên, máy tính vẫn được xếp vào nhóm này dù có hoặc không bao gồm thiết bị đó."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8471:ct:11#được cài đặt chương trình một cách tự do",
+   "ten": "Được cài đặt chương trình một cách tự do theo yêu cầu của người sử dụng",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:11",
+   "chuGiai": "(2) Được cài đặt chương trình một cách tự do theo yêu cầu của người sử dụng."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8471:ct:12#thực hiện các phép tính số học cụ thể bở",
+   "ten": "Thực hiện các phép tính số học cụ thể bởi người sử dụng và",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:12",
+   "chuGiai": "(3) Thực hiện các phép tính số học cụ thể bởi người sử dụng và"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8471:ct:46#bộ chuyển đổi tín hiệu",
+   "ten": "Bộ chuyển đổi tín hiệu",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:46",
+   "chuGiai": "(4) Bộ chuyển đổi tín hiệu. Tại bộ nhập, bộ chuyển đổi tín hiệu có thể làm cho tín hiệu bên ngoài được nhận biết bằng máy, trong khi đó tại bộ xuất, chúng chuyển đổi tín hiệu đầu ra từ quá trình xử lý được thực hiện bằng máy thành tín hiệu có thể được sử dụng ở ngoài."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8471:ct:59#đầu đọc từ tính",
+   "ten": "Đầu đọc từ tính",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:59",
+   "chuGiai": "(1) Đầu đọc từ tính. Đối với thiết bị này, các chữ, được in bằng mực \"từ\" đặc biệt, được từ tính hóa và sau đó được chuyển đổi thành xung điện bằng một đầu đọc từ. Sau đó chúng được nhận dạng bằng việc so sánh với dữ liệu được ghi trong những bộ lưu trữ của máy hoặc bằng mã số, thường là mã nhị phân."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8471:ct:60#đầu đọc quang học",
+   "ten": "Đầu đọc quang học",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:60",
+   "chuGiai": "(2) Đầu đọc quang học. Máy này không yêu cầu sử dụng mực đặc biệt. Các ký tự được đọc trực tiếp bởi một loạt các tế bào quang điện và được dịch trên nguyên tắc mã nhị phân. Nhóm này bao gồm cả máy đọc mã vạch. Những máy này thường sử dụng thiết bị bán dẫn cảm quang, ví dụ như đi ốt laze, và được sử dụng như bộ nhập để kết nối với máy xử lý dữ liệu tự động hoặc các máy khác, như máy tính tiền. Chúng được thiết kế để hoạt động bằng tay (có thể cầm nắm được), để đặt trên bàn hoặc để gắn cố định vào một máy."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8471:ct:64#máy để truyền thông tin được mã hóa từ m",
+   "ten": "Máy để truyền thông tin được mã hóa từ môi trường này sang môi trường khác",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:64",
+   "chuGiai": "(1) Máy để truyền thông tin được mã hóa từ môi trường này sang môi trường khác. Những máy này có thể được sử dụng hoặc để truyền thông tin đã được mã hóa từ một dạng của môi trường dữ liệu sang một môi trường dữ liệu dạng khác hoặc để truyền sang một môi trường dữ liệu khác cùng loại. Nhóm hàng sau bao gồm máy tái tạo được dùng để tái tạo lại toàn bộ hoặc một phần dữ liệu vào băng, đĩa từ hoặc quang gốc bằng cách làm đĩa hoặc băng mới."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8471:ct:65#máy đưa chương trình cố định vào mạch tí",
+   "ten": "Máy đưa chương trình cố định vào mạch tích hợp (máy lập chương trình)",
+   "nhom": "8471",
+   "nguon": "nhom:8471:ct:65",
+   "chuGiai": "(2) Máy đưa chương trình cố định vào mạch tích hợp (máy lập chương trình). Những máy này được thiết kế để truyền, ở dạng mã hóa, dữ liệu trong bộ nhớ trong của máy lập trình vào mạch tích hợp. Máy lập chương trình \"đưa\" thông tin vào một hoặc nhiều mạch tích hợp theo các công nghệ đa dạng phù hợp với mạch tích hợp có thể lập trình được sử dụng."
+  }
+ ]
+}

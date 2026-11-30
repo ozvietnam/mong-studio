@@ -1,0 +1,70 @@
+{
+ "goi": "g-083",
+ "thuVien": "thu-vien/29-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2941:ct:6#tetracyclin và các dẫn xuất của chúng",
+   "ten": "Tetracyclin và các dẫn xuất của chúng",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:6",
+   "chuGiai": "(3) Tetracyclin và các dẫn xuất của chúng; ví dụ, chlortetracyclin (INN), oxytetracyclin (INN) *."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2941:ct:6#ví dụ, chlortetracyclin (inn), oxytetrac",
+   "ten": "ví dụ, chlortetracyclin (INN), oxytetracyclin (INN) *",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:6",
+   "chuGiai": "(3) Tetracyclin và các dẫn xuất của chúng; ví dụ, chlortetracyclin (INN), oxytetracyclin (INN) *."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2941:ct:7#chloramphenicol và các dẫn xuất của chún",
+   "ten": "Chloramphenicol và các dẫn xuất của chúng, ví dụ, thiamphenicol và florfenicol",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:7",
+   "chuGiai": "(4) Chloramphenicol và các dẫn xuất của chúng, ví dụ, thiamphenicol và florfenicol."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2941:ct:8#macrolides, ví dụ, erythromycin*, amphot",
+   "ten": "Macrolides, ví dụ, erythromycin*, amphotericin, B, tylosin",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:8",
+   "chuGiai": "(5) Macrolides, ví dụ, erythromycin*, amphotericin, B, tylosin."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2941:ct:9#polypeptides, ví dụ, actinomycin, bacitr",
+   "ten": "Polypeptides, ví dụ, actinomycin, bacitracin, gramicidin, tyrocidin",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:9",
+   "chuGiai": "(6) Polypeptides, ví dụ, actinomycin, bacitracin, gramicidin, tyrocidin."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2942:ct:2#ketenes*",
+   "ten": "Ketenes*",
+   "nhom": "2942",
+   "nguon": "nhom:2942:ct:2",
+   "chuGiai": "(1) Ketenes*. Giống xeton, có đặc tính của nhóm carbonyl (C = 0) nhưng nó được nối với nguyên tử cacbon lân cận bằng một liên kết đôi (ví dụ, ketene, diphenylketene)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2942:ct:4#phức boron triflorua với axit axetic, di",
+   "ten": "Phức boron triflorua với axit axetic, dietyl ete hoặc phenol*",
+   "nhom": "2942",
+   "nguon": "nhom:2942:ct:4",
+   "chuGiai": "(2) Phức boron triflorua với axit axetic, dietyl ete hoặc phenol*."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2942:ct:5#dithymol di-iodua",
+   "ten": "Dithymol di-iodua",
+   "nhom": "2942",
+   "nguon": "nhom:2942:ct:5",
+   "chuGiai": "(3) Dithymol di-iodua."
+  }
+ ]
+}

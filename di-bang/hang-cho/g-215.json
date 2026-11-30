@@ -1,0 +1,182 @@
+{
+ "goi": "g-215",
+ "thuVien": "thu-vien/93-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9301:ct:5#các vũ khí bắn liên thanh và cực nhanh, ",
+   "ten": "Các vũ khí bắn liên thanh và cực nhanh, trong đó một số là vũ khí cá nhân",
+   "nhom": "9301",
+   "nguon": "nhom:9301:ct:5",
+   "chuGiai": "(2) Các vũ khí bắn liên thanh và cực nhanh, trong đó một số là vũ khí cá nhân."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9301:ct:7#các vũ khí dùng cho quân đội như súng tr",
+   "ten": "Các vũ khí dùng cho quân đội như súng trường và carbin",
+   "nhom": "9301",
+   "nguon": "nhom:9301:ct:7",
+   "chuGiai": "(3) Các vũ khí dùng cho quân đội như súng trường và carbin."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9303:ct:10#súng bắn gia súc giết mổ",
+   "ten": "Súng bắn gia súc giết mổ",
+   "nhom": "9303",
+   "nguon": "nhom:9303:ct:10",
+   "chuGiai": "(6) Súng bắn gia súc giết mổ. Loại này có bề ngoài giống như súng ngắn bắn đạn không đầu. Sức nổ đẩy một chốt trượt về phía trước trong nòng để giết chết hay làm choáng con vật. Chốt không rời khỏi súng và được kéo về vị trí cũ để bắn tiếp."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9303:ct:6#súng bắn vịt (súng bắn chim nước) được t",
+   "ten": "Súng bắn vịt (súng bắn chim nước) được thiết kế riêng để bắn các loại chim trên mặt nước",
+   "nhom": "9303",
+   "nguon": "nhom:9303:ct:6",
+   "chuGiai": "(2) Súng bắn vịt (súng bắn chim nước) được thiết kế riêng để bắn các loại chim trên mặt nước. Chúng thường được gắn trên một chân đỡ để có thể gắn cố định trên thuyền."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9303:ct:8#súng ngắn và các loại khác được thiết kế",
+   "ten": "Súng ngắn và các loại khác được thiết kế chỉ để phóng pháo hiệu",
+   "nhom": "9303",
+   "nguon": "nhom:9303:ct:8",
+   "chuGiai": "(4) Súng ngắn và các loại khác được thiết kế chỉ để phóng pháo hiệu."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9304:ct:11#bình xịt chứa hơi cay",
+   "ten": "Bình xịt chứa hơi cay",
+   "nhom": "9304",
+   "nguon": "nhom:9304:ct:11",
+   "chuGiai": "(7) Bình xịt chứa hơi cay."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9304:ct:3#dùi cui, gậy ngắn có bịt chì ở đầu, gậy ",
+   "ten": "Dùi cui, gậy ngắn có bịt chì ở đầu, gậy và những thứ tương tự dùng cho cảnh sát",
+   "nhom": "9304",
+   "nguon": "nhom:9304:ct:3",
+   "chuGiai": "(1) Dùi cui, gậy ngắn có bịt chì ở đầu, gậy và những thứ tương tự dùng cho cảnh sát, .v.v...và gậy chống."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9304:ct:4#quả đấm sắt, là một vật bằng kim loại đư",
+   "ten": "Quả đấm sắt, là một vật bằng kim loại được lồng vào nắm tay để lực đấm mạnh hơn",
+   "nhom": "9304",
+   "nguon": "nhom:9304:ct:4",
+   "chuGiai": "(2) Quả đấm sắt, là một vật bằng kim loại được lồng vào nắm tay để lực đấm mạnh hơn."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9304:ct:5#súng cao su, được thiết kế để bắn chim h",
+   "ten": "Súng cao su, được thiết kế để bắn chim hoặc thú nuôi",
+   "nhom": "9304",
+   "nguon": "nhom:9304:ct:5",
+   "chuGiai": "(3) Súng cao su, được thiết kế để bắn chim hoặc thú nuôi. Chúng có thể dưới dạng một chiếc gậy chống."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9304:ct:7#các loại súng, súng trường và súng lục d",
+   "ten": "Các loại súng, súng trường và súng lục dùng hơi",
+   "nhom": "9304",
+   "nguon": "nhom:9304:ct:7",
+   "chuGiai": "(4) Các loại súng, súng trường và súng lục dùng hơi. Về hình dáng những vũ khí này giống như các chủng loại tương tự, nhưng có thiết bị nén không khí để khi bóp cò thiết bị này sẽ xả luồng khí nén vào nòng súng và phóng viên đạn đi."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9304:ct:9#những vũ khí tương tự hoạt động bằng sức",
+   "ten": "Những vũ khí tương tự hoạt động bằng sức bật của lò xo",
+   "nhom": "9304",
+   "nguon": "nhom:9304:ct:9",
+   "chuGiai": "(5) Những vũ khí tương tự hoạt động bằng sức bật của lò xo."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9305:ct:4#vỏ bọc, hộp bảo vệ của báng súng, thước ",
+   "ten": "Vỏ bọc, hộp bảo vệ của báng súng, thước ngắm, nòng súng hay khóa nòng",
+   "nhom": "9305",
+   "nguon": "nhom:9305:ct:4",
+   "chuGiai": "(3) Vỏ bọc, hộp bảo vệ của báng súng, thước ngắm, nòng súng hay khóa nòng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9305:ct:8#bộ phận giảm thanh (điều tiết âm thanh)",
+   "ten": "Bộ phận giảm thanh (điều tiết âm thanh)",
+   "nhom": "9305",
+   "nguon": "nhom:9305:ct:8",
+   "chuGiai": "(7) Bộ phận giảm thanh (điều tiết âm thanh)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9305:ct:9#bộ phận chống giật có thể tháo lắp được ",
+   "ten": "Bộ phận chống giật có thể tháo lắp được dùng cho súng thể thao hay súng bắn bia",
+   "nhom": "9305",
+   "nguon": "nhom:9305:ct:9",
+   "chuGiai": "(8) Bộ phận chống giật có thể tháo lắp được dùng cho súng thể thao hay súng bắn bia."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9306:ct:11#vỏ của các loại lựu đạn, mìn, bom, đạn t",
+   "ten": "Vỏ của các loại lựu đạn, mìn, bom, đạn trái phá và ngư lôi",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:11",
+   "chuGiai": "(1) Vỏ của các loại lựu đạn, mìn, bom, đạn trái phá và ngư lôi."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9306:ct:13#đầu đạn hay đầu chì của viên đạn",
+   "ten": "Đầu đạn hay đầu chì của viên đạn",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:13",
+   "chuGiai": "(3) Đầu đạn hay đầu chì của viên đạn"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9306:ct:15#các bộ phận cơ khí như chân vịt đặc biệt",
+   "ten": "Các bộ phận cơ khí như chân vịt đặc biệt hay con quay hồi chuyển đặc biệt dùng cho ngư lôi",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:15",
+   "chuGiai": "(5) Các bộ phận cơ khí như chân vịt đặc biệt hay con quay hồi chuyển đặc biệt dùng cho ngư lôi."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9306:ct:16#đầu nổ và khoang nổi của ngư lôi",
+   "ten": "Đầu nổ và khoang nổi của ngư lôi",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:16",
+   "chuGiai": "(6) Đầu nổ và khoang nổi của ngư lôi."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9306:ct:17#kim hoả, chốt an toàn, mỏ gạt và các bộ ",
+   "ten": "Kim hoả, chốt an toàn, mỏ gạt và các bộ phận khác của lựu đạn",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:17",
+   "chuGiai": "(7) Kim hoả, chốt an toàn, mỏ gạt và các bộ phận khác của lựu đạn."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9306:ct:18#bộ phận thăng bằng cho bom",
+   "ten": "Bộ phận thăng bằng cho bom",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:18",
+   "chuGiai": "(8) Bộ phận thăng bằng cho bom."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9306:ct:4#đạn cát tút (cartridge) các loại",
+   "ten": "Đạn cát tút (cartridge) các loại",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:4",
+   "chuGiai": "(2) Đạn cát tút (cartridge) các loại: không có đầu đạn (bao gồm đạn không nạp chì dùng cho dụng cụ tán đinh rivê hay dùng cho bộ phận đánh lửa nén hơi của động cơ piston đốt cháy trong), cho đạn \"bắn\" thông thường, đạn lửa, đạn mảnh, đạn dùng cho súng thể thao, vv."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9306:ct:5#đạn nhỏ (rỗng, hình cầu, thắt eo, vv",
+   "ten": "Đạn nhỏ (rỗng, hình cầu, thắt eo, vv",
+   "nhom": "9306",
+   "nguon": "nhom:9306:ct:5",
+   "chuGiai": "(3) Đạn nhỏ (rỗng, hình cầu, thắt eo, vv...) và các mũi phi tiêu nhỏ dùng cho các loại súng, súng trường, súng ngắn sử dụng hơi, lò xo, ga, không kể đạn cho vũ khí là đồ chơi thuộc nhóm 95.03."
+  }
+ ]
+}

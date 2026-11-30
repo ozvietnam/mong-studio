@@ -1,0 +1,206 @@
+{
+ "goi": "g-132",
+ "thuVien": "thu-vien/71-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7106:ct:4#hợp kim bạc đồng",
+   "ten": "Hợp kim bạc đồng",
+   "nhom": "7106",
+   "nguon": "nhom:7106:ct:4",
+   "chuGiai": "(1) Hợp kim bạc đồng. Những hợp kim quan trọng nhất trong số này được sử dụng trong sản xuất tiền kim loại hoặc các đồ kỹ nghệ vàng hoặc bạc; một số hợp kim được sử dụng trong việc sản xuất các công tắc điện."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7108:ct:8#hợp kim vàng - niken, được sử dụng trong",
+   "ten": "Hợp kim vàng - niken, được sử dụng trong sản xuất các công tắc điện",
+   "nhom": "7108",
+   "nguon": "nhom:7108:ct:8",
+   "chuGiai": "(5) Hợp kim vàng - niken, được sử dụng trong sản xuất các công tắc điện."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7110:ct:19#cuộn dây buồng đốt",
+   "ten": "cuộn dây buồng đốt",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:19",
+   "chuGiai": "(1) Hợp kim bạch kim - rodi, -dây cặp nhiệt điện; cuộn dây buồng đốt; các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác; máy dệt sợi tổng hợp."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7110:ct:19#các thành phần trong công nghiệp thủy ti",
+   "ten": "các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:19",
+   "chuGiai": "(1) Hợp kim bạch kim - rodi, -dây cặp nhiệt điện; cuộn dây buồng đốt; các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác; máy dệt sợi tổng hợp."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7110:ct:19#hợp kim bạch kim - rodi, -dây cặp nhiệt ",
+   "ten": "Hợp kim bạch kim - rodi, -dây cặp nhiệt điện",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:19",
+   "chuGiai": "(1) Hợp kim bạch kim - rodi, -dây cặp nhiệt điện; cuộn dây buồng đốt; các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác; máy dệt sợi tổng hợp."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7110:ct:19#máy dệt sợi tổng hợp",
+   "ten": "máy dệt sợi tổng hợp",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:19",
+   "chuGiai": "(1) Hợp kim bạch kim - rodi, -dây cặp nhiệt điện; cuộn dây buồng đốt; các thành phần trong công nghiệp thủy tinh, lưới chất xúc tác; máy dệt sợi tổng hợp."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7110:ct:20#hợp kim bạch kim - iridi, - các công tắc",
+   "ten": "Hợp kim bạch kim - iridi, - các công tắc điện",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:20",
+   "chuGiai": "(2) Hợp kim bạch kim - iridi, - các công tắc điện; đồ trang sức; kim khâu dưới da."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:7110:ct:20#kim khâu dưới da",
+   "ten": "kim khâu dưới da",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:20",
+   "chuGiai": "(2) Hợp kim bạch kim - iridi, - các công tắc điện; đồ trang sức; kim khâu dưới da."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:7110:ct:20#đồ trang sức",
+   "ten": "đồ trang sức",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:20",
+   "chuGiai": "(2) Hợp kim bạch kim - iridi, - các công tắc điện; đồ trang sức; kim khâu dưới da."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:7110:ct:21#hợp kim bạch kim - ruteni, - các công tắ",
+   "ten": "Hợp kim bạch kim - ruteni, - các công tắc điện",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:21",
+   "chuGiai": "(3) Hợp kim bạch kim - ruteni, - các công tắc điện."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:7110:ct:22#hợp kim bạch kim -đồng, (nhiều nhất là 5",
+   "ten": "Hợp kim bạch kim -đồng, (nhiều nhất là 5% đồng),- đồ trang sức",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:22",
+   "chuGiai": "(4) Hợp kim bạch kim -đồng, (nhiều nhất là 5% đồng),- đồ trang sức."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:7110:ct:23#các dây mồi bằng tia lửa",
+   "ten": "các dây mồi bằng tia lửa",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:23",
+   "chuGiai": "(5) Hợp kim bạch kim - vonfram, - dây điện cực đèn điện tử; các dây mồi bằng tia lửa."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:7110:ct:23#hợp kim bạch kim - vonfram, - dây điện c",
+   "ten": "Hợp kim bạch kim - vonfram, - dây điện cực đèn điện tử",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:23",
+   "chuGiai": "(5) Hợp kim bạch kim - vonfram, - dây điện cực đèn điện tử; các dây mồi bằng tia lửa."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:7110:ct:24#hợp kim bạch kim - coba, - nam châm vĩnh",
+   "ten": "Hợp kim bạch kim - coba, - nam châm vĩnh cửu",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:24",
+   "chuGiai": "(6) Hợp kim bạch kim - coba, - nam châm vĩnh cửu."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:7110:ct:25#hợp kim paladi - ruteni, - đồ trang sức",
+   "ten": "Hợp kim paladi - ruteni, - đồ trang sức",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:25",
+   "chuGiai": "(7) Hợp kim paladi - ruteni, - đồ trang sức."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:7110:ct:26#công tắc điện",
+   "ten": "công tắc điện",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:26",
+   "chuGiai": "(8) Hợp kim paladi - bạc, - các hợp kim hàn đồng; màng khuyếch tán hydro; công tắc điện."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:7110:ct:26#hợp kim paladi - bạc, - các hợp kim hàn ",
+   "ten": "Hợp kim paladi - bạc, - các hợp kim hàn đồng",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:26",
+   "chuGiai": "(8) Hợp kim paladi - bạc, - các hợp kim hàn đồng; màng khuyếch tán hydro; công tắc điện."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:7110:ct:26#màng khuyếch tán hydro",
+   "ten": "màng khuyếch tán hydro",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:26",
+   "chuGiai": "(8) Hợp kim paladi - bạc, - các hợp kim hàn đồng; màng khuyếch tán hydro; công tắc điện."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:7110:ct:27#hợp kim paladi - đồng, - công tắc điện, ",
+   "ten": "Hợp kim paladi - đồng, - công tắc điện, hàn đồng",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:27",
+   "chuGiai": "(9) Hợp kim paladi - đồng, - công tắc điện, hàn đồng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:7110:ct:28#hợp kim paladi - nhôm, - dây cầu chì",
+   "ten": "Hợp kim paladi - nhôm, - dây cầu chì",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:28",
+   "chuGiai": "(10) Hợp kim paladi - nhôm, - dây cầu chì."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:7110:ct:29#hợp kim rodi - iridi, - cặp nhiệt điện",
+   "ten": "Hợp kim rodi - iridi, - cặp nhiệt điện",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:29",
+   "chuGiai": "(11) Hợp kim rodi - iridi, - cặp nhiệt điện."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:7110:ct:30#hợp kim iridi - osmi, - đầu bút",
+   "ten": "Hợp kim iridi - osmi, - đầu bút",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:30",
+   "chuGiai": "(12) Hợp kim iridi - osmi, - đầu bút."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:7110:ct:31#hợp kim iriđi - vonfram, - dây tóc nhiệt",
+   "ten": "Hợp kim iriđi - vonfram, - dây tóc nhiệt độ cao",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:31",
+   "chuGiai": "(13) Hợp kim iriđi - vonfram, - dây tóc nhiệt độ cao."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:7110:ct:32#hợp kim vàng - bạch kim, - máy dệt sợi t",
+   "ten": "Hợp kim vàng - bạch kim, - máy dệt sợi tổng hợp",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:32",
+   "chuGiai": "(14) Hợp kim vàng - bạch kim, - máy dệt sợi tổng hợp."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:7110:ct:33#hợp kim vàng - bạc - paladi - đồng, - đồ",
+   "ten": "Hợp kim vàng - bạc - paladi - đồng, - đồ trang sức",
+   "nhom": "7110",
+   "nguon": "nhom:7110:ct:33",
+   "chuGiai": "(15) Hợp kim vàng - bạc - paladi - đồng, - đồ trang sức; lò xo công tắc điện."
+  }
+ ]
+}

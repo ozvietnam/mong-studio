@@ -1,0 +1,206 @@
+{
+ "goi": "g-213",
+ "thuVien": "thu-vien/92-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9202:ct:15#các nhạc cụ khác như",
+   "ten": "Các nhạc cụ khác như",
+   "nhom": "9202",
+   "nguon": "nhom:9202:ct:15",
+   "chuGiai": "(2) Các nhạc cụ khác như:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9205:ct:10#đàn đạp hơi và các nhạc cụ có phím tương",
+   "ten": "Đàn đạp hơi và các nhạc cụ có phím tương tự với giăm kèn bằng kim loại, nhưng không có ống",
+   "nhom": "9205",
+   "nguon": "nhom:9205:ct:10",
+   "chuGiai": "(2) Đàn đạp hơi và các nhạc cụ có phím tương tự với giăm kèn bằng kim loại, nhưng không có ống."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9205:ct:13#đàn organ thổi (kèn acmônica)",
+   "ten": "Đàn organ thổi (kèn acmônica)",
+   "nhom": "9205",
+   "nguon": "nhom:9205:ct:13",
+   "chuGiai": "(4) Đàn organ thổi (kèn acmônica)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9205:ct:14#các nhạc cụ được gọi là “nhạc cụ hơi”",
+   "ten": "Các nhạc cụ được gọi là “nhạc cụ hơi”",
+   "nhom": "9205",
+   "nguon": "nhom:9205:ct:14",
+   "chuGiai": "(5) Các nhạc cụ được gọi là “nhạc cụ hơi”. Các nhạc cụ này được tạo nên từ một ống (bằng kim loại, bằng gỗ hoặc bằng sậy, bằng nhựa, bằng cao su cứng, bằng thủy tinh) có đục lỗ thường được gắn phím bấm, vòng. Chúng thường phát ra âm thanh bằng giăm kèn. Nhóm này bao gồm ống sáo, ống tiêu, ống địch, sáo dọc cổ, kèn ôboa, clarinet, kèn co kiểu Anh, kèn fagôt, kèn xăcxôphone và xarut."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9205:ct:7#đàn organ ống có phím (loại dùng trong n",
+   "ten": "Đàn organ ống có phím (loại dùng trong nhà thờ)",
+   "nhom": "9205",
+   "nguon": "nhom:9205:ct:7",
+   "chuGiai": "(1) Đàn organ ống có phím (loại dùng trong nhà thờ). Đây là những nhạc cụ hơi mà những chuyển động của phím đàn được truyền tới các ống nhạc hơi bằng điện, điện khí nén hoặc cơ học."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9206:ct:10#chũm chọe (cymbals)",
+   "ten": "Chũm chọe (Cymbals)",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:10",
+   "chuGiai": "(1) Chũm chọe (Cymbals). Chúng là những đĩa tròn, âm thanh tạo ra khi đập, xoa chiếc nọ vào chiếc kia; trong một vài trường hợp, đối với chũm chọe đơn thường sử dụng dùi có đầu mềm."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9206:ct:11#cồng (ví dụ cồng trung hoa), là đĩa kim ",
+   "ten": "Cồng (ví dụ cồng Trung Hoa), là đĩa kim loại thường đánh bằng dùi nặng bọc da hay dạ phớt",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:11",
+   "chuGiai": "(2) Cồng (ví dụ cồng Trung Hoa), là đĩa kim loại thường đánh bằng dùi nặng bọc da hay dạ phớt."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9206:ct:12#thanh kẻng ba góc, là que thép gấp thành",
+   "ten": "Thanh kẻng ba góc, là que thép gấp thành hình tam giác đều, đánh bằng que sắt",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:12",
+   "chuGiai": "(3) Thanh kẻng ba góc, là que thép gấp thành hình tam giác đều, đánh bằng que sắt."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9206:ct:14#phách (castenet), nhạc cụ nhỏ mặt lõm ha",
+   "ten": "Phách (castenet), nhạc cụ nhỏ mặt lõm hay hình vô sò, bằng gỗ, xương hay ngà",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:14",
+   "chuGiai": "(5) Phách (castenet), nhạc cụ nhỏ mặt lõm hay hình vô sò, bằng gỗ, xương hay ngà; chúng có thể cố định vào ngón tay, hay gắn vào tay nắm (chuôi), âm thanh phát ra khi đập vào nhau."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9206:ct:19#maracas và những nhạc cụ tương tự gồm cá",
+   "ten": "Maracas và những nhạc cụ tương tự gồm các chuông hoặc ống rỗng, phát ra âm thanh khi lắc",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:19",
+   "chuGiai": "(10) Maracas và những nhạc cụ tương tự gồm các chuông hoặc ống rỗng, phát ra âm thanh khi lắc."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9206:ct:20#“phách” bằng đôi que (claves) gồm một đô",
+   "ten": "“Phách” bằng đôi que (claves) gồm một đôi gậy ngắn bằng gỗ cứng",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:20",
+   "chuGiai": "(11) “Phách” bằng đôi que (claves) gồm một đôi gậy ngắn bằng gỗ cứng."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9206:ct:4#trống nhỏ và trống lục lạc",
+   "ten": "Trống nhỏ và trống lục lạc",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:4",
+   "chuGiai": "(1) Trống nhỏ và trống lục lạc."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9206:ct:5#trống (trống tang mỏng, trống trầm hoặc ",
+   "ten": "Trống (trống tang mỏng, trống trầm hoặc trống lớn",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:5",
+   "chuGiai": "(2) Trống (trống tang mỏng, trống trầm hoặc trống lớn,...). Chúng gồm những trống hình trụ bằng gỗ hay kim loại bọc da ở hai đầu (trống hai mặt) và đánh bằng một hoặc hai dùi trơn hay bọc da ở đầu."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9206:ct:6#trống timpano và trống thùng (trống một ",
+   "ten": "Trống Timpano và trống thùng (trống một mặt)",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:6",
+   "chuGiai": "(3) Trống Timpano và trống thùng (trống một mặt). Chúng gồm có hình bán cầu bằng đồng (có kích thước khác nhau và thường đặt trên mặt đất), mặt trống bằng da thuộc (parchment). Chúng được chỉnh âm theo một nốt xác định và đánh bằng dùi."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9206:ct:7#trống lục lạc với tiếng leng keng nhỏ",
+   "ten": "Trống lục lạc với tiếng leng keng nhỏ",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:7",
+   "chuGiai": "(4) Trống lục lạc với tiếng leng keng nhỏ. Chúng gồm có một vòng đai nhỏ bọc da gắn lục lạc hay lá đồng. Âm thanh phát ra khi rung nhạc cụ này theo những cách khác nhau, hay vỗ bằng lòng bàn tay, đầu ngón tay,..."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9206:ct:8#trống tam tam",
+   "ten": "Trống tam tam",
+   "nhom": "9206",
+   "nguon": "nhom:9206:ct:8",
+   "chuGiai": "(5) Trống tam tam."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9207:ct:8#máy tạo âm thanh bằng dây kéo căng",
+   "ten": "Máy tạo âm thanh bằng dây kéo căng",
+   "nhom": "9207",
+   "nguon": "nhom:9207:ct:8",
+   "chuGiai": "(1) Máy tạo âm thanh bằng dây kéo căng. Trong các loại này, những rung động được tạo ra khi một dây mang một dòng điện bị tác động bởi búa, làm phát sinh các biến thiên về điện dung giữa dây và các bộ phận kim loại (đinh tán) liền kề với nó. Những biến thiên về điện dung này hoàn toàn tương ứng với những dao động của dây nên khi được khuếch đại, chúng tái tạo một cách chính xác những rung động này."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9208:ct:10#các nhạc cụ độc đáo khác như cái lúc lắc",
+   "ten": "Các nhạc cụ độc đáo khác như cái lúc lắc, còi thổi bằng miệng",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:10",
+   "chuGiai": "(6) Các nhạc cụ độc đáo khác như cái lúc lắc, còi thổi bằng miệng."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9208:ct:13#dụng cụ tạo âm thanh, tạo hiệu ứng để nh",
+   "ten": "Dụng cụ tạo âm thanh, tạo hiệu ứng để nhử mồi, v",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:13",
+   "chuGiai": "(1) Dụng cụ tạo âm thanh, tạo hiệu ứng để nhử mồi, v.v...là những dụng cụ nhỏ dùng miệng thổi hoặc dùng tay làm giả tiếng chim hay tiếng kêu của các động vật khác nhằm thu hút chúng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9208:ct:14#dụng cụ tạo âm thanh thổi bằng miệng như",
+   "ten": "Dụng cụ tạo âm thanh thổi bằng miệng như",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:14",
+   "chuGiai": "(2) Dụng cụ tạo âm thanh thổi bằng miệng như:"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9208:ct:3#hộp nhạc",
+   "ten": "Hộp nhạc",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:3",
+   "chuGiai": "(1) Hộp nhạc. Chúng là những máy cơ khí nhỏ tự động phát ra những điệu nhạc, được đặt trong hộp hoặc những vật đựng khác. Bộ phận chủ yếu là một bộ xilanh (trục) có nhiều gai hay mấu (theo các nốt của giai điệu được phát ra); về chuyển động quay, các chốt nối với các lưỡi gà bằng kim loại được bố trí như răng lược làm cho các lưỡi gà rung lên và phát ra nốt nhạc. Các thành phần được gắn với nhau trên một mâm và trục được quay bởi động cơ hoạt động bằng dây cót (hoạt động kiểu đồng hồ) làm cho trục quay bằng chìa khóa hay trực tiếp bằng tay. Trong một số trường hợp, trục có thể được thay thế bằng một mâm kim loại mỏng đục lỗ hay khắc nổi các nốt của điệu nhạc."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9208:ct:6#đàn organ phiên chợ, ví dụ như \"orchestr",
+   "ten": "Đàn organ phiên chợ, ví dụ như \"orchestrion\" và các nhạc cụ tương tự",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:6",
+   "chuGiai": "(2) Đàn organ phiên chợ, ví dụ như \"orchestrion\" và các nhạc cụ tương tự. Một số đàn organ phiên chợ có kích thước lớn gắn hai bàn phím giả, trong đó một có chức năng làm rung các dây kim loại nhờ một cơ cấu đàn piano, còn bàn phím kia điều khiển các ống đàn organ; ngoài ra còn có hệ thống lưỡi gà làm rung các dây đàn. Những nhạc cụ này có thể kết hợp với trống, chũm chọe (cymbal), accordion, vv..., vì vậy, tạo ra ấn tượng như một dàn nhạc. Chúng chủ yếu được sử dụng trong các khu công viên vui chơi hay ở chợ phiên... Chúng có thể được vận hành bằng tay hoặc mô tơ, và phát ra các giai điệu bằng bìa hay giấy đục lỗ."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9208:ct:7#đàn quay gió của người hát rong trên đườ",
+   "ten": "Đàn quay gió của người hát rong trên đường phố",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:7",
+   "chuGiai": "(3) Đàn quay gió của người hát rong trên đường phố. Các loại này gồm một thùng (hoặc một ống hình trụ) có các mấu đồng, khi quay bằng tay các mấu này sẽ điều khiển các van trên những ống bằng gỗ hay bằng kim loại."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9208:ct:8#nhạc cụ cơ khí tạo tiếng chim hót",
+   "ten": "Nhạc cụ cơ khí tạo tiếng chim hót",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:8",
+   "chuGiai": "(4) Nhạc cụ cơ khí tạo tiếng chim hót. Nhạc cụ này là những thiết bị nhỏ tự động thường được đặt trong lồng. Dưới đáy lồng có một động cơ lò xo (hoạt động kiểu đồng hồ) khởi động một bộ các piston và các ống gió tạo những tiếng ngân nga và làm đầu và thân của con chim giả chuyển động."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9208:ct:9#đàn kéo",
+   "ten": "Đàn kéo",
+   "nhom": "9208",
+   "nguon": "nhom:9208:ct:9",
+   "chuGiai": "(5) Đàn kéo. Loại nhạc cụ này có lưỡi thép đặc biệt, phát ra tiếng nhạc khi làm rung lên bằng vĩ hay búa bọc dạ phớt."
+  }
+ ]
+}

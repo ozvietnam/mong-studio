@@ -1,0 +1,206 @@
+{
+ "goi": "g-053",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2905:ct:30#d-glucitol (sorbitol)",
+   "ten": "D-glucitol (sorbitol)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:30",
+   "chuGiai": "(5) D-glucitol (sorbitol). Ở dạng bột kết tinh màu trắng hút ẩm. Được sử dụng để sản xuất nước hoa, sản xuất axit ascorbic (dùng trong y học) và các chất hoạt động bề mặt, như chất thay thế cho glyxerin và như là một chất hút ẩm (tức là tác nhân hút ẩm)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2905:ct:31#pentanetriol, hexanetriol",
+   "ten": "Pentanetriol, hexanetriol",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:31",
+   "chuGiai": "(6) Pentanetriol, hexanetriol,...."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2905:ct:34#cloral hydrat (ccl3ch(oh)2) (2,2,2-trich",
+   "ten": "Cloral hydrat (CCl3CH(OH)2) (2,2,2-trichloroethane-1,1-diol)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:34",
+   "chuGiai": "(1) Cloral hydrat (CCl3CH(OH)2) (2,2,2-trichloroethane-1,1-diol). Là tinh thể độc, không màu; dùng như thuốc ngủ và được dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2905:ct:35#rượu trichloro-tertiary-butyl",
+   "ten": "Rượu trichloro-tertiary-butyl",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:35",
+   "chuGiai": "(2) Rượu trichloro-tertiary-butyl; được dùng trong y học."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2905:ct:35#được dùng trong y học",
+   "ten": "được dùng trong y học",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:35",
+   "chuGiai": "(2) Rượu trichloro-tertiary-butyl; được dùng trong y học."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2905:ct:36#ethehlorvylol",
+   "ten": "Ethehlorvylol",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:36",
+   "chuGiai": "(3) Ethehlorvylol. Là chất hướng thần - xem danh sách ở cuối Chương 29."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2905:ct:6#metanol (rượu metylic)",
+   "ten": "Metanol (rượu metylic)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:6",
+   "chuGiai": "(1) Metanol (rượu metylic). Thu được bởi quá trình chưng cất khô của gỗ hoặc bằng tổng hợp. Rượu metanol tinh khiết là một chất lỏng linh động, không màu, dễ bắt cháy, có mùi đặc trưng; được dùng trong tổng hợp hữu cơ, như một dung môi, trong công nghiệp nhuộm, và để sản xuất chất nổ, sản phẩm dược,... Naphta gỗ (rượu metyl thô) thu được bởi quá trình chưng cất khô của gỗ thì bị loại trừ (nhóm 38.07)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2905:ct:7#propan-1-ol (rượu propyl) và propan-2-ol",
+   "ten": "Propan-1-ol (rượu propyl) và propan-2-ol (rượu isopropyl)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:7",
+   "chuGiai": "(2) Propan-1-ol (rượu propyl) và propan-2-ol (rượu isopropyl). Chúng là chất lỏng không màu. Propan-2-ol (rượu isopropyl) được tạo thành từ tổng hợp propylen và được dùng trong quá trình sản xuất aceton, và methacrylates, và được dùng như một dung môi,...."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2905:ct:8#butan-1-ol (rượu n-butyl) và các butanol",
+   "ten": "Butan-1-ol (rượu n-butyl) và các butanol khác (4 đồng phân)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:8",
+   "chuGiai": "(3) Butan-1-ol (rượu n-butyl) và các butanol khác (4 đồng phân). Là chất lỏng không màu, được dùng trong tổng hợp hữu cơ và dùng làm dung môi."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2905:ct:9#pentanol (rượu amyl) và các đồng phân củ",
+   "ten": "Pentanol (rượu amyl) và các đồng phân của nó",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:9",
+   "chuGiai": "(4) Pentanol (rượu amyl) và các đồng phân của nó. Có 8 đồng phân. Quá trình lên men rượu amyl chủ yếu thu được từ dầu tạp (như dầu ngũ cốc, dầu mía, dầu khoai tây,... trong nhóm 38.24) và những chất này thu được trong quá trình tinh chế rượu etyl. Rượu amyl còn được tổng hợp từ các khí hydrocarbon thu được trong quá trình cracking dầu mỏ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2906:ct:10#borneol (long não borneo), rượu tương ứn",
+   "ten": "Borneol (long não borneo), rượu tương ứng với long não xeton",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:10",
+   "chuGiai": "(7) Borneol (long não borneo), rượu tương ứng với long não xeton. Hình dạng và mùi giống với long não tự nhiên; khối kết tinh màu trắng hoặc đôi khi có màu nâu nhạt; dễ bay hơi ở nhiệt độ phòng."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2906:ct:11#isoborneol, tinh thể dạng lá mỏng",
+   "ten": "Isoborneol, tinh thể dạng lá mỏng",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:11",
+   "chuGiai": "(8) Isoborneol, tinh thể dạng lá mỏng; là một chất trung gian trong chuyển đổi alphapinene thành long não."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2906:ct:11#là một chất trung gian trong chuyển đổi ",
+   "ten": "là một chất trung gian trong chuyển đổi alphapinene thành long não",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:11",
+   "chuGiai": "(8) Isoborneol, tinh thể dạng lá mỏng; là một chất trung gian trong chuyển đổi alphapinene thành long não."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2906:ct:12#santalol, thành phần chính của dầu gỗ bạ",
+   "ten": "Santalol, thành phần chính của dầu gỗ bạch đàn",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:12",
+   "chuGiai": "(9) Santalol, thành phần chính của dầu gỗ bạch đàn."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2906:ct:15#rượu benzyl (phenylmetanol, phenylcarbin",
+   "ten": "Rượu benzyl (phenylmetanol, phenylcarbinol)",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:15",
+   "chuGiai": "(1) Rượu benzyl (phenylmetanol, phenylcarbinol). Tìm thấy ở dạng tự do hoặc dạng este hóa trong dầu hoa nhài và hoa hồng, và dạng este hóa trong nhựa cánh kiến và nhựa thơm Tolu. Chất lỏng không màu với mùi thơm dễ chịu; được dùng trong quá trình tổng hợp hữu cơ và trong các chế phẩm vecni, thuốc nhuộm, nước hoa nhân tạo,..."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2906:ct:16#2-phenylethanol (rượu phenylethyl)",
+   "ten": "2-Phenylethanol (rượu phenylethyl)",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:16",
+   "chuGiai": "(2) 2-Phenylethanol (rượu phenylethyl). Ở dạng lỏng là thành phần chính trong tinh dầu của hoa hồng."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2906:ct:17#3-phenylpropanol (rượu phenylpropyl)",
+   "ten": "3-Phenylpropanol (rượu phenylpropyl)",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:17",
+   "chuGiai": "(3) 3-Phenylpropanol (rượu phenylpropyl). Tìm thấy trong nhựa cánh kiến trắng, benzoin gôm Sumatra, dầu sắn và trong dầu nhục quế; là chất lỏng không màu, đặc, hơi có mùi của dạ lan hương."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2906:ct:18#rượu cinnamyl",
+   "ten": "Rượu cinnamyl",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:18",
+   "chuGiai": "(4) Rượu cinnamyl. Tìm thấy trong nhựa cánh kiến trắng lỏng và nhựa thơm Peru. Tinh thể hình kim, có mùi dạ lan hương."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2906:ct:19#diphenylmethanol (diphenylcarbinol, benz",
+   "ten": "Diphenylmethanol (diphenylcarbinol, benzhydrol)",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:19",
+   "chuGiai": "(5) Diphenylmethanol (diphenylcarbinol, benzhydrol). Tinh thể hình kim."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2906:ct:2#menthol*, là rượu bậc 2, là thành phần c",
+   "ten": "Menthol*, là rượu bậc 2, là thành phần chính trong dầu bạc hà",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:2",
+   "chuGiai": "(1) Menthol*, là rượu bậc 2, là thành phần chính trong dầu bạc hà. Dạng tinh thể; dùng như một thuốc sát trùng, thuốc làm tê cục bộ và giảm nghẹt mũi."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2906:ct:20#triphenylmethanol (triphenylcarbinol)",
+   "ten": "Triphenylmethanol (triphenylcarbinol)",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:20",
+   "chuGiai": "(6) Triphenylmethanol (triphenylcarbinol). Dạng tinh thể. Rượu này là chất gốc của 1 nhóm thuốc nhuộm quan trọng bao gồm aurine, rosaniline, ...\n***"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2906:ct:6#inositols, có trong mô cơ thể",
+   "ten": "Inositols, có trong mô cơ thể",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:6",
+   "chuGiai": "(4) Inositols, có trong mô cơ thể. Có 9 đồng phân. Là dạng tinh thể trắng. Phân bố rộng rãi trong thực vật và động vật."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2906:ct:9#terpin, thu được từ tổng hợp",
+   "ten": "Terpin, thu được từ tổng hợp",
+   "nhom": "2906",
+   "nguon": "nhom:2906:ct:9",
+   "chuGiai": "(6) Terpin, thu được từ tổng hợp. Dạng tinh thể trắng. Terpin hydrat thu được từ nhựa thông; có dạng tinh thể không màu, có mùi thơm. Dùng trong y học, và cũng dùng để sản xuất terpineol."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2907:ct:12#octylphenol, nonylphenol và các đồng phâ",
+   "ten": "Octylphenol, nonylphenol và các đồng phân của chúng",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:12",
+   "chuGiai": "(3) Octylphenol, nonylphenol và các đồng phân của chúng."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2907:ct:13#xylenols ((ch3)2c6h3oh)",
+   "ten": "Xylenols ((CH3)2C6H3OH)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:13",
+   "chuGiai": "(4) Xylenols ((CH3)2C6H3OH). Chúng là những dẫn xuất phenol của xylen. Có 6 đồng phân được nhận biết; thu được từ dầu hắc ín than đá."
+  }
+ ]
+}

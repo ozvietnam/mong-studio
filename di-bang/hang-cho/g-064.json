@@ -1,0 +1,206 @@
+{
+ "goi": "g-064",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2921:ct:40#n-alkylphenylenediamines, ví dụ, n,n-dim",
+   "ten": "N-Alkylphenylenediamines, ví dụ, N,N-Dimethyl-p-phenylenediamine",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:40",
+   "chuGiai": "(3) N-Alkylphenylenediamines, ví dụ, N,N-Dimethyl-p-phenylenediamine."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2921:ct:41#n-alkyltolylenediamines, ví dụ, n,n-diet",
+   "ten": "N-Alkyltolylenediamines, ví dụ, N,N-Diethyl-3,4-tolylenediamine",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:41",
+   "chuGiai": "(4) N-Alkyltolylenediamines, ví dụ, N,N-Diethyl-3,4-tolylenediamine."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2921:ct:42#benzidine (h2nc6h4c6h4nh2)",
+   "ten": "Benzidine (H2NC6H4C6H4NH2)",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:42",
+   "chuGiai": "(5) Benzidine (H2NC6H4C6H4NH2). Phiến kết tinh màu trắng, sáng với mùi dễ chịu. Được sử dụng cho sản xuất thuốc nhuộm, và trong hóa phân tích."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2921:ct:43#polyamin",
+   "ten": "Polyamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:43",
+   "chuGiai": "(6) Polyamin. Bắt nguồn từ di- và triphenylmetan và đồng đẳng của chúng; các dẫn xuất của chúng (tetrametyl- và tetraetyl - diaminodiphenylmetan,…)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2921:ct:44#amino- và diaminodiphenylamin",
+   "ten": "Amino- và diaminodiphenylamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:44",
+   "chuGiai": "(7) Amino- và diaminodiphenylamin."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2921:ct:45#diaminostilbene",
+   "ten": "Diaminostilbene",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:45",
+   "chuGiai": "(8) Diaminostilbene."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2921:ct:7#metylamin (ch3nh2)",
+   "ten": "Metylamin (CH3NH2)",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:7",
+   "chuGiai": "(1) Metylamin (CH3NH2). Dạng khí không màu, dễ cháy, với mùi amoniac đậm; sử dụng cho sản xuất thuốc nhuộm hữu cơ và trong công nghiệp thuộc da,…"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2921:ct:8#dimetylamin ((ch3)2nh), tương tự như met",
+   "ten": "Dimetylamin ((CH3)2NH), tương tự như metylamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:8",
+   "chuGiai": "(2) Dimetylamin ((CH3)2NH), tương tự như metylamin; được sử dụng trong tổng hợp hữu cơ, như là chất xúc tiến lưu hóa."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2921:ct:8#được sử dụng trong tổng hợp hữu cơ, như ",
+   "ten": "được sử dụng trong tổng hợp hữu cơ, như là chất xúc tiến lưu hóa",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:8",
+   "chuGiai": "(2) Dimetylamin ((CH3)2NH), tương tự như metylamin; được sử dụng trong tổng hợp hữu cơ, như là chất xúc tiến lưu hóa."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2921:ct:9#trimethylamin ((ch3)3n), tương tự như me",
+   "ten": "Trimethylamin ((CH3)3N), tương tự như metylamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:9",
+   "chuGiai": "(3) Trimethylamin ((CH3)3N), tương tự như metylamin; được sử dụng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2921:ct:9#được sử dụng trong tổng hợp hữu cơ",
+   "ten": "được sử dụng trong tổng hợp hữu cơ",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:9",
+   "chuGiai": "(3) Trimethylamin ((CH3)3N), tương tự như metylamin; được sử dụng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2922:ct:10#methyldiethanolamine và ethyldiethanolam",
+   "ten": "Methyldiethanolamine và ethyldiethanolamine",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:10",
+   "chuGiai": "(5) Methyldiethanolamine và ethyldiethanolamine"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2922:ct:11#2-(n,n-diisopropylamino)ethanol hoặc n, ",
+   "ten": "2-(N,N-Diisopropylamino)ethanol hoặc N, N-diisopropylethanolamine (((CH3)2CH)2NCH2CH2OH)",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:11",
+   "chuGiai": "(6) 2-(N,N-Diisopropylamino)ethanol hoặc N, N-diisopropylethanolamine (((CH3)2CH)2NCH2CH2OH). Dung dịch không màu tới màu vàng nhạt."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2922:ct:12#(2-benzoyloxy-2-metylbutyl)dimetylammoni",
+   "ten": "(2-Benzoyloxy-2-metylbutyl)dimetylammonium clorua",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:12",
+   "chuGiai": "(7) (2-Benzoyloxy-2-metylbutyl)dimetylammonium clorua. Dạng bột kết tinh màu trắng; được sử dụng để gây tê cục bộ."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2922:ct:13#meclofenoxate",
+   "ten": "Meclofenoxate",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:13",
+   "chuGiai": "(8) Meclofenoxate."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2922:ct:14#arnolol",
+   "ten": "Arnolol",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:14",
+   "chuGiai": "(9) Arnolol."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2922:ct:15#sarpogrelate",
+   "ten": "Sarpogrelate",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:15",
+   "chuGiai": "(10) Sarpogrelate."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2922:ct:16#arylethanolamines",
+   "ten": "Arylethanolamines",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:16",
+   "chuGiai": "(11) Arylethanolamines."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2922:ct:17#tetramethyl- và tetraethyldiaminobenzhyd",
+   "ten": "Tetramethyl- và tetraethyldiaminobenzhydrol",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:17",
+   "chuGiai": "(12) Tetramethyl- và tetraethyldiaminobenzhydrol."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2922:ct:18#aminoethyl nitrate",
+   "ten": "Aminoethyl nitrate",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:18",
+   "chuGiai": "(13) Aminoethyl nitrate."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2922:ct:21#aminohydroxynaphthalenesulphonic axit, v",
+   "ten": "Aminohydroxynaphthalenesulphonic axit, ví dụ,*",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:21",
+   "chuGiai": "(1) Aminohydroxynaphthalenesulphonic axit, ví dụ,*"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2922:ct:24#o-, m- và p-aminophenol",
+   "ten": "o-, m- và p-Aminophenol",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:24",
+   "chuGiai": "(2) o-, m- và p-Aminophenol."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2922:ct:25#amino-o-, m- và p-cresol",
+   "ten": "Amino-o-, m- và p-cresol",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:25",
+   "chuGiai": "(3) Amino-o-, m- và p-cresol."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2922:ct:26#diaminophenol",
+   "ten": "Diaminophenol",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:26",
+   "chuGiai": "(4) Diaminophenol."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2922:ct:36#aminobenzaldehyt",
+   "ten": "Aminobenzaldehyt",
+   "nhom": "2922",
+   "nguon": "nhom:2922:ct:36",
+   "chuGiai": "(1) Aminobenzaldehyt"
+  }
+ ]
+}

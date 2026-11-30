@@ -1,0 +1,206 @@
+{
+ "goi": "g-099",
+ "thuVien": "thu-vien/40-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4001:ct:10#mủ cao su có điện tích dương",
+   "ten": "Mủ cao su có điện tích dương",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:10",
+   "chuGiai": "(3) Mủ cao su có điện tích dương. Cao su này được biết như là \"mủ cao su đổi điện tích\", bởi vì chúng thu được qua quá trình thay đổi điện tích các phần tử của mủ cao su đã được cô đặc bình thường. Quá trình thay đổi điện tích này đạt được bởi việc thêm các chất hoạt động bề mặt cation vào mủ cao su."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4001:ct:12#mủ cao su tự nhiên tiền lưu hoá",
+   "ten": "Mủ cao su tự nhiên tiền lưu hoá",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:12",
+   "chuGiai": "(4) Mủ cao su tự nhiên tiền lưu hoá. Loại này thu được nhờ phản ứng của các chất lưu hoá với mủ cao su dưới tác dụng của nhiệt thường ở nhiệt độ dưới 100ºC."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4001:ct:21#cao su ở dạng tờ và dạng crếp",
+   "ten": "Cao su ở dạng tờ và dạng crếp",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:21",
+   "chuGiai": "(1) Cao su ở dạng tờ và dạng crếp."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4001:ct:28#cao su tự nhiên đã định chuẩn về kỹ thuậ",
+   "ten": "Cao su tự nhiên đã định chuẩn về kỹ thuật (TSNR)",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:28",
+   "chuGiai": "(2) Cao su tự nhiên đã định chuẩn về kỹ thuật (TSNR)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4001:ct:32#cao su dạng hạt đã được tái kết tụ",
+   "ten": "Cao su dạng hạt đã được tái kết tụ",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:32",
+   "chuGiai": "(3) Cao su dạng hạt đã được tái kết tụ."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4001:ct:37#bột không dính (free-flowing) từ cao su ",
+   "ten": "Bột không dính (free-flowing) từ cao su tự nhiên",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:37",
+   "chuGiai": "(4) Bột không dính (free-flowing) từ cao su tự nhiên."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4001:ct:41#các loại đặc biệt của cao su tự nhiên",
+   "ten": "Các loại đặc biệt của cao su tự nhiên",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:41",
+   "chuGiai": "(5) Các loại đặc biệt của cao su tự nhiên."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4001:ct:5#mủ cao su tự nhiên đã được ổn định hay đ",
+   "ten": "Mủ cao su tự nhiên đã được ổn định hay đã được cô đặc",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:5",
+   "chuGiai": "(1) Mủ cao su tự nhiên đã được ổn định hay đã được cô đặc. Mủ cao su tự nhiên sẽ tự động đông lại sau khi cạo một vài giờ; do vậy nó phải được làm ổn định để đảm bảo cho bảo quản và để ngăn cản sự thối rữa hay đông tụ. Nó thường được làm ổn định bằng cách thêm amoniac vào mủ cao su với tỉ lệ từ 5 đến 7 gram trên 1 lít mủ, để sản xuất ra một sản phẩm được gọi là \"amoniac đầy đủ\" hay là dạng FA. Phương pháp ổn định thứ hai để sản xuất ra \"amoniac thấp\" hay dạng LA là thêm một lượng rất nhỏ (từ 1 đến 2 gram trên một lít mủ) của một hỗn hợp nồng độ thấp của amoniac và các chất như là tetramethyluramdisulphide và oxit kẽm."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4001:ct:9#các loại mủ cao tự nhiên nhạy nhiệt (hea",
+   "ten": "Các loại mủ cao tự nhiên nhạy nhiệt (heat-sensitive)",
+   "nhom": "4001",
+   "nguon": "nhom:4001:ct:9",
+   "chuGiai": "(2) Các loại mủ cao tự nhiên nhạy nhiệt (heat-sensitive). Chúng thu được bởi việc thêm vào các chất nhạy nhiệt. Khi bị gia nhiệt, dạng mủ cao su này sẽ tạo gel nhanh hơn mủ cao su không nhạy nhiệt. Nói chung chúng được sử dụng để sản xuất những mặt hàng nhúng hoặc đúc hay để sản xuất cao su bọt hoặc cao su xốp."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4002:ct:16#cao su tự nhiên đã được biến đổi, thu đư",
+   "ten": "Cao su tự nhiên đã được biến đổi, thu được bởi việc ghép hoặc pha trộn cao su với plastic",
+   "nhom": "4002",
+   "nguon": "nhom:4002:ct:16",
+   "chuGiai": "(1) Cao su tự nhiên đã được biến đổi, thu được bởi việc ghép hoặc pha trộn cao su với plastic."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4002:ct:2#cao su tổng hợp như được định nghĩa tron",
+   "ten": "Cao su tổng hợp như được định nghĩa trong Chú giải 4 của Chương này (xem bên dưới)",
+   "nhom": "4002",
+   "nguon": "nhom:4002:ct:2",
+   "chuGiai": "(1) Cao su tổng hợp như được định nghĩa trong Chú giải 4 của Chương này (xem bên dưới). Nó bao gồm mủ cao su tổng hợp, đã hoặc chưa được tiền lưu hoá, và cao su tổng hợp ở các dạng nguyên sinh khác hoặc ở dạng tấm, tờ hoặc dải. Nhóm này cũng bao gồm cao su tổng hợp đã được xử lý cho mục đích vận chuyển và bảo quản hoặc với dự định đạt được các tính chất đặc biệt nhằm tạo thuận lợi cho việc sử dụng nó sau này hoặc để nâng cao chất lượng sản phẩm cuối cùng. Tuy nhiên, việc xử lý như vậy không được thay đổi đặc tính cơ bản của nó như là một nguyên liệu thô. Đặc biệt nó phải không chứa bất kỳ chất nào bị cấm bởi Chú giải 5 (A) của Chương này."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4002:ct:6#hỗn hợp của bất cứ sản phẩm nào được đề ",
+   "ten": "Hỗn hợp của bất cứ sản phẩm nào được đề cập ở trên",
+   "nhom": "4002",
+   "nguon": "nhom:4002:ct:6",
+   "chuGiai": "(3) Hỗn hợp của bất cứ sản phẩm nào được đề cập ở trên."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4002:ct:7#các hỗn hợp của bất kỳ sản phẩm nào thuộ",
+   "ten": "Các hỗn hợp của bất kỳ sản phẩm nào thuộc nhóm 40",
+   "nhom": "4002",
+   "nguon": "nhom:4002:ct:7",
+   "chuGiai": "(4) Các hỗn hợp của bất kỳ sản phẩm nào thuộc nhóm 40.01 với bất kỳ sản phẩm nào thuộc nhóm này."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4004:ct:10#bột và hạt thu được từ những mặt hàng củ",
+   "ten": "Bột và hạt thu được từ những mặt hàng của mục (1) và (2) ở trên",
+   "nhom": "4004",
+   "nguon": "nhom:4004:ct:10",
+   "chuGiai": "(3) Bột và hạt thu được từ những mặt hàng của mục (1) và (2) ở trên."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4005:ct:13#tấm, tờ và dải, bao gồm các loại vải dệt",
+   "ten": "Tấm, tờ và dải, bao gồm các loại vải dệt kết hợp với cao su hỗn hợp, trọng lượng hơn 1",
+   "nhom": "4005",
+   "nguon": "nhom:4005:ct:13",
+   "chuGiai": "(3) Tấm, tờ và dải, bao gồm các loại vải dệt kết hợp với cao su hỗn hợp, trọng lượng hơn 1.500g/m2 và không chứa quá 50% tính theo trọng lượng là vật liệu dệt."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4007:ct:4#dây bện (tao dây phức), bất kể độ dày củ",
+   "ten": "Dây bện (tao dây phức), bất kể độ dày của các dây mà nó có",
+   "nhom": "4007",
+   "nguon": "nhom:4007:ct:4",
+   "chuGiai": "(2) Dây bện (tao dây phức), bất kể độ dày của các dây mà nó có."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4008:ct:3#các khối có dạng hình học đều",
+   "ten": "Các khối có dạng hình học đều",
+   "nhom": "4008",
+   "nguon": "nhom:4008:ct:3",
+   "chuGiai": "(2) Các khối có dạng hình học đều."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4015:ct:3#toàn bộ bằng cao su",
+   "ten": "Toàn bộ bằng cao su",
+   "nhom": "4015",
+   "nguon": "nhom:4015:ct:3",
+   "chuGiai": "(1) Toàn bộ bằng cao su."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4016:ct:10#nút và vòng đệm cho lọ",
+   "ten": "Nút và vòng đệm cho lọ",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:10",
+   "chuGiai": "(8) Nút và vòng đệm cho lọ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4016:ct:11#lớp lót cao su cho máy vắt sữa",
+   "ten": "lớp lót cao su cho máy vắt sữa",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:11",
+   "chuGiai": "(9) Rôto máy bơm và khuôn đúc; lớp lót cao su cho máy vắt sữa; vòi nước, đầu vòi, van và các mặt hàng tương tự; các mặt hàng khác dùng cho mục đích kỹ thuật (kể cả các bộ phận và phụ kiện của máy móc và thiết bị thuộc phần XVI và của các thiết bị và máy móc thuộc Chương 90)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4016:ct:11#rôto máy bơm và khuôn đúc",
+   "ten": "Rôto máy bơm và khuôn đúc",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:11",
+   "chuGiai": "(9) Rôto máy bơm và khuôn đúc; lớp lót cao su cho máy vắt sữa; vòi nước, đầu vòi, van và các mặt hàng tương tự; các mặt hàng khác dùng cho mục đích kỹ thuật (kể cả các bộ phận và phụ kiện của máy móc và thiết bị thuộc phần XVI và của các thiết bị và máy móc thuộc Chương 90)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4016:ct:11#vòi nước, đầu vòi, van và các mặt hàng t",
+   "ten": "vòi nước, đầu vòi, van và các mặt hàng tương tự",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:11",
+   "chuGiai": "(9) Rôto máy bơm và khuôn đúc; lớp lót cao su cho máy vắt sữa; vòi nước, đầu vòi, van và các mặt hàng tương tự; các mặt hàng khác dùng cho mục đích kỹ thuật (kể cả các bộ phận và phụ kiện của máy móc và thiết bị thuộc phần XVI và của các thiết bị và máy móc thuộc Chương 90)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4016:ct:15#búa có đầu bằng cao su",
+   "ten": "Búa có đầu bằng cao su",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:15",
+   "chuGiai": "(13) Búa có đầu bằng cao su."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4016:ct:3#các mặt hàng bằng cao su xốp",
+   "ten": "Các mặt hàng bằng cao su xốp",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:3",
+   "chuGiai": "(1) Các mặt hàng bằng cao su xốp."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4016:ct:5#tẩy",
+   "ten": "Tẩy",
+   "nhom": "4016",
+   "nguon": "nhom:4016:ct:5",
+   "chuGiai": "(3) Tẩy."
+  }
+ ]
+}

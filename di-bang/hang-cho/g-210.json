@@ -1,0 +1,206 @@
+{
+ "goi": "g-210",
+ "thuVien": "thu-vien/90-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9030:ct:11#các dụng cụ đo bức xạ của vũ trụ hoặc bứ",
+   "ten": "Các dụng cụ đo bức xạ của vũ trụ hoặc bức xạ tương tự",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:11",
+   "chuGiai": "(2) Các dụng cụ đo bức xạ của vũ trụ hoặc bức xạ tương tự"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9030:ct:27#máy điện từ",
+   "ten": "Máy điện từ",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:27",
+   "chuGiai": "(1) Máy điện từ: trong đó, dòng điện phải đo được chạy qua một cuộn dây tự do để di chuyển trong một từ trường do một nam châm vĩnh cửu tạo ra. Kim chỉ báo được gắn vào cuộn dây."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9030:ct:28#dụng cụ sắt từ",
+   "ten": "Dụng cụ sắt từ",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:28",
+   "chuGiai": "(2) Dụng cụ sắt từ: trong đó từ trường do một lõi solenoid tạo nên tác động lên một mảnh sắt mềm đính trục kim và làm cho kim chạy."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9030:ct:29#dụng cụ điện động",
+   "ten": "Dụng cụ điện động",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:29",
+   "chuGiai": "(3) Dụng cụ điện động: trong đó, dòng điện cần đo chạy qua các cuộn dây cố định và cuộn di động, cuộn di động hoạt động trong từ trường phát sinh bởi các cuộn cố định và kim được đính vào các cuộn di động."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9030:ct:30#dụng cụ cảm ứng",
+   "ten": "Dụng cụ cảm ứng",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:30",
+   "chuGiai": "(4) Dụng cụ cảm ứng: gồm một trục kim trên đó lắp một đĩa dẹt hoặc một xilanh di chuyển trong khe hở khí của một nam châm điện từ, có một cuộn hoặc nhiều cuộn dây."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9030:ct:31#dụng cụ cặp nhiệt ngẫu",
+   "ten": "Dụng cụ cặp nhiệt ngẫu",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:31",
+   "chuGiai": "(5) Dụng cụ cặp nhiệt ngẫu: trong đó dòng điện được đo đi qua một sợi đốt sử dụng cho mối hàn của cặp nhiệt ngẫu kim loại mà sức điện động của chúng sau đó sẽ được đo."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9030:ct:32#dụng cụ vận hành điện tử",
+   "ten": "Dụng cụ vận hành điện tử",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:32",
+   "chuGiai": "(6) Dụng cụ vận hành điện tử: dựa trên kỹ thuật các bán dẫn, có dụng cụ chỉ báo hoặc màn hình quang điện tử cho các kết quả tương tự hoặc kỹ thuật số."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9030:ct:4#các thiết bị dò tìm có các buồng ion hoá",
+   "ten": "Các thiết bị dò tìm có các buồng ion hoá",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:4",
+   "chuGiai": "(1) Các thiết bị dò tìm có các buồng ion hoá. Một hiệu điện thế được tạo ra giữa hai điện cực chứa trong buồng ion hoá. Các ion đã hình thành khi một tia phóng xạ chạy vào buồng này được hút về các điện cực và những thay đổi cuối cùng về hiệu điện thế có thể được khuếch đại và đo."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9030:ct:5#ống đếm geiger",
+   "ten": "Ống đếm Geiger",
+   "nhom": "9030",
+   "nguon": "nhom:9030:ct:5",
+   "chuGiai": "(2) Ống đếm Geiger. Một hiệu điện thế lớn được duy trì giữa các điện cực của thiết bị đo; các ion được tạo ra khi tia phóng xạ đến được gia tốc rất nhanh và sau đó ion hoá luôn khí chứa trong ống và các xung hình thành có thể được đếm."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9031:ct:30#các thanh hình sin và các thanh hình sin",
+   "ten": "Các thanh hình sin và các thanh hình sin cho bàn điều chỉnh để kiểm tra các góc",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:30",
+   "chuGiai": "(9) Các thanh hình sin và các thanh hình sin cho bàn điều chỉnh để kiểm tra các góc."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9031:ct:35#dây quả dọi",
+   "ten": "Dây quả dọi",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:35",
+   "chuGiai": "(12) Dây quả dọi."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9031:ct:36#các cầu thể kế để đo đường cong các bề m",
+   "ten": "Các cầu thể kế để đo đường cong các bề mặt hình cầu (thấu kính, gương, kính mắt",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:36",
+   "chuGiai": "(13) Các cầu thể kế để đo đường cong các bề mặt hình cầu (thấu kính, gương, kính mắt...) gồm một đế với 3 mũi nhọn (tại các góc của một tam giác đều), một thước kẻ và vít vi kế có calip đo chiều dày, các loại khác (dụng cụ thấu kính của các nhà quang học) có thể có mặt đồng hồ để chỉ trực tiếp đường cong."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9031:ct:37#các tiêu chuẩn kiểm tra",
+   "ten": "Các tiêu chuẩn kiểm tra",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:37",
+   "chuGiai": "(14) Các tiêu chuẩn kiểm tra."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9031:ct:42#những thiết bị kiểm tra chất liệu vải nh",
+   "ten": "Những thiết bị kiểm tra chất liệu vải như",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:42",
+   "chuGiai": "(19) Những thiết bị kiểm tra chất liệu vải như: các guồng quay kiểm định (guồng sợi dọc) cho phép lấy một đoạn chỉ, hoặc sợi đã định (kể cả có hay không có cơ cấu điều chỉnh độ căng, máy đếm, chuông báo); máy đo mômen xoắn, ghi mômen xoắn để xác định độ xoắn của chỉ; các căng kế để đo độ căng của chỉ trên máy dệt (mắc cửi, cho chỉ vào suốt, xe chỉ...); các máy kiểm tra độ đều của chỉ bằng cách cuộn trên một tang trống hoặc mâm, thường có cơ cấu kiểm tra khoảng cách giữa các cuộn chỉ."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9031:ct:43#các dụng cụ đo độ nhám và máy để kiểm tr",
+   "ten": "Các dụng cụ đo độ nhám và máy để kiểm tra tình trạng các bề mặt",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:43",
+   "chuGiai": "(20) Các dụng cụ đo độ nhám và máy để kiểm tra tình trạng các bề mặt."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9031:ct:47#các công cụ đo độ co của một mẫu kiểm tr",
+   "ten": "Các công cụ đo độ co của một mẫu kiểm tra làm từ đất sét, v",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:47",
+   "chuGiai": "(22) Các công cụ đo độ co của một mẫu kiểm tra làm từ đất sét, v.v... lấy ra khỏi lò nung gốm trong khi nung để xác định tiến trình nung (bằng hoả nghiệm). Công cụ đó thường giống các compa nhưng được kẻ thang độ theo đơn vị giả định."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9031:ct:50#các dụng cụ đo và kiểm tra liên tục độ d",
+   "ten": "Các dụng cụ đo và kiểm tra liên tục độ dày các tấm hoặc dải kim loại trong các máy cán, v",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:50",
+   "chuGiai": "(25) Các dụng cụ đo và kiểm tra liên tục độ dày các tấm hoặc dải kim loại trong các máy cán, v.v...."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9031:ct:53#các dụng cụ chuyên dụng để kiểm tra đồng",
+   "ten": "Các dụng cụ chuyên dụng để kiểm tra đồng hồ hoặc các bộ phận của đồng hồ",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:53",
+   "chuGiai": "(28) Các dụng cụ chuyên dụng để kiểm tra đồng hồ hoặc các bộ phận của đồng hồ. Bao gồm:"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9031:ct:58#các dụng cụ điện chuyên dụng đo ứng lực,",
+   "ten": "Các dụng cụ điện chuyên dụng đo ứng lực, ứng suất và biến dạng của vật liệu",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:58",
+   "chuGiai": "(29) Các dụng cụ điện chuyên dụng đo ứng lực, ứng suất và biến dạng của vật liệu. Chúng hoạt động, ví dụ, dựa trên các nguyên lý sau:"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9031:ct:65#các máy ghi thời gian và thời kế điện tử",
+   "ten": "Các máy ghi thời gian và thời kế điện tử để đo khoảng thời hạn của một công tắc điện",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:65",
+   "chuGiai": "(31) Các máy ghi thời gian và thời kế điện tử để đo khoảng thời hạn của một công tắc điện. Chúng gồm có một tụ được nạp điện nạp qua một điện trở lớn khi công tắc đóng lại, việc đo đạc được thực hiện trên một vôn kế điện tử có đơn vị đo tính theo đơn vị thời gian."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9031:ct:69#các bàn so để kiểm tra độ kéo dài, các c",
+   "ten": "Các bàn so để kiểm tra độ kéo dài, các chiều dài, các mặt phẳng",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:69",
+   "chuGiai": "(2) Các bàn so để kiểm tra độ kéo dài, các chiều dài, các mặt phẳng,.... Chúng bao gồm bàn và khung, bàn trượt và hai kính hiển vi vi kế được gắn với nhau."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9031:ct:75#các thước quang học để đo các độ lệch củ",
+   "ten": "Các thước quang học để đo các độ lệch của mặt phẳng",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:75",
+   "chuGiai": "(8) Các thước quang học để đo các độ lệch của mặt phẳng; gồm có một thước rỗng mà ở hai đầu có một lăng kính và một thấu kính và một vi kế thị kính có calíp đo chiều dày."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9031:ct:76#các thước đọc vi kế để kiểm tra di lệch ",
+   "ten": "Các thước đọc vi kế để kiểm tra di lệch của các bàn máy công cụ",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:76",
+   "chuGiai": "(9) Các thước đọc vi kế để kiểm tra di lệch của các bàn máy công cụ; gồm có một thiết bị vi kế để đọc các thang độ milimet trên các thước chia độ cá nhân."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9031:ct:76#gồm có một thiết bị vi kế để đọc các tha",
+   "ten": "gồm có một thiết bị vi kế để đọc các thang độ milimet trên các thước chia độ cá nhân",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:76",
+   "chuGiai": "(9) Các thước đọc vi kế để kiểm tra di lệch của các bàn máy công cụ; gồm có một thiết bị vi kế để đọc các thang độ milimet trên các thước chia độ cá nhân."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9031:ct:78#các thước đo hội tụ để đo kính mắt",
+   "ten": "Các thước đo hội tụ để đo kính mắt",
+   "nhom": "9031",
+   "nguon": "nhom:9031:ct:78",
+   "chuGiai": "(11) Các thước đo hội tụ để đo kính mắt"
+  }
+ ]
+}

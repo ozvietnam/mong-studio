@@ -1,0 +1,206 @@
+{
+ "goi": "g-151",
+ "thuVien": "thu-vien/84-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8417:ct:13#lò tráng men",
+   "ten": "Lò tráng men",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:13",
+   "chuGiai": "(10) Lò tráng men."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8417:ct:15#lò dùng để hoả táng",
+   "ten": "Lò dùng để hoả táng",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:15",
+   "chuGiai": "(12) Lò dùng để hoả táng."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8417:ct:16#lò đốt rác và các thiết bị tương tự được",
+   "ten": "Lò đốt rác và các thiết bị tương tự được thiết kế đặc biệt để đốt chất thải",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:16",
+   "chuGiai": "(13) Lò đốt rác và các thiết bị tương tự được thiết kế đặc biệt để đốt chất thải...."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8417:ct:4#lò dùng để nung quặng hoặc quặng pirit",
+   "ten": "Lò dùng để nung quặng hoặc quặng pirit",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:4",
+   "chuGiai": "(1) Lò dùng để nung quặng hoặc quặng pirit."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8417:ct:5#lò dùng để nung chảy kim loại, kể cả lò ",
+   "ten": "Lò dùng để nung chảy kim loại, kể cả lò nấu gang",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:5",
+   "chuGiai": "(2) Lò dùng để nung chảy kim loại, kể cả lò nấu gang."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8417:ct:6#lò nung, tôi hoặc xử lý nhiệt tương tự c",
+   "ten": "Lò nung, tôi hoặc xử lý nhiệt tương tự cho kim loại",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:6",
+   "chuGiai": "(3) Lò nung, tôi hoặc xử lý nhiệt tương tự cho kim loại."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8417:ct:7#lò xi măng hóa",
+   "ten": "Lò xi măng hóa",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:7",
+   "chuGiai": "(4) Lò xi măng hóa."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8417:ct:8#lò nướng bánh, kể cả bánh quy",
+   "ten": "Lò nướng bánh, kể cả bánh quy",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:8",
+   "chuGiai": "(5) Lò nướng bánh, kể cả bánh quy."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8417:ct:9#lò luyện than cốc",
+   "ten": "Lò luyện than cốc",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:9",
+   "chuGiai": "(6) Lò luyện than cốc."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8418:ct:11#bộ phận ngưng tụ hoặc bộ phận hóa lỏng, ",
+   "ten": "Bộ phận ngưng tụ hoặc bộ phận hóa lỏng, tại đó khí được làm mát và hóa lỏng, và",
+   "nhom": "8418",
+   "nguon": "nhom:8418:ct:11",
+   "chuGiai": "(2) Bộ phận ngưng tụ hoặc bộ phận hóa lỏng, tại đó khí được làm mát và hóa lỏng, và"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8418:ct:18#hoặc các khối hấp thụ gắn liền",
+   "ten": "hoặc các khối hấp thụ gắn liền",
+   "nhom": "8418",
+   "nguon": "nhom:8418:ct:18",
+   "chuGiai": "(1) Khối chức năng bao gồm một máy nén (có hoặc không có động cơ) và bộ phận ngưng tụ, lắp trên một đế, có hoặc không được lắp hoàn chỉnh với bộ phận làm bay hơi; hoặc các khối hấp thụ gắn liền. (Các máy đông lạnh này chủ yếu được gắn cho tủ lạnh dùng trong gia đình, hoặc gắn trong các tủ giữ lạnh khác). Một số loại máy kiểu nén nhất định, còn được gọi là “khối làm lạnh chất lỏng”, gắn kết hợp trên một khung đế, (có hoặc không có bộ phận ngưng tụ), máy nén và bộ trao đổi nhiệt có chứa bộ phận làm bay hơi và hệ thống ống dẫn chất lỏng sẽ được làm lạnh. Những máy được đề cập sau bao gồm \"các thiết bị làm lạnh\", loại thường được sử dụng trong các hệ thống điều hòa không khí."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8418:ct:28#bộ phận làm bay hơi thu nhận năng lượng ",
+   "ten": "Bộ phận làm bay hơi thu nhận năng lượng từ môi trường và chuyển vào chất lỏng truyền nhiệt",
+   "nhom": "8418",
+   "nguon": "nhom:8418:ct:28",
+   "chuGiai": "(1) Bộ phận làm bay hơi thu nhận năng lượng từ môi trường và chuyển vào chất lỏng truyền nhiệt;"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8419:ct:28#thùng chứa, bình chứa",
+   "ten": "Thùng chứa, bình chứa",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:28",
+   "chuGiai": "(1) Thùng chứa, bình chứa,... dùng để làm nóng hoặc làm lạnh gián tiếp, có hai vách hoặc hai đáy, tích hợp bộ phận dự phòng để lưu thông hơi nước, nước muối lạnh hoặc các chất làm nóng hoặc làm lạnh khác. Tuy nhiên, các thùng chứa có hai vách hoặc hai đáy được phân loại vào Phần XIV hoặc XV (ví dụ: nhóm 73.09) nếu chúng không có các bộ phận dự phòng để lưu thông chất làm nóng hoặc làm lạnh (như vật chứa cách nhiệt) hoặc thuộc nhóm 84.18 nếu chúng có thêm bộ phận làm bay hơi thuộc máy làm lạnh (làm lạnh trực tiếp)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8419:ct:29#thùng chứa, bình chứa",
+   "ten": "Thùng chứa, bình chứa",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:29",
+   "chuGiai": "(2) Thùng chứa, bình chứa,... có vách ngăn đơn, lắp thêm bộ phận dự phòng, để làm nóng trực tiếp (kể cả loại làm nóng bằng dàn hơi nước có đục lỗ), không kể loại thùng chứa gia dụng thông thường (thường thuộc nhóm 73.21). Các dạng sử dụng trong công nghiệp chủ yếu được phân biệt bởi kích thước lớn và cấu tạo chắc chắn, hoặc kèm theo các thiết bị lọc, vòm ngưng tụ, hoặc của các thiết bị cơ khí khác như bộ phận khuấy, hoặc bộ phận đổ lật."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8419:ct:39#thiết bị làm đông lạnh, loại sử dụng muố",
+   "ten": "Thiết bị làm đông lạnh, loại sử dụng muối làm lạnh (trừ các loại thuộc nhóm 82",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:39",
+   "chuGiai": "(1) Thiết bị làm đông lạnh, loại sử dụng muối làm lạnh (trừ các loại thuộc nhóm 82.10)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8419:ct:40#máy ngưng tụ khí nitơ hoặc các loại khí ",
+   "ten": "Máy ngưng tụ khí nitơ hoặc các loại khí khác",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:40",
+   "chuGiai": "(2) Máy ngưng tụ khí nitơ hoặc các loại khí khác."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8419:ct:41#thiết bị khử trùng, cô đặc, làm lạnh",
+   "ten": "Thiết bị khử trùng, cô đặc, làm lạnh",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:41",
+   "chuGiai": "(3) Thiết bị khử trùng, cô đặc, làm lạnh,... dùng cho sản phẩm sữa (kể cả bồn chứa có thiết bị làm lạnh)"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8419:ct:42#nồi chế biến và làm cứng dùng trong công",
+   "ten": "Nồi chế biến và làm cứng dùng trong công nghiệp làm pho mát",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:42",
+   "chuGiai": "(4) Nồi chế biến và làm cứng dùng trong công nghiệp làm pho mát."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8419:ct:43#thiết bị cô đặc, làm lạnh các loại nước ",
+   "ten": "Thiết bị cô đặc, làm lạnh các loại nước ép trái cây, rượu",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:43",
+   "chuGiai": "(5) Thiết bị cô đặc, làm lạnh các loại nước ép trái cây, rượu..."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8419:ct:44#thiết bị sử dụng trong nông nghiệp (ví d",
+   "ten": "Thiết bị sử dụng trong nông nghiệp (ví dụ",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:44",
+   "chuGiai": "(6) Thiết bị sử dụng trong nông nghiệp (ví dụ: nồi hấp để nấu khoai tây, v.v., như là có khô cho gia súc; nồi hơi đun cách thủy dùng để nấu mật, kể cả các loại có vít ép)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8419:ct:45#cột làm lạnh (sử dụng trong công nghiệp ",
+   "ten": "Cột làm lạnh (sử dụng trong công nghiệp xay lúa mỳ)",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:45",
+   "chuGiai": "(7) Cột làm lạnh (sử dụng trong công nghiệp xay lúa mỳ)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8419:ct:46#nồi hấp và các thiết thiết bị hấp, luộc,",
+   "ten": "Nồi hấp và các thiết thiết bị hấp, luộc, nấu, rán",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:46",
+   "chuGiai": "(8) Nồi hấp và các thiết thiết bị hấp, luộc, nấu, rán,... dùng để nấu, chuẩn bị hoặc bảo quản thực phẩm (như: Lò nấu dăm bông; chảo rán cá; nồi nấu và nồi hấp tẩy trắng rau quả các loại; nồi hấp và làm lạnh cho công nghiệp đóng hộp và bảo quản; nồi hơi, nồi nấu kẹo mứt)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8419:ct:47#bồn ngâm và thùng nghiền có thiết bị làm",
+   "ten": "Bồn ngâm và thùng nghiền có thiết bị làm nóng",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:47",
+   "chuGiai": "(9) Bồn ngâm và thùng nghiền có thiết bị làm nóng; thùng nấu hoa bia; thiết bị khử trùng bia, thiết bị làm lạnh..."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8419:ct:47#thiết bị khử trùng bia, thiết bị làm lạn",
+   "ten": "thiết bị khử trùng bia, thiết bị làm lạnh",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:47",
+   "chuGiai": "(9) Bồn ngâm và thùng nghiền có thiết bị làm nóng; thùng nấu hoa bia; thiết bị khử trùng bia, thiết bị làm lạnh..."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8419:ct:47#thùng nấu hoa bia",
+   "ten": "thùng nấu hoa bia",
+   "nhom": "8419",
+   "nguon": "nhom:8419:ct:47",
+   "chuGiai": "(9) Bồn ngâm và thùng nghiền có thiết bị làm nóng; thùng nấu hoa bia; thiết bị khử trùng bia, thiết bị làm lạnh..."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "goi": "g-217",
+ "thuVien": "thu-vien/94-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9405:ct:5#đèn (luminaires) chiếu sáng bên ngoài, v",
+   "ten": "Đèn (luminaires) chiếu sáng bên ngoài, ví dụ",
+   "nhom": "9405",
+   "nguon": "nhom:9405:ct:5",
+   "chuGiai": "(2) Đèn (luminaires) chiếu sáng bên ngoài, ví dụ: đèn đường, đèn hiên và cổng nhà; đèn chuyên dụng cho các công trình công cộng, tượng đài, công viên."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9405:ct:6#đèn chuyên dụng, ví dụ",
+   "ten": "Đèn chuyên dụng, ví dụ",
+   "nhom": "9405",
+   "nguon": "nhom:9405:ct:6",
+   "chuGiai": "(3) Đèn chuyên dụng, ví dụ: đèn phòng tối; đèn máy (được trình bày riêng); đèn dùng cho các phòng chụp ảnh; đèn kiểm tra (trừ loại đèn của nhóm 85.12), đèn hiệu không nhấp nháy dùng cho sân bay; đèn tủ kính cửa hiệu; dây đèn (kể cả các đèn trang trí cho các lễ hội hoặc các mục đích giải trí hoặc trang trí cây nôen)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9405:ct:7#đèn (luminaires) và bộ đèn cho xe cộ của",
+   "ten": "Đèn (luminaires) và bộ đèn cho xe cộ của Chương 86, cho tàu bay, tàu thủy, thuyền, ví dụ",
+   "nhom": "9405",
+   "nguon": "nhom:9405:ct:7",
+   "chuGiai": "(4) Đèn (luminaires) và bộ đèn cho xe cộ của Chương 86, cho tàu bay, tàu thủy, thuyền, ví dụ: đèn pha của tàu hoả; đèn lồng của đầu máy, toa xe; đèn pha của tàu bay; đèn lồng của tàu, thuyền. Tuy nhiên, phải chú ý rằng đèn chùm hàn kín được phân loại vào nhóm 85.39."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9405:ct:8#đèn xách tay (trừ đèn thuộc nhóm 85",
+   "ten": "Đèn xách tay (trừ đèn thuộc nhóm 85",
+   "nhom": "9405",
+   "nguon": "nhom:9405:ct:8",
+   "chuGiai": "(5) Đèn xách tay (trừ đèn thuộc nhóm 85.13), ví dụ: đèn bão, đèn lồng xách tay, đèn thợ mỏ; đèn dùng cho khai thác đá."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9405:ct:9#đèn nến nhiều ngọn, đèn nến, giá cắm nến",
+   "ten": "Đèn nến nhiều ngọn, đèn nến, giá cắm nến, ví dụ dùng cho piano",
+   "nhom": "9405",
+   "nguon": "nhom:9405:ct:9",
+   "chuGiai": "(6) Đèn nến nhiều ngọn, đèn nến, giá cắm nến, ví dụ dùng cho piano."
+  }
+ ]
+}

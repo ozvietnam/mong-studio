@@ -1,0 +1,206 @@
+{
+ "goi": "g-043",
+ "thuVien": "thu-vien/28-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2840:ct:19#peroxoborat magie",
+   "ten": "Peroxoborat magie",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:19",
+   "chuGiai": "(2) Peroxoborat magie. Chất bột trắng, không tan trong nước, dùng trong y học hoặc trong sản xuất thuốc đánh răng."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2840:ct:20#peroxoborat kali",
+   "ten": "Peroxoborat kali",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:20",
+   "chuGiai": "(3) Peroxoborat kali. Có đặc tính và cách sử dụng tương tự như peroxoborat natri."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2840:ct:21#các peroxoborat khác",
+   "ten": "Các Peroxoborat khác",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:21",
+   "chuGiai": "(4) Các Peroxoborat khác. Peroxoborat của amoni, nhôm, canxi hoặc kẽm, chúng tồn tại ở dạng bột trắng, được dùng trong y học và trong sản xuất thuốc đánh răng."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2840:ct:4#natri borat",
+   "ten": "Natri borat",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:4",
+   "chuGiai": "(1) Natri borat. Quan trọng nhất là tetraborat (dinatri tetraborat, borac (natri tetraborat) tinh chế) (Na2B4O7).Thu được bằng cách kết tinh các dung dịch borat tự nhiên, hoặc bằng cách xử lý canxi borat tự nhiên hoặc axit boric với Na2CO3. Là dạng khan hoặc ngậm nước với 5 H2O hoặc 10 H2O. Đun nóng và sau đó làm lạnh, sẽ thu được khối trong (borat nóng chảy, borat thủy tinh, borat hạt). Được sử dụng để hồ vải lanh hoặc giấy; trong que hàn (làm hạ độ chảy trong que hàn cứng); làm chảy men sứ; trong sản xuất các chất màu đục, thủy tinh đặc biệt (thủy tinh quang học, thủy tinh cho bóng đèn điện), keo hoặc làm chất đánh bóng; và cho tinh chế vàng; và điều chế borat và thuốc nhuộm anthraquinon."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2840:ct:6#amoni borat",
+   "ten": "Amoni borat",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:6",
+   "chuGiai": "(2) Amoni borat. Quan trọng nhất trong số các borat này là metaborat (NH4BO2.2H2O). Tinh thể không màu, dễ hòa tan trong nước, dạng bông. Bị phân hủy bởi nhiệt để cho một lớp vecni nóng chảy của anhydrit boric; vì vậy nó được sử dụng như một vật liệu chống cháy. Cũng được sử dụng như một chất hãm trong các dung dịch nhuộm tóc; như một thành phần của chất điện phân cho tụ điện điện phân và trong tráng phủ giấy."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2840:ct:7#borat canxi kết tủa",
+   "ten": "Borat canxi kết tủa",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:7",
+   "chuGiai": "(3) Borat canxi kết tủa. Thu được bằng cách xử lý borat tự nhiên với clorua canxi; dạng bột trắng dùng trong các chất làm chậm cháy, trong các chế phẩm chống đông và trong các đồ cách điện bằng sứ. Nó cũng có thể được dùng như một chất khử trùng."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2840:ct:8#mangan borat",
+   "ten": "Mangan borat",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:8",
+   "chuGiai": "(4) Mangan borat. Chủ yếu là tetraborat (MnB4O7), dạng bột màu hồng nhạt, ít tan. Được dùng như một chất làm khô trong sơn hoặc vecni."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2840:ct:9#niken borat",
+   "ten": "Niken borat",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:9",
+   "chuGiai": "(5) Niken borat. Tinh thể xanh nhạt, được dùng như một chất xúc tác."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2841:ct:13#cromat",
+   "ten": "Cromat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:13",
+   "chuGiai": "(2) Cromat. Cromat trung tính hoặc axit (dicromat), tri-, tetra- và percromat được chế từ các axit cromic khác nhau, đặc biệt axit thông thường (H2CrO4) hoặc từ axit dicromic (H2Cr2O7), các axit này không phân lập được ở dạng tinh khiết."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2841:ct:3#aluminat",
+   "ten": "Aluminat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:3",
+   "chuGiai": "(1) Aluminat. Là dẫn xuất của nhôm hydroxit"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2841:ct:36#manganat, permanganat",
+   "ten": "Manganat, permanganat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:36",
+   "chuGiai": "(3) Manganat, permanganat. Các muối này tương ứng với axit manganic (H2MnO4) (không phân lập), axit permanganic (HMnO4) chỉ tồn tại trong dung dịch nước."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2841:ct:43#molybdat",
+   "ten": "Molybdat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:43",
+   "chuGiai": "(4) Molybdat. Molybdat, paramolydat và polymolybdat (di-, tri-, tetra-) chuyển hóa từ axit molypdic thông thường (H2MoO4) hoặc từ các axit molybdic khác. Có một số điểm tương tự cromat."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2841:ct:50#tungstat (vonframat)",
+   "ten": "Tungstat (Vonframat)",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:50",
+   "chuGiai": "(5) Tungstat (Vonframat). Tungstat, paratungstat và pertungstat được chuyển hóa từ axit tungstic thông thường (H2WO4)và các axit tungstic khác."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2841:ct:64#vanadat",
+   "ten": "Vanadat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:64",
+   "chuGiai": "(7) Vanadat. (orto-, meta-, pyro-, hypovanadat, trung tính hoặc axit) được điều chế từ các axit vanadic khác nhau được chuyển hóa từ vanadi pentaoxit (V2O5) hoặc từ các oxit vanadi khác."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2841:ct:67#ferrates and ferrites",
+   "ten": "Ferrates and ferrites",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:67",
+   "chuGiai": "(8) Ferrates and ferrites. Ferrates và ferrites được chuyển hóa từ sắt III hydroxit (Fe(OH)3) và từ sắt II hydroxit (Fe(OH)2) tương ứng. Kali ferrate là dạng bột màu đen, hòa tan trong nước cho dung dịch màu đỏ."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2841:ct:70#zincat",
+   "ten": "Zincat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:70",
+   "chuGiai": "(9) Zincat. Các hợp chất được chuyển hóa từ kẽm hydroxit lưỡng tính (Zn(OH)2)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2841:ct:75#stannat (ortho- và meta-) được chuyển hó",
+   "ten": "Stannat (ortho- và meta-) được chuyển hóa từ các axit stannic",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:75",
+   "chuGiai": "(10) Stannat (ortho- và meta-) được chuyển hóa từ các axit stannic."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2841:ct:81#antimonat",
+   "ten": "Antimonat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:81",
+   "chuGiai": "(11) Antimonat. Muối của các axit khác nhau tương ứng với antimonic oxit (Sb2O5); một mặt nào đó giống với asenat."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2841:ct:86#plumbat",
+   "ten": "Plumbat",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:86",
+   "chuGiai": "(12) Plumbat. Được chuyển hóa từ dioxit chì lưỡng tính (PbO2)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2841:ct:88#các muối khác của oxometalic axit hoặc a",
+   "ten": "Các muối khác của oxometalic axit hoặc axit peroxometalic",
+   "nhom": "2841",
+   "nguon": "nhom:2841:ct:88",
+   "chuGiai": "(13) Các muối khác của oxometalic axit hoặc axit peroxometalic"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2842:ct:19#natri asenit (naaso2)",
+   "ten": "Natri asenit (NaAsO2)",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:19",
+   "chuGiai": "(1) Natri asenit (NaAsO2). Được điều chế bằng cách nấu chảy natri cacbonat với oxit asenious. Dạng phiến hoặc bột màu trắng hoặc hơi xám, hòa tan trong nước. Được sử dụng trong trồng nho (thuốc trừ sâu); cho bảo quản da sống; trong y học; trong sản xuất xà phòng và chất khử trùng, v.v."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2842:ct:20#canxi asenit (cahaso3)",
+   "ten": "Canxi asenit (CaHAsO3)",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:20",
+   "chuGiai": "(2) Canxi asenit (CaHAsO3). Dạng bột màu trắng, không hòa tan trong nước. Được dùng làm thuốc trừ sâu."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2842:ct:21#đồng asenit (cuaso3)",
+   "ten": "Đồng asenit (CuAsO3)",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:21",
+   "chuGiai": "(3) Đồng asenit (CuAsO3). Thu được từ natri asenit và đồng sunphat. Dạng bột màu xanh, không hòa tan trong nước. Được sử dụng như thuốc trừ sâu, như một chất màu được biết dưới tên xanh Scheele và để điều chế một số bột màu xanh (xem Chú giải Chi tiết nhóm 32.06)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2842:ct:22#kẽm asenit (zn(aso2)2)",
+   "ten": "Kẽm asenit (Zn(AsO2)2)",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:22",
+   "chuGiai": "(4) Kẽm asenit (Zn(AsO2)2).Có các tính chất và sử dụng tương tự canxi asenit."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2842:ct:23#chì asenit (pb(aso2)2)",
+   "ten": "Chì asenit (Pb(AsO2)2)",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:23",
+   "chuGiai": "(5) Chì asenit (Pb(AsO2)2). Dạng bột trắng, chỉ hòa tan một phần trong nước. Được sử dụng trong trồng nho (thuốc trừ sâu)."
+  }
+ ]
+}

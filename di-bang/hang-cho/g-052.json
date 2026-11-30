@@ -1,0 +1,206 @@
+{
+ "goi": "g-052",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2904:ct:41#trichloronitromethane hoặc chloropicrin",
+   "ten": "Trichloronitromethane hoặc chloropicrin",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:41",
+   "chuGiai": "(1) Trichloronitromethane hoặc chloropicrin."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2904:ct:42#iodotrinitromethane (iodopicrin)",
+   "ten": "Iodotrinitromethane (iodopicrin)",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:42",
+   "chuGiai": "(2) Iodotrinitromethane (iodopicrin)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2904:ct:43#chloronitromethane",
+   "ten": "Chloronitromethane",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:43",
+   "chuGiai": "(3) Chloronitromethane."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2904:ct:44#bromonitromethane",
+   "ten": "Bromonitromethane",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:44",
+   "chuGiai": "(4) Bromonitromethane."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2904:ct:45#iodonitromethane",
+   "ten": "Iodonitromethane",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:45",
+   "chuGiai": "(5) Iodonitromethane."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2904:ct:46#chloronitrobenzene",
+   "ten": "Chloronitrobenzene",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:46",
+   "chuGiai": "(6) Chloronitrobenzene."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2904:ct:47#chloronitrotoluene",
+   "ten": "Chloronitrotoluene",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:47",
+   "chuGiai": "(7) Chloronitrotoluene."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2904:ct:50#các axit nitrobenzenesulphonic và di- và",
+   "ten": "Các axit nitrobenzenesulphonic và di- và trinitrobenzenesulphonic",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:50",
+   "chuGiai": "(1) Các axit nitrobenzenesulphonic và di- và trinitrobenzenesulphonic."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2904:ct:51#các axit nitrotoluenesulphonic và di- và",
+   "ten": "Các axit nitrotoluenesulphonic và di- và trinitrotoluenesulphonic",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:51",
+   "chuGiai": "(2) Các axit nitrotoluenesulphonic và di- và trinitrotoluenesulphonic."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2904:ct:52#các axit nitronaphthalenesulphonic",
+   "ten": "Các axit nitronaphthalenesulphonic",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:52",
+   "chuGiai": "(3) Các axit nitronaphthalenesulphonic."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2904:ct:53#các axit dinitrostilbenedisulphonic",
+   "ten": "Các axit dinitrostilbenedisulphonic",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:53",
+   "chuGiai": "(4) Các axit dinitrostilbenedisulphonic."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2904:ct:6#các dẫn xuất sulphonat hóa của hydrocarb",
+   "ten": "Các dẫn xuất sulphonat hóa của hydrocarbon vòng",
+   "nhom": "2904",
+   "nguon": "nhom:2904:ct:6",
+   "chuGiai": "(2) Các dẫn xuất sulphonat hóa của hydrocarbon vòng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2905:ct:10#các hexanol và heptanol (rượu hexyl và h",
+   "ten": "Các hexanol và heptanol (rượu hexyl và heptyl)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:10",
+   "chuGiai": "(5) Các hexanol và heptanol (rượu hexyl và heptyl)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2905:ct:11#octanol (rượu octyl) và các đồng phân củ",
+   "ten": "Octanol (rượu octyl) và các đồng phân của nó",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:11",
+   "chuGiai": "(6) Octanol (rượu octyl) và các đồng phân của nó."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2905:ct:12#dodecan-1-ol (rượu lauryl), hexadecan-1-",
+   "ten": "Dodecan-1-ol (rượu lauryl), hexadecan-1-ol (rượu cetyl) và octadecan-1-ol (rượu stearyl)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:12",
+   "chuGiai": "(7) Dodecan-1-ol (rượu lauryl), hexadecan-1-ol (rượu cetyl) và octadecan-1-ol (rượu stearyl)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2905:ct:15#rượu allyl*",
+   "ten": "Rượu allyl*",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:15",
+   "chuGiai": "(1) Rượu allyl*."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2905:ct:16#rượu ethylpropylallyl (2-ethyl-2-hexen-1",
+   "ten": "Rượu ethylpropylallyl (2-ethyl-2-hexen-1-ol)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:16",
+   "chuGiai": "(2) Rượu ethylpropylallyl (2-ethyl-2-hexen-1-ol)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2905:ct:17#rượu oleyl",
+   "ten": "Rượu oleyl",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:17",
+   "chuGiai": "(3) Rượu oleyl."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2905:ct:18#rượu terpene mạch hở, ví dụ, như phytol",
+   "ten": "Rượu terpene mạch hở, ví dụ, như phytol",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:18",
+   "chuGiai": "(4) Rượu terpene mạch hở, ví dụ, như phytol. Các rượu tecpen rất dễ dàng chuyển thành các hợp chất hydro thơm và có trong một số tinh dầu. Ví dụ như geraniol, citronellol, linalool, rhodinol và nerol, dùng trong công nghệ nước hoa."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2905:ct:21#etylen glycol (ethanediol)",
+   "ten": "Etylen glycol (ethanediol)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:21",
+   "chuGiai": "(1) Etylen glycol (ethanediol). Là chất lỏng không màu, đặc như siro, mùi cay nồng. Được dùng trong sản xuất nitroglycol (chất nổ), như dung môi của vecni, như chất chống đóng băng hoặc dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2905:ct:22#propylen glycol (propane - 1,2 - diol)",
+   "ten": "Propylen glycol (propane - 1,2 - diol)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:22",
+   "chuGiai": "(2) Propylen glycol (propane - 1,2 - diol). Chất lỏng dạng nhớt không màu và hút ẩm."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2905:ct:24#glycerol (propan-1,2,3-triol)",
+   "ten": "Glycerol (propan-1,2,3-triol)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:24",
+   "chuGiai": "(1) Glycerol (propan-1,2,3-triol). Glycerol (còn được biết đến là glyxerin) có thể thu được bằng cách tinh chế glycerol thô (ví dụ, bằng cách chưng cất, tinh chế bằng trao đổi ion) hoặc tổng hợp từ propylen."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2905:ct:27#2-ethyl-2-(hydroxymethyl)propane-1,3-dio",
+   "ten": "2-Ethyl-2-(hydroxymethyl)propane-1,3-diol (trimethylolpropane)",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:27",
+   "chuGiai": "(2) 2-Ethyl-2-(hydroxymethyl)propane-1,3-diol (trimethylolpropane). Được dùng trong sản xuất vecni, nhựa alkyt, dầu khô tổng hợp, bọt và chất phủ urethane."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2905:ct:28#pentaerythritol",
+   "ten": "Pentaerythritol",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:28",
+   "chuGiai": "(3) Pentaerythritol. Ở dạng bột kết tinh màu trắng, được dùng trong sản xuất chất nổ và plastic."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2905:ct:29#mannitol*",
+   "ten": "Mannitol*",
+   "nhom": "2905",
+   "nguon": "nhom:2905:ct:29",
+   "chuGiai": "(4) Mannitol*. Ở dạng bột hoặc hạt kết tinh màu trắng. Tìm thấy trong thế giới thực vật (sáp của cây Fraxinas ornus); thu được bằng tổng hợp. Dùng như thuốc nhuận tràng nhẹ và trong sản xuất chất nổ (mannitol hexanitrate)."
+  }
+ ]
+}

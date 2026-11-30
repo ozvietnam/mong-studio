@@ -1,0 +1,54 @@
+{
+ "goi": "g-091",
+ "thuVien": "thu-vien/36-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3601:ct:16#bột nổ đẩy dùng cho tên lửa",
+   "ten": "Bột nổ đẩy dùng cho tên lửa",
+   "nhom": "3601",
+   "nguon": "nhom:3601:ct:16",
+   "chuGiai": "(3) Bột nổ đẩy dùng cho tên lửa"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3601:ct:6#bột đen (thuốc súng)",
+   "ten": "Bột đen (thuốc súng)",
+   "nhom": "3601",
+   "nguon": "nhom:3601:ct:6",
+   "chuGiai": "(1) Bột đen (thuốc súng)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3601:ct:9#bột nổ đẩy dùng cho súng cầm tay (trừ th",
+   "ten": "Bột nổ đẩy dùng cho súng cầm tay (trừ thuốc súng)",
+   "nhom": "3601",
+   "nguon": "nhom:3601:ct:9",
+   "chuGiai": "(2) Bột nổ đẩy dùng cho súng cầm tay (trừ thuốc súng)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3603:ct:8#lượng hỗn hợp chất nổ này thường có trọn",
+   "ten": "lượng hỗn hợp chất nổ này thường có trọng lượng từ 10 đến 200mg",
+   "nhom": "3603",
+   "nguon": "nhom:3603:ct:8",
+   "chuGiai": "(1) Nụ xoè (percussion primers) gồm một vật chứa đựng nhỏ, thường là bằng kim loại, thường chứa một hỗn hợp có thành phần cơ bản là trinitroresorcinate chì (styphnate) kết hợp với tetrazene và nhiều chất oxy hóa khác và chất khử; lượng hỗn hợp chất nổ này thường có trọng lượng từ 10 đến 200mg. Các loại kíp này thường được gắn vào hộp thuốc nổ và dùng để đánh lửa bột nổ đẩy. Nụ xòe được chế tạo ở các kích thước nhỏ cho súng lục hoặc kích thước lớn hơn cho súng trường và súng nòng dài."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3604:ct:2#các sản phẩm pháo dùng để giải trí",
+   "ten": "Các sản phẩm pháo dùng để giải trí",
+   "nhom": "3604",
+   "nguon": "nhom:3604:ct:2",
+   "chuGiai": "(1) Các sản phẩm pháo dùng để giải trí:"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3604:ct:5#thiết bị kỹ thuật",
+   "ten": "Thiết bị kỹ thuật",
+   "nhom": "3604",
+   "nguon": "nhom:3604:ct:5",
+   "chuGiai": "(2) Thiết bị kỹ thuật:"
+  }
+ ]
+}

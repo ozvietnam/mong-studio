@@ -1,0 +1,206 @@
+{
+ "goi": "g-168",
+ "thuVien": "thu-vien/84-6.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8453:ct:7#máy nghiền búa (faller stock) và máy ngh",
+   "ten": "Máy nghiền búa (faller stock) và máy nghiền dập trục lăn",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:7",
+   "chuGiai": "(3) Máy nghiền búa (faller stock) và máy nghiền dập trục lăn. Búa hoặc trục lăn quay có rãnh của những máy này chế biến da sống hoặc da thuộc trong suốt quá trình giặt, thuộc, bôi dầu hoặc thấm tẩm."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8453:ct:8#máy làm nhẵn, được sử dụng để làm nhẵn m",
+   "ten": "máy làm nhẵn, được sử dụng để làm nhẵn mặt phía thịt và để loại bỏ chất bên ngoài",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:8",
+   "chuGiai": "(4) Máy căng da sống hoặc da thuộc để mở những lỗ nhỏ li ti trên bề mặt da, loại bỏ những nếp nhăn hoặc vết nứt khác trên bề mặt; máy làm nhẵn, được sử dụng để làm nhẵn mặt phía thịt và để loại bỏ chất bên ngoài; máy làm mềm da, máy mà trong đó da thuộc được xử lý bằng tác động của các trục lăn được bao phủ bằng li -e hoặc cao su."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8454:ct:14#máy đúc áp lực",
+   "ten": "Máy đúc áp lực",
+   "nhom": "8454",
+   "nguon": "nhom:8454:ct:14",
+   "chuGiai": "(2) Máy đúc áp lực. Những máy này chủ yếu bao gồm hai tấm có thể điều chỉnh được gắn cố định hai nửa của khuôn đúc này. Kim loại dưới dạng lỏng từ bể chứa được đẩy vào khuôn này, bằng tác động trực tiếp của khí nén trên bề mặt tự do của kim loại lỏng trong bể chứa, sử dụng cách gắn một pit tông vào một bể chứa khép kín đổ đầy kim loại lỏng. Trong một số trường hợp những máy này kết hợp các thiết bị làm nguội, để làm tăng độ đông cứng của kim loại, và các thiết bị để tách sản phẩm đúc ra khỏi khuôn. Chủ yếu chúng được sử dụng để đúc các sản phẩm kim loại màu nhỏ."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8454:ct:16#kim loại này văng lên trên các thành khu",
+   "ten": "kim loại này văng lên trên các thành khuôn đúc và đông cứng dưới dạng ống",
+   "nhom": "8454",
+   "nguon": "nhom:8454:ct:16",
+   "chuGiai": "(3) Máy đúc ly tâm mà trong đó kim loại nấu chảy được dẫn vào trong một khuôn hình trụ quay với tốc độ cao; kim loại này văng lên trên các thành khuôn đúc và đông cứng dưới dạng ống."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8454:ct:17#máy đúc liên tục",
+   "ten": "Máy đúc liên tục",
+   "nhom": "8454",
+   "nguon": "nhom:8454:ct:17",
+   "chuGiai": "(4) Máy đúc liên tục. Trong những máy này, thép được vận chuyển từ nồi rót qua bộ phận phân phối đi đến các hướng đúc khác nhau, bao gồm:"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8455:ct:16#mannesmann hoặc máy tương tự dùng để tạo",
+   "ten": "Mannesmann hoặc máy tương tự dùng để tạo các lỗ trên các thanh kim loại",
+   "nhom": "8455",
+   "nguon": "nhom:8455:ct:16",
+   "chuGiai": "(1) Mannesmann hoặc máy tương tự dùng để tạo các lỗ trên các thanh kim loại; những máy này có các trục cán lớn nghiêng, làm quay thanh kim loại nóng và đẩy nó qua phía trên một lõi kim loại có lỗ thủng, do vậy tạo thành ống nhám."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8455:ct:19#máy cán kiểu tỏa tròn dùng để cán thành ",
+   "ten": "Máy cán kiểu tỏa tròn dùng để cán thành các ống thép đúc có đường kính lớn",
+   "nhom": "8455",
+   "nguon": "nhom:8455:ct:19",
+   "chuGiai": "(4) Máy cán kiểu tỏa tròn dùng để cán thành các ống thép đúc có đường kính lớn. Ống này quay giữa một loạt các trục cán thao tác ở mặt bên ngoài và các trục cán tương ứng thao tác ở mặt bên trong."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8455:ct:20#máy cán bánh xe hoặc máy cán đĩa",
+   "ten": "Máy cán bánh xe hoặc máy cán đĩa",
+   "nhom": "8455",
+   "nguon": "nhom:8455:ct:20",
+   "chuGiai": "(5) Máy cán bánh xe hoặc máy cán đĩa. Những máy cán này thường bao gồm các hệ thống trục cán hình nón hoặc hình trụ được sắp xếp đa dạng, mà giữa các trục cán đó bánh xe dạng gồ ghề quay tròn; các phần khác nhau của bánh xe (ví dụ vành bánh xe lửa) được gia công thành hình dạng như yêu cầu qua lực ép của các trục cán. Các máy tương tự được sử dụng để tạo hình cho lốp có vành của bánh xe lửa và cho một số đường ray xe lửa."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8456:ct:19#dùng để gia công kim cương hoặc khuôn dậ",
+   "ten": "Dùng để gia công kim cương hoặc khuôn dập cacbít kim loại",
+   "nhom": "8456",
+   "nguon": "nhom:8456:ct:19",
+   "chuGiai": "(1) Dùng để gia công kim cương hoặc khuôn dập cacbít kim loại;"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8456:ct:20#dùng để khoan hoặc tạo hình các khoáng v",
+   "ten": "Dùng để khoan hoặc tạo hình các khoáng vật",
+   "nhom": "8456",
+   "nguon": "nhom:8456:ct:20",
+   "chuGiai": "(2) Dùng để khoan hoặc tạo hình các khoáng vật;"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8456:ct:21#dùng để khắc thủy tinh",
+   "ten": "Dùng để khắc thủy tinh",
+   "nhom": "8456",
+   "nguon": "nhom:8456:ct:21",
+   "chuGiai": "(3) Dùng để khắc thủy tinh;"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8456:ct:22#dùng để phay, chuốt hoặc đánh bóng",
+   "ten": "Dùng để phay, chuốt hoặc đánh bóng",
+   "nhom": "8456",
+   "nguon": "nhom:8456:ct:22",
+   "chuGiai": "(4) Dùng để phay, chuốt hoặc đánh bóng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8456:ct:30#máy mài, cắt ba via các loại bánh răng k",
+   "ten": "Máy mài, cắt ba via các loại bánh răng khác nhau bằng sử phân hủy anot (cực dương)",
+   "nhom": "8456",
+   "nguon": "nhom:8456:ct:30",
+   "chuGiai": "(3) Máy mài, cắt ba via các loại bánh răng khác nhau bằng sử phân hủy anot (cực dương)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8456:ct:31#máy gia công tinh chính xác các bề mặt b",
+   "ten": "Máy gia công tinh chính xác các bề mặt bằng phẳng",
+   "nhom": "8456",
+   "nguon": "nhom:8456:ct:31",
+   "chuGiai": "(4) Máy gia công tinh chính xác các bề mặt bằng phẳng..."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8458:ct:6#các trung tâm gia công tiện, sử dụng để ",
+   "ten": "Các trung tâm gia công tiện, sử dụng để tách bỏ kim loại",
+   "nhom": "8458",
+   "nguon": "nhom:8458:ct:6",
+   "chuGiai": "(3) Các trung tâm gia công tiện, sử dụng để tách bỏ kim loại."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8459:ct:11#máy phay",
+   "ten": "Máy phay",
+   "nhom": "8459",
+   "nguon": "nhom:8459:ct:11",
+   "chuGiai": "(4) Máy phay. Những máy này gia công một bề mặt phẳng hoặc nghiêng bằng các dụng cụ có chuyển động quay tròn (gọi là đao phay), chuyển động cắt quay tròn có kết hợp với chuyển động tịnh tiến của chi tiết cố định trên bàn máy. Máy phay bao gồm, đặc biệt là máy phay ngang, máy phay đứng, máy phay ngang - đứng, máy phay có đầu điều chỉnh được, máy phay mặt phẳng, máy phay vạn năng, mà có bổ sung hoạt động phay thông thường, có thể có đầu phân độ được gắn vào máy, trục máy phay vỏ dạng trục dọc hoặc dạng bánh răng trụ tròn hoặc bánh răng nghiêng, máy phay tuần hoàn, máy phay dùng để tạo khe, rãnh hoặc vát mép, máy phay để chạm khắc..."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8459:ct:4#máy gia công kiểu đầu tổ hợp có thể tháo",
+   "ten": "Máy gia công kiểu đầu tổ hợp có thể tháo lắp được",
+   "nhom": "8459",
+   "nguon": "nhom:8459:ct:4",
+   "chuGiai": "(1) Máy gia công kiểu đầu tổ hợp có thể tháo lắp được. Những máy này được thiết kế để khoan, doa, phay, ren hoặc taro, không có đế gắn kèm. Chúng chỉ bao gồm một “khung” giữ một mô tơ, một giá đỡ dụng cụ và được trang bị các đường dẫn hướng và có thể dịch chuyển về phía trước và phía sau lặp đi lặp lại khi được đặt trên một đế thích hợp. Vật gia công được đưa vào một đồ gá gia công độc lập với đầu gia công tổ hợp, dịch chuyển về phía trước và phía sau theo phương nằm ngang để khoan, doa..."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8459:ct:5#máy khoan",
+   "ten": "Máy khoan",
+   "nhom": "8459",
+   "nguon": "nhom:8459:ct:5",
+   "chuGiai": "(2) Máy khoan. Những máy này được sử dụng để tạo ra trên vật gia công một lỗ hình trụ, bao gồm cả lỗ chưa khoan thủng nhờ một dụng cụ gọi là mũi khoan hoặc lưỡi cắt. Vật cần gia cộng nói chung không di chuyển trong suốt thời gian chuyển động quay tròn của dụng cụ (chuyển động cắt) và di chuyển tịnh tiến (chuyển động ăn đao). Nhóm này cũng bao gồm các máy khoan có sử dụng một dụng cụ cố định để gia công vật gia công quay ườn hoặc những máy sử dụng cả hai quá trình."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8460:ct:14#máy mài khôn và mài rà dùng để tạo ra bề",
+   "ten": "Máy mài khôn và mài rà dùng để tạo ra bề mặt có độ chính xác phù hợp",
+   "nhom": "8460",
+   "nguon": "nhom:8460:ct:14",
+   "chuGiai": "(4) Máy mài khôn và mài rà dùng để tạo ra bề mặt có độ chính xác phù hợp."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8460:ct:15#máy đánh bóng dùng để gia công tinh bề m",
+   "ten": "Máy đánh bóng dùng để gia công tinh bề mặt chi tiết",
+   "nhom": "8460",
+   "nguon": "nhom:8460:ct:15",
+   "chuGiai": "(5) Máy đánh bóng dùng để gia công tinh bề mặt chi tiết."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8460:ct:16#máy chạm khắc, loại trừ những máy thuộc ",
+   "ten": "Máy chạm khắc, loại trừ những máy thuộc nhóm 84",
+   "nhom": "8460",
+   "nguon": "nhom:8460:ct:16",
+   "chuGiai": "(6) Máy chạm khắc, loại trừ những máy thuộc nhóm 84.59 hoặc 84.61."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8460:ct:3#đĩa đánh bóng làm từ cacbít kim loại, th",
+   "ten": "đĩa đánh bóng làm từ cacbít kim loại, thép, kim loại mềm, gỗ, nỉ, vật liệu dệt hoặc da",
+   "nhom": "8460",
+   "nguon": "nhom:8460:ct:3",
+   "chuGiai": "(1) đĩa đánh bóng làm từ cacbít kim loại, thép, kim loại mềm, gỗ, nỉ, vật liệu dệt hoặc da;"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8460:ct:4#bàn chải dây thép",
+   "ten": "bàn chải dây thép",
+   "nhom": "8460",
+   "nguon": "nhom:8460:ct:4",
+   "chuGiai": "(2) bàn chải dây thép;"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8460:ct:5#miếng nùi đánh bóng",
+   "ten": "miếng nùi đánh bóng",
+   "nhom": "8460",
+   "nguon": "nhom:8460:ct:5",
+   "chuGiai": "(3) miếng nùi đánh bóng."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8461:ct:10#máy cắt bánh răng, mài hoặc gia công răn",
+   "ten": "Máy cắt bánh răng, mài hoặc gia công răng lần cuối",
+   "nhom": "8461",
+   "nguon": "nhom:8461:ct:10",
+   "chuGiai": "(5) Máy cắt bánh răng, mài hoặc gia công răng lần cuối. Nhóm này bao gồm máy cắt bánh răng được thiết kế dành riêng cho việc chế tạo bánh răng bằng việc tách bỏ kim loại khỏi phôi hình trụ hoặc hình côn."
+  }
+ ]
+}

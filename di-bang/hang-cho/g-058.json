@@ -1,0 +1,206 @@
+{
+ "goi": "g-058",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2912:ct:9#butanal (butyraldehyde, đồng phân thông ",
+   "ten": "Butanal (butyraldehyde, đồng phân thông thường), (CH3CH2CH2CHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:9",
+   "chuGiai": "(3) Butanal (butyraldehyde, đồng phân thông thường), (CH3CH2CH2CHO). Chất lỏng không màu, có thể trộn lẫn với nước, rượu và ete; được dùng để sản xuất nhựa, nước hoa và chất xúc tiến lưu hóa cao su."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2914:ct:10#phorones",
+   "ten": "Phorones",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:10",
+   "chuGiai": "(5) Phorones. Hợp chất được tạo thành từ cô đặc của 3 phân tử của acetone."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2914:ct:11#pseudoionones",
+   "ten": "Pseudoionones",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:11",
+   "chuGiai": "(6) Pseudoionones. Là dạng phức xetone, dạng chất lỏng, màu hơi vàng, có mùi của hoa violet; dùng cho quá trình sản xuất ionone (tinh dầu violet nhân tạo)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2914:ct:12#pseudomethulionenes",
+   "ten": "Pseudomethulionenes",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:12",
+   "chuGiai": "(7) Pseudomethulionenes. Dạng chất lỏng, có cùng thuộc tính như pseudoiones, mùi giống violet. Dùng sản xuất nước hoa."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2914:ct:13#diacetyl (ch3cococh3)*",
+   "ten": "Diacetyl (CH3COCOCH3)*",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:13",
+   "chuGiai": "(8) Diacetyl (CH3COCOCH3)*. Dạng lỏng, có màu hơi vàng ánh xanh lá cây, mùi hắc giống quinon. Dùng cho hương bơ và margarin."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2914:ct:14#acetylacetone (ch3coch2coch3)*",
+   "ten": "Acetylacetone (CH3COCH2COCH3)*",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:14",
+   "chuGiai": "(9) Acetylacetone (CH3COCH2COCH3)*. Dạng chất lỏng không màu, có mùi dễ chịu; dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2914:ct:15#acetonylacetone (ch3coch2ch2coch3)*",
+   "ten": "Acetonylacetone (CH3COCH2CH2COCH3)*",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:15",
+   "chuGiai": "(10) Acetonylacetone (CH3COCH2CH2COCH3)*. Dạng chất lỏng không màu có mùi dễ chịu; dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2914:ct:17#long não (c10h16o)*",
+   "ten": "Long não (C10H16O)*",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:17",
+   "chuGiai": "(1) Long não (C10H16O)*. Nhóm này bao gồm cả long não tự nhiên lẫn long não tổng hợp. Long não tự nhiên có trong cây Laurus camphora ở Trung Quốc và Nhật Bản. Long não tổng hợp được tạo thành từ pinene (thu được từ dầu thông). Cả hai đều ở dạng khối kết tinh không màu, trong suốt, mềm, có mùi đặc trưng. Long não tự nhiên và tổng hợp được dùng trong y học như thuốc khử trùng, dùng sản xuất xenluoit và băng phiến."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2914:ct:19#cyclohexanone (c6h10o)",
+   "ten": "Cyclohexanone (C6H10O)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:19",
+   "chuGiai": "(2) Cyclohexanone (C6H10O). Thu được từ quá trình tổng hợp; là dạng lỏng có mùi giống acetone. Là một dung môi mạnh cho axetylxenluloza và nhựa tự nhiên hoặc nhân tạo."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2914:ct:20#methylcyclohexanones",
+   "ten": "Methylcyclohexanones",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:20",
+   "chuGiai": "(3) Methylcyclohexanones. Dạng chất lỏng, không tan trong nước."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2914:ct:21#ionone (c13h20o), tạo thành nhờ ngưng tụ",
+   "ten": "Ionone (C13H20O), tạo thành nhờ ngưng tụ của citral với axeton",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:21",
+   "chuGiai": "(4) Ionone (C13H20O), tạo thành nhờ ngưng tụ của citral với axeton. Chúng bao gồm:"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2914:ct:25#methylionones",
+   "ten": "Methylionones",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:25",
+   "chuGiai": "(5) Methylionones. Dạng chất lỏng không màu cho đến màu vàng hổ phách."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2914:ct:26#fenchone (c10h16o)",
+   "ten": "Fenchone (C10H16O)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:26",
+   "chuGiai": "(6) Fenchone (C10H16O). Có trong tinh dầu cây thì là, cây thuja. Dạng chất lỏng trong suốt không màu, giống mùi long não; dùng như một chất thay thế long não."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2914:ct:27#irone",
+   "ten": "Irone",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:27",
+   "chuGiai": "(7) Irone. Có trong tinh dầu thu được từ rễ của loài cây diên vĩ. Dạng chất lỏng sánh không màu, mùi của hoa diên vĩ; có khả năng pha loãng cao, có mùi thơm của violet. Dùng sản xuất nước hoa."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2914:ct:28#jasmone (c11h16o)",
+   "ten": "Jasmone (C11H16O)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:28",
+   "chuGiai": "(8) Jasmone (C11H16O). Lấy được từ cây hoa nhài. Dạng chất dầu màu vàng nhẹ, có mùi thơm của hoa nhài. Dùng để làm nước hoa."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2914:ct:29#carvone (c10h14o)",
+   "ten": "Carvone (C10H14O)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:29",
+   "chuGiai": "(9) Carvone (C10H14O). Có trong dầu cây carum, dầu cây hồi và dầu bạc hà. Dạng chất lỏng không mầu, có mùi thơm mạnh."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2914:ct:30#cyclopentanone (adipoketone) (c4h8co)",
+   "ten": "Cyclopentanone (adipoketone) (C4H8CO)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:30",
+   "chuGiai": "(10) Cyclopentanone (adipoketone) (C4H8CO). Là sản phẩm của quá trình chưng cất gỗ. Dạng chất lỏng mùi bạc hà."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2914:ct:31#menthone (c10h18o)",
+   "ten": "Menthone (C10H18O)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:31",
+   "chuGiai": "(11) Menthone (C10H18O). Có trong cây bạc hà và các tinh dầu khác. Có thể tổng hợp được từ quá trình oxy hóa của menthol. Dạng chất lỏng không ổn định, không màu, khúc xạ, mùi bạc hà."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2914:ct:33#metyl naphatyl xeton",
+   "ten": "Metyl naphatyl xeton",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:33",
+   "chuGiai": "(1) Metyl naphatyl xeton."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2914:ct:34#benzylidenecetone (c6h5ch = chcoch3)",
+   "ten": "Benzylidenecetone (C6H5CH = CHCOCH3)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:34",
+   "chuGiai": "(2) Benzylidenecetone (C6H5CH = CHCOCH3). Dạng tinh thể không màu, có mùi của đậu ngọt."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2914:ct:35#acetophenone (ch3coc6h5)",
+   "ten": "Acetophenone (CH3COC6H5)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:35",
+   "chuGiai": "(3) Acetophenone (CH3COC6H5). Chất lỏng dạng dầu, màu vàng hoặc không màu, có mùi thơm dễ chịu; dùng cho sản xuất nước hoa và cho tổng hợp hữu cơ."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2914:ct:36#propiophenone",
+   "ten": "Propiophenone",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:36",
+   "chuGiai": "(4) Propiophenone."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2914:ct:37#methylacetonphenone (ch3c6h4coch3)",
+   "ten": "Methylacetonphenone (CH3C6H4COCH3)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:37",
+   "chuGiai": "(5) Methylacetonphenone (CH3C6H4COCH3). Chất lỏng không màu hoặc hơi vàng, có mùi dễ chịu."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2914:ct:38#butyldimethylacetophenone",
+   "ten": "Butyldimethylacetophenone",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:38",
+   "chuGiai": "(6) Butyldimethylacetophenone."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2914:ct:39#benzophenone (c6h5coc6h5)",
+   "ten": "Benzophenone (C6H5COC6H5)",
+   "nhom": "2914",
+   "nguon": "nhom:2914:ct:39",
+   "chuGiai": "(7) Benzophenone (C6H5COC6H5). Dạng tinh thể không màu hoặc ánh vàng có mùi dễ chịu của ete. Dùng để sản xuất nước hoa tổng hợp và tổng hợp hữu cơ."
+  }
+ ]
+}

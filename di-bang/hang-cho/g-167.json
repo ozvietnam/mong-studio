@@ -1,0 +1,206 @@
+{
+ "goi": "g-167",
+ "thuVien": "thu-vien/84-6.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8451:ct:48#máy và thiết bị (bàn",
+   "ten": "Máy và thiết bị (bàn",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:48",
+   "chuGiai": "(2) Máy và thiết bị (bàn,.v.v..) dùng để gấp vải lanh đã được là (ví dụ: khăn tay, tấm dra trải giường, khăn trải bàn)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8451:ct:50#máy dùng để loại bỏ gôm ra khỏi vải trướ",
+   "ten": "Máy dùng để loại bỏ gôm ra khỏi vải trước khi tẩy trắng hoặc nhuộm",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:50",
+   "chuGiai": "(4) Máy dùng để loại bỏ gôm ra khỏi vải trước khi tẩy trắng hoặc nhuộm."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8451:ct:51#máy dùng để xử lý vải với nước xô-đa kiề",
+   "ten": "Máy dùng để xử lý vải với nước xô-đa kiềm hoặc ka li trước khi tẩy trắng hoặc nhuộm",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:51",
+   "chuGiai": "(5) Máy dùng để xử lý vải với nước xô-đa kiềm hoặc ka li trước khi tẩy trắng hoặc nhuộm."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8451:ct:52#máy hấp hơi nước dùng để làm ẩm các sợi ",
+   "ten": "Máy hấp hơi nước dùng để làm ẩm các sợi dệt, vải dệt và các sản phẩm dệt khác",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:52",
+   "chuGiai": "(6) Máy hấp hơi nước dùng để làm ẩm các sợi dệt, vải dệt và các sản phẩm dệt khác."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8451:ct:54#máy ngâm tẩm và kéo vải dệt của lốp hơi",
+   "ten": "Máy ngâm tẩm và kéo vải dệt của lốp hơi",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:54",
+   "chuGiai": "(8) Máy ngâm tẩm và kéo vải dệt của lốp hơi."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8451:ct:55#máy đổ mực các băng mực dệt của máy chữ ",
+   "ten": "Máy đổ mực các băng mực dệt của máy chữ và các loại máy tương tự",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:55",
+   "chuGiai": "(9) Máy đổ mực các băng mực dệt của máy chữ và các loại máy tương tự."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8451:ct:56#máy phân chia việc hoàn thiện vải dệt",
+   "ten": "Máy phân chia việc hoàn thiện vải dệt",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:56",
+   "chuGiai": "(10) Máy phân chia việc hoàn thiện vải dệt."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8451:ct:57#máy nhồi vải, ví dụ, máy nhồi tĩnh điện",
+   "ten": "Máy nhồi vải, ví dụ, máy nhồi tĩnh điện",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:57",
+   "chuGiai": "(11) Máy nhồi vải, ví dụ, máy nhồi tĩnh điện."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8451:ct:58#máy tạo nếp gấp trên vải",
+   "ten": "Máy tạo nếp gấp trên vải",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:58",
+   "chuGiai": "(12) Máy tạo nếp gấp trên vải."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8452:ct:10#máy khâu lông thú",
+   "ten": "Máy khâu lông thú",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:10",
+   "chuGiai": "(5) Máy khâu lông thú"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8452:ct:11#máy khâu kín đầu bao tải sau khi đã đổ đ",
+   "ten": "Máy khâu kín đầu bao tải sau khi đã đổ đầy (bao bột mì hoặc bao xi măng",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:11",
+   "chuGiai": "(6) Máy khâu kín đầu bao tải sau khi đã đổ đầy (bao bột mì hoặc bao xi măng,.v.v..); những máy này có thể được treo và thường không có con suốt."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8452:ct:12#máy mạng các chỗ rách trong các bao tải",
+   "ten": "Máy mạng các chỗ rách trong các bao tải",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:12",
+   "chuGiai": "(7) Máy mạng các chỗ rách trong các bao tải."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8452:ct:14#máy may đường viền hoặc máy khâu chăn",
+   "ten": "Máy may đường viền hoặc máy khâu chăn",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:14",
+   "chuGiai": "(9) Máy may đường viền hoặc máy khâu chăn."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8452:ct:15#máy khâu các mép của các phần của quần á",
+   "ten": "Máy khâu các mép của các phần của quần áo dệt kim với nhau",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:15",
+   "chuGiai": "(10) Máy khâu các mép của các phần của quần áo dệt kim với nhau."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8452:ct:7#máy khâu khuyết áo, những máy này có thể",
+   "ten": "Máy khâu khuyết áo, những máy này có thể bao gồm một thiết bị dùng để cắt lỗ khuyết áo",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:7",
+   "chuGiai": "(2) Máy khâu khuyết áo, những máy này có thể bao gồm một thiết bị dùng để cắt lỗ khuyết áo."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8452:ct:8#máy đính khuy",
+   "ten": "Máy đính khuy",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:8",
+   "chuGiai": "(3) Máy đính khuy."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8452:ct:9#máy khâu nối mũ rơm",
+   "ten": "Máy khâu nối mũ rơm",
+   "nhom": "8452",
+   "nguon": "nhom:8452:ct:9",
+   "chuGiai": "(4) Máy khâu nối mũ rơm."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8453:ct:12#máy mài, ví dụ, dùng để làm ráp bề mặt d",
+   "ten": "Máy mài, ví dụ, dùng để làm ráp bề mặt da sống để tạo độ mượt cho da",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:12",
+   "chuGiai": "(8) Máy mài, ví dụ, dùng để làm ráp bề mặt da sống để tạo độ mượt cho da."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8453:ct:13#máy chải, ví dụ, dùng để tẩy da và tăng ",
+   "ten": "Máy chải, ví dụ, dùng để tẩy da và tăng độ mượt sau khi làm ráp",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:13",
+   "chuGiai": "(9) Máy chải, ví dụ, dùng để tẩy da và tăng độ mượt sau khi làm ráp"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8453:ct:15#máy tạo vân",
+   "ten": "Máy tạo vân",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:15",
+   "chuGiai": "(11) Máy tạo vân."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8453:ct:32#và máy dùng để mở và đóng các rãnh trước",
+   "ten": "và máy dùng để mở và đóng các rãnh trước hoặc sau khi may",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:32",
+   "chuGiai": "(1) Máy cắt rãnh, được sử dụng để cắt các khe hoặc các rãnh để luồn mũi khâu vào bên trong (ví dụ, làm tròn mép đế); và máy dùng để mở và đóng các rãnh trước hoặc sau khi may."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8453:ct:36#máy để đóng chặt gót giầy vào đế giầy",
+   "ten": "Máy để đóng chặt gót giầy vào đế giầy",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:36",
+   "chuGiai": "(5) Máy để đóng chặt gót giầy vào đế giầy."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8453:ct:37#máy dùng để cắt, làm nhẵn hoặc làm bóng ",
+   "ten": "Máy dùng để cắt, làm nhẵn hoặc làm bóng các góc canh, mép của đế giầy hoặc gót giầy",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:37",
+   "chuGiai": "(6) Máy dùng để cắt, làm nhẵn hoặc làm bóng các góc canh, mép của đế giầy hoặc gót giầy"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8453:ct:40#máy căng ủng hoặc giày",
+   "ten": "Máy căng ủng hoặc giày",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:40",
+   "chuGiai": "(9) Máy căng ủng hoặc giày."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8453:ct:6#máy loại bỏ thịt, dùng để loại bỏ phần t",
+   "ten": "Máy loại bỏ thịt, dùng để loại bỏ phần thịt, mỡ v",
+   "nhom": "8453",
+   "nguon": "nhom:8453:ct:6",
+   "chuGiai": "(2) Máy loại bỏ thịt, dùng để loại bỏ phần thịt, mỡ v.v.. ra khỏi da sống"
+  }
+ ]
+}

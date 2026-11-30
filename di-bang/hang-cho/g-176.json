@@ -1,0 +1,206 @@
+{
+ "goi": "g-176",
+ "thuVien": "thu-vien/84-8.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8479:ct:40#máy và dụng cụ cơ khí để làm nhẵn, tạo r",
+   "ten": "Máy và dụng cụ cơ khí để làm nhẵn, tạo rãnh, kẻ ô vuông",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:40",
+   "chuGiai": "(4) Máy và dụng cụ cơ khí để làm nhẵn, tạo rãnh, kẻ ô vuông,... lên bề mặt bê tông tươi, nhựa đường và trên những bề mặt mềm tương tự."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8479:ct:46#máy nghiền, đập, xay, hoặc ép đối với nh",
+   "ten": "Máy nghiền, đập, xay, hoặc ép đối với những hạt dầu hoặc quả có dầu",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:46",
+   "chuGiai": "(1) Máy nghiền, đập, xay, hoặc ép đối với những hạt dầu hoặc quả có dầu."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8479:ct:47#bồn chứa được trang bị máy khuấy cơ học,",
+   "ten": "Bồn chứa được trang bị máy khuấy cơ học, được thiết kế đặc biệt để lọc dầu",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:47",
+   "chuGiai": "(2) Bồn chứa được trang bị máy khuấy cơ học, được thiết kế đặc biệt để lọc dầu."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8479:ct:48#thiết bị tẩy sạch mỡ động vật",
+   "ten": "Thiết bị tẩy sạch mỡ động vật",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:48",
+   "chuGiai": "(3) Thiết bị tẩy sạch mỡ động vật."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8479:ct:49#thiết bị cán mỡ động vật để nghiền phần ",
+   "ten": "Thiết bị cán mỡ động vật để nghiền phần tử rỗng trước khi nấu chảy",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:49",
+   "chuGiai": "(4) Thiết bị cán mỡ động vật để nghiền phần tử rỗng trước khi nấu chảy."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8479:ct:50#máy khuấy và trộn các nguyên liệu của ma",
+   "ten": "Máy khuấy và trộn các nguyên liệu của margarine (bơ thực vật)",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:50",
+   "chuGiai": "(5) Máy khuấy và trộn các nguyên liệu của margarine (bơ thực vật)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8479:ct:51#máy cắt và đúc khuôn xà phòng",
+   "ten": "Máy cắt và đúc khuôn xà phòng",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:51",
+   "chuGiai": "(6) Máy cắt và đúc khuôn xà phòng."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8479:ct:53#trống bóc vỏ cây trong đó các khúc gỗ đư",
+   "ten": "Trống bóc vỏ cây trong đó các khúc gỗ được tước vỏ bằng cách chà xát vào nhau",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:53",
+   "chuGiai": "(1) Trống bóc vỏ cây trong đó các khúc gỗ được tước vỏ bằng cách chà xát vào nhau."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8479:ct:54#máy ép đặc biệt dùng để liên kết những s",
+   "ten": "Máy ép đặc biệt dùng để liên kết những sợi gỗ, mẩu gỗ, mùn cưa hoặc mùn lie với nhau",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:54",
+   "chuGiai": "(2) Máy ép đặc biệt dùng để liên kết những sợi gỗ, mẩu gỗ, mùn cưa hoặc mùn lie với nhau."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8479:ct:55#máy ép cứng gỗ",
+   "ten": "Máy ép cứng gỗ",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:55",
+   "chuGiai": "(3) Máy ép cứng gỗ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8479:ct:56#máy tẩm gỗ bằng áp lực",
+   "ten": "Máy tẩm gỗ bằng áp lực",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:56",
+   "chuGiai": "(4) Máy tẩm gỗ bằng áp lực."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8479:ct:62#máy kẹp kim loại để hàn nhiệt nhôm thanh",
+   "ten": "Máy kẹp kim loại để hàn nhiệt nhôm thanh ray, các bộ phận của máy, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:62",
+   "chuGiai": "(1) Máy kẹp kim loại để hàn nhiệt nhôm thanh ray, các bộ phận của máy, v.v.."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8479:ct:63#máy làm sạch hoặc đánh rỉ kim loại (bằng",
+   "ten": "Máy làm sạch hoặc đánh rỉ kim loại (bằng axít, trichloroethylene, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:63",
+   "chuGiai": "(2) Máy làm sạch hoặc đánh rỉ kim loại (bằng axít, trichloroethylene, v.v..) kể cả thiết bị cạo rỉ cho máy cán tôn, nhưng trừ thiết bị phun hơi nước hoặc cát thuộc nhóm 84.24."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8479:ct:65#máy mạ kẽm bằng cách nhúng",
+   "ten": "Máy mạ kẽm bằng cách nhúng",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:65",
+   "chuGiai": "(4) Máy mạ kẽm bằng cách nhúng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8479:ct:66#máy phá gang và máy dập đặc biệt để đập ",
+   "ten": "Máy phá gang và máy dập đặc biệt để đập vụn phế thải gang",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:66",
+   "chuGiai": "(5) Máy phá gang và máy dập đặc biệt để đập vụn phế thải gang."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8479:ct:67#nhưng loại trừ các loại máy quấn sợi thu",
+   "ten": "nhưng loại trừ các loại máy quấn sợi thuộc nhóm 84",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:67",
+   "chuGiai": "(6) Máy đặc biệt dùng để cuốn hoặc bọc cáp điện với một lớp vải, băng giấy đã được thấm tẩm, băng amiăng hoặc vật liệu cách điện hoặc bảo vệ khác; nhưng loại trừ các loại máy quấn sợi thuộc nhóm 84.47."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8479:ct:68#máy cuốn dây điện (ví dụ, dùng cho động ",
+   "ten": "Máy cuốn dây điện (ví dụ, dùng cho động cơ, biến thế hoặc cuộn cảm)",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:68",
+   "chuGiai": "(7) Máy cuốn dây điện (ví dụ, dùng cho động cơ, biến thế hoặc cuộn cảm)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8479:ct:70#máy dùng để làm rổ, giá, hòm mây hoặc nh",
+   "ten": "Máy dùng để làm rổ, giá, hòm mây hoặc những vật tương tự",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:70",
+   "chuGiai": "(1) Máy dùng để làm rổ, giá, hòm mây hoặc những vật tương tự."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8479:ct:71#máy dùng để làm khuôn nắp bình lớn, chai",
+   "ten": "Máy dùng để làm khuôn nắp bình lớn, chai, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:71",
+   "chuGiai": "(2) Máy dùng để làm khuôn nắp bình lớn, chai, v.v.."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8479:ct:72#máy dùng để làm đồ đựng bảo vệ chai bằng",
+   "ten": "Máy dùng để làm đồ đựng bảo vệ chai bằng rơm",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:72",
+   "chuGiai": "(3) Máy dùng để làm đồ đựng bảo vệ chai bằng rơm."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8479:ct:73#máy dùng để tết mũ hoặc dải viền và băng",
+   "ten": "Máy dùng để tết mũ hoặc dải viền và băng để làm mũ",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:73",
+   "chuGiai": "(4) Máy dùng để tết mũ hoặc dải viền và băng để làm mũ."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8479:ct:76#máy xử lý (kể cả tỉa và cắt) lông, lông ",
+   "ten": "Máy xử lý (kể cả tỉa và cắt) lông, lông cứng, sợi, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:76",
+   "chuGiai": "(1) Máy xử lý (kể cả tỉa và cắt) lông, lông cứng, sợi, v.v.. để làm chổi/bàn chải."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8479:ct:77#máy dùng để cấy lông, lông cứng, sợi, v",
+   "ten": "Máy dùng để cấy lông, lông cứng, sợi, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:77",
+   "chuGiai": "(2) Máy dùng để cấy lông, lông cứng, sợi, v.v.. vào các hốc, khung hoặc tay cầm của bàn chải."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8479:ct:83#máy tạo ẩm hoặc hút ẩm không khí, trừ th",
+   "ten": "Máy tạo ẩm hoặc hút ẩm không khí, trừ thiết bị thuộc nhóm 84",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:83",
+   "chuGiai": "(1) Máy tạo ẩm hoặc hút ẩm không khí, trừ thiết bị thuộc nhóm 84.15, 84.24 hoặc 85.09."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8479:ct:84#bộ phận khởi động động cơ (bằng cơ khí, ",
+   "ten": "Bộ phận khởi động động cơ (bằng cơ khí, thủy lực, khí nén, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:84",
+   "chuGiai": "(2) Bộ phận khởi động động cơ (bằng cơ khí, thủy lực, khí nén, v.v..) nhưng không phải là thiết bị điện thuộc nhóm 85.11."
+  }
+ ]
+}

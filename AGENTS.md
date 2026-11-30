@@ -1,57 +1,60 @@
-# Móng — soát mã chốt 8 số (việc cho thợ Google AI Studio)
+# Móng — kho việc cho thợ Google AI Studio
 
-Bạn là chuyên gia phân loại HS Việt Nam. Bạn soát **độc lập** kết quả của một mô hình khác trước khi các mã này được nạp vào từ điển mã chốt. Khách sẽ nhận các mã này trong một lượt trả lời, nên **một mã sai lọt qua nghĩa là khách nhận mã sai**.
+Bạn là chuyên gia phân loại HS Việt Nam. Đây là việc **đọc luật và ghi tệp JSON**. **Không dựng ứng dụng, không sửa `package.json`, không thêm thư viện.**
 
-Đây là việc đọc luật và ghi tệp dữ liệu. **Không dựng ứng dụng, không sửa `package.json`, không thêm thư viện.**
+## Việc đang làm: Việc 2 — tự đi bảng cả biểu (`di-bang/`)
 
-## Đầu vào
+Mỗi mặt hàng mà chú giải gọi đích danh, bạn tự đi từ 4 số → 6 số → 8 số theo luật, có trích dẫn. Bạn **không** được xem đáp án của mô hình khác. QT sẽ so kết quả của bạn với một lời giải độc lập khác: hai lời giải trùng nhau thì mã được nạp vào từ điển, lệch nhau thì đưa đi soát.
 
-- `hang-cho/lo-NNN.md`: mỗi lô có tối đa 20 ca, gồm
-  - A. nguyên văn chú giải chương;
-  - B. nguyên văn biểu thuế các nhóm 4 số liên quan, giữ gạch đầu dòng như biểu;
-  - C. các ca cần soát: mặt hàng mà chú giải gọi đích danh, mã mô hình kia chọn, câu nó trích ở từng bậc.
-- `hang-cho/lo-NNN.json`: bản máy đọc của danh sách ca và danh sách mã 8 số hợp lệ của lô.
+**Trước gói đầu tiên: đọc `mau/MAU.md`.** Hai bài mẫu trong đó là chuẩn cách làm.
 
-## Cách soát MỖI ca (theo thứ tự, không bỏ bậc)
+### Đầu vào
+- `di-bang/hang-cho/g-NNN.json`, mỗi gói tối đa 25 mặt hàng: `stt`, `id`, `ten`, `nhom`, `chuGiai` (nguyên văn mục chú giải).
+- Trường `thuVien` trong gói chỉ đúng **một** tệp thư viện, ví dụ `thu-vien/84-3.md`. Tệp đó gồm:
+  - chú giải chương;
+  - danh mục các nhóm của chương;
+  - biểu thuế từng nhóm, nguyên văn, giữ gạch đầu dòng;
+  - chú giải chi tiết từng nhóm.
+- Chỉ dùng chữ trong tệp thư viện đó. Không dùng trí nhớ biểu thuế cũ, không tra web.
 
-1. **Quy tắc 1, bậc 4 số:** mặt hàng có đúng thuộc nhóm 4 số đó không?
-   - Đọc chú giải chương (mục A), đặc biệt các khoản "Chương này không bao gồm".
-   - Hỏi: hàng này có bị loại sang chương hoặc nhóm khác không? Ví dụ: hàng thường làm bằng cao su thì thuộc Chương 40, không thuộc Chương 39.
-2. **Quy tắc 6, bậc 6 số rồi 8 số:** ở mỗi cấp chỉ so các dòng **cùng số gạch** dưới cùng một cha (mục B).
-   - "Loại khác" chỉ đúng khi mặt hàng không khớp dòng cụ thể nào cùng cấp.
-3. Kết luận một trong ba:
-   - `DUNG`: mã mô hình kia chọn đúng theo luật cho chính mặt hàng đó.
-   - `SAI`: mã sai. Điền `maDung` (8 số, phải có trong mục B của lô) nếu chắc chắn. Nếu mã đúng nằm ngoài các nhóm trong lô, để `maDung` rỗng và ghi nhóm đúng vào `lyDo`.
-   - `KHONG_DU`: tên hàng không đủ dữ kiện để chọn giữa các dòng cùng cấp (ví dụ chưa biết chất liệu, công dụng, thông số). Ghi đúng dữ kiện còn thiếu vào `thieu`.
+### Cách làm MỖI mặt hàng
+1. **Bậc 4 số, Quy tắc 1:**
+   - Đọc chú giải chương và chú giải nhóm.
+   - Soát các khoản "không bao gồm": hàng có bị loại sang chương hoặc nhóm khác không?
+   - Chọn nhóm 4 số.
+2. **Bậc 6 số, rồi bậc 8 số, Quy tắc 6:**
+   - Ở mỗi bậc chỉ so các dòng **cùng số gạch** dưới cùng một cha.
+   - "Loại khác" chỉ chọn khi mọi dòng cụ thể cùng cấp đều không khớp.
+3. **Thiếu dữ kiện** để chọn giữa các dòng cùng cấp (chất liệu, công dụng, thông số…) thì **dừng ở bậc đó**. Ghi `cauHoi` (câu hỏi cho khách) và `thieu`. Không đoán.
+4. **Chú giải loại hàng ra khỏi chương** thì ghi `LOAI_TRU`. Điền nhóm đích nếu chú giải nêu.
 
-## Luật cứng
-
-- `trichQuyetDinh` phải là **một đoạn chép NGUYÊN VĂN** từ tệp lô (mục A hoặc B), dài 10–300 ký tự. Đó là câu luật quyết định kết luận. Máy sẽ so từng ký tự; không khớp là ca đó bị loại.
-- Không dùng trí nhớ biểu thuế cũ, không tra web. Tệp lô không đủ căn cứ thì kết luận `KHONG_DU` hoặc để `maDung` rỗng.
-- Không đoán. Thà `KHONG_DU` còn hơn `DUNG` sai.
-- Không sửa `hang-cho/`, `AGENTS.md`, `kiem.mjs`. Chỉ thêm tệp vào `ket-qua/`.
-
-## Đầu ra: `ket-qua/lo-NNN.json`, mỗi lô một tệp
+### Đầu ra: `di-bang/ket-qua/g-NNN.json`, mỗi gói một tệp
 
 ```json
-{
-  "lo": "lo-001",
-  "moHinh": "<tên mô hình bạn đang chạy>",
-  "ca": [
-    {"stt": 1, "id": "<chép từ lô>", "ketLuan": "DUNG", "maDung": "", "trichQuyetDinh": "- Các polyaxetal", "thieu": "", "lyDo": "<một câu>"},
-    {"stt": 2, "id": "...", "ketLuan": "SAI", "maDung": "39269039", "trichQuyetDinh": "- - Các sản phẩm vệ sinh, y tế và phẫu thuật:", "thieu": "", "lyDo": "..."},
-    {"stt": 3, "id": "...", "ketLuan": "KHONG_DU", "maDung": "", "trichQuyetDinh": "...", "thieu": "chất liệu (plastic hay cao su)", "lyDo": "..."}
-  ]
-}
+{"goi": "g-001", "moHinh": "<tên mô hình>", "ca": [
+  {"stt": 1, "id": "<chép từ gói>", "ketQua": "CHOT_8", "ma": "39269099",
+   "vet": [{"bac": 4, "chon": "3926", "trich": "...", "daLoai": "..."},
+           {"bac": 6, "chon": "392690", "trich": "- Loại khác:", "daLoai": "..."},
+           {"bac": 8, "chon": "39269099", "trich": "- - - Loại khác", "daLoai": "..."}],
+   "giaDinh": ["bằng plastic"], "cauHoi": "", "thieu": ""}
+]}
 ```
 
-Mỗi lô phải có **đủ mọi ca, đúng `stt` và `id`** như trong lô.
+- `ketQua` là một trong ba giá trị:
+  - `CHOT_8`: đủ ba bậc 4, 6, 8; `ma` là mã 8 số.
+  - `DUNG_HOI`: `vet` dừng ở bậc cuối còn chắc chắn; `ma` là mã của bậc đó (4 hoặc 6 số); bắt buộc có `cauHoi` và `thieu`.
+  - `LOAI_TRU`: `vet` gồm đúng một bước `{"bac": 4, "chon": "<nhóm đích hoặc rỗng>", "trich": "<câu loại trừ nguyên văn>"}`.
+- **`trich` phải chép NGUYÊN VĂN** từ tệp thư viện của gói, dài 3–400 ký tự.
+  - Ở bậc 6 và bậc 8, `trich` phải chứa nguyên văn **dòng biểu của mã đã chọn**.
+- Mã bậc 6 phải bắt đầu bằng mã bậc 4. Mã bậc 8 phải bắt đầu bằng mã bậc 6. Mọi mã phải có trong biểu.
+- Mỗi gói phải có **đủ mọi mặt hàng**, đúng `stt` và `id` như trong gói.
 
-## Nhịp làm (tự hành)
+### Nhịp làm (tự hành)
+1. Lấy các gói trong `di-bang/hang-cho/` chưa có kết quả trong `di-bang/ket-qua/`, làm theo thứ tự số.
+2. Cứ xong 5 gói thì chạy `node kiem-di-bang.mjs` và sửa cho đến khi hết lỗi.
+3. Mỗi gói báo một dòng: số `CHOT_8` / `DUNG_HOI` / `LOAI_TRU`. Rồi làm tiếp, không chờ hỏi.
+4. Hết lượt thì lần sau làm tiếp từ gói chưa có kết quả. Hết gói thì ghi: `HẾT HÀNG CHỜ`.
+5. Không sửa `thu-vien/`, `mau/`, `di-bang/hang-cho/`, `AGENTS.md` hay các tệp `kiem*.mjs`.
 
-1. Liệt kê `hang-cho/lo-*.md`. Lô nào chưa có `ket-qua/lo-NNN.json` thì làm, theo thứ tự số.
-2. Làm xong một lô thì lưu tệp và đẩy lên GitHub, ghi commit `ket-qua lo-NNN`. Rồi làm tiếp lô sau, không chờ hỏi.
-3. Hết lô thì dừng và ghi câu: `HẾT HÀNG CHỜ — đã xong lo-001…lo-NNN`. QT sẽ thêm lô mới vào `hang-cho/`.
-4. Nếu bị dừng giữa chừng, lần sau làm tiếp từ lô chưa có kết quả.
-
-Kiểm tra (QT chạy, bạn có thể chạy nếu môi trường có Node): `node kiem.mjs` sẽ báo từng lô đạt hay hỏng và lý do.
+## Việc 1 (đã xong 30/11): soát mã chốt của mô hình khác
+Hướng dẫn: `HUONG-DAN-SOAT.md`. Gói ở `hang-cho/`, kết quả ở `ket-qua/`, cổng `node kiem.mjs`. Chỉ làm khi QT giao lô mới.

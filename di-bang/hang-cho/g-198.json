@@ -1,0 +1,198 @@
+{
+ "goi": "g-198",
+ "thuVien": "thu-vien/88-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8801:ct:4#các khí cầu thăm dò",
+   "ten": "Các khí cầu thăm dò",
+   "nhom": "8801",
+   "nguon": "nhom:8801:ct:4",
+   "chuGiai": "(1) Các khí cầu thăm dò. Những khí cầu này được sử dụng để đưa các máy móc thăm dò vô tuyến lên cao. Chúng có thể nặng đến 4.500g, nhưng trọng lượng thông thường của chúng giao động từ 350g đến 1.500g."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8801:ct:5#các khí cầu hoa tiêu",
+   "ten": "Các khí cầu hoa tiêu",
+   "nhom": "8801",
+   "nguon": "nhom:8801:ct:5",
+   "chuGiai": "(2) Các khí cầu hoa tiêu. Những khí cầu này được phóng lên để xác định tốc độ và hướng gió. Chúng thường nặng từ 50g đến 100g."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8801:ct:6#các khí cầu đo độ cao mây",
+   "ten": "Các khí cầu đo độ cao mây",
+   "nhom": "8801",
+   "nguon": "nhom:8801:ct:6",
+   "chuGiai": "(3) Các khí cầu đo độ cao mây. Loại này thường nhỏ hơn các loại được nêu tại các điểm (1) và (2) ở trên và thường có trọng lượng từ 4g đến 30g. Chúng được sử dụng để xác định độ cao của mây."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8802:ct:2#các phương tiện bay nặng hơn không khí h",
+   "ten": "Các phương tiện bay nặng hơn không khí hoạt động bằng một máy đẩy",
+   "nhom": "8802",
+   "nguon": "nhom:8802:ct:2",
+   "chuGiai": "(1) Các phương tiện bay nặng hơn không khí hoạt động bằng một máy đẩy. Nhóm này bao gồm các loại máy bay (đỗ trên mặt đất, trên mặt nước và cả mặt đất mặt nước), máy bay ổn định nhờ hồi chuyển (được trang bị với một hoặc nhiều cánh quạt quay tự do quanh trục thẳng đứng), và các máy bay trực thăng (được trang bị một hoặc nhiều cánh quạt vận hành cơ khí)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8805:ct:12#các máy mô phỏng bay hoạt động bằng điện",
+   "ten": "Các máy mô phỏng bay hoạt động bằng điện tử",
+   "nhom": "8805",
+   "nguon": "nhom:8805:ct:12",
+   "chuGiai": "(1) Các máy mô phỏng bay hoạt động bằng điện tử. Các điều kiện bay được mô phỏng bằng các thiết bị điện tử mà đã được gắn vào bộ phận điều khiển một tổ hợp về “cảm giác” và cách đọc tương ứng với điều kiện bay cho sẵn."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8807:ct:10#các khung cứng và các đoạn của chúng",
+   "ten": "Các khung cứng và các đoạn của chúng",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:10",
+   "chuGiai": "(5) Các khung cứng và các đoạn của chúng."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8807:ct:11#các bộ thăng bằng và bánh lái, đuôi lái",
+   "ten": "Các bộ thăng bằng và bánh lái, đuôi lái",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:11",
+   "chuGiai": "(6) Các bộ thăng bằng và bánh lái, đuôi lái."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8807:ct:12#các cánh quạt của các khinh khí cầu điều",
+   "ten": "Các cánh quạt của các khinh khí cầu điều khiển được",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:12",
+   "chuGiai": "(7) Các cánh quạt của các khinh khí cầu điều khiển được."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8807:ct:14#các phần của thân hoặc của vỏ máy bay",
+   "ten": "các phần của thân hoặc của vỏ máy bay",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:14",
+   "chuGiai": "(1) Thân và vỏ máy bay; các phần của thân hoặc của vỏ máy bay; cũng nhý các bộ phận bên ngoài hoặc bên trong (vòm cho ăngten, rađa, mũi đuôi thân máy bay, các bộ phận phụ làm thon thân máy bay, các tấm, vách, ngân hàng hoá, sàn, bảng điều khiển của buồng lái, khung, cửa ra vào và băng rãnh trượt để sơ tán người, cửa sổ, cửa sổ ở thành máy bay,...)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8807:ct:14#thân và vỏ máy bay",
+   "ten": "Thân và vỏ máy bay",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:14",
+   "chuGiai": "(1) Thân và vỏ máy bay; các phần của thân hoặc của vỏ máy bay; cũng nhý các bộ phận bên ngoài hoặc bên trong (vòm cho ăngten, rađa, mũi đuôi thân máy bay, các bộ phận phụ làm thon thân máy bay, các tấm, vách, ngân hàng hoá, sàn, bảng điều khiển của buồng lái, khung, cửa ra vào và băng rãnh trượt để sơ tán người, cửa sổ, cửa sổ ở thành máy bay,...)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8807:ct:15#cánh và các bộ phận của chúng (sải cánh,",
+   "ten": "Cánh và các bộ phận của chúng (sải cánh, đường gân, thanh giằng)",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:15",
+   "chuGiai": "(2) Cánh và các bộ phận của chúng (sải cánh, đường gân, thanh giằng)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8807:ct:18#bánh xe (có lốp hoặc không)",
+   "ten": "bánh xe (có lốp hoặc không)",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:18",
+   "chuGiai": "(5) Các bộ bánh máy bay (kể cả phanh và phụ kiện của phanh) và các thiết bị gập bánh xe lại; bánh xe (có lốp hoặc không); các ván trượt hạ cánh."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8807:ct:18#các bộ bánh máy bay (kể cả phanh và phụ ",
+   "ten": "Các bộ bánh máy bay (kể cả phanh và phụ kiện của phanh) và các thiết bị gập bánh xe lại",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:18",
+   "chuGiai": "(5) Các bộ bánh máy bay (kể cả phanh và phụ kiện của phanh) và các thiết bị gập bánh xe lại; bánh xe (có lốp hoặc không); các ván trượt hạ cánh."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8807:ct:18#các ván trượt hạ cánh",
+   "ten": "các ván trượt hạ cánh",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:18",
+   "chuGiai": "(5) Các bộ bánh máy bay (kể cả phanh và phụ kiện của phanh) và các thiết bị gập bánh xe lại; bánh xe (có lốp hoặc không); các ván trượt hạ cánh."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8807:ct:19#các phao cho thủy phi cơ",
+   "ten": "Các phao cho thủy phi cơ",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:19",
+   "chuGiai": "(6) Các phao cho thủy phi cơ."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8807:ct:20#các cánh của cánh quạt và cánh rôto",
+   "ten": "các cánh của cánh quạt và cánh rôto",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:20",
+   "chuGiai": "(7) Cánh quạt, rôto; các cánh của cánh quạt và cánh rôto; các thiết bị để điều chỉnh vòng xoắn cánh quạt và rô to."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8807:ct:20#các thiết bị để điều chỉnh vòng xoắn cán",
+   "ten": "các thiết bị để điều chỉnh vòng xoắn cánh quạt và rô to",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:20",
+   "chuGiai": "(7) Cánh quạt, rôto; các cánh của cánh quạt và cánh rôto; các thiết bị để điều chỉnh vòng xoắn cánh quạt và rô to."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8807:ct:20#cánh quạt, rôto",
+   "ten": "Cánh quạt, rôto",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:20",
+   "chuGiai": "(7) Cánh quạt, rôto; các cánh của cánh quạt và cánh rôto; các thiết bị để điều chỉnh vòng xoắn cánh quạt và rô to."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8807:ct:21#các cần điều khiển (cần điều khiển, bánh",
+   "ten": "Các cần điều khiển (cần điều khiển, bánh lái và các cần thao tác khác)",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:21",
+   "chuGiai": "(8) Các cần điều khiển (cần điều khiển, bánh lái và các cần thao tác khác)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8807:ct:22#bình chứa nhiên liệu, kể cả các bình phụ",
+   "ten": "Bình chứa nhiên liệu, kể cả các bình phụ",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:22",
+   "chuGiai": "(9) Bình chứa nhiên liệu, kể cả các bình phụ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8807:ct:6#vỏ khí cầu",
+   "ten": "Vỏ khí cầu",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:6",
+   "chuGiai": "(1) Vỏ khí cầu"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8807:ct:7#các vỏ ngoài và các bộ phận của chúng (d",
+   "ten": "Các vỏ ngoài và các bộ phận của chúng (dải hoặc thành tấm)",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:7",
+   "chuGiai": "(2) Các vỏ ngoài và các bộ phận của chúng (dải hoặc thành tấm)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8807:ct:8#các vòng trọng tải",
+   "ten": "Các vòng trọng tải",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:8",
+   "chuGiai": "(3) Các vòng trọng tải."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8807:ct:9#gác khí cầu nhỏ làm cõ cấu bù trừ (ballo",
+   "ten": "Gác khí cầu nhỏ làm cõ cấu bù trừ (ballonet)",
+   "nhom": "8807",
+   "nguon": "nhom:8807:ct:9",
+   "chuGiai": "(4) Gác khí cầu nhỏ làm cõ cấu bù trừ (ballonet)."
+  }
+ ]
+}

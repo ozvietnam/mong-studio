@@ -1,0 +1,134 @@
+{
+ "goi": "g-144",
+ "thuVien": "thu-vien/81-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8101:ct:7#các hợp kim volfram-đồng (ví dụ, dùng ch",
+   "ten": "Các hợp kim Volfram-đồng (ví dụ, dùng cho các tiếp điểm điện)",
+   "nhom": "8101",
+   "nguon": "nhom:8101:ct:7",
+   "chuGiai": "(1) Các hợp kim Volfram-đồng (ví dụ, dùng cho các tiếp điểm điện)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8104:ct:10#các hợp kim magie - nhôm hoặc magie-nhôm",
+   "ten": "Các hợp kim Magie - Nhôm hoặc Magie-Nhôm-Kẽm thường thường chứa Mangan",
+   "nhom": "8104",
+   "nguon": "nhom:8104:ct:10",
+   "chuGiai": "(1) Các hợp kim Magie - Nhôm hoặc Magie-Nhôm-Kẽm thường thường chứa Mangan. Có một số hợp kim cơ bản là Magie thuộc thể loại \"elektron\" hoặc \"Dow\"."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8104:ct:11#các hợp kim magie-zicronium, thường có c",
+   "ten": "Các hợp kim Magie-Zicronium, thường có chứa thêm kẽm",
+   "nhom": "8104",
+   "nguon": "nhom:8104:ct:11",
+   "chuGiai": "(2) Các hợp kim Magie-Zicronium, thường có chứa thêm kẽm."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8104:ct:12#hợp kim magie-mangan hoặc magie-cerium",
+   "ten": "Hợp kim Magie-Mangan hoặc Magie-Cerium",
+   "nhom": "8104",
+   "nguon": "nhom:8104:ct:12",
+   "chuGiai": "(3) Hợp kim Magie-Mangan hoặc Magie-Cerium."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8104:ct:17#magie ở dạng phế liệu và mảnh vụn",
+   "ten": "Magie ở dạng phế liệu và mảnh vụn",
+   "nhom": "8104",
+   "nguon": "nhom:8104:ct:17",
+   "chuGiai": "(2) Magie ở dạng phế liệu và mảnh vụn. Chú giải Chi tiết nhóm 72.04 với sửa đổi phù hợp cũng được áp dụng cho nhóm này."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8104:ct:25#các sản phẩm khác",
+   "ten": "Các sản phẩm khác",
+   "nhom": "8104",
+   "nguon": "nhom:8104:ct:25",
+   "chuGiai": "(4) Các sản phẩm khác."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8105:ct:5#nhóm coban-crom-volfram \"stelit\" (thường",
+   "ten": "Nhóm coban-Crom-volfram \"Stelit\" (thường chiếm tỷ lệ nhỏ trong các nguyên tố khác)",
+   "nhom": "8105",
+   "nguon": "nhom:8105:ct:5",
+   "chuGiai": "(1) Nhóm coban-Crom-volfram \"Stelit\" (thường chiếm tỷ lệ nhỏ trong các nguyên tố khác). Nó được sử dụng trong sản xuất van và chân van, các dụng cụ,... do khả năng chống lại sự mài mòn và ăn mòn ở nhiệt độ cao."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8105:ct:6#các hợp kim coban-sắt-crôm",
+   "ten": "Các hợp kim Coban-Sắt-Crôm",
+   "nhom": "8105",
+   "nguon": "nhom:8105:ct:6",
+   "chuGiai": "(2) Các hợp kim Coban-Sắt-Crôm. Ví dụ: loại dẫn nhiệt thấp và có khả năng từ tính lớn."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8105:ct:7#hợp kim coban - crôm - molybden, được sử",
+   "ten": "Hợp kim Coban - Crôm - Molybden, được sử dụng trong sản xuất động cơ phản lực",
+   "nhom": "8105",
+   "nguon": "nhom:8105:ct:7",
+   "chuGiai": "(3) Hợp kim Coban - Crôm - Molybden, được sử dụng trong sản xuất động cơ phản lực."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8106:ct:5#các hợp kim bismut-chì-thiếc (đôi khi có",
+   "ten": "Các hợp kim Bismut-chì-thiếc (đôi khi có Cadmium",
+   "nhom": "8106",
+   "nguon": "nhom:8106:ct:5",
+   "chuGiai": "(1) Các hợp kim Bismut-chì-thiếc (đôi khi có Cadmium...) Ví dụ: các hợp kim của Darcet, Lipowit, Newton hoặc Wood được sử dụng như các hợp kim hàn, các hợp kim đúc, các thành phần dễ nóng chảy cho các bình dập lửa, các nồi hơi."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8106:ct:6#các hợp kim bismut-indium-chì-thiếc-cadm",
+   "ten": "Các hợp kim Bismut-Indium-chì-thiếc-Cadmium, làm các khuôn đúc",
+   "nhom": "8106",
+   "nguon": "nhom:8106:ct:6",
+   "chuGiai": "(2) Các hợp kim Bismut-Indium-chì-thiếc-Cadmium, làm các khuôn đúc."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8112:ct:5#khử fluoride berili bằng magie",
+   "ten": "Khử Fluoride Berili bằng magie",
+   "nhom": "8112",
+   "nguon": "nhom:8112:ct:5",
+   "chuGiai": "(2) Khử Fluoride Berili bằng magie.\n***"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8113:ct:6#một kim loại và một ôxit, ví dụ",
+   "ten": "Một kim loại và một ôxit, ví dụ",
+   "nhom": "8113",
+   "nguon": "nhom:8113:ct:6",
+   "chuGiai": "(1) Một kim loại và một ôxit, ví dụ: Oxit Magie-sắt, ôxit Magie-Niken, ôxit- nhôm-Crôm, ôxit nhôm-nhôm."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8113:ct:7#zirconium hoặc borua crôm, các sản phẩm ",
+   "ten": "Zirconium hoặc Borua crôm, các sản phẩm đó được biết dưới cái tên Borolites",
+   "nhom": "8113",
+   "nguon": "nhom:8113:ct:7",
+   "chuGiai": "(2) Zirconium hoặc Borua crôm, các sản phẩm đó được biết dưới cái tên Borolites."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8113:ct:8#zirconium, crôm, tungsten",
+   "ten": "Zirconium, crôm, tungsten",
+   "nhom": "8113",
+   "nguon": "nhom:8113:ct:8",
+   "chuGiai": "(3) Zirconium, crôm, tungsten... các cacbua với coban, niken hoặc niobium."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8113:ct:9#cacbua bo và nhôm",
+   "ten": "Cacbua Bo và nhôm",
+   "nhom": "8113",
+   "nguon": "nhom:8113:ct:9",
+   "chuGiai": "(4) Cacbua Bo và nhôm: các sản phẩm mạ nhôm được biết dưới cái tên gốm kim loại boral."
+  }
+ ]
+}

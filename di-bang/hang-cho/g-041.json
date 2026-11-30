@@ -1,0 +1,206 @@
+{
+ "goi": "g-041",
+ "thuVien": "thu-vien/28-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2835:ct:19#amoni phosphat và polyphosphat",
+   "ten": "Amoni phosphat và polyphosphat",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:19",
+   "chuGiai": "(1) Amoni phosphat và polyphosphat."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2835:ct:25#natri phosphat và polyphosphat",
+   "ten": "Natri phosphat và polyphosphat",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:25",
+   "chuGiai": "(2) Natri phosphat và polyphosphat."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2835:ct:36#kali phosphat",
+   "ten": "Kali phosphat",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:36",
+   "chuGiai": "(3) Kali phosphat. Được biết nhiều nhất là dạng kali dihydroorthophosphat (monokali phosphat) (KH2PO4).Thu được từ việc xử lý phấn phosphat với axit orthophosphoric và kali sulphat. Dạng tinh thể không màu, hòa tan trong nước. Được sử dụng làm men dinh dưỡng và làm phân bón."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2835:ct:37#canxi phosphat",
+   "ten": "Canxi phosphat",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:37",
+   "chuGiai": "(4) Canxi phosphat."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2835:ct:42#nhôm phosphat",
+   "ten": "Nhôm phosphat",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:42",
+   "chuGiai": "(5) Nhôm phosphat. Nhôm orthophosphat nhân tạo (AlPO4), điều chế từ trinatri orthophosphat và Al2(SO4)3, tồn tại ở dạng bột màu trắng, hơi xám hoặc hơi hồng. Được sử dụng làm chất trợ dung trong gốm, cho hồ lụa (với thiếc oxit), và trong chế phẩm xi măng hàn răng."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2835:ct:44#mangan phosphat (mn3(po4)2",
+   "ten": "Mangan phosphat (Mn3(PO4)2",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:44",
+   "chuGiai": "(6) Mangan phosphat (Mn3(PO4)2.7H2O).Thu được từ MnCl2 và axit H3PO4. Nó là dạng bột màu tím, ở dạng đơn hoặc hỗn hợp với sản phẩm khác, là thành phần tạo nên màu tím Nuremberg, được sử dụng trong nghệ thuật và trong men sứ. Kết hợp với (NH4)3PO4, nó tạo thành dạng màu tím Burgundy."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2835:ct:45#coban phosphat",
+   "ten": "Coban phosphat",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:45",
+   "chuGiai": "(7) Coban phosphat. Tricoban bis (orthophosphat) (Co3(PO4)2.2 hoặc 8 H2O) được điều chế từ natri octhophosphat và coban axetat. Dạng bột vô định hình màu hồng, không hòa tan trong nước. Khi đun nóng với Al2O3 cho màu xanh Thenard được sử dụng trong men sứ. Kết hợp với AlPO4, nó được sử dụng trong sản xuất các chế phẩm màu tím coban."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2835:ct:46#các phosphat khác",
+   "ten": "Các Phosphat khác",
+   "nhom": "2835",
+   "nguon": "nhom:2835:ct:46",
+   "chuGiai": "(8) Các Phosphat khác. Chúng bao gồm phosphat của bari (đục mờ), crom (màu gốm) , kẽm (chất màu cho gốm, xi măng hàn răng, điều khiển quá trình lên men, trong y học), sắt (thuốc) và đồng (chất màu cho gốm)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2836:ct:13#kali carbonat",
+   "ten": "Kali carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:13",
+   "chuGiai": "(3) Kali carbonat."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2836:ct:16#canxi carbonat kết tủa",
+   "ten": "Canxi carbonat kết tủa",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:16",
+   "chuGiai": "(4) Canxi carbonat kết tủa. Canxi carbonat kết tủa (CaCO3) bao gồm trong nhóm này được tạo ra bằng cách xử lý dung dịch muối canxi với CO2. Được sử dụng như một chất độn, trong sản xuất thuốc đánh răng và phấn bôi mặt, trong y học (điều trị bệnh còi xương), v.v."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2836:ct:18#bari carbonat kết tủa",
+   "ten": "Bari carbonat kết tủa",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:18",
+   "chuGiai": "(5) Bari carbonat kết tủa. Bari carbonat kết tủa (BaCO3) bao gồm trong nhóm này, được điều chế từ Na2CO3 và BaS. Bột màu trắng, không hòa tan trong nước. Được sử dụng để làm sạch nước công nghiệp; cho sản xuất thuốc diệt ký sinh trùng, thủy tinh quang học và bari oxit tinh khiết; như một chất màu và chất trợ dung trong men sứ; trong công nghiệp cao su, giấy, xà phòng hoặc đường; trong pháo hoa (tạo ánh sáng màu xanh)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2836:ct:20#chì carbonat",
+   "ten": "Chì carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:20",
+   "chuGiai": "(6) Chì carbonat."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2836:ct:25#liti carbonat",
+   "ten": "Liti carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:25",
+   "chuGiai": "(7) Liti carbonat. Liti carbonat trung tính (Li2CO3), được điều chế bằng cách cho kết tủa Li2SO4 với Na2CO3; dạng bột kết tinh trắng, không mùi, không bị ảnh hưởng ngoài không khí, ít hòa tan trong nước. Được sử dụng trong y học (tạng uric) và trong điều chế hỗn hợp nước khoáng nhân tạo."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2836:ct:26#stronti carbonat kết tủa",
+   "ten": "Stronti carbonat kết tủa",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:26",
+   "chuGiai": "(8) Stronti carbonat kết tủa: Stronti carbonat kết tủa (SrCO3) bao gồm trong nhóm này là bột màu trắng rất mịn, không hòa tan trong nước. Được sử dụng trong pháo hoa (tạo ánh sáng đỏ) và trong sản xuất thủy tinh có màu óng ánh, sơn phát quang, tạo stronti oxit hoặc muối stronti."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2836:ct:28#bismut carbonat",
+   "ten": "Bismut carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:28",
+   "chuGiai": "(9) Bismut carbonat. Bismut carbonat nhân tạo bao gồm trong nhóm này về căn bản là Bismut carbonat bazơ (bismuthyl carbonat) ((BiO)2CO3), dạng bột vô định hình màu hơi vàng hoặc trắng, không hòa tan trong nước. Được sử dụng trong y học và trong sản xuất mỹ phẩm."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2836:ct:30#magie carbonat kết tủa",
+   "ten": "Magie carbonat kết tủa",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:30",
+   "chuGiai": "(10) Magie carbonat kết tủa. Magie carbonat kết tủa, bao gồm trong nhóm này, là một carbonat bazơ, ngậm nước. Được điều chế bằng cách phân huỷ kép natri carbonat và MgSO4. Sản phẩm màu trắng không mùi, hầu như không hòa tan trong nước. Carbonat nhẹ là dạng muối magie trắng dùng trong dược phẩm, làm thuốc nhuận tràng thường đóng gói dạng viên hình lập phương. Carbonat nặng là ở dạng bột hạt nhỏ màu trắng. Magie carbonat được sử dụng làm màng lọc cho giấy, hoặc cao su, cũng được sử dụng trong mỹ phẩm và làm vật liệu cách nhiệt."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2836:ct:32#mangan carbonat",
+   "ten": "Mangan carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:32",
+   "chuGiai": "(11) Mangan carbonat. Carbonat nhân tạo (MnCO3), khan hoặc ngậm nước (với 1 H2O) bao gồm trong nhóm này, là dạng bột mịn, màu vàng, hơi hồng hoặc hơi nâu, không hòa tan trong nước. Được sử dụng làm chất màu trong sơn, cao su và gốm, cũng được sử dụng trong y học."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2836:ct:34#sắt carbonat",
+   "ten": "Sắt carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:34",
+   "chuGiai": "(12) Sắt carbonat. Sắt carbonat nhân tạo (FeCO3) khan hoặc ngậm nước (với 1 H2O) bao gồm trong nhóm này, được điều chế khi phân hủy kép sắt sulphat và Na2CO3. Dạng tinh thể hơi xám, không hòa tan trong nước, dễ bị oxy hóa ngoài không khí, đặc biệt ở môi trường ẩm. Được sử dụng điều chế các muối sắt và trong các chế phẩm thuốc."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2836:ct:36#coban carbonat",
+   "ten": "Coban carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:36",
+   "chuGiai": "(13) Coban carbonat. Coban carbonat CoCO3, khan hoặc ngậm nước (với 6 H2O), là dạng bột tinh thể, hồng, đỏ hoặc hơi xanh, không hòa tan trong nước. Được sử dụng làm chất màu trong men sứ và điều chế oxit hoặc muối coban."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2836:ct:37#niken carbonat",
+   "ten": "Niken carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:37",
+   "chuGiai": "(14) Niken carbonat. Niken carbonat nhân tạo thông thường (NiCO3) là bột màu xanh sáng, không hòa tan trong nước, được sử dụng làm bột màu trong gốm và trong điều chế niken oxit. Carbonat bazơ hydrat (ngậm nước) là tinh thể màu hơi xanh, được sử dụng trong gốm, làm thủy tinh, mạ điện, v.v."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2836:ct:39#đồng carbonat",
+   "ten": "Đồng carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:39",
+   "chuGiai": "(15) Đồng carbonat. Carbonat nhân tạo, cũng được gọi là malachite nhân tạo hoặc đồng xanh nhân tạo (màu xanh azure của đồng), là bột màu xanh, độc và không hòa tan trong nước, bao gồm carbonat trung tính (CuCO3) hoặc carbonat bazơ của nhiều loại khác nhau. Được điều chế từ Na2CO3 và CuSO4. Được sử dụng làm chất màu, dạng tinh khiết hoặc hỗn hợp (CuCO3 xanh hoặc xanh da trời...); làm thuốc diệt côn trùng hoặc diệt nấm; trong y học (được làm chất giải độc phospho); trong mạ điện; trong kỹ nghệ pháo hoa,..."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2836:ct:41#kẽm carbonat kết tủa",
+   "ten": "Kẽm carbonat kết tủa",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:41",
+   "chuGiai": "(16) Kẽm carbonat kết tủa. Kẽm carbonat kết tủa (ZnCO3) bao gồm trong nhóm này là được điều chế bằng cách phân hủy kép Na2CO3 và ZnSO4; dạng bột trắng kết tinh, hầu như không hòa tan trong nước. Được sử dụng làm chất màu trong sơn, cao su, gốm và mỹ phẩm."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2836:ct:44#natri peroxocarbonat",
+   "ten": "Natri peroxocarbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:44",
+   "chuGiai": "(1) Natri peroxocarbonat. Được điều chế bằng cách xử lý natri peroxit, ngậm nước hoặc không, với CO2 lỏng. Dạng bột màu trắng, hòa tan trong nước tạo ra oxy tự do và Na2CO3 trung tính. Được sử dụng để tẩy trắng; trong điều chế các chất tẩy rửa gia dụng và trong ngành ảnh."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2836:ct:45#kali peroxocarbonat",
+   "ten": "Kali peroxocarbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:45",
+   "chuGiai": "(2) Kali peroxocarbonat. Thu được bằng cách điện phân ở nhiệt độ - 10°C hoặc - 15°C dung dịch bão hòa K2CO3 trung tính. Dạng tinh thể trắng, rất hút ẩm, chuyển sang xanh ở môi trường ẩm và hòa tan trong nước. Là tác nhân oxy hóa mạnh đôi khi được sử dụng cho tẩy trắng."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2836:ct:46#các loại peroxocarbonat khác, ví dụ, amo",
+   "ten": "Các loại peroxocarbonat khác, ví dụ, amoni hoặc bari peroxocarbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:46",
+   "chuGiai": "(3) Các loại peroxocarbonat khác, ví dụ, amoni hoặc bari peroxocarbonat."
+  }
+ ]
+}

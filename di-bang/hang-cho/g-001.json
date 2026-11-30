@@ -1,0 +1,78 @@
+{
+ "goi": "g-001",
+ "thuVien": "thu-vien/01-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0102:ct:3#gia súc",
+   "ten": "Gia súc",
+   "nhom": "0102",
+   "nguon": "nhom:0102:ct:3",
+   "chuGiai": "(1) Gia súc:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0102:ct:9#trâu",
+   "ten": "Trâu",
+   "nhom": "0102",
+   "nguon": "nhom:0102:ct:9",
+   "chuGiai": "(2) Trâu:"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0106:ct:10#loại khác (ví dụ",
+   "ten": "Loại khác (ví dụ",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:10",
+   "chuGiai": "(3) Loại khác (ví dụ: gà gô, gà lôi, chim cút, chim dẽ gà, chim dẽ giun, chim bồ câu, gà gô trắng, chim sẻ rừng, vịt trời, ngỗng trời, chim hoét (thrushes), chim két, chim chiền chiện, chim họ sẻ, chim sẻ ngô, chim ruồi, công, thiên nga và những loại chim khác chưa được chi tiết trong nhóm 01.05)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0106:ct:3#bộ động vật linh trưởng",
+   "ten": "Bộ động vật linh trưởng",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:3",
+   "chuGiai": "(1) Bộ động vật linh trưởng"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0106:ct:4#cá voi, cá nục heo và cá heo (động vật c",
+   "ten": "Cá voi, cá nục heo và cá heo (động vật có vú thuộc bộ cá voi Cetacea)",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:4",
+   "chuGiai": "(2) Cá voi, cá nục heo và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0106:ct:4#hải cẩu, sư tử biển và hải mã (con moóc)",
+   "ten": "hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:4",
+   "chuGiai": "(2) Cá voi, cá nục heo và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0106:ct:4#lợn biển và cá nược (động vật có vú thuộ",
+   "ten": "lợn biển và cá nược (động vật có vú thuộc bộ Sirenia)",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:4",
+   "chuGiai": "(2) Cá voi, cá nục heo và cá heo (động vật có vú thuộc bộ cá voi Cetacea); lợn biển và cá nược (động vật có vú thuộc bộ Sirenia); hải cẩu, sư tử biển và hải mã (con moóc) (động vật có vú thuộc phân bộ Pinnipedia)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0106:ct:5#loại khác (ví dụ",
+   "ten": "Loại khác (ví dụ",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:5",
+   "chuGiai": "(3) Loại khác (ví dụ: tuần lộc, mèo, chó, sư tử, hổ, gấu, voi, lạc đà (bao gồm lạc đà một bướu), ngựa vằn, thỏ, thỏ rừng, hươu nai, linh dương (trừ những động vật thuộc phân họ Bovinae), sơn dương, cáo, chồn vizon (mink) và những loại thú nuôi lấy lông khác)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0106:ct:8#chim săn mồi",
+   "ten": "Chim săn mồi",
+   "nhom": "0106",
+   "nguon": "nhom:0106:ct:8",
+   "chuGiai": "(1) Chim săn mồi."
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "goi": "g-022",
+ "thuVien": "thu-vien/21-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2101:ct:2#các chiết xuất, tinh chất và chất cô đặc",
+   "ten": "Các chiết xuất, tinh chất và chất cô đặc của cà phê",
+   "nhom": "2101",
+   "nguon": "nhom:2101:ct:2",
+   "chuGiai": "(1) Các chiết xuất, tinh chất và chất cô đặc của cà phê. Các chất này có thể được chế biến trực tiếp từ cà phê nguyên chất (đã hoặc chưa tách caffeine) hoặc từ một hỗn hợp với tỉ lệ bất kỳ giữa cà phê nguyên chất và các sản phẩm thay thế cà phê. Các sản phẩm này có thể có dạng lỏng hoặc dạng bột, thường rất cô đặc. Nhóm này bao gồm cả các sản phẩm cà phê tan thu được từ cà phê pha hãm và khử nước hoặc pha hãm và sau đó được làm đông khô bằng chân không."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2101:ct:3#các chiết xuất, tinh chất và chất cô đặc",
+   "ten": "Các chiết xuất, tinh chất và chất cô đặc của chè, hoặc chè paragoay",
+   "nhom": "2101",
+   "nguon": "nhom:2101:ct:3",
+   "chuGiai": "(2) Các chiết xuất, tinh chất và chất cô đặc của chè, hoặc chè paragoay. Các sản phẩm này cũng qua các công đoạn chế biến tương tự như các sản phẩm của phần (1) trên đây."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2101:ct:5#các chế phẩm có thành phần cơ bản là cà ",
+   "ten": "Các chế phẩm có thành phần cơ bản là cà phê, chè hoặc chè paragoay",
+   "nhom": "2101",
+   "nguon": "nhom:2101:ct:5",
+   "chuGiai": "(4) Các chế phẩm có thành phần cơ bản là cà phê, chè hoặc chè paragoay. Các chế phẩm này có thể kể đến:"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2102:ct:5#men bia",
+   "ten": "Men bia",
+   "nhom": "2102",
+   "nguon": "nhom:2102:ct:5",
+   "chuGiai": "(1) Men bia. Men bia được hình thành trong các thùng ủ men bia. Men bia có màu nâu vàng nhạt và thường có vị đắng của hoa bia (houblon) và có mùi của bia ở dạng rắn hoặc nhão."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2102:ct:8#men cấy",
+   "ten": "Men cấy",
+   "nhom": "2102",
+   "nguon": "nhom:2102:ct:8",
+   "chuGiai": "(4) Men cấy: nấm men thuần khiết nuôi cấy trong phòng thí nghiệm. Nấm có thể dạng huyền phù (lơ lửng) trong nước được chưng cất hoặc trong gelatin hoặc trong thạch rau câu (agar-agar). Nấm men thường được bán với định lượng nhất định đóng gói trong bao bì kín để bảo vệ nấm khỏi bị nhiễm bệnh."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2104:ct:3#các chế phẩm để làm súp hoặc nước xuýt c",
+   "ten": "Các chế phẩm để làm súp hoặc nước xuýt chỉ cần thêm nước, sữa",
+   "nhom": "2104",
+   "nguon": "nhom:2104:ct:3",
+   "chuGiai": "(1) Các chế phẩm để làm súp hoặc nước xuýt chỉ cần thêm nước, sữa, ..."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2104:ct:4#súp và nước xuýt chế biến ăn sẵn sau khi",
+   "ten": "Súp và nước xuýt chế biến ăn sẵn sau khi hâm nóng",
+   "nhom": "2104",
+   "nguon": "nhom:2104:ct:4",
+   "chuGiai": "(2) Súp và nước xuýt chế biến ăn sẵn sau khi hâm nóng."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2106:ct:11#mật ong tự nhiên được làm giầu bằng sữa ",
+   "ten": "Mật ong tự nhiên được làm giầu bằng sữa ong chúa",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:11",
+   "chuGiai": "(5) Mật ong tự nhiên được làm giầu bằng sữa ong chúa."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2106:ct:12#bột đậu tương và một số chất protein khá",
+   "ten": "bột đậu tương và một số chất protein khác, đã được tạo kết cấu",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:12",
+   "chuGiai": "(6) Các chất thuỷ phân từ protein chủ yếu là hỗn hợp giữa amino axit và chloride natri, được sử dụng trong các chế phẩm thực phẩm (ví dụ, để làm hương liệu); protein cô đặc thu được từ bột đậu tương đã được khử chất béo bằng cách loại bỏ bớt một số thành phần của bột, được dùng làm giầu protein cho các chế phẩm thực phẩm; bột đậu tương và một số chất protein khác, đã được tạo kết cấu. Tuy nhiên, nhóm này không bao gồm bột đậu tương đã được khử chất béo nhưng không được tạo kết cấu, thích hợp hay không thích hợp làm thức ăn cho người (nhóm 23.04) và protein biệt lập (nhóm 35.04)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2106:ct:15#các loại viên nén ăn được với thành phần",
+   "ten": "Các loại viên nén ăn được với thành phần cơ bản là hương liệu tự nhiên hay nhân tạo (ví dụ",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:15",
+   "chuGiai": "(8) Các loại viên nén ăn được với thành phần cơ bản là hương liệu tự nhiên hay nhân tạo (ví dụ: vanillin)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2106:ct:17#các chế phẩm (ví dụ",
+   "ten": "Các chế phẩm (ví dụ",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:17",
+   "chuGiai": "(10) Các chế phẩm (ví dụ: dạng viên nén) gồm có saccharrin và một loại thực phẩm như lactoza, được sử dụng để làm ngọt."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2106:ct:18#men tự phân và chiết xuất men khác, nhữn",
+   "ten": "Men tự phân và chiết xuất men khác, những sản phẩm thu được từ quá trình thủy phân men",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:18",
+   "chuGiai": "(11) Men tự phân và chiết xuất men khác, những sản phẩm thu được từ quá trình thủy phân men. Các sản phẩm này không thể làm nảy sinh quá trình lên men được và chúng có chứa một hàm lượng lớn protein. Chúng chủ yếu được sử dụng trong công nghiệp thực phẩm (ví dụ: để chế biến một số gia vị)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2106:ct:19#các chế phẩm để chế biến nước chanh hoặc",
+   "ten": "Các chế phẩm để chế biến nước chanh hoặc đồ uống khác, gồm có, ví dụ",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:19",
+   "chuGiai": "(12) Các chế phẩm để chế biến nước chanh hoặc đồ uống khác, gồm có, ví dụ:"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2106:ct:25#các hỗn hợp chiết xuất từ sâm với một số",
+   "ten": "Các hỗn hợp chiết xuất từ sâm với một số chất khác (thí dụ",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:25",
+   "chuGiai": "(13) Các hỗn hợp chiết xuất từ sâm với một số chất khác (thí dụ: lactoza hoặc glucoza) được dùng để chế biến \"trà\" sâm hay đồ uống có sâm."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2106:ct:31#các chế phẩm có tên gọi là",
+   "ten": "Các chế phẩm có tên gọi là",
+   "nhom": "2106",
+   "nguon": "nhom:2106:ct:31",
+   "chuGiai": "(16) Các chế phẩm có tên gọi là: thực phẩm bảo vệ sức khỏe (food supplements hoặc dietary supplements), bao gồm, hoặc, một hoặc nhiều vitamin, khoáng chất, axit amin, chất cô đặc, chất chiết xuất, chất phân lập hoặc các chất tương tự có trong thực phẩm hoặc loại tổng hợp của các chất đó, được đóng gói như thực phẩm bổ sung cho chế độ ăn uống bình thường. Nhóm này bao gồm các sản phẩm như vậy có hoặc không chứa chất làm ngọt, chất màu, hương liệu, chất tạo mùi, chất mang, chất độn, chất ổn định hoặc các chất hỗ trợ kỹ thuật khác. Những sản phẩm như vậy thường được đóng gói trong bao bì có chỉ dẫn cho thấy chúng giữ sức khỏe nói chung, cải thiện thành tích thể thao, ngăn ngừa sự thiếu hụt dinh dưỡng hoặc điều chỉnh các mức dinh dưỡng dưới chuẩn."
+  }
+ ]
+}

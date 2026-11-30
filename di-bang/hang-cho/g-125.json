@@ -1,0 +1,158 @@
+{
+ "goi": "g-125",
+ "thuVien": "thu-vien/64-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:6401:ct:10#đúc phun",
+   "ten": "Đúc phun",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:10",
+   "chuGiai": "(2) Đúc phun"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:6401:ct:12#đúc dập",
+   "ten": "Đúc dập",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:12",
+   "chuGiai": "(3) Đúc dập"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:6401:ct:14#đúc quay",
+   "ten": "Đúc quay",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:14",
+   "chuGiai": "(4) Đúc quay"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:6401:ct:16#\"đúc nhúng\"",
+   "ten": "\"Đúc nhúng\"",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:16",
+   "chuGiai": "(5) \"Đúc nhúng\""
+  },
+  {
+   "stt": 5,
+   "id": "nhom:6401:ct:18#lắp ráp bằng phương pháp lưu hóa",
+   "ten": "Lắp ráp bằng phương pháp lưu hóa",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:18",
+   "chuGiai": "(6) Lắp ráp bằng phương pháp lưu hóa"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:6401:ct:20#dán và lưu hóa",
+   "ten": "Dán và lưu hóa",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:20",
+   "chuGiai": "(7) Dán và lưu hóa"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:6401:ct:22#hàn điện cao tần",
+   "ten": "Hàn điện cao tần",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:22",
+   "chuGiai": "(8) Hàn điện cao tần"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:6401:ct:24#dán bằng chất gắn",
+   "ten": "Dán bằng chất gắn",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:24",
+   "chuGiai": "(9) Dán bằng chất gắn"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:6401:ct:5#đúc bằng lực ép",
+   "ten": "Đúc bằng lực ép",
+   "nhom": "6401",
+   "nguon": "nhom:6401:ct:5",
+   "chuGiai": "(1) Đúc bằng lực ép"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:6403:ct:2#cao su (theo định nghĩa của chú giải 1 c",
+   "ten": "Cao su (theo định nghĩa của Chú giải 1 của Chương 40)",
+   "nhom": "6403",
+   "nguon": "nhom:6403:ct:2",
+   "chuGiai": "(1) Cao su (theo định nghĩa của Chú giải 1 của Chương 40)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:6403:ct:3#plastic",
+   "ten": "Plastic",
+   "nhom": "6403",
+   "nguon": "nhom:6403:ct:3",
+   "chuGiai": "(2) Plastic."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:6403:ct:5#da thuộc (xem chú giải 3(b) của chương n",
+   "ten": "Da thuộc (xem Chú giải 3(b) của Chương này)",
+   "nhom": "6403",
+   "nguon": "nhom:6403:ct:5",
+   "chuGiai": "(4) Da thuộc (xem Chú giải 3(b) của Chương này)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:6406:ct:10#các loại gót được làm bằng gỗ, cao su",
+   "ten": "Các loại gót được làm bằng gỗ, cao su",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:10",
+   "chuGiai": "(5) Các loại gót được làm bằng gỗ, cao su,.v.v, kể cả loại được gắn keo, đóng đinh và bắt vít ốc; các bộ phận của gót (ví dụ, miếng đệm trên của gót giày)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:6406:ct:11#khuy cài, đinh đóng đế giày",
+   "ten": "Khuy cài, đinh đóng đế giày",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:11",
+   "chuGiai": "(6) Khuy cài, đinh đóng đế giày.v.v. dùng cho giày, dép thể thao"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:6406:ct:12#các chi tiết lắp ráp của các bộ phận (ví",
+   "ten": "Các chi tiết lắp ráp của các bộ phận (ví dụ như",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:12",
+   "chuGiai": "(7) Các chi tiết lắp ráp của các bộ phận (ví dụ như: mũ giày, đã gắn hoặc chưa gắn vào đế trong) không những chưa tạo thành mà còn chưa có mang những đặc trưng cơ bản của giày, dép như đã được mô tả trong các nhóm từ 64.01 đến 64.05."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:6406:ct:6#các bộ phận của mũ (ví dụ như",
+   "ten": "Các bộ phận của mũ (ví dụ như",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:6",
+   "chuGiai": "(1) Các bộ phận của mũ (ví dụ như: thân giày trước, mũi giày (toecaps), quai hậu/thân giày sau, ống giày, lớp vải lót và quai guốc), kể cả những miếng da thuộc dùng để làm giày, dép đã được cắt gần giống với hình dạng của mũ giày."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:6406:ct:7#miếng lót bằng vật liệu cứng",
+   "ten": "Miếng lót bằng vật liệu cứng",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:7",
+   "chuGiai": "(2) Miếng lót bằng vật liệu cứng. Những miếng lót này được chèn vào giữa thân giày sau và lớp vải lót, hoặc giữa mũi (toecap) và lớp vải lót, để làm tăng độ cứng và độ rắn các bộ phận này của giày dép."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:6406:ct:8#cũng như đế lót trong gắn lên bề mặt của",
+   "ten": "cũng như đế lót trong gắn lên bề mặt của đế trong",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:8",
+   "chuGiai": "(3) Đế trong, đế giữa và đế ngoài, kể cả đế ở dạng 1/2 đế hoặc đế patin; cũng như đế lót trong gắn lên bề mặt của đế trong."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:6406:ct:8#đế trong, đế giữa và đế ngoài, kể cả đế ",
+   "ten": "Đế trong, đế giữa và đế ngoài, kể cả đế ở dạng 1/2 đế hoặc đế patin",
+   "nhom": "6406",
+   "nguon": "nhom:6406:ct:8",
+   "chuGiai": "(3) Đế trong, đế giữa và đế ngoài, kể cả đế ở dạng 1/2 đế hoặc đế patin; cũng như đế lót trong gắn lên bề mặt của đế trong."
+  }
+ ]
+}

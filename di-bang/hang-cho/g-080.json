@@ -1,0 +1,206 @@
+{
+ "goi": "g-080",
+ "thuVien": "thu-vien/29-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2939:ct:32#norephedrine",
+   "ten": "Norephedrine",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:32",
+   "chuGiai": "(4) Norephedrine."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2939:ct:33#metylephedrine",
+   "ten": "Metylephedrine",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:33",
+   "chuGiai": "(5) Metylephedrine."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2939:ct:34#methylpseudoephedrine",
+   "ten": "Methylpseudoephedrine",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:34",
+   "chuGiai": "(6) Methylpseudoephedrine."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2939:ct:35#các dẫn xuất của alkaloit của ephedra, v",
+   "ten": "Các dẫn xuất của alkaloit của ephedra, ví dụ",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:35",
+   "chuGiai": "(7) Các dẫn xuất của alkaloit của ephedra, ví dụ: levometamfetamine, metamfetamine (INN), metamfetamine racemate, etafedrine (INN)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2939:ct:40#ergotamine (inn) (12’-hydroxy-2’-methyl-",
+   "ten": "Ergotamine (INN) (12’-hydroxy-2’-methyl-5’α-(phenylmethyl) ergotaman-3’,6’,18- trrione)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:40",
+   "chuGiai": "(2) Ergotamine (INN) (12’-hydroxy-2’-methyl-5’α-(phenylmethyl) ergotaman-3’,6’,18- trrione). Được sử dụng như thuốc co mạch và như tiền chất trong sản xuất lysergide (INN) (xem danh mục các tiền chất tại phần cuối Chương 29). Các dẫn xuất chủ yếu của nó bao gồm ergotamine succinate và ergotamine tartrate."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2939:ct:41#axit lysergic (9,10-didehydro-6-methyler",
+   "ten": "Axit lysergic (9,10-didehydro-6-methylergoline-8-carboxylic axit)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:41",
+   "chuGiai": "(3) Axit lysergic (9,10-didehydro-6-methylergoline-8-carboxylic axit). Được điều chế từ thủy phân kiềm alkaloit cựa lúa mạch. Cũng được sản xuất từ Claviceps paspali. Các tinh thể ở dạng tấm lục giác hoặc lớp vảy . Được sử dụng như psychomimetic và như tiền chất trong sản xuất lysergide (INN) (xem danh mục các tiền chất tại phần cuối chương 29)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2939:ct:46#arecoline, alkaloit có trong hạt cau (ar",
+   "ten": "Arecoline, alkaloit có trong hạt cau (areca-nut)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:46",
+   "chuGiai": "(1) Arecoline, alkaloit có trong hạt cau (areca-nut)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2939:ct:47#aconitine, một trong những chất độc cực ",
+   "ten": "Aconitine, một trong những chất độc cực mạnh",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:47",
+   "chuGiai": "(2) Aconitine, một trong những chất độc cực mạnh; được chiết từ rễ khô của cây ô đầu Aconitus napellus. Dùng trong y học như một thuốc giảm đau, an thần cực mạnh."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2939:ct:47#được chiết từ rễ khô của cây ô đầu aconi",
+   "ten": "được chiết từ rễ khô của cây ô đầu Aconitus napellus",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:47",
+   "chuGiai": "(2) Aconitine, một trong những chất độc cực mạnh; được chiết từ rễ khô của cây ô đầu Aconitus napellus. Dùng trong y học như một thuốc giảm đau, an thần cực mạnh."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2939:ct:48#physostigmine (eserine)",
+   "ten": "Physostigmine (eserine)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:48",
+   "chuGiai": "(3) Physostigmine (eserine). Có trong quả bầu; dạng tinh thể không màu, khi tiếp xúc với không khí chuyển màu vàng hơi đỏ; dùng trong y học."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2939:ct:49#dạng khối không màu khi phơi ra không kh",
+   "ten": "dạng khối không màu khi phơi ra không khí chuyển màu nâu",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:49",
+   "chuGiai": "(4) Pilocarpine là một alkaloit quan trọng có trong cây Pilocarpus jaborandi; dạng khối không màu khi phơi ra không khí chuyển màu nâu. Pilocarpine và các muối của nó dùng trong y học (để trị bệnh toát mồ hôi) và chữa bệnh mắt; cũng dùng để sản xuất chất kich thích tóc mọc nhanh."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2939:ct:49#pilocarpine là một alkaloit quan trọng c",
+   "ten": "Pilocarpine là một alkaloit quan trọng có trong cây Pilocarpus jaborandi",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:49",
+   "chuGiai": "(4) Pilocarpine là một alkaloit quan trọng có trong cây Pilocarpus jaborandi; dạng khối không màu khi phơi ra không khí chuyển màu nâu. Pilocarpine và các muối của nó dùng trong y học (để trị bệnh toát mồ hôi) và chữa bệnh mắt; cũng dùng để sản xuất chất kich thích tóc mọc nhanh."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2939:ct:5#là thuốc ngủ mạnh",
+   "ten": "là thuốc ngủ mạnh",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:5",
+   "chuGiai": "(1) Morphine*, có trong thuốc phiện; tinh thể không màu; là thuốc ngủ mạnh; rất độc."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2939:ct:5#morphine*, có trong thuốc phiện",
+   "ten": "Morphine*, có trong thuốc phiện",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:5",
+   "chuGiai": "(1) Morphine*, có trong thuốc phiện; tinh thể không màu; là thuốc ngủ mạnh; rất độc."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2939:ct:5#rất độc",
+   "ten": "rất độc",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:5",
+   "chuGiai": "(1) Morphine*, có trong thuốc phiện; tinh thể không màu; là thuốc ngủ mạnh; rất độc."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2939:ct:5#tinh thể không màu",
+   "ten": "tinh thể không màu",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:5",
+   "chuGiai": "(1) Morphine*, có trong thuốc phiện; tinh thể không màu; là thuốc ngủ mạnh; rất độc."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2939:ct:50#chất lỏng không màu",
+   "ten": "chất lỏng không màu",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:50",
+   "chuGiai": "(5) Sparteine, là alkaloit trong cây kim tước; chất lỏng không màu. Sparteine sulphate dùng làm chất trợ tim."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2939:ct:50#sparteine, là alkaloit trong cây kim tướ",
+   "ten": "Sparteine, là alkaloit trong cây kim tước",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:50",
+   "chuGiai": "(5) Sparteine, là alkaloit trong cây kim tước; chất lỏng không màu. Sparteine sulphate dùng làm chất trợ tim."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2939:ct:51#atronie, được chiết từ cà độc dược (datu",
+   "ten": "Atronie, được chiết từ cà độc dược (Datura stramonium)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:51",
+   "chuGiai": "(6) Atronie, được chiết từ cà độc dược (Datura stramonium); cũng thu được từ tổng hợp; dạng tinh thể; là chất cực độc mà có thể dẫn đến nổ con ngươi."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2939:ct:51#cũng thu được từ tổng hợp",
+   "ten": "cũng thu được từ tổng hợp",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:51",
+   "chuGiai": "(6) Atronie, được chiết từ cà độc dược (Datura stramonium); cũng thu được từ tổng hợp; dạng tinh thể; là chất cực độc mà có thể dẫn đến nổ con ngươi."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2939:ct:51#dạng tinh thể",
+   "ten": "dạng tinh thể",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:51",
+   "chuGiai": "(6) Atronie, được chiết từ cà độc dược (Datura stramonium); cũng thu được từ tổng hợp; dạng tinh thể; là chất cực độc mà có thể dẫn đến nổ con ngươi."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2939:ct:51#là chất cực độc mà có thể dẫn đến nổ con",
+   "ten": "là chất cực độc mà có thể dẫn đến nổ con ngươi",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:51",
+   "chuGiai": "(6) Atronie, được chiết từ cà độc dược (Datura stramonium); cũng thu được từ tổng hợp; dạng tinh thể; là chất cực độc mà có thể dẫn đến nổ con ngươi."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2939:ct:52#có đặc tính lý hoá giống atropine",
+   "ten": "có đặc tính lý hoá giống atropine",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:52",
+   "chuGiai": "(7) Homatropine, tinh thể không màu; có đặc tính lý hoá giống atropine."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2939:ct:52#homatropine, tinh thể không màu",
+   "ten": "Homatropine, tinh thể không màu",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:52",
+   "chuGiai": "(7) Homatropine, tinh thể không màu; có đặc tính lý hoá giống atropine."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2939:ct:54#dạng syro lỏng không màu hoặc tinh thể k",
+   "ten": "dạng syro lỏng không màu hoặc tinh thể không màu",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:54",
+   "chuGiai": "(9) Scopolamine (hyoscine), có trong nhiều loại cây của họ cà Datura genus; dạng syro lỏng không màu hoặc tinh thể không màu. Các muối của nó (ví dụ, hydrobromua và sulphat) là dạng tinh thể; dùng trong y học."
+  }
+ ]
+}

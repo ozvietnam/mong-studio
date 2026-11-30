@@ -1,0 +1,22 @@
+{
+ "goi": "g-180",
+ "thuVien": "thu-vien/84-9.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8486:ct:7#máy cưa lát mỏng, tạo tấm bán dẫn mỏng t",
+   "ten": "Máy cưa lát mỏng, tạo tấm bán dẫn mỏng từ khối bán dẫn hoặc vật liệu bán dẫn đơn tinh thể",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:7",
+   "chuGiai": "(4) Máy cưa lát mỏng, tạo tấm bán dẫn mỏng từ khối bán dẫn hoặc vật liệu bán dẫn đơn tinh thể."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8486:ct:8#máy nghiền, mài và đánh bóng, chuẩn bị t",
+   "ten": "Máy nghiền, mài và đánh bóng, chuẩn bị tấm bán dẫn mỏng cho quá trình gia công",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:8",
+   "chuGiai": "(5) Máy nghiền, mài và đánh bóng, chuẩn bị tấm bán dẫn mỏng cho quá trình gia công. Quá trình này gia công tấm bán dẫn đạt tới dung sai cho phép về kích cỡ. Đặc biệt quan trọng là độ phẳng của bề mặt."
+  }
+ ]
+}

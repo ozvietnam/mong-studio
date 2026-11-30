@@ -1,0 +1,206 @@
+{
+ "goi": "g-055",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2908:ct:3#o-chlorophenol",
+   "ten": "o-Chlorophenol",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:3",
+   "chuGiai": "(1) o-Chlorophenol. Dạng chất lỏng có mùi mạnh."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2908:ct:4#m-chlorophenol",
+   "ten": "m-Chlorophenol",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:4",
+   "chuGiai": "(2) m-Chlorophenol. Tinh thể không màu."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2908:ct:5#p-chlorophenol",
+   "ten": "p-Chlorophenol",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:5",
+   "chuGiai": "(3) p-Chlorophenol. Khối kết tinh với mùi khó chịu."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2908:ct:7#p-chloro-m-cresol (4-chloro-3-methylphen",
+   "ten": "p-Chloro-m-cresol (4-chloro-3-methylphenol)",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:7",
+   "chuGiai": "(4) p-Chloro-m-cresol (4-chloro-3-methylphenol). Là sản phẩm không mùi, khử trùng mạnh, ít tan trong nước nhưng dễ chuyển dạng nhũ tương với xà phòng."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2908:ct:8#chlorohydroquinone (chloroquinol)",
+   "ten": "Chlorohydroquinone (chloroquinol)",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:8",
+   "chuGiai": "(5) Chlorohydroquinone (chloroquinol)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2909:ct:10#di-isopropyl ete",
+   "ten": "Di-isopropyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:10",
+   "chuGiai": "(3) Di-isopropyl ete."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2909:ct:11#dibutyl ete",
+   "ten": "Dibutyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:11",
+   "chuGiai": "(4) Dibutyl ete."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2909:ct:12#dipentyl ete (diamyl ete)",
+   "ten": "Dipentyl ete (diamyl ete)",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:12",
+   "chuGiai": "(5) Dipentyl ete (diamyl ete)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2909:ct:14#ethyl methyl ete",
+   "ten": "Ethyl methyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:14",
+   "chuGiai": "(1) Ethyl methyl ete."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2909:ct:15#ethyl isopropyl ete",
+   "ten": "Ethyl isopropyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:15",
+   "chuGiai": "(2) Ethyl isopropyl ete."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2909:ct:16#butyl ethyl ete",
+   "ten": "Butyl ethyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:16",
+   "chuGiai": "(3) Butyl ethyl ete."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2909:ct:17#pentyl ethyl ete",
+   "ten": "Pentyl ethyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:17",
+   "chuGiai": "(4) Pentyl ethyl ete."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2909:ct:20#anisole (c6h5och3) (metyl phenyl ete)",
+   "ten": "Anisole (C6H5OCH3) (metyl phenyl ete)",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:20",
+   "chuGiai": "(1) Anisole (C6H5OCH3) (metyl phenyl ete). Là chất lỏng không màu, có mùi dễ chịu; dùng trong tổng hợp hữu cơ (ví dụ, nước hoa tổng hợp) và cũng dùng như một dung môi và thuốc giun (anthelmintic)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2909:ct:21#phenetole (etyl phenyl ete) (c6h5oc2h5)",
+   "ten": "Phenetole (etyl phenyl ete) (C6H5OC2H5)",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:21",
+   "chuGiai": "(2) Phenetole (etyl phenyl ete) (C6H5OC2H5)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2909:ct:22#diphelnyl ete (c6h5oc6h5)",
+   "ten": "Diphelnyl ete (C6H5OC6H5)",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:22",
+   "chuGiai": "(3) Diphelnyl ete (C6H5OC6H5). Dạng kết tinh hình kim không màu, có mùi giống cây phong lữ; dùng trong công nghiệp nước hoa."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2909:ct:23#1,2-diphenoxyethane (ethylene glycol dip",
+   "ten": "1,2-Diphenoxyethane (ethylene glycol diphenyl ete)",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:23",
+   "chuGiai": "(4) 1,2-Diphenoxyethane (ethylene glycol diphenyl ete)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2909:ct:24#anethole, có trong thành phần của dầu hạ",
+   "ten": "Anethole, có trong thành phần của dầu hạt hồi",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:24",
+   "chuGiai": "(5) Anethole, có trong thành phần của dầu hạt hồi. Tinh thể nhỏ ở nhiệt độ dưới 20°C; ở nhiệt độ cao hơn nó là chất lỏng linh động với mùi hắc của dầu hạt hồi."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2909:ct:25#dibenzyl ete",
+   "ten": "Dibenzyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:25",
+   "chuGiai": "(6) Dibenzyl ete."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2909:ct:26#nitrophenetoles, là dẫn xuất nitro hóa c",
+   "ten": "Nitrophenetoles, là dẫn xuất nitro hóa của phenetole",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:26",
+   "chuGiai": "(7) Nitrophenetoles, là dẫn xuất nitro hóa của phenetole. o-Nitrophenetole là dạng dầu màu vàng. p-Nitrophenetole ở dạng kết tinh."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2909:ct:27#nitroanisoles, là dẫn xuất nitro của ani",
+   "ten": "Nitroanisoles, là dẫn xuất nitro của anisole",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:27",
+   "chuGiai": "(8) Nitroanisoles, là dẫn xuất nitro của anisole. o-Nitroanisole là chất lỏng. m- và p-Nitroanisol là tinh thể hình lá. Trinitroanisole là chất nổ mạnh."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2909:ct:29#β-naphthyl methyl và ethyl ete (tinh dầu",
+   "ten": "β-Naphthyl methyl và ethyl ete (tinh dầu neroli nhân tạo)",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:29",
+   "chuGiai": "(10) β-Naphthyl methyl và ethyl ete (tinh dầu neroli nhân tạo). Bột kết tinh không màu có mùi giống mùi tinh dầu hoa cam."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2909:ct:30#methyl ete của m-cresol và butyl-m-creso",
+   "ten": "Methyl ete của m-cresol và butyl-m-cresols",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:30",
+   "chuGiai": "(11) Methyl ete của m-cresol và butyl-m-cresols."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2909:ct:31#phenyl tolyl ete",
+   "ten": "Phenyl tolyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:31",
+   "chuGiai": "(12) Phenyl tolyl ete."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2909:ct:32#ditolyl ete",
+   "ten": "Ditolyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:32",
+   "chuGiai": "(13) Ditolyl ete."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2909:ct:33#benzyl ethyl ete",
+   "ten": "Benzyl ethyl ete",
+   "nhom": "2909",
+   "nguon": "nhom:2909:ct:33",
+   "chuGiai": "(14) Benzyl ethyl ete."
+  }
+ ]
+}

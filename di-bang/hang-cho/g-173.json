@@ -1,0 +1,206 @@
+{
+ "goi": "g-173",
+ "thuVien": "thu-vien/84-8.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8472:ct:10#máy phân loại hoặc đếm tiền xu kim loại ",
+   "ten": "Máy phân loại hoặc đếm tiền xu kim loại (kể cả máy đếm và rút tiền giấy)",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:10",
+   "chuGiai": "(4) Máy phân loại hoặc đếm tiền xu kim loại (kể cả máy đếm và rút tiền giấy). Nhóm này bao gồm những máy như vậy có hoặc không gắn một thiết bị để gói tiền kim loại hoặc tiền giấy, hoặc trong một số trường hợp có hoặc không gắn thiết bị để in số lượng trên giấy gói."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8472:ct:14#máy gọt bút chì kể cả máy hoạt động bằng",
+   "ten": "Máy gọt bút chì kể cả máy hoạt động bằng tay",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:14",
+   "chuGiai": "(7) Máy gọt bút chì kể cả máy hoạt động bằng tay."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8472:ct:18#máy dùng để đục lỗ những băng giấy để ch",
+   "ten": "Máy dùng để đục lỗ những băng giấy để chúng có thể được dùng trong những máy chữ tự động",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:18",
+   "chuGiai": "(9) Máy dùng để đục lỗ những băng giấy để chúng có thể được dùng trong những máy chữ tự động."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8472:ct:26#máy mở thư và máy đóng thư hoặc đóng dấu",
+   "ten": "Máy mở thư và máy đóng thư hoặc đóng dấu thư",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:26",
+   "chuGiai": "(13) Máy mở thư và máy đóng thư hoặc đóng dấu thư."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8472:ct:27#máy đóng dấu hủy tem",
+   "ten": "Máy đóng dấu hủy tem",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:27",
+   "chuGiai": "(14) Máy đóng dấu hủy tem."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8472:ct:29#máy để phát giấy gói hoặc giấy tráng keo",
+   "ten": "Máy để phát giấy gói hoặc giấy tráng keo",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:29",
+   "chuGiai": "(16) Máy để phát giấy gói hoặc giấy tráng keo."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8472:ct:30#máy dùng để làm ướt giấy hoặc tem tráng ",
+   "ten": "Máy dùng để làm ướt giấy hoặc tem tráng keo (kể cả loại lăn tròn đơn giản )",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:30",
+   "chuGiai": "(17) Máy dùng để làm ướt giấy hoặc tem tráng keo (kể cả loại lăn tròn đơn giản )."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8472:ct:31#máy xé vụn giấy loại dùng trong văn phòn",
+   "ten": "Máy xé vụn giấy loại dùng trong văn phòng để hủy tài liệu mật",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:31",
+   "chuGiai": "(18) Máy xé vụn giấy loại dùng trong văn phòng để hủy tài liệu mật."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8472:ct:32#loại máy này thường là loại máy nhỏ được",
+   "ten": "loại máy này thường là loại máy nhỏ được thiết kế đặc biệt dùng cho viết séc",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:32",
+   "chuGiai": "(19) Máy viết séc; loại máy này thường là loại máy nhỏ được thiết kế đặc biệt dùng cho viết séc. Ngoài chức năng đánh máy từng chữ một, những máy này có thể đánh máy đồng thời cả từ hoặc cụm từ (ví dụ khi chèn tổng số tiền bằng chữ). Những máy này thường dùng mực không thể tẩy xóa được và đậm nét, và đôi khi là những lỗ nhỏ hoặc nổi."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8472:ct:32#máy viết séc",
+   "ten": "Máy viết séc",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:32",
+   "chuGiai": "(19) Máy viết séc; loại máy này thường là loại máy nhỏ được thiết kế đặc biệt dùng cho viết séc. Ngoài chức năng đánh máy từng chữ một, những máy này có thể đánh máy đồng thời cả từ hoặc cụm từ (ví dụ khi chèn tổng số tiền bằng chữ). Những máy này thường dùng mực không thể tẩy xóa được và đậm nét, và đôi khi là những lỗ nhỏ hoặc nổi."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8472:ct:33#máy ký séc",
+   "ten": "Máy ký séc",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:33",
+   "chuGiai": "(20) Máy ký séc: những máy này tự động viết chữ ký trên séc với mẫu không thể xóa được, và cũng thường chụp lại những nền chi tiết khó sao chụp."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8472:ct:36#máy chữ (trừ các loại máy in thuộc nhóm ",
+   "ten": "Máy chữ (trừ các loại máy in thuộc nhóm 84",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:36",
+   "chuGiai": "(23) Máy chữ (trừ các loại máy in thuộc nhóm 84.43). Nhìn chung, đặc trưng của chúng là có một bàn phím để ấn bằng tay, khi ấn các phím xuống thì các ký tự tương ứng được in trực tiếp lên giấy. Trong một số trường hợp, chúng hoạt động bằng một dãy các tay đòn và búa, ký tự được khắc nổi lên trên các bề mặt của những chiếc búa; trong các trường hợp khác, các ký tự được khắc nổi lên trên một quả cầu, một trục, một bánh xe hoa cúc hoặc trên các chi tiết hình trụ (shuttles) để sau đó in ra các ký tự theo yêu cầu lên giấy. Văn bản được tạo ra từng chữ cái một, mặc dù trong trường hợp đặc biệt, có thể sử dụng kết hợp nhiều chữ cái (ví dụ: các mẫu, các từ hoặc các chữ viết tắt)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8472:ct:47#máy xử lý văn bản",
+   "ten": "Máy xử lý văn bản",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:47",
+   "chuGiai": "(24) Máy xử lý văn bản. Những máy này ngoài bàn phím còn bao gồm một hoặc nhiều bộ nhớ dung lượng lớn (ví dụ: đĩa, đĩa mini, hoặc băng cassette), đơn vị hiển thị hình ảnh và máy in. Các thành phần có thể nằm trong cùng một khối hoặc trong các khối riêng biệt được kết nối bằng cáp. Máy xử lý văn bản có thể được trang bị các giao diện cho phép, ví dụ, chuyển tiếp đến các máy xử lý văn bản khác, đến thiết bị cài đặt kiểu chữ, đến máy xử lý dữ liệu tự động hoặc đến các hệ thống viễn thông. Khả năng sửa hoặc soạn thảo văn bản của chúng tốt hơn so với máy đánh chữ tự động. Khả năng xử lý các phép tính số học không so sánh được với máy xử lý dữ liệu tự động (như định nghĩa tại Chú giải 6 của Chương này) và do đó không bị mất đi đặc trưng của máy xử lý văn bản. Máy xử lý văn bản khác với máy xử lý"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8472:ct:8#máy in địa chỉ",
+   "ten": "Máy in địa chỉ",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:8",
+   "chuGiai": "(2) Máy in địa chỉ. Những máy này in nhanh các địa chỉ trên hóa đơn, thư phong bì v.v... Những máy này thường hoạt động bằng một loại thẻ nhỏ hoặc giấy nến kim loại hoặc những tấm kim loại in nổi. Nhóm này cũng bao gồm những máy đặc biệt được dùng để cắt những giấy nến hoặc dập nổi những tấm kim loại, và những máy để chọn một số địa chỉ hoặc giấy nến."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8472:ct:9#máy phát hành vé (trừ những máy kết hợp ",
+   "ten": "Máy phát hành vé (trừ những máy kết hợp một thiết bị tính toán (nhóm 84",
+   "nhom": "8472",
+   "nguon": "nhom:8472:ct:9",
+   "chuGiai": "(3) Máy phát hành vé (trừ những máy kết hợp một thiết bị tính toán (nhóm 84.70) và máy hoạt động khi bỏ tiền xu vào (nhóm 84.76)). Nhóm bao gồm những máy xách tay nhỏ để bấm lỗ trên vé tàu, hoặc phát hành và in vé từ cuộn giấy (ví dụ, được dùng bởi người soát vé ô tô buýt hoặc xe điện); nhóm này cũng bao gồm những máy để dập ngày trên vé."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8473:ct:10#bộ phận tính toán kết hợp máy chữ, máy k",
+   "ten": "Bộ phận tính toán kết hợp máy chữ, máy kế toán, máy tính, v",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:10",
+   "chuGiai": "(7) Bộ phận tính toán kết hợp máy chữ, máy kế toán, máy tính, v.v.."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8473:ct:11#đĩa mềm dùng để làm sạch ổ đĩa trong máy",
+   "ten": "Đĩa mềm dùng để làm sạch ổ đĩa trong máy xử lý dữ liệu tự động, v",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:11",
+   "chuGiai": "(8) Đĩa mềm dùng để làm sạch ổ đĩa trong máy xử lý dữ liệu tự động, v.v.."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8473:ct:4#thiết bị cấp giấy để cung cấp liên tục g",
+   "ten": "Thiết bị cấp giấy để cung cấp liên tục giấy cho máy chữ, máy kế toán, v",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:4",
+   "chuGiai": "(1) Thiết bị cấp giấy để cung cấp liên tục giấy cho máy chữ, máy kế toán, v.v.."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8473:ct:5#thiết bị giãn cách tự động dùng cho máy ",
+   "ten": "Thiết bị giãn cách tự động dùng cho máy chữ, máy kế toán, v",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:5",
+   "chuGiai": "(2) Thiết bị giãn cách tự động dùng cho máy chữ, máy kế toán, v.v.."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8473:ct:6#thiết bị lập danh sách để đi kèm với máy",
+   "ten": "Thiết bị lập danh sách để đi kèm với máy in địa chỉ",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:6",
+   "chuGiai": "(3) Thiết bị lập danh sách để đi kèm với máy in địa chỉ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8473:ct:7#thiết bị in phụ trợ dùng cho máy lập bản",
+   "ten": "Thiết bị in phụ trợ dùng cho máy lập bảng",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:7",
+   "chuGiai": "(4) Thiết bị in phụ trợ dùng cho máy lập bảng."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8473:ct:8#giá đỡ bản sao để gắn với máy chữ",
+   "ten": "Giá đỡ bản sao để gắn với máy chữ",
+   "nhom": "8473",
+   "nguon": "nhom:8473:ct:8",
+   "chuGiai": "(5) Giá đỡ bản sao để gắn với máy chữ."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8474:ct:10#máy phân loại dạng con lăn",
+   "ten": "Máy phân loại dạng con lăn",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:10",
+   "chuGiai": "(1) Máy phân loại dạng con lăn. Những máy này bao gồm một số con lăn song song quay tròn theo cùng một hướng tiếp xúc ở khoảng cách ít hoặc nhiều với nhau. Mỗi một con lăn có một số rãnh nhỏ vì thế, với một con lăn kế cận, nó tạo ra một khe mà qua khe này nguyên liệu đi qua con lăn có thể rơi nếu như chúng đủ nhỏ để lọt qua. Những khe này tăng về cỡ dọc theo chiều dài của máy, vì vậy những nguyên liệu rơi qua khe và được tập hợp lại vào một bộ phận chứa bên dưới theo kích cỡ của hạt."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8474:ct:11#máy sàng lọc dùng lưới thép hoặc tấm đục",
+   "ten": "Máy sàng lọc dùng lưới thép hoặc tấm đục lỗ",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:11",
+   "chuGiai": "(2) Máy sàng lọc dùng lưới thép hoặc tấm đục lỗ. Vật liệu đi qua một cái sàng nghiêng dốc mà mắt lưới hoặc lỗ đục có kích cỡ tăng dần về phía đầu thấp hơn. Những loại máy này gồm hai loại: loại thứ nhất, lưới hoặc tấm đục lỗ được đặt trong một trống nghiêng quay tròn, thường là hình trụ hoặc hình lục giác (sàng quay); loại thứ hai, sàng lưới hoặc tấm đục lỗ nghiêng phẳng được rung hoặc dao động bởi máy."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8474:ct:12#máy phân loại kiểu cào",
+   "ten": "Máy phân loại kiểu cào",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:12",
+   "chuGiai": "(3) Máy phân loại kiểu cào. Vật liệu được phân loại bằng dãy cào mà răng của chúng cách xa nhau với những khoảng cách thích hợp."
+  }
+ ]
+}

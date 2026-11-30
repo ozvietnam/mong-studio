@@ -1,0 +1,134 @@
+{
+ "goi": "g-146",
+ "thuVien": "thu-vien/82-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8208:ct:6#để chế biến gỗ",
+   "ten": "Để chế biến gỗ",
+   "nhom": "8208",
+   "nguon": "nhom:8208:ct:6",
+   "chuGiai": "(2) Để chế biến gỗ:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8210:ct:4#nặng 10 kg trở xuống",
+   "ten": "Nặng 10 kg trở xuống",
+   "nhom": "8210",
+   "nguon": "nhom:8210:ct:4",
+   "chuGiai": "(1) Nặng 10 kg trở xuống."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8210:ct:5#có các đặc tính cơ khí như đã mô tả",
+   "ten": "Có các đặc tính cơ khí như đã mô tả",
+   "nhom": "8210",
+   "nguon": "nhom:8210:ct:5",
+   "chuGiai": "(2) Có các đặc tính cơ khí như đã mô tả."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8211:ct:6#các loại dao gấp, có cán bằng kim loại c",
+   "ten": "Các loại dao gấp, có cán bằng kim loại cơ bản, gỗ, sừng, nhựa",
+   "nhom": "8211",
+   "nguon": "nhom:8211:ct:6",
+   "chuGiai": "(3) Các loại dao gấp, có cán bằng kim loại cơ bản, gỗ, sừng, nhựa... nhóm này bao gồm:"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8211:ct:8#dao có nhiều lưỡi có thể thay thế được, ",
+   "ten": "Dao có nhiều lưỡi có thể thay thế được, loại dao này có cán hoặc không",
+   "nhom": "8211",
+   "nguon": "nhom:8211:ct:8",
+   "chuGiai": "(4) Dao có nhiều lưỡi có thể thay thế được, loại dao này có cán hoặc không."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8212:ct:4#dao cạo râu nhựa đã lắp kèm các lưỡi dao",
+   "ten": "Dao cạo râu nhựa đã lắp kèm các lưỡi dao",
+   "nhom": "8212",
+   "nguon": "nhom:8212:ct:4",
+   "chuGiai": "(3) Dao cạo râu nhựa đã lắp kèm các lưỡi dao."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8213:ct:5#kéo sử dụng trong nghề nghiệp",
+   "ten": "Kéo sử dụng trong nghề nghiệp",
+   "nhom": "8213",
+   "nguon": "nhom:8213:ct:5",
+   "chuGiai": "(2) Kéo sử dụng trong nghề nghiệp. Ví dụ: Kéo thợ may, (Kể cả loại kéo bấm lỗ), kéo thợ cắt tóc (Kể cả kéo tỉa thưa mỏng), kéo dùng cho người bán vải, thợ da, người làm găng tay và người làm mũ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8213:ct:6#kéo cắt móng tay, kể cả những loại có mặ",
+   "ten": "Kéo cắt móng tay, kể cả những loại có mặt lưỡi cắt tạo thành cái giũa móng",
+   "nhom": "8213",
+   "nguon": "nhom:8213:ct:6",
+   "chuGiai": "(3) Kéo cắt móng tay, kể cả những loại có mặt lưỡi cắt tạo thành cái giũa móng."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8213:ct:7#kéo gấp nhỏ",
+   "ten": "Kéo gấp nhỏ",
+   "nhom": "8213",
+   "nguon": "nhom:8213:ct:7",
+   "chuGiai": "(4) Kéo gấp nhỏ. Ví dụ kéo cỡ nhỏ bỏ túi và kéo thêu, kéo cắt hoa cắt nho, kéo cắt xì gà."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8214:ct:4#tông đơ cắt tóc cầm tay, không dùng điện",
+   "ten": "Tông đơ cắt tóc cầm tay, không dùng điện",
+   "nhom": "8214",
+   "nguon": "nhom:8214:ct:4",
+   "chuGiai": "(3) Tông đơ cắt tóc cầm tay, không dùng điện."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8214:ct:7#dao mổ hoặc làm bếp, dao bầu và dao băm",
+   "ten": "Dao mổ hoặc làm bếp, dao bầu và dao băm",
+   "nhom": "8214",
+   "nguon": "nhom:8214:ct:7",
+   "chuGiai": "(4) Dao mổ hoặc làm bếp, dao bầu và dao băm. Những loại này không có hình dạng thông thường của một con dao, và được thiết kế để sử dụng bằng một hoặc hai tay."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8215:ct:2#các loại thìa kể cả thìa xúc muối hoặc t",
+   "ten": "Các loại thìa kể cả thìa xúc muối hoặc tuông mù tạt",
+   "nhom": "8215",
+   "nguon": "nhom:8215:ct:2",
+   "chuGiai": "(1) Các loại thìa kể cả thìa xúc muối hoặc tuông mù tạt."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8215:ct:4#muôi (để múc) và thìa hớt kem (đối với r",
+   "ten": "Muôi (để múc) và thìa hớt kem (đối với rau, đồ rán",
+   "nhom": "8215",
+   "nguon": "nhom:8215:ct:4",
+   "chuGiai": "(3) Muôi (để múc) và thìa hớt kem (đối với rau, đồ rán...)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8215:ct:5#dao cắt lát mỏng đối với cá, bánh, dâu t",
+   "ten": "Dao cắt lát mỏng đối với cá, bánh, dâu tây, măng tây",
+   "nhom": "8215",
+   "nguon": "nhom:8215:ct:5",
+   "chuGiai": "(4) Dao cắt lát mỏng đối với cá, bánh, dâu tây, măng tây."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8215:ct:6#các loại dao ăn cá và dao phết bo không ",
+   "ten": "Các loại dao ăn cá và dao phết bo không cắt",
+   "nhom": "8215",
+   "nguon": "nhom:8215:ct:6",
+   "chuGiai": "(5) Các loại dao ăn cá và dao phết bo không cắt."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8215:ct:8#các bộ đồ ăn khác như kẹp gắp thịt gà, v",
+   "ten": "Các bộ đồ ăn khác như kẹp gắp thịt gà, vịt và kẹp tôm hùm",
+   "nhom": "8215",
+   "nguon": "nhom:8215:ct:8",
+   "chuGiai": "(7) Các bộ đồ ăn khác như kẹp gắp thịt gà, vịt và kẹp tôm hùm."
+  }
+ ]
+}

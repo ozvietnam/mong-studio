@@ -1,0 +1,206 @@
+{
+ "goi": "g-200",
+ "thuVien": "thu-vien/90-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9001:ct:16#kính đeo mắt y học",
+   "ten": "Kính đeo mắt y học",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:16",
+   "chuGiai": "(3) Kính đeo mắt y học. Các loại kính này có thể là mặt không cầu, mặt cầu, mặt cầu-hình trụ, có một tiêu điểm, hai tiêu điểm hoặc nhiều tiêu điểm. Cũng bao gồm ở đây các kính áp tròng."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9001:ct:17#gương được tạo thành bởi nhiều bộ phận q",
+   "ten": "Gương được tạo thành bởi nhiều bộ phận quang học",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:17",
+   "chuGiai": "(4) Gương được tạo thành bởi nhiều bộ phận quang học. Chúng được sử dụng trong chế tạo kính viễn vọng, các thiết bị chiếu, kính hiển vi, các dụng cụ y tế, nha khoa, hoặc phẫu thuật, và đôi khi cả gương hậu cho xe cộ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9001:ct:18#các bộ lọc màu (ví dụ, cho máy ảnh)",
+   "ten": "Các bộ lọc màu (ví dụ, cho máy ảnh)",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:18",
+   "chuGiai": "(5) Các bộ lọc màu (ví dụ, cho máy ảnh)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9001:ct:19#các thành phần phân cực (dùng cho kính h",
+   "ten": "Các thành phần phân cực (dùng cho kính hiển vi hoặc các dụng cụ khoa học khác",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:19",
+   "chuGiai": "(6) Các thành phần phân cực (dùng cho kính hiển vi hoặc các dụng cụ khoa học khác; kính râm; kính dùng để xem phim điện ảnh không gian 3 chiều, v.v...)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9001:ct:19#kính dùng để xem phim điện ảnh không gia",
+   "ten": "kính dùng để xem phim điện ảnh không gian 3 chiều, v",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:19",
+   "chuGiai": "(6) Các thành phần phân cực (dùng cho kính hiển vi hoặc các dụng cụ khoa học khác; kính râm; kính dùng để xem phim điện ảnh không gian 3 chiều, v.v...)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9001:ct:19#kính râm",
+   "ten": "kính râm",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:19",
+   "chuGiai": "(6) Các thành phần phân cực (dùng cho kính hiển vi hoặc các dụng cụ khoa học khác; kính râm; kính dùng để xem phim điện ảnh không gian 3 chiều, v.v...)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9001:ct:20#các mạng nhiễu xạ, có thể gồm",
+   "ten": "Các mạng nhiễu xạ, có thể gồm",
+   "nhom": "9001",
+   "nguon": "nhom:9001:ct:20",
+   "chuGiai": "(7) Các mạng nhiễu xạ, có thể gồm:"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9002:ct:10#các ảnh bán sắc hoặc tấm in tương tự, đã",
+   "ten": "Các ảnh bán sắc hoặc tấm in tương tự, đã lắp ráp",
+   "nhom": "9002",
+   "nguon": "nhom:9002:ct:10",
+   "chuGiai": "(8) Các ảnh bán sắc hoặc tấm in tương tự, đã lắp ráp."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9002:ct:3#các vật kính, thấu kính bổ sung, các bộ ",
+   "ten": "Các vật kính, thấu kính bổ sung, các bộ lọc màu, các ống ngắm, v",
+   "nhom": "9002",
+   "nguon": "nhom:9002:ct:3",
+   "chuGiai": "(1) Các vật kính, thấu kính bổ sung, các bộ lọc màu, các ống ngắm, v.v... dùng cho máy ảnh hoặc máy quay phim hoặc máy chiếu."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9002:ct:4#các bộ lọc phân cực cho kính hiển vi hay",
+   "ten": "Các bộ lọc phân cực cho kính hiển vi hay các phân cực kế",
+   "nhom": "9002",
+   "nguon": "nhom:9002:ct:4",
+   "chuGiai": "(2) Các bộ lọc phân cực cho kính hiển vi hay các phân cực kế."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9002:ct:9#các thấu kính có khung được xác định rõ ",
+   "ten": "Các thấu kính có khung được xác định rõ ràng là phụ kiện của bàn quang học",
+   "nhom": "9002",
+   "nguon": "nhom:9002:ct:9",
+   "chuGiai": "(7) Các thấu kính có khung được xác định rõ ràng là phụ kiện của bàn quang học."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9005:ct:4#các kính thiên văn",
+   "ten": "Các kính thiên văn",
+   "nhom": "9005",
+   "nguon": "nhom:9005:ct:4",
+   "chuGiai": "(3) Các kính thiên văn. Khác với kính viễn vọng phản xạ, mà vật kính là một gương, các kính thiên văn khúc xạ dùng một hệ thống thấu kính làm vật kính, mà một số thấu kính có thể có đường kính rộng. Loại này không có gắn thị kính lật hình do thiết bị này làm tiêu hao độ sáng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9005:ct:6#kính viễn vọng phản xạ",
+   "ten": "Kính viễn vọng phản xạ",
+   "nhom": "9005",
+   "nguon": "nhom:9005:ct:6",
+   "chuGiai": "(4) Kính viễn vọng phản xạ. Là những dụng cụ có mục đích chủ yếu dùng trong thiên văn. Vật kính, bộ phận tạo nên hình ảnh đầu tiên, bao gồm một gương parabol lõm, có đường kính tương đối lớn; bề mặt phản chiếu được mạ bạc hoặc phủ nhôm."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9006:ct:12#các máy chụp ảnh toàn cảnh, dùng để chụp",
+   "ten": "Các máy chụp ảnh toàn cảnh, dùng để chụp ảnh cảnh tầm rộng hoặc một hàng dài đông người",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:12",
+   "chuGiai": "(2) Các máy chụp ảnh toàn cảnh, dùng để chụp ảnh cảnh tầm rộng hoặc một hàng dài đông người. Máy quay theo một tốc độ đều quanh một trục thẳng đứng, việc phơi sáng được thực hiện qua một khe dọc chuyển động ngang qua tấm kẽm hoặc phim."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9006:ct:13#các máy ảnh ghi",
+   "ten": "Các máy ảnh ghi",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:13",
+   "chuGiai": "(3) Các máy ảnh ghi. Các máy này thường không có cửa chập mà phim di chuyển liên tục sau thấu kính. Các máy này thường dùng để kết hợp với các thiết bị khác (ví dụ, những máy hiện sóng tia catốt) nhằm ghi lại những hiện tượng nhất thời và cực nhanh."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9006:ct:15#các máy ảnh với thấu kính góc rộng bao p",
+   "ten": "Các máy ảnh với thấu kính góc rộng bao phủ một vùng rất rộng",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:15",
+   "chuGiai": "(5) Các máy ảnh với thấu kính góc rộng bao phủ một vùng rất rộng. Việc sử dụng những thấu kính đặc biệt, cho phép có quang cảnh của đường chân trời. Máy ảnh với góc nhìn rộng xoay ống kính trong khi mở màn chập để ánh sáng vào."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9006:ct:17#máy ảnh chuyên để ngắm",
+   "ten": "Máy ảnh chuyên để ngắm",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:17",
+   "chuGiai": "(7) Máy ảnh chuyên để ngắm. Loại máy này gồm một ống đèn xếp linh hoạt được gắn vào mặt trước và mặt sau và những tấm này có thể xoay trên một bệ cứng. Tấm phía trước giữ ống kính gắn chặt vào một bảng và tấm sau đựng thiết bị đựng phim. Ống đèn xếp máy ảnh kết nối bảng ống kính với thiết bị dụng phim và cho phép chúng di chuyển tự do với các bộ phận khác."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9006:ct:18#các máy ảnh có hộp không thấm nước để ch",
+   "ten": "Các máy ảnh có hộp không thấm nước để chụp ảnh dưới nước",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:18",
+   "chuGiai": "(8) Các máy ảnh có hộp không thấm nước để chụp ảnh dưới nước."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9006:ct:22#các máy ảnh đối chiếu dùng trong mục đíc",
+   "ten": "Các máy ảnh đối chiếu dùng trong mục đích pháp y hoặc tội phạm",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:22",
+   "chuGiai": "(12) Các máy ảnh đối chiếu dùng trong mục đích pháp y hoặc tội phạm. Với máy ảnh này có thể chụp đồng thời hai vật thể và những hình ảnh được so sánh (chúng được sử dụng để xác minh dấu vân tay, kiểm tra giấy tờ giả mạo, v.v...)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9006:ct:25#các máy ảnh dùng chụp hiển vi",
+   "ten": "Các máy ảnh dùng chụp hiển vi",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:25",
+   "chuGiai": "(14) Các máy ảnh dùng chụp hiển vi."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9006:ct:26#các máy ảnh dùng để sao tài liệu, (thư t",
+   "ten": "Các máy ảnh dùng để sao tài liệu, (thư từ, biên lai, séc, hối phiếu, phiếu đặt hàng, v",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:26",
+   "chuGiai": "(15) Các máy ảnh dùng để sao tài liệu, (thư từ, biên lai, séc, hối phiếu, phiếu đặt hàng, v.v....) bao gồm tài liệu ghi trên vi phim, vi thẻ, vi khổ khác hoặc trên giấy phủ chất nhạy."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9006:ct:39#đèn flash máy ảnh dạng rời",
+   "ten": "Đèn flash máy ảnh dạng rời",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:39",
+   "chuGiai": "(1) Đèn flash máy ảnh dạng rời."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9006:ct:44#các đèn hộp - chớp",
+   "ten": "Các đèn hộp - chớp",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:44",
+   "chuGiai": "(2) Các đèn hộp - chớp."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9006:ct:46#đèn chiếu để chụp ảnh chạy bằng pin",
+   "ten": "Đèn chiếu để chụp ảnh chạy bằng pin",
+   "nhom": "9006",
+   "nguon": "nhom:9006:ct:46",
+   "chuGiai": "(3) Đèn chiếu để chụp ảnh chạy bằng pin."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9010:ct:13#máy tráng phim tự động hoặc không",
+   "ten": "Máy tráng phim tự động hoặc không",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:13",
+   "chuGiai": "(1) Máy tráng phim tự động hoặc không."
+  }
+ ]
+}

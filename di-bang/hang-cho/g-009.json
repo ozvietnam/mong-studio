@@ -1,0 +1,94 @@
+{
+ "goi": "g-009",
+ "thuVien": "thu-vien/09-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0901:ct:2#cà phê nguyên liệu dưới tất cả các dạng,",
+   "ten": "Cà phê nguyên liệu dưới tất cả các dạng, tức là",
+   "nhom": "0901",
+   "nguon": "nhom:0901:ct:2",
+   "chuGiai": "(1) Cà phê nguyên liệu dưới tất cả các dạng, tức là: còn trong quả, mới thu hoạch; dạng hột hoặc hạt còn vỏ lụa màu vàng nhạt; dạng hột và hạt đã lột vỏ lụa."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0901:ct:3#cà phê đã khử chất caffeine bằng cách ng",
+   "ten": "Cà phê đã khử chất caffeine bằng cách ngâm hột nguyên liệu vào các dung môi khác nhau",
+   "nhom": "0901",
+   "nguon": "nhom:0901:ct:3",
+   "chuGiai": "(2) Cà phê đã khử chất caffeine bằng cách ngâm hột nguyên liệu vào các dung môi khác nhau."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0901:ct:4#cà phê đã rang (đã hoặc chưa khử chất ca",
+   "ten": "Cà phê đã rang (đã hoặc chưa khử chất caffeine) đã hoặc chưa xay, nghiền",
+   "nhom": "0901",
+   "nguon": "nhom:0901:ct:4",
+   "chuGiai": "(3) Cà phê đã rang (đã hoặc chưa khử chất caffeine) đã hoặc chưa xay, nghiền."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0901:ct:5#vỏ quả và vỏ lụa cà phê",
+   "ten": "Vỏ quả và vỏ lụa cà phê",
+   "nhom": "0901",
+   "nguon": "nhom:0901:ct:5",
+   "chuGiai": "(4) Vỏ quả và vỏ lụa cà phê."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0901:ct:6#các chất thay thế cà phê có chứa cà phê ",
+   "ten": "Các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó",
+   "nhom": "0901",
+   "nguon": "nhom:0901:ct:6",
+   "chuGiai": "(5) Các chất thay thế cà phê có chứa cà phê theo tỷ lệ nào đó."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0904:ct:1#hạt tiêu thuộc chi piper",
+   "ten": "Hạt tiêu thuộc chi Piper",
+   "nhom": "0904",
+   "nguon": "nhom:0904:ct:1",
+   "chuGiai": "(1) Hạt tiêu thuộc chi Piper."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0904:ct:8#các quả đã làm khô hoặc nghiền hoặc xay ",
+   "ten": "Các quả đã làm khô hoặc nghiền hoặc xay thuộc chi Capsicum hoặc chi Pimenta",
+   "nhom": "0904",
+   "nguon": "nhom:0904:ct:8",
+   "chuGiai": "(2) Các quả đã làm khô hoặc nghiền hoặc xay thuộc chi Capsicum hoặc chi Pimenta."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0907:ct:2#quả đinh hương, (có vị và hương thơm đặc",
+   "ten": "Quả đinh hương, (có vị và hương thơm đặc trưng của nụ đinh hương nhưng nhẹ hơn)",
+   "nhom": "0907",
+   "nguon": "nhom:0907:ct:2",
+   "chuGiai": "(1) Quả đinh hương, (có vị và hương thơm đặc trưng của nụ đinh hương nhưng nhẹ hơn)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0907:ct:3#nụ và hoa đinh hương, hái trước khi hoa ",
+   "ten": "Nụ và hoa đinh hương, hái trước khi hoa nở và phơi khô",
+   "nhom": "0907",
+   "nguon": "nhom:0907:ct:3",
+   "chuGiai": "(2) Nụ và hoa đinh hương, hái trước khi hoa nở và phơi khô."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0907:ct:4#thân, cành nhỏ màu nâu nhạt, hương rất đ",
+   "ten": "Thân, cành nhỏ màu nâu nhạt, hương rất đậm của hoa đinh hương",
+   "nhom": "0907",
+   "nguon": "nhom:0907:ct:4",
+   "chuGiai": "(3) Thân, cành nhỏ màu nâu nhạt, hương rất đậm của hoa đinh hương."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0908:ct:7#bạch đậu khấu loại to, hình tam giác, dà",
+   "ten": "Bạch đậu khấu loại to, hình tam giác, dài từ 27 đến 40 mm, và có vỏ cứng mầu nâu nhạt",
+   "nhom": "0908",
+   "nguon": "nhom:0908:ct:7",
+   "chuGiai": "(3) Bạch đậu khấu loại to, hình tam giác, dài từ 27 đến 40 mm, và có vỏ cứng mầu nâu nhạt."
+  }
+ ]
+}

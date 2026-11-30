@@ -1,0 +1,102 @@
+{
+ "goi": "g-089",
+ "thuVien": "thu-vien/34-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3401:ct:9#xà phòng dùng cho vệ sinh",
+   "ten": "Xà phòng dùng cho vệ sinh",
+   "nhom": "3401",
+   "nguon": "nhom:3401:ct:9",
+   "chuGiai": "(1) Xà phòng dùng cho vệ sinh: thường được tạo màu và tạo hương, loại này bao gồm: xà phòng bọt và xà phòng khử mùi, cũng như xà phòng glyxêrin, xà phòng dùng để cạo mặt, xà phòng đã tẩm thuốc và một vài loại xà phòng tẩy uế hoặc xà phòng nhám, như được mô tả dưới đây."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3402:ct:19#xà phòng dạng dung dịch hoặc dạng phân t",
+   "ten": "Xà phòng dạng dung dịch hoặc dạng phân tán trong một dung môi hữu cơ như cyclohexanol",
+   "nhom": "3402",
+   "nguon": "nhom:3402:ct:19",
+   "chuGiai": "(4) Xà phòng dạng dung dịch hoặc dạng phân tán trong một dung môi hữu cơ như cyclohexanol. (Dung dịch của xà phòng trong nước, có thể có một lượng nhỏ thêm vào là rượu hoặc glycerol (thường không quá 5%), là xà phòng dạng lỏng thuộc nhóm 34.01)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3402:ct:34#các chất tăng tốc (ví dụ, alkanolamides,",
+   "ten": "Các chất tăng tốc (ví dụ, alkanolamides, amin axit béo, oxit amin béo)",
+   "nhom": "3402",
+   "nguon": "nhom:3402:ct:34",
+   "chuGiai": "(2) Các chất tăng tốc (ví dụ, alkanolamides, amin axit béo, oxit amin béo)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3402:ct:35#chất độn (ví dụ, sulphat natri hoặc clor",
+   "ten": "Chất độn (ví dụ, sulphat natri hoặc clorua)",
+   "nhom": "3402",
+   "nguon": "nhom:3402:ct:35",
+   "chuGiai": "(3) Chất độn (ví dụ, sulphat natri hoặc clorua)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3402:ct:9#non-ion, trong trường hợp chúng không tạ",
+   "ten": "Non-ion, trong trường hợp chúng không tạo ra ion trong dung dịch nước",
+   "nhom": "3402",
+   "nguon": "nhom:3402:ct:9",
+   "chuGiai": "(3) Non-ion, trong trường hợp chúng không tạo ra ion trong dung dịch nước. Khả năng hòa tan trong nước là do sự có mặt của các phân tử của nhóm chức có sức hút nước lớn. Ví dụ như: các sản phẩm ngưng tụ của cồn béo, axit béo hoặc alkylphenol với ethylen oxit; ethoxylate của axit amin béo."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3403:ct:10#hỗn hợp có chứa mỡ hoặc dầu silicon",
+   "ten": "Hỗn hợp có chứa mỡ hoặc dầu silicon",
+   "nhom": "3403",
+   "nguon": "nhom:3403:ct:10",
+   "chuGiai": "(2) Hỗn hợp có chứa mỡ hoặc dầu silicon."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3404:ct:21#các loại sáp polyalkylene (ví dụ, sáp po",
+   "ten": "Các loại sáp polyalkylene (ví dụ, sáp polyetylene)",
+   "nhom": "3404",
+   "nguon": "nhom:3404:ct:21",
+   "chuGiai": "(1) Các loại sáp polyalkylene (ví dụ, sáp polyetylene). Các loại sáp này được sử dụng trong đóng gói nguyên liệu, bôi trơn và đánh bóng sợi dệt, vv..."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3404:ct:24#các loại sáp glycol polyethylene (poly(o",
+   "ten": "Các loại sáp glycol polyethylene (Poly(oxyethylene))",
+   "nhom": "3404",
+   "nguon": "nhom:3404:ct:24",
+   "chuGiai": "(4) Các loại sáp glycol polyethylene (Poly(oxyethylene)). Các loại sáp này có thể tan trong nước và được sử dụng trong mỹ phẩm hoặc dược phẩm, như chất kết dính, chất làm mềm, chất bảo quản và keo dính cho vật liệu dệt hoặc giấy, trong thành phần của mực hoặc cao su, vv..."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3404:ct:8#điểm nhỏ giọt trên 40°c",
+   "ten": "điểm nhỏ giọt trên 40°C",
+   "nhom": "3404",
+   "nguon": "nhom:3404:ct:8",
+   "chuGiai": "(1) điểm nhỏ giọt trên 40°C; và"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3404:ct:9#độ nhớt, khi đo bằng phương pháp roto qu",
+   "ten": "độ nhớt, khi đo bằng phương pháp roto quay, không quá 10 Pa",
+   "nhom": "3404",
+   "nguon": "nhom:3404:ct:9",
+   "chuGiai": "(2) độ nhớt, khi đo bằng phương pháp roto quay, không quá 10 Pa.s (hoặc 10,000 cP) tại nhiệt độ trên điểm nhỏ giọt của chúng 10 °C."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3405:ct:6#kim loại, vv",
+   "ten": "Kim loại, vv",
+   "nhom": "3405",
+   "nguon": "nhom:3405:ct:6",
+   "chuGiai": "(3) Kim loại, vv..., các chất đánh bóng, chất hoàn thiện hoặc các sản phẩm nghiền có chứa bột hoặc bụi kim cương."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3405:ct:7#bột làm sạch có chứa hỗn hợp của cát ngh",
+   "ten": "Bột làm sạch có chứa hỗn hợp của cát nghiền rất mịn với cacbonat natri và xà phòng",
+   "nhom": "3405",
+   "nguon": "nhom:3405:ct:7",
+   "chuGiai": "(4) Bột làm sạch có chứa hỗn hợp của cát nghiền rất mịn với cacbonat natri và xà phòng. Loại nhão làm sạch thu được từ quá trình kết dính những loại bột này với, ví dụ một dung dịch của sáp trong dầu khoáng bôi trơn."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-077",
+ "thuVien": "thu-vien/29-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2937:ct:25#huyết thanh gonadotrophin inn) (equinech",
+   "ten": "Huyết thanh gonadotrophin INN) (equinechorionic gonadotropin(ECG))",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:25",
+   "chuGiai": "(9) Huyết thanh gonadotrophin INN) (equinechorionic gonadotropin(ECG)). Nó là glycoprotein kích thích cơ quan sinh dục được sản sinh từ nhau thai và nội mạc tử cung của con ngựa mang thai. Ban đầu được gọi là huyết thanh gonadotrophin ngựa chửa."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2937:ct:26#oxytocin (inn) (a-hypophamin)",
+   "ten": "Oxytocin (INN) (a-hypophamin)",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:26",
+   "chuGiai": "(10) Oxytocin (INN) (a-hypophamin). Polypeptit, hòa tan trong nước. Hoạt động chính là co bóp dạ con và phun sữa từ tuyến vú. Bao gồm cả các chất tương tự carbetocin (INN), demoxytocin (INN),v.v."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2937:ct:27#vasopressins",
+   "ten": "Vasopressins",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:27",
+   "chuGiai": "(11) Vasopressins: argipressin (INN) và lypressin (INN), các dẫn xuất và các chất có cấu trúc tương tự của chúng. Vasopressins là polypeptit làm tăng huyết áp và làm tăng giữ nước ở thận. Bao gồm cả các polypeptit tương tự như terlipressin (INN), desmopressin (INN),v.v."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2937:ct:28#calcitonin (inn) (tca (thyrocalcitonin))",
+   "ten": "Calcitonin (INN) (TCA (thyrocalcitonin))",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:28",
+   "chuGiai": "(12) Calcitonin (INN) (TCA (thyrocalcitonin)). Hypocalcaemic và polypeptit hypophosphatemic."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2937:ct:29#glucagon (inn) (hgf (nhân tố hyperglycae",
+   "ten": "Glucagon (INN) (HGF (nhân tố hyperglycaemic-glycogenolytic)",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:29",
+   "chuGiai": "(13) Glucagon (INN) (HGF (nhân tố hyperglycaemic-glycogenolytic). Polypeptit có đặc tính tăng cô đặc glucoza trong máu."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2937:ct:30#thyroliberin (trf, trh)",
+   "ten": "Thyroliberin (TRF, TRH)",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:30",
+   "chuGiai": "(14) Thyroliberin (TRF, TRH). Polypeptit này kích thích tiết ra thyrotropin."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2937:ct:31#gonadorelin (inn) (hormon tiết ra gonado",
+   "ten": "Gonadorelin (INN) (hormon tiết ra gonadoliberin, gonadotrophin, LRF, GnRH)",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:31",
+   "chuGiai": "(15) Gonadorelin (INN) (hormon tiết ra gonadoliberin, gonadotrophin, LRF, GnRH). Polypeptit này tăng cường tiết ra hormon kích thích nang và lutein trong tuyến yên. Cũng bao gồm các polypeptit tương tự như buserilin (INN), goserilin (INN), fertirelin (INN), sermorelin (INN),v.v."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2937:ct:32#somatostatin (inn) (ss, srih, srif)",
+   "ten": "Somatostatin (INN) (SS, SRIH, SRIF)",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:32",
+   "chuGiai": "(16) Somatostatin (INN) (SS, SRIH, SRIF). Polypeptit này ngăn ngừa tiết ra hormon tăng trưởng và TSH từ tuyến yên và có hoạt động của neurotropic."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2937:ct:33#hormon atrial natriuretic (anh, anf), ho",
+   "ten": "Hormon atrial natriuretic (ANH, ANF), hormon polypeptit tiết ra từ tâm nhĩ của tim",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:33",
+   "chuGiai": "(17) Hormon atrial natriuretic (ANH, ANF), hormon polypeptit tiết ra từ tâm nhĩ của tim. Khi tâm nhĩ của tim được giãn ra do tăng lượng máu, kích thích tiết ra ANH, ANH lần lượt làm tăng muối, bài tiết nước và giảm huyết áp."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2937:ct:34#endothelin, hormon polypeptit được tiết ",
+   "ten": "Endothelin, hormon polypeptit được tiết ra do các tế bào nội mô qua mạch",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:34",
+   "chuGiai": "(18) Endothelin, hormon polypeptit được tiết ra do các tế bào nội mô qua mạch. Mặc dù endothelin được tiết ra trong tuần hoàn máu, nó hoạt động để thắt cơ mạch tiếp giáp và tăng huyết áp."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2937:ct:35#inhibin và activin, các hormon được tìm ",
+   "ten": "Inhibin và activin, các hormon được tìm thấy trong mô tuyến sinh dục",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:35",
+   "chuGiai": "(19) Inhibin và activin, các hormon được tìm thấy trong mô tuyến sinh dục."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2937:ct:47#oestrogen và progestogen",
+   "ten": "Oestrogen và progestogen",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:47",
+   "chuGiai": "(3) Oestrogen và progestogen. Là hai nhóm hormon giới tính chính tiết ra từ bộ phận sinh dục của nam và nữ. Chúng cũng có thể được tạo thành từ sự tổng hợp. Những hormon này còn được gọi là progestins và gestagens."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2937:ct:59#các hormon steroit khác",
+   "ten": "Các hormon steroit khác",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:59",
+   "chuGiai": "(4) Các hormon steroit khác."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2937:ct:65#prostaglandins",
+   "ten": "Prostaglandins",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:65",
+   "chuGiai": "(1) Prostaglandins."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2937:ct:71#thromboxanes và leukotrienes",
+   "ten": "Thromboxanes và leukotrienes",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:71",
+   "chuGiai": "(2) Thromboxanes và leukotrienes."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2937:ct:78#hormon catecholamine, các dẫn xuất và cấ",
+   "ten": "Hormon catecholamine, các dẫn xuất và cấu trúc tương tự của chúng",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:78",
+   "chuGiai": "(1) Hormon catecholamine, các dẫn xuất và cấu trúc tương tự của chúng."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2937:ct:82#các dẫn xuất axit amino",
+   "ten": "Các dẫn xuất axit amino",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:82",
+   "chuGiai": "(2) Các dẫn xuất axit amino."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2937:ct:87#các sản phẩm không có tác dụng hormon nh",
+   "ten": "Các sản phẩm không có tác dụng hormon nhưng có cấu trúc như hormon",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:87",
+   "chuGiai": "(1) Các sản phẩm không có tác dụng hormon nhưng có cấu trúc như hormon:"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2937:ct:97#các sản phẩm có tác dụng hormon nhưng kh",
+   "ten": "Các sản phẩm có tác dụng hormon nhưng không có cấu trúc giống như hormon",
+   "nhom": "2937",
+   "nguon": "nhom:2937:ct:97",
+   "chuGiai": "(2) Các sản phẩm có tác dụng hormon nhưng không có cấu trúc giống như hormon:"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2938:ct:10#amygdalin, có trong hạnh nhân đắng và nh",
+   "ten": "Amygdalin, có trong hạnh nhân đắng và nhiều loài quả hạch khác",
+   "nhom": "2938",
+   "nguon": "nhom:2938:ct:10",
+   "chuGiai": "(7) Amygdalin, có trong hạnh nhân đắng và nhiều loài quả hạch khác. Dùng làm thuốc long đờm."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2938:ct:11#arbutin, có trong lá cây dương mai, dùng",
+   "ten": "Arbutin, có trong lá cây dương mai, dùng lợi tiểu (kích liệu)",
+   "nhom": "2938",
+   "nguon": "nhom:2938:ct:11",
+   "chuGiai": "(8) Arbutin, có trong lá cây dương mai, dùng lợi tiểu (kích liệu)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2938:ct:12#sinigrin, có trong hạt cây cải đen và rễ",
+   "ten": "Sinigrin, có trong hạt cây cải đen và rễ cây củ cải đỏ",
+   "nhom": "2938",
+   "nguon": "nhom:2938:ct:12",
+   "chuGiai": "(9) Sinigrin, có trong hạt cây cải đen và rễ cây củ cải đỏ. Dùng làm thuốc."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2938:ct:16#các nucleosit và nucleotides (nhóm 29",
+   "ten": "Các Nucleosit và Nucleotides (nhóm 29",
+   "nhom": "2938",
+   "nguon": "nhom:2938:ct:16",
+   "chuGiai": "(1) Các Nucleosit và Nucleotides (nhóm 29.34)"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2938:ct:17#alkaloids (như tomatinc) (nhóm 29",
+   "ten": "Alkaloids (như tomatinc) (nhóm 29",
+   "nhom": "2938",
+   "nguon": "nhom:2938:ct:17",
+   "chuGiai": "(2) Alkaloids (như tomatinc) (nhóm 29.39)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2938:ct:18#các glucosit không tự nhiên (trừ các sản",
+   "ten": "Các glucosit không tự nhiên (trừ các sản phẩm thuộc nhóm 29",
+   "nhom": "2938",
+   "nguon": "nhom:2938:ct:18",
+   "chuGiai": "(3) Các glucosit không tự nhiên (trừ các sản phẩm thuộc nhóm 29.37 hoặc 29.39), trong đó liên kết glycosit là một chức axetat được hình thành bởi ete hóa ở cacbon anomeric (tribenoside (INN)) (nhóm 29.40)."
+  }
+ ]
+}

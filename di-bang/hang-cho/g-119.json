@@ -1,0 +1,150 @@
+{
+ "goi": "g-119",
+ "thuVien": "thu-vien/59-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5901:ct:5#vải can",
+   "ten": "Vải can",
+   "nhom": "5901",
+   "nguon": "nhom:5901:ct:5",
+   "chuGiai": "(2) Vải can."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5901:ct:7#vải bạt đã được xử lý để vẽ",
+   "ten": "Vải bạt đã được xử lý để vẽ",
+   "nhom": "5901",
+   "nguon": "nhom:5901:ct:7",
+   "chuGiai": "(3) Vải bạt đã được xử lý để vẽ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5901:ct:9#vải hồ cứng và các loại vải dệt tương tự",
+   "ten": "Vải hồ cứng và các loại vải dệt tương tự đã được làm cứng làm để làm cốt mũ",
+   "nhom": "5901",
+   "nguon": "nhom:5901:ct:9",
+   "chuGiai": "(4) Vải hồ cứng và các loại vải dệt tương tự đã được làm cứng làm để làm cốt mũ."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5903:ct:6#vải dệt chưa được bọc hoàn toàn, hay chư",
+   "ten": "Vải dệt chưa được bọc hoàn toàn, hay chưa được phủ hoặc tráng trên 2 mặt, bằng plastic",
+   "nhom": "5903",
+   "nguon": "nhom:5903:ct:6",
+   "chuGiai": "(3) Vải dệt chưa được bọc hoàn toàn, hay chưa được phủ hoặc tráng trên 2 mặt, bằng plastic."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5904:ct:1#vải sơn",
+   "ten": "Vải sơn",
+   "nhom": "5904",
+   "nguon": "nhom:5904:ct:1",
+   "chuGiai": "(1) Vải sơn."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:5904:ct:6#các loại tấm trải sàn gồm một lớp tráng ",
+   "ten": "Các loại tấm trải sàn gồm một lớp tráng hoặc phủ gắn trên một lớp bồi là vật liệu dệt",
+   "nhom": "5904",
+   "nguon": "nhom:5904:ct:6",
+   "chuGiai": "(2) Các loại tấm trải sàn gồm một lớp tráng hoặc phủ gắn trên một lớp bồi là vật liệu dệt."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:5906:ct:3#không quá 1",
+   "ten": "Không quá 1",
+   "nhom": "5906",
+   "nguon": "nhom:5906:ct:3",
+   "chuGiai": "(1) Không quá 1.500 g/m2, không tính đến tỷ lệ giữa nguyên liệu dệt và cao su; hoặc"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:5906:ct:4#nếu quá 1",
+   "ten": "Nếu quá 1",
+   "nhom": "5906",
+   "nguon": "nhom:5906:ct:4",
+   "chuGiai": "(2) Nếu quá 1.500 g/m2, thì trọng lượng của vật liệu dệt lớn hơn 50%."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:5907:ct:15#lie (bần) ở dạng bột (ví dụ",
+   "ten": "Lie (bần) ở dạng bột (ví dụ",
+   "nhom": "5907",
+   "nguon": "nhom:5907:ct:15",
+   "chuGiai": "(2) Lie (bần) ở dạng bột (ví dụ: dùng phủ tường)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:5907:ct:16#bột hoặc hạt thủy tinh nhỏ (như vi hạt t",
+   "ten": "Bột hoặc hạt thủy tinh nhỏ (như vi hạt thủy tinh dùng cho màn hình máy chiếu phim)",
+   "nhom": "5907",
+   "nguon": "nhom:5907:ct:16",
+   "chuGiai": "(3) Bột hoặc hạt thủy tinh nhỏ (như vi hạt thủy tinh dùng cho màn hình máy chiếu phim)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:5907:ct:17#mica ở dạng bột",
+   "ten": "Mica ở dạng bột",
+   "nhom": "5907",
+   "nguon": "nhom:5907:ct:17",
+   "chuGiai": "(4) Mica ở dạng bột."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:5911:ct:10#vải dệt, đã được gia cố kim loại, dùng c",
+   "ten": "Vải dệt, đã được gia cố kim loại, dùng cho các mục đích kỹ thuật",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:10",
+   "chuGiai": "(5) Vải dệt, đã được gia cố kim loại, dùng cho các mục đích kỹ thuật; sợi kim loại (kim loại không được cách điện, dây kim loại đã được xoắn hoặc quấn với sợi dệt,...) có thể được đưa vào trong quá trình dệt (đặc biệt là sợi dọc) hoặc được đưa vào giữa 2 lớp vật liệu."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:5911:ct:18#miếng đệm, màng chắn dùng cho bơm, động ",
+   "ten": "Miếng đệm, màng chắn dùng cho bơm, động cơ",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:18",
+   "chuGiai": "(4) Miếng đệm, màng chắn dùng cho bơm, động cơ,... và máy giặt (không kể loại thuộc nhóm 84.84)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:5911:ct:19#đĩa, khớp nối và tấm dùng cho đánh bóng ",
+   "ten": "Đĩa, khớp nối và tấm dùng cho đánh bóng giầy và các loại máy khác",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:19",
+   "chuGiai": "(5) Đĩa, khớp nối và tấm dùng cho đánh bóng giầy và các loại máy khác."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:5911:ct:20#túi dệt dùng trong kỹ thuật ép dầu",
+   "ten": "Túi dệt dùng trong kỹ thuật ép dầu",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:20",
+   "chuGiai": "(6) Túi dệt dùng trong kỹ thuật ép dầu."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:5911:ct:22#bộ gom (picker) khung dệt",
+   "ten": "Bộ gom (picker) khung dệt",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:22",
+   "chuGiai": "(8) Bộ gom (picker) khung dệt."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:5911:ct:7#vải dùng để sàng, rây",
+   "ten": "Vải dùng để sàng, rây",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:7",
+   "chuGiai": "(2) Vải dùng để sàng, rây. Đây là loại vải thủng như dạng tổ ong (ví dụ như, làm từ kiểu dệt quấn, leno, dệt vân điểm), về mặt hình học có kích cỡ và hình mắt lưới (thường là hình vuông), không bị biến dạng khi sử dụng. Các sản phẩm này chủ yếu dùng để dần, sàng, rây (chẳng hạn như: bột, bột mài, plastic ở dạng bột, thức ăn cho gia súc), lọc hoặc dùng trong kỹ thuật in lưới (sereen printing). Vải rây, sàng thường được làm bằng sợi tơ chưa tẩy, được xoắn chặt hoặc sợi filament tổng hợp."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:5911:ct:8#vải lọc (ví dụ",
+   "ten": "Vải lọc (ví dụ",
+   "nhom": "5911",
+   "nguon": "nhom:5911:ct:8",
+   "chuGiai": "(3) Vải lọc (ví dụ: vải lọc dệt thoi và vải lọc dệt kim), được hoặc không được ngâm tẩm, dùng để ép dầu hoặc cho các mục đích lọc tương tự (ví dụ dùng trong tinh chế đường hoặc bia) và dùng để làm sạch khí hoặc ứng dụng về mặt kỹ thuật trong hệ thống thu gom bụi công nghiệp. Nhóm này bao gồm vải dùng để lọc dầu, một số loại vải dày làm từ lông cừu hoặc lông động vật khác, và vải chưa được tẩy trắng làm từ sợi tổng hợp (ví dụ như ny lông) mỏng hơn các loại vải nói trên nhưng được dệt dày và đặc điểm của nó là cứng. Nhóm này cũng bao gồm các loại vải lọc tương tự làm từ tóc người."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-162",
+ "thuVien": "thu-vien/84-5.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8441:ct:7#máy làm phong bì (cắt, gấp, kẻ",
+   "ten": "Máy làm phong bì (cắt, gấp, kẻ",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:7",
+   "chuGiai": "(5) Máy làm phong bì (cắt, gấp, kẻ,.v.v..)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8441:ct:8#máy gấp hộp bằng bìa",
+   "ten": "Máy gấp hộp bằng bìa",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:8",
+   "chuGiai": "(6) Máy gấp hộp bằng bìa."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8442:ct:10#máy dùng để chế tạo tấm in bằng việc tái",
+   "ten": "Máy dùng để chế tạo tấm in bằng việc tái tạo trực tiếp từ một tài liệu",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:10",
+   "chuGiai": "(1) Máy dùng để chế tạo tấm in bằng việc tái tạo trực tiếp từ một tài liệu. Trong những máy này, một tế bào quang điện quét tài liệu, và các xung điện được truyền bởi một thiết bị điện tử từ tế bào đó làm kích hoạt một công cụ, công cụ này khắc lên một tấm nhựa"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8442:ct:11#máy dùng để khắc axit tấm hoặc ống in",
+   "ten": "Máy dùng để khắc axit tấm hoặc ống in",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:11",
+   "chuGiai": "(2) Máy dùng để khắc axit tấm hoặc ống in. Những máy này bao gồm các khoang đặc biệt được gắn các thiết bị khuấy."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8442:ct:21#khuôn in bản chạm nổi hoặc bản khắc được",
+   "ten": "Khuôn in bản chạm nổi hoặc bản khắc được chạm khắc bằng tay, bằng máy hoặc bằng khắc axit",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:21",
+   "chuGiai": "(1) Khuôn in bản chạm nổi hoặc bản khắc được chạm khắc bằng tay, bằng máy hoặc bằng khắc axit. Những bản, khuôn này có thể bằng gỗ, vải dầu, đồng thau, thép,.v.v"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8442:ct:22#đá in li tô",
+   "ten": "Đá in li tô",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:22",
+   "chuGiai": "(2) Đá in li tô. Phần hình ảnh hoặc là được vẽ bằng tay hoặc là được chuyền bằng hình ảnh và được chế bản bằng axit."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8442:ct:24#ống in được chạm khắc hoặc khắc axit",
+   "ten": "Ống in được chạm khắc hoặc khắc axit",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:24",
+   "chuGiai": "(4) Ống in được chạm khắc hoặc khắc axit."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8442:ct:27#đá in litô nhẵn hoặc nổi hạt",
+   "ten": "Đá in litô nhẵn hoặc nổi hạt",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:27",
+   "chuGiai": "(6) Đá in litô nhẵn hoặc nổi hạt."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8442:ct:29#ống in bằng kim loại có bề mặt được đánh",
+   "ten": "Ống in bằng kim loại có bề mặt được đánh bóng hoặc làm nổi hạt",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:29",
+   "chuGiai": "(8) Ống in bằng kim loại có bề mặt được đánh bóng hoặc làm nổi hạt. Những trục lăn này, thường bằng gang, được mạ đồng thau, hoặc có một vỏ bọc bằng đồng thau gồm nhiều lớp có thể tháo dỡ được."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8442:ct:30#bản gốc bằng nhựa hoặc kim loại để dùng ",
+   "ten": "Bản gốc bằng nhựa hoặc kim loại để dùng đối với máy in offset loại dùng trong văn phòng",
+   "nhom": "8442",
+   "nguon": "nhom:8442:ct:30",
+   "chuGiai": "(9) Bản gốc bằng nhựa hoặc kim loại để dùng đối với máy in offset loại dùng trong văn phòng. Mép đỉnh của các tấm thường được chế tạo để cho phép gắn vào những trống của máy."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8443:ct:22#máy in mành (in lưới)",
+   "ten": "Máy in mành (in lưới)",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:22",
+   "chuGiai": "(3) Máy in mành (in lưới). Vật liệu được in đi qua máy này cùng với một băng màn khuôn tô, mầu được tô xuyên qua khuôn tô này."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8443:ct:23#máy in dọc, trước khi dệt, in một mẫu vẽ",
+   "ten": "Máy in dọc, trước khi dệt, in một mẫu vẽ trên tấm sợi dọc song song được tháo từ ống sợi",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:23",
+   "chuGiai": "(4) Máy in dọc, trước khi dệt, in một mẫu vẽ trên tấm sợi dọc song song được tháo từ ống sợi."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8443:ct:24#máy in sợi dệt",
+   "ten": "Máy in sợi dệt",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:24",
+   "chuGiai": "(5) Máy in sợi dệt. Những máy này tạo ra các tác động màu sắc trên sợi dệt (hoặc đôi khi trên sợi thô trước khi được xe thành sợi dệt)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8443:ct:32#máy in tĩnh điện, loại sử dụng một quy t",
+   "ten": "Máy in tĩnh điện, loại sử dụng một quy trình in đòi hỏi các điện tích, mực và ánh sáng",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:32",
+   "chuGiai": "(1) Máy in tĩnh điện, loại sử dụng một quy trình in đòi hỏi các điện tích, mực và ánh sáng. Một nguồn sáng (như là nguồn sáng laze, nguồn phát sáng diot (2 cực)) được sử dụng để khử điện tích tại điểm cụ thể trên một bề mặt quang dẫn điện tích dương (thường là một trống tang) để lại một bản sao của hình ảnh tích điện dương. Phần mực tích điện âm được hút tĩnh điện tới bề mặt quang dẫn, tái tạo ảnh gốc. Mực được truyền tĩnh điện tới phương tiện in, phương tiện in này có một lượng điện tích đương lớn hơn bề mặt quang dẫn, và hình ảnh sau đó được hợp nhất tới phương tiện in bởi áp suất và nhiệt cung ứng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8443:ct:33#máy in phun",
+   "ten": "Máy in phun",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:33",
+   "chuGiai": "(2) Máy in phun. Những máy này phun những giọt mực in tới phương tiện in để tạo ra hình ảnh."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8443:ct:54#bộ phận cấp giấy tự động, được sử dụng c",
+   "ten": "Bộ phận cấp giấy tự động, được sử dụng cho in từng tờ",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:54",
+   "chuGiai": "(2) Bộ phận cấp giấy tự động, được sử dụng cho in từng tờ. Chức năng của máy này là cấp giấy từng tờ một vào máy, ở chính giữa một cách tuyệt đối."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8443:ct:57#bộ phận gấp giấy, dán giấy, đục lỗ giấy ",
+   "ten": "Bộ phận gấp giấy, dán giấy, đục lỗ giấy và ghim giấy",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:57",
+   "chuGiai": "(5) Bộ phận gấp giấy, dán giấy, đục lỗ giấy và ghim giấy. Những vật, bộ phận này thường được sử dụng tại đầu phân bổ của máy in, để gấp và ghim hoặc khâu những trang đã được in (của báo, thư mục hoặc các ấn bản định kỳ,v..v..)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8443:ct:59#máy đánh số thứ tự, máy phụ nhỏ hoạt độn",
+   "ten": "Máy đánh số thứ tự, máy phụ nhỏ hoạt động bằng việc quay, lăn lần lượt các con số",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:59",
+   "chuGiai": "(6) Máy đánh số thứ tự, máy phụ nhỏ hoạt động bằng việc quay, lăn lần lượt các con số."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8443:ct:60#máy mạ đồng dùng trong công nghiệp in",
+   "ten": "Máy mạ đồng dùng trong công nghiệp in",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:60",
+   "chuGiai": "(7) Máy mạ đồng dùng trong công nghiệp in. Bột kim loại lắng đọng trên các tờ giấy khi chúng nổi lên từ máy in, khi trong máy in, chúng đã được in cẩn màu."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8443:ct:7#máy in tờ, trong đó tờ giấy được chuyển ",
+   "ten": "Máy in tờ, trong đó tờ giấy được chuyển qua bộ phận in bằng kẹp",
+   "nhom": "8443",
+   "nguon": "nhom:8443:ct:7",
+   "chuGiai": "(2) Máy in tờ, trong đó tờ giấy được chuyển qua bộ phận in bằng kẹp. Máy in tờ có giá đỡ, một hoặc nhiều bộ phận in và một cơ cấu phân bổ. Tại giá đỡ, giấy được rút ra từ một chồng, sắp thành hàng rồi chuyển tới bộ phận in. Trong cơ cấu phân bổ, tờ giấy đã được in được xếp thành chồng."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8444:ct:3#máy dùng để ép đùn sợi nhân tạo dưới hìn",
+   "ten": "Máy dùng để ép đùn sợi nhân tạo dưới hình thức sợi đơn hoặc sợi đa",
+   "nhom": "8444",
+   "nguon": "nhom:8444:ct:3",
+   "chuGiai": "(1) Máy dùng để ép đùn sợi nhân tạo dưới hình thức sợi đơn hoặc sợi đa. Những máy này trong thực tế, được tạo thành bởi một dãy các bộ kéo sợi y hệt nhau được đặt cạnh nhau. Mỗi bộ chủ yếu bao gồm một bơm đo và một bộ lọc, cấp (nguyên liệu) cho ống định hình hoặc vòi kéo sợi. Tùy vào quy trình được dùng, một hoặc nhiều sợi rời miệng vòi hoặc qua một bể chứa tác nhân hóa học kết đông (ví dụ, quy trình sản xuất tơ viscose), hoặc qua một khoang kín hơi có hệ thống phun nước (ví dụ, quy trình amoniac - đồng) hoặc một luồng khí nóng (ví dụ, quy trình acetat hóa xenlulo), hoặc qua một khoang làm mát. Các miệng vòi có thể một hoặc rất nhiều lỗ (đôi khi hàng nghìn lỗ) tùy theo mục đích để sản xuất sợi đơn, hoặc sợi đa hoặc tô dùng để cắt thành xơ staple. Trong một số máy các xơ nổi lên từ miệng vò"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8444:ct:5#máy dùng để tạo dún sợi dệt tổng hợp",
+   "ten": "Máy dùng để tạo dún sợi dệt tổng hợp",
+   "nhom": "8444",
+   "nguon": "nhom:8444:ct:5",
+   "chuGiai": "(3) Máy dùng để tạo dún sợi dệt tổng hợp. Hầu hết các quy trình tạo dún sợi (phương pháp không liên tục truyền thống; xoắn nhân tạo, gấp mép, tạo nếp, vòi khí nóng hoặc vòi hơi, dệt -không dệt) điều chỉnh các tính năng vật lý của sợi dệt để sản xuất sợi gấp nếp, sợi \"xốp\" dẻo,.v.v.."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8444:ct:6#máy cắt xơ staple dùng để cắt tô thành c",
+   "ten": "Máy cắt xơ staple dùng để cắt tô thành các đoạn ngắn",
+   "nhom": "8444",
+   "nguon": "nhom:8444:ct:6",
+   "chuGiai": "(4) Máy cắt xơ staple dùng để cắt tô thành các đoạn ngắn"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8444:ct:7#máy chuyển tô thành cúi (\"tow-to-top\")",
+   "ten": "Máy chuyển tô thành cúi (\"tow-to-top\")",
+   "nhom": "8444",
+   "nguon": "nhom:8444:ct:7",
+   "chuGiai": "(5) Máy chuyển tô thành cúi (\"tow-to-top\"). Những máy này cũng cắt tô thành xơ staple, nhưng chúng không làm rối sự sắp xếp song song của xơ trong tô. Cho nên, những máy này sản xuất cúi, sẵn sàng để kéo sợi (không cần chải thô cũng như chải kỹ), không phải là một khối không chặt các sợi như các máy cắt của đoạn (4). Đôi khi chúng kết hợp một máy kéo sợi và do vậy được gọi là máy \"chuyển tô thành sợi\" (xem Chú giải nhóm 84.45)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8444:ct:8#máy cắt đứt sợi dùng để cắt sợi xơ",
+   "ten": "Máy cắt đứt sợi dùng để cắt sợi xơ",
+   "nhom": "8444",
+   "nguon": "nhom:8444:ct:8",
+   "chuGiai": "(6) Máy cắt đứt sợi dùng để cắt sợi xơ. Phần lớn (nhưng không phải tất cả) các sợi này bị đứt tại các khoảng cách sao cho, mặc dù một vài sợi vẫn còn liên tục nhưng sợi dệt có được từ xơ này có các đặc điểm của một sợi chuẩn."
+  }
+ ]
+}

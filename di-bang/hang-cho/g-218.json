@@ -1,0 +1,206 @@
+{
+ "goi": "g-218",
+ "thuVien": "thu-vien/95-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9503:ct:11#xe mô tô có động cơ cho trẻ em",
+   "ten": "Xe mô tô có động cơ cho trẻ em",
+   "nhom": "9503",
+   "nguon": "nhom:9503:ct:11",
+   "chuGiai": "(7) Xe mô tô có động cơ cho trẻ em."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9503:ct:5#xe ba bánh của trẻ em và các mặt hàng tư",
+   "ten": "Xe ba bánh của trẻ em và các mặt hàng tương tự, nhưng loại trừ xe đạp hai bánh của nhóm 87",
+   "nhom": "9503",
+   "nguon": "nhom:9503:ct:5",
+   "chuGiai": "(1) Xe ba bánh của trẻ em và các mặt hàng tương tự, nhưng loại trừ xe đạp hai bánh của nhóm 87.12."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9503:ct:7#đồ chơi có bánh xe, có hình dạng động vậ",
+   "ten": "Đồ chơi có bánh xe, có hình dạng động vật, hoạt động nhờ một bàn đạp hoặc một tay quay",
+   "nhom": "9503",
+   "nguon": "nhom:9503:ct:7",
+   "chuGiai": "(3) Đồ chơi có bánh xe, có hình dạng động vật, hoạt động nhờ một bàn đạp hoặc một tay quay."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9503:ct:8#ô tô có bàn đạp, thường có hình dạng mô ",
+   "ten": "Ô tô có bàn đạp, thường có hình dạng mô phỏng xe thể thao, xe jeep, xe tải",
+   "nhom": "9503",
+   "nguon": "nhom:9503:ct:8",
+   "chuGiai": "(4) Ô tô có bàn đạp, thường có hình dạng mô phỏng xe thể thao, xe jeep, xe tải..."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9503:ct:9#đồ chơi có bánh xe hoạt động nhờ cần gạt",
+   "ten": "Đồ chơi có bánh xe hoạt động nhờ cần gạt tay",
+   "nhom": "9503",
+   "nguon": "nhom:9503:ct:9",
+   "chuGiai": "(5) Đồ chơi có bánh xe hoạt động nhờ cần gạt tay."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9504:ct:10#cào của nhà cái",
+   "ten": "cào của nhà cái",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:10",
+   "chuGiai": "(4) Các bàn đặc biệt cho trò chơi ở sòng bạc hoặc trong nhà (ví dụ cò quay hoặc cá ngựa); cào của nhà cái,..."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9504:ct:10#các bàn đặc biệt cho trò chơi ở sòng bạc",
+   "ten": "Các bàn đặc biệt cho trò chơi ở sòng bạc hoặc trong nhà (ví dụ cò quay hoặc cá ngựa)",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:10",
+   "chuGiai": "(4) Các bàn đặc biệt cho trò chơi ở sòng bạc hoặc trong nhà (ví dụ cò quay hoặc cá ngựa); cào của nhà cái,..."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9504:ct:11#bàn bóng đá hoặc các trò chơi tương tự",
+   "ten": "Bàn bóng đá hoặc các trò chơi tương tự",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:11",
+   "chuGiai": "(5) Bàn bóng đá hoặc các trò chơi tương tự."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9504:ct:15#trò chơi croquet trong nhà và các trò ch",
+   "ten": "Trò chơi croquet trong nhà và các trò chơi ky",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:15",
+   "chuGiai": "(8) Trò chơi croquet trong nhà và các trò chơi ky."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9504:ct:16#bộ xe đua với đường đua, có tính chất tr",
+   "ten": "Bộ xe đua với đường đua, có tính chất trò thi đấu",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:16",
+   "chuGiai": "(9) Bộ xe đua với đường đua, có tính chất trò thi đấu."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9504:ct:17#bảng phi tiêu và tiêu",
+   "ten": "Bảng phi tiêu và tiêu",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:17",
+   "chuGiai": "(10) Bảng phi tiêu và tiêu."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9504:ct:18#trò chơi bài mọi loại và mọi kích thước ",
+   "ten": "Trò chơi bài mọi loại và mọi kích thước (bài bridge, tarot, lexicon…)",
+   "nhom": "9504",
+   "nguon": "nhom:9504:ct:18",
+   "chuGiai": "(11) Trò chơi bài mọi loại và mọi kích thước (bài bridge, tarot, lexicon…)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9505:ct:3#đồ trang trí lễ hội được dùng để trang t",
+   "ten": "Đồ trang trí lễ hội được dùng để trang trí phòng, bàn",
+   "nhom": "9505",
+   "nguon": "nhom:9505:ct:3",
+   "chuGiai": "(1) Đồ trang trí lễ hội được dùng để trang trí phòng, bàn,.... (như tràng hoa, đèn lồng,...); các đồ trang trí cây Nô-en (kim tuyến, bóng màu, động vật hoặc các hình thù khác...); đồ trang trí truyền thống thông dụng trong một lễ hội nào đó (như là động vật, cờ.)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9506:ct:10#bóng cho trò chơi dưới nước, bóng rổ và ",
+   "ten": "bóng cho trò chơi dưới nước, bóng rổ và các loại bóng có van tương tự",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:10",
+   "chuGiai": "(6) Bóng, trừ bóng chơi gôn hoặc bóng chơi bóng bàn chẳng hạn bóng tennis, bóng đá, bóng bầu dục và các loại bóng tương tự (kể cả ruột và vỏ bóng); bóng cho trò chơi dưới nước, bóng rổ và các loại bóng có van tương tự; bóng cricket."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9506:ct:10#bóng cricket",
+   "ten": "bóng cricket",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:10",
+   "chuGiai": "(6) Bóng, trừ bóng chơi gôn hoặc bóng chơi bóng bàn chẳng hạn bóng tennis, bóng đá, bóng bầu dục và các loại bóng tương tự (kể cả ruột và vỏ bóng); bóng cho trò chơi dưới nước, bóng rổ và các loại bóng có van tương tự; bóng cricket."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9506:ct:11#lưỡi và bánh trượt băng, kể cả giầy trượ",
+   "ten": "Lưỡi và bánh trượt băng, kể cả giầy trượt có gắn lưỡi ở dưới",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:11",
+   "chuGiai": "(7) Lưỡi và bánh trượt băng, kể cả giầy trượt có gắn lưỡi ở dưới."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9506:ct:12#bi đá",
+   "ten": "bi đá",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:12",
+   "chuGiai": "(8) Gậy cho hốc-cây trên cỏ, cricket, hốc-cây trên băng; đĩa cầu cho môn hốc - cây trên băng; bi đá."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9506:ct:12#gậy cho hốc-cây trên cỏ, cricket, hốc-câ",
+   "ten": "Gậy cho hốc-cây trên cỏ, cricket, hốc-cây trên băng",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:12",
+   "chuGiai": "(8) Gậy cho hốc-cây trên cỏ, cricket, hốc-cây trên băng; đĩa cầu cho môn hốc - cây trên băng; bi đá."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9506:ct:12#đĩa cầu cho môn hốc - cây trên băng",
+   "ten": "đĩa cầu cho môn hốc - cây trên băng",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:12",
+   "chuGiai": "(8) Gậy cho hốc-cây trên cỏ, cricket, hốc-cây trên băng; đĩa cầu cho môn hốc - cây trên băng; bi đá."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9506:ct:13#lưới cho các trò chơi khác nhau (tennis,",
+   "ten": "Lưới cho các trò chơi khác nhau (tennis, cầu lông, bóng chuyền, bóng đá, bóng rổ",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:13",
+   "chuGiai": "(9) Lưới cho các trò chơi khác nhau (tennis, cầu lông, bóng chuyền, bóng đá, bóng rổ, ...)"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9506:ct:15#các dụng cụ để bắn cung, chẳng hạn cung,",
+   "ten": "Các dụng cụ để bắn cung, chẳng hạn cung, tên, mục tiêu",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:15",
+   "chuGiai": "(11) Các dụng cụ để bắn cung, chẳng hạn cung, tên, mục tiêu."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9506:ct:16#thiết bị của loại dùng trong các sân chơ",
+   "ten": "Thiết bị của loại dùng trong các sân chơi trẻ em (ví dụ cầu bập bênh, cầu trượt, đu)",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:16",
+   "chuGiai": "(12) Thiết bị của loại dùng trong các sân chơi trẻ em (ví dụ cầu bập bênh, cầu trượt, đu)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9506:ct:18#bu-mơ-rang",
+   "ten": "bu-mơ-rang",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:18",
+   "chuGiai": "(14) Các vật dụng và thiết bị khác như vật dụng thiết yếu cho môn tennis đất nện, vòng hoặc bát; bàn trượt có bánh xe; khung ép vợt, vồ cho bóng polo và cricket; bu-mơ-rang; rìu cuốc băng; bồ câu bằng đất sét, máy phóng bồ câu đất; xe bobsleigh,xe luge và xe tương tự không có động cơ dùng cho lướt trên băng hoặc tuyết."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9506:ct:18#bàn trượt có bánh xe",
+   "ten": "bàn trượt có bánh xe",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:18",
+   "chuGiai": "(14) Các vật dụng và thiết bị khác như vật dụng thiết yếu cho môn tennis đất nện, vòng hoặc bát; bàn trượt có bánh xe; khung ép vợt, vồ cho bóng polo và cricket; bu-mơ-rang; rìu cuốc băng; bồ câu bằng đất sét, máy phóng bồ câu đất; xe bobsleigh,xe luge và xe tương tự không có động cơ dùng cho lướt trên băng hoặc tuyết."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9506:ct:18#bồ câu bằng đất sét, máy phóng bồ câu đấ",
+   "ten": "bồ câu bằng đất sét, máy phóng bồ câu đất",
+   "nhom": "9506",
+   "nguon": "nhom:9506:ct:18",
+   "chuGiai": "(14) Các vật dụng và thiết bị khác như vật dụng thiết yếu cho môn tennis đất nện, vòng hoặc bát; bàn trượt có bánh xe; khung ép vợt, vồ cho bóng polo và cricket; bu-mơ-rang; rìu cuốc băng; bồ câu bằng đất sét, máy phóng bồ câu đất; xe bobsleigh,xe luge và xe tương tự không có động cơ dùng cho lướt trên băng hoặc tuyết."
+  }
+ ]
+}

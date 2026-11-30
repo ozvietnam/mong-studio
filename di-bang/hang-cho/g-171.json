@@ -1,0 +1,206 @@
+{
+ "goi": "g-171",
+ "thuVien": "thu-vien/84-7.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8465:ct:48#máy làm cúc gỗ",
+   "ten": "Máy làm cúc gỗ",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:48",
+   "chuGiai": "(7) Máy làm cúc gỗ."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8465:ct:49#máy dùng để làm guốc, để hoặc gót giấy b",
+   "ten": "Máy dùng để làm guốc, để hoặc gót giấy bằng gỗ, hoặc khuôn giầy",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:49",
+   "chuGiai": "(8) Máy dùng để làm guốc, để hoặc gót giấy bằng gỗ, hoặc khuôn giầy."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8465:ct:50#máy dùng để gia công cây liễu gai, mây",
+   "ten": "Máy dùng để gia công cây liễu gai, mây",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:50",
+   "chuGiai": "(9) Máy dùng để gia công cây liễu gai, mây,... (bóc vỏ, chẻ, gọt tròn, v.v.. ), trừ những máy để sản xuất những vật đan lát (như rổ, giỏ, thúng...) và đồ đan từ liễu gai (nhóm 84.79)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8465:ct:6#máy cưa các loại",
+   "ten": "Máy cưa các loại",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:6",
+   "chuGiai": "(1) Máy cưa các loại. Những máy này hoạt động bằng lưỡi cưa hoặc dây xích có răng cưa. Những máy này bao gồm: Những máy này bao gồm:"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8466:ct:11#phụ kiện gắn thêm để cắt rãnh, để tiện c",
+   "ten": "Phụ kiện gắn thêm để cắt rãnh, để tiện cầu",
+   "nhom": "8466",
+   "nguon": "nhom:8466:ct:11",
+   "chuGiai": "(3) Phụ kiện gắn thêm để cắt rãnh, để tiện cầu,..."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8466:ct:13#dụng cụ gắn thêm để hoàn thiện bề mặt dù",
+   "ten": "Dụng cụ gắn thêm để hoàn thiện bề mặt dùng cho máy tiện, máy bào, máy tạo hình v",
+   "nhom": "8466",
+   "nguon": "nhom:8466:ct:13",
+   "chuGiai": "(5) Dụng cụ gắn thêm để hoàn thiện bề mặt dùng cho máy tiện, máy bào, máy tạo hình v.v.."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8467:ct:10#máy khoan, máy khoan đá và các máy tương",
+   "ten": "Máy khoan, máy khoan đá và các máy tương tự",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:10",
+   "chuGiai": "(2) Máy khoan, máy khoan đá và các máy tương tự."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8467:ct:11#chìa vặn (cờ lê), tua vít, dụng cụ vặn đ",
+   "ten": "Chìa vặn (cờ lê), tua vít, dụng cụ vặn đai ốc",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:11",
+   "chuGiai": "(3) Chìa vặn (cờ lê), tua vít, dụng cụ vặn đai ốc."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8467:ct:12#bào, dưỡng, bàn máp và các thiết bị tươn",
+   "ten": "Bào, dưỡng, bàn máp và các thiết bị tương tự",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:12",
+   "chuGiai": "(4) Bào, dưỡng, bàn máp và các thiết bị tương tự."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8467:ct:13#máy dũa, máy mài, máy đánh ráp, máy đánh",
+   "ten": "Máy dũa, máy mài, máy đánh ráp, máy đánh bóng bề mặt và các máy tương tự",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:13",
+   "chuGiai": "(5) Máy dũa, máy mài, máy đánh ráp, máy đánh bóng bề mặt và các máy tương tự,..."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8467:ct:14#máy bàn chải thép",
+   "ten": "Máy bàn chải thép",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:14",
+   "chuGiai": "(6) Máy bàn chải thép."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8467:ct:15#cưa đĩa, cưa xích và các thiết bị tương ",
+   "ten": "Cưa đĩa, cưa xích và các thiết bị tương tự",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:15",
+   "chuGiai": "(7) Cưa đĩa, cưa xích và các thiết bị tương tự."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8467:ct:16#búa các loại, như búa sửa mối hàn, búa c",
+   "ten": "Búa các loại, như búa sửa mối hàn, búa cạo, búa xảm, búa tán đinh, búa phá bê tông",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:16",
+   "chuGiai": "(8) Búa các loại, như búa sửa mối hàn, búa cạo, búa xảm, búa tán đinh, búa phá bê tông."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8467:ct:17#dụng cụ dập đinh tán (rivet)",
+   "ten": "Dụng cụ dập đinh tán (rivet)",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:17",
+   "chuGiai": "(9) Dụng cụ dập đinh tán (rivet); dụng cụ gỡ đinh tán (rivet) và các dụng cụ dùng để đục, chạm khác."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8467:ct:17#dụng cụ gỡ đinh tán (rivet) và các dụng ",
+   "ten": "dụng cụ gỡ đinh tán (rivet) và các dụng cụ dùng để đục, chạm khác",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:17",
+   "chuGiai": "(9) Dụng cụ dập đinh tán (rivet); dụng cụ gỡ đinh tán (rivet) và các dụng cụ dùng để đục, chạm khác."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8467:ct:18#dụng cụ cắt tấm kim loại (kiểu kéo hoặc ",
+   "ten": "Dụng cụ cắt tấm kim loại (kiểu kéo hoặc kiểu kìm)",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:18",
+   "chuGiai": "(10) Dụng cụ cắt tấm kim loại (kiểu kéo hoặc kiểu kìm)"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8467:ct:19#máy đầm nền, dụng cụ tháo lõi của các má",
+   "ten": "Máy đầm nền, dụng cụ tháo lõi của các máy đúc, dụng cụ để rung khuôn đúc",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:19",
+   "chuGiai": "(11) Máy đầm nền, dụng cụ tháo lõi của các máy đúc, dụng cụ để rung khuôn đúc."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8467:ct:20#máy đầm nén để làm đường hoặc bảo dưỡng ",
+   "ten": "Máy đầm nén để làm đường hoặc bảo dưỡng đường, v",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:20",
+   "chuGiai": "(12) Máy đầm nén để làm đường hoặc bảo dưỡng đường, v.v.."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8467:ct:21#dụng cụ đào tự động",
+   "ten": "Dụng cụ đào tự động",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:21",
+   "chuGiai": "(13) Dụng cụ đào tự động."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8467:ct:22#máy đầm rung bê tông để làm dòng lưu thô",
+   "ten": "Máy đầm rung bê tông để làm dòng lưu thông và tạo hình của bê tông",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:22",
+   "chuGiai": "(14) Máy đầm rung bê tông để làm dòng lưu thông và tạo hình của bê tông."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8467:ct:23#máy tỉa, xén hàng rào (máy tỉa lá)",
+   "ten": "Máy tỉa, xén hàng rào (máy tỉa lá)",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:23",
+   "chuGiai": "(15) Máy tỉa, xén hàng rào (máy tỉa lá)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8467:ct:24#búa đánh cặn nồi hơi hoạt động bằng thủy",
+   "ten": "Búa đánh cặn nồi hơi hoạt động bằng thủy lực",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:24",
+   "chuGiai": "(16) Búa đánh cặn nồi hơi hoạt động bằng thủy lực."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8467:ct:25#máy bơm mỡ hoạt động bằng khí nén dùng t",
+   "ten": "Máy bơm mỡ hoạt động bằng khí nén dùng trong garage, v",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:25",
+   "chuGiai": "(17) Máy bơm mỡ hoạt động bằng khí nén dùng trong garage, v.v.."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8467:ct:26#máy tỉa cỏ cầm tay ví dụ như cắt cỏ góc ",
+   "ten": "Máy tỉa cỏ cầm tay ví dụ như cắt cỏ góc vườn, dọc tường, hàng rào, hoặc dưới bụi cây",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:26",
+   "chuGiai": "(18) Máy tỉa cỏ cầm tay ví dụ như cắt cỏ góc vườn, dọc tường, hàng rào, hoặc dưới bụi cây. Những máy này có động cơ gắn liền có khung đỡ bằng kim loại nhẹ và dụng cụ cắt thường bao gồm một hoặc nhiều sợi nylon mỏng."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8467:ct:28#máy cắt vải dùng trong công nghiệp may",
+   "ten": "Máy cắt vải dùng trong công nghiệp may",
+   "nhom": "8467",
+   "nguon": "nhom:8467:ct:28",
+   "chuGiai": "(20) Máy cắt vải dùng trong công nghiệp may."
+  }
+ ]
+}

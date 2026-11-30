@@ -1,0 +1,190 @@
+{
+ "goi": "g-087",
+ "thuVien": "thu-vien/32-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3206:ct:8#các thuốc màu dựa trên dioxit titan",
+   "ten": "Các thuốc màu dựa trên dioxit titan",
+   "nhom": "3206",
+   "nguon": "nhom:3206:ct:8",
+   "chuGiai": "(1) Các thuốc màu dựa trên dioxit titan. Nhóm này bao gồm dioxit titan đã qua xử lý bề mặt hoặc dioxit titan trộn với canxi hoặc bari sulphat hoặc các chất khác. Nhóm này cũng bao gồm dioxit titan đã được thêm vào một số hợp chất có chủ ý trong quá trình sản xuất để có được một vài đặc tính vật lý làm cho nó thích hợp để sử dụng như một thuốc màu. Dioxit titan đã được điều chế đặc biệt khác mà không phù hợp cho việc sử dụng như thuốc màu bởi vì đặc tính đặc biệt của nó được xếp vào nhóm khác (ví dụ, nhóm 38.15, 38.24). Dioxit titan không được xử lý bề mặt và không được trộn lẫn được phân loại vào nhóm 28.23."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3206:ct:9#thuốc màu dựa trên hợp chất crôm",
+   "ten": "Thuốc màu dựa trên hợp chất crôm",
+   "nhom": "3206",
+   "nguon": "nhom:3206:ct:9",
+   "chuGiai": "(2) Thuốc màu dựa trên hợp chất crôm. Nhóm này bao gồm chất màu vàng chứa hỗn hợp của chì crômat và các sản phẩm vô cơ khác như sunphat chì, và các thuốc mầu xanh lá cây bao gồm ôxit crôm trộn lẫn với các chất khác."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3208:ct:12#loại vecni được pha loãng tại thời điểm ",
+   "ten": "Loại vecni được pha loãng tại thời điểm sử dụng",
+   "nhom": "3208",
+   "nguon": "nhom:3208:ct:12",
+   "chuGiai": "(1) Loại vecni được pha loãng tại thời điểm sử dụng. Chúng được tạo từ nhựa hòa tan trong một lượng nhỏ dung môi và từ các thành phần như các tác nhân chống tạo màng, một số phụ gia tạo đặc cấp ba hoặc chất làm khô mà có thể làm cho chúng thích hợp hơn khi được sử dụng riêng như là vecni. Những vecni của mô tả này, mà trong đó các thành phần phụ cũng có trong dung dịch, có thể được phân biệt với các dung dịch được xác định ở Chú giải 4 Chương này, dựa trên sự khác biệt về bản chất hóa học tự nhiên của các thành phần phụ tương ứng và sự khác biệt về chức năng của các thành phần đó trong 2 loại dung dịch."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3210:ct:11#các loại vecni lỏng không chứa dung môi,",
+   "ten": "Các loại vecni lỏng không chứa dung môi, mà có thể bao gồm",
+   "nhom": "3210",
+   "nguon": "nhom:3210:ct:11",
+   "chuGiai": "(4) Các loại vecni lỏng không chứa dung môi, mà có thể bao gồm:"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3210:ct:8#các loại vecni dầu mà trong đó tác nhân ",
+   "ten": "Các loại vecni dầu mà trong đó tác nhân tạo màng là dầu khô (ví dụ",
+   "nhom": "3210",
+   "nguon": "nhom:3210:ct:8",
+   "chuGiai": "(1) Các loại vecni dầu mà trong đó tác nhân tạo màng là dầu khô (ví dụ: dầu lanh) hoặc hỗn hợp của dầu khô với nhựa cánh kiến đỏ, gôm tự nhiên hoặc nhựa tự nhiên."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3214:ct:10#matít từ thủy tinh lỏng",
+   "ten": "Matít từ thủy tinh lỏng",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:10",
+   "chuGiai": "(4) Matít từ thủy tinh lỏng. Chúng thường được điều chế tại thời điểm sử dụng bằng cách trộn lẫn hai thành phần. Một thành phần chứa dung dịch nước của natri silicat và kali-natri silicat và thành phần còn lại là chất độn (bột thạch anh, cát, sợi amiang,...). Chúng thường được sử dụng để gắn các bugi đánh lửa, để gắn kín các khối hay carte của động cơ, ống khói, bộ tản nhiệt,...., và để làm kín hoặc bịt lại các khớp nối."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3214:ct:11#matít từ oxy clorua kẽm",
+   "ten": "Matít từ oxy clorua kẽm",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:11",
+   "chuGiai": "(5) Matít từ oxy clorua kẽm. Chúng thu được từ oxit kẽm và clorua kẽm, thường được trộn thêm các chất hãm và, trong một số trường hợp, được thêm các chất độn. Chúng được sử dụng để làm kín các lỗ hoặc các vết nứt của gỗ, gốm sứ,...."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3214:ct:12#matít từ oxyclorua magiê",
+   "ten": "Matít từ oxyclorua magiê",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:12",
+   "chuGiai": "(6) Matít từ oxyclorua magiê. Chúng thu được từ clorua magiê và oxit magiê và được trộn thêm các chất độn (ví dụ, bột gỗ). Chúng chủ yếu được dùng để bịt lại các vết nứt trên các đồ vật gỗ."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3214:ct:13#matít từ lưu huỳnh",
+   "ten": "Matít từ lưu huỳnh",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:13",
+   "chuGiai": "(7) Matít từ lưu huỳnh. Chúng gồm lưu huỳnh được trộn với các chất độn trơ. Loại này thường ở dạng rắn, và được sử dụng để làm cứng, chống thấm, chống trám có tính chống ăn mòn axit, và cũng làm liên kết hoặc cố định các mảnh một chỗ."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3214:ct:14#matít từ vữa (plaster)",
+   "ten": "Matít từ vữa (plaster)",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:14",
+   "chuGiai": "(8) Matít từ vữa (plaster). Chúng ở dạng bột sợi và bột vón, được tạo bởi hỗn hợp với tỷ lệ khoảng 50 % vữa và các chất khác như sợi amiang, cellulose gỗ, sợi thuỷ tinh hoặc cát. Chúng được làm thành dạng nhão bằng cách cho thêm nước, và được sử dụng để bắt vít, chốt, hay móc,..."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3214:ct:17#matít từ oxit kẽm và glycerol",
+   "ten": "Matít từ oxit kẽm và glycerol",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:17",
+   "chuGiai": "(10) Matít từ oxit kẽm và glycerol. Chúng được sử dụng làm các chất trám trét chịu axit, để gắn các mảnh sắt vào đồ gốm sứ và để nối các ống."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3214:ct:18#matít từ cao su",
+   "ten": "Matít từ cao su",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:18",
+   "chuGiai": "(11) Matít từ cao su. Những chất này có thể gồm một chất làm đặc cao su thêm các chất độn (graphit, silicat, carbonat,...) và trong một vài trường hợp thì thêm một dung môi hữu cơ. Sau khi trộn thêm một chất đóng rắn, đôi khi chúng được sử dụng để tạo các lớp trám bảo vệ mền dẻo (bền với các tác nhân hoá học và dung môi), và cũng dùng để trát. Các loại matit này cũng có thể bao gồm cao su phân tán trong môi trường nước, có chứa thêm chất màu, chất hóa dẻo, chất độn, chất kết dính hoặc chất chống oxi hóa, được sử dụng để gắn kín các lon kim loại."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3214:ct:19#các loại matít dùng cho da",
+   "ten": "Các loại matít dùng cho da",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:19",
+   "chuGiai": "(12) Các loại matít dùng cho da. Loại này có thể được tạo bởi, ví dụ carboxymethylcellulose natri, pectin, gelatin, và polyisobutylen trong một dung môi hữu cơ như cồn isopropyl. Chúng được sử dụng trên da người bệnh xung quanh chỗ viêm dạ dày và chỗ rò như là chất làm kín để chống rò giữa da và túi đựng chất thải. Chúng không có tác dụng phòng bệnh hay chữa bệnh."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3214:ct:20#các loại sáp gắn",
+   "ten": "Các loại sáp gắn",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:20",
+   "chuGiai": "(13) Các loại sáp gắn. Chúng chủ yếu gồm một hỗn hợp các vật liệu nhựa (ví dụ shellac, rosin), cùng với tỷ lệ (thường là cao) các chất độn khoáng và các chất màu. Chúng được sử dụng làm kín lỗ, để gắn các dụng cụ, để gắn các tài liệu..."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3214:ct:29#các chế phẩm bột chứa tỷ lệ bằng nhau củ",
+   "ten": "Các chế phẩm bột chứa tỷ lệ bằng nhau của vữa và cát với các chất hóa dẻo",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:29",
+   "chuGiai": "(1) Các chế phẩm bột chứa tỷ lệ bằng nhau của vữa và cát với các chất hóa dẻo."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3214:ct:32#các chế phẩm lỏng chứa các chất như",
+   "ten": "Các chế phẩm lỏng chứa các chất như",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:32",
+   "chuGiai": "(4) Các chế phẩm lỏng chứa các chất như: cao su tổng hợp hoặc polyme acrylic, sợi amiang được trộn với một thuốc màu, và nước. Loại này được dùng trên bề mặt tường ngoài nhà với cọ sơn hoặc súng phun và tạo nên một lớp dày hơn so với lớp sơn.\n*\n***"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3214:ct:7#matít từ dầu",
+   "ten": "Matít từ dầu",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:7",
+   "chuGiai": "(1) Matít từ dầu. Chúng chủ yếu gồm dầu khô, chất độn (dù chúng tương tác với dầu hay là chất trơ) và các chất làm cứng. Sản phẩm được biết đến nhiều nhất của loại này là chất gắn kết cho kính."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3214:ct:8#matít từ sáp (sáp lutting)",
+   "ten": "Matít từ sáp (sáp lutting)",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:8",
+   "chuGiai": "(2) Matít từ sáp (sáp lutting). Chúng chứa sáp (tất cả các loại sáp) thường được trộn thêm nhựa, shellac, cao su, nhựa este,.... nhằm làm tăng độ kết dính. Các loại matít trong đó sáp được thay thế hoàn toàn hay một phần bởi các sản phẩm như cồn cetyl hay cồn stearyl cũng được coi như là matít từ sáp. Các loại matit của đoạn này bao gồm chất gắn kết để ghép nối và chất làm kín để trám trét các thùng,..."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3214:ct:9#matit nhựa và các chất trét nhựa xi măng",
+   "ten": "Matit nhựa và các chất trét nhựa xi măng",
+   "nhom": "3214",
+   "nguon": "nhom:3214:ct:9",
+   "chuGiai": "(3) Matit nhựa và các chất trét nhựa xi măng. Chúng bao gồm các loại nhựa tự nhiên (shellac, damar, colophan) hoặc plastics (nhựa alkyd, polyeste, nhựa coumaron-indene,...), được trộn lẫn với nhau và thường được thêm các chất liệu khác (ví dụ, sáp, dầu, bitum, cao su, bột gạch, vôi, xi măng hoặc các chất độn khoáng khác). Cần chú ý rằng một số loại matit này cũng bao gồm các loại được mô tả dưới đây (ví dụ, các loại từ nhựa hoặc cao su). Các loại matít và chất gắn nhựa xi măng của nhóm này được sử dụng cho nhiều mục đích, như chất độn trong công nghiệp kỹ thuật điện hoặc cho gắn kính, kim loại hoặc đồ sứ. Chúng thường được dùng sau khi được nấu chảy bằng các nung nóng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3215:ct:5#mực cho bút bi",
+   "ten": "Mực cho bút bi",
+   "nhom": "3215",
+   "nguon": "nhom:3215:ct:5",
+   "chuGiai": "(2) Mực cho bút bi."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3215:ct:6#mực dùng cho máy sao chụp hoặc cho hộp m",
+   "ten": "Mực dùng cho máy sao chụp hoặc cho hộp mực hoặc băng mực của máy chữ",
+   "nhom": "3215",
+   "nguon": "nhom:3215:ct:6",
+   "chuGiai": "(3) Mực dùng cho máy sao chụp hoặc cho hộp mực hoặc băng mực của máy chữ."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3215:ct:7#mực đóng dấu (ví dụ, mực dựa trên nitrat",
+   "ten": "Mực đóng dấu (ví dụ, mực dựa trên nitrat bạc)",
+   "nhom": "3215",
+   "nguon": "nhom:3215:ct:7",
+   "chuGiai": "(4) Mực đóng dấu (ví dụ, mực dựa trên nitrat bạc)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3215:ct:9#mực sympathetic hoặc mực không nhìn thấy",
+   "ten": "Mực sympathetic hoặc mực không nhìn thấy đã điều chế (ví dụ, dựa trên clorua coban)",
+   "nhom": "3215",
+   "nguon": "nhom:3215:ct:9",
+   "chuGiai": "(6) Mực sympathetic hoặc mực không nhìn thấy đã điều chế (ví dụ, dựa trên clorua coban)."
+  }
+ ]
+}

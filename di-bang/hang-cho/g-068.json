@@ -1,0 +1,206 @@
+{
+ "goi": "g-068",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2927:ct:17#p- amino azo benzen",
+   "ten": "p- Amino azo benzen",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:17",
+   "chuGiai": "(6) p- Amino azo benzen."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2927:ct:23#azoxy benzen*",
+   "ten": "Azoxy benzen*",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:23",
+   "chuGiai": "(1) Azoxy benzen*"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2927:ct:24#azoxy toluen",
+   "ten": "Azoxy toluen",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:24",
+   "chuGiai": "(2) Azoxy toluen"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2927:ct:25#p-azoxyanisole",
+   "ten": "p-Azoxyanisole",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:25",
+   "chuGiai": "(3) p-Azoxyanisole"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2927:ct:26#p-azoxyphenetole",
+   "ten": "p-Azoxyphenetole",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:26",
+   "chuGiai": "(4) p-Azoxyphenetole"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2927:ct:27#azoxy benzoic axit",
+   "ten": "Azoxy benzoic axit",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:27",
+   "chuGiai": "(5) Azoxy benzoic axit"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2927:ct:28#azoxy cinamic axit",
+   "ten": "Azoxy cinamic axit",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:28",
+   "chuGiai": "(6) Azoxy cinamic axit"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2927:ct:29#azoxy toluidin",
+   "ten": "Azoxy toluidin",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:29",
+   "chuGiai": "(7) Azoxy toluidin"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2927:ct:4#muối diazo",
+   "ten": "Muối diazo",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:4",
+   "chuGiai": "(1) Muối diazo. Là chất có công thức chung. RN2+ X- ở đây R là một gốc hữu cơ - và X- là một anion, ví dụ:"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2927:ct:9#các hợp chất có công thức chung rn2 ở đâ",
+   "ten": "Các hợp chất có công thức chung RN2 ở đây R là gốc hữu cơ, ví dụ",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:9",
+   "chuGiai": "(2) Các hợp chất có công thức chung RN2 ở đây R là gốc hữu cơ, ví dụ:"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2928:ct:10#benzylphenylhydrazin",
+   "ten": "Benzylphenylhydrazin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:10",
+   "chuGiai": "(5) Benzylphenylhydrazin."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2928:ct:11#naphthylhydrazin",
+   "ten": "Naphthylhydrazin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:11",
+   "chuGiai": "(6) Naphthylhydrazin."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2928:ct:12#phenylhydroxylamin",
+   "ten": "Phenylhydroxylamin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:12",
+   "chuGiai": "(7) Phenylhydroxylamin."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2928:ct:13#nitrosophenylhydroxylamin",
+   "ten": "Nitrosophenylhydroxylamin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:13",
+   "chuGiai": "(8) Nitrosophenylhydroxylamin."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2928:ct:14#dimethylglyoxim",
+   "ten": "Dimethylglyoxim",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:14",
+   "chuGiai": "(9) Dimethylglyoxim."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2928:ct:15#phenylglucosazon",
+   "ten": "Phenylglucosazon",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:15",
+   "chuGiai": "(10) Phenylglucosazon."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2928:ct:16#phenylglyoxim*",
+   "ten": "Phenylglyoxim*",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:16",
+   "chuGiai": "(11) Phenylglyoxim*."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2928:ct:17#acetaldehyde phenylhydrazon",
+   "ten": "Acetaldehyde phenylhydrazon",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:17",
+   "chuGiai": "(12) Acetaldehyde phenylhydrazon."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2928:ct:18#acetaldoxim",
+   "ten": "Acetaldoxim",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:18",
+   "chuGiai": "(13) Acetaldoxim."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2928:ct:19#acetophenoxim",
+   "ten": "Acetophenoxim",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:19",
+   "chuGiai": "(14) Acetophenoxim."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2928:ct:20#acetoxim",
+   "ten": "Acetoxim",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:20",
+   "chuGiai": "(15) Acetoxim."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2928:ct:21#benzaldehyt semicarbazon",
+   "ten": "Benzaldehyt semicarbazon",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:21",
+   "chuGiai": "(16) Benzaldehyt semicarbazon."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2928:ct:22#benzaldoxim",
+   "ten": "Benzaldoxim",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:22",
+   "chuGiai": "(17) Benzaldoxim."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2928:ct:23#benzylideneacetoxim",
+   "ten": "Benzylideneacetoxim",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:23",
+   "chuGiai": "(18) Benzylideneacetoxim."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2928:ct:24#hydroxamic axit",
+   "ten": "Hydroxamic axit",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:24",
+   "chuGiai": "(19) Hydroxamic axit."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-159",
+ "thuVien": "thu-vien/84-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8438:ct:125#thiết bị cơ khí axetic hóa (được dùng tr",
+   "ten": "Thiết bị cơ khí axetic hóa (được dùng trong làm dấm)",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:125",
+   "chuGiai": "(1) Thiết bị cơ khí axetic hóa (được dùng trong làm dấm)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8438:ct:126#máy bóc vỏ hạt cà phê (kiểu trục, đĩa ho",
+   "ten": "Máy bóc vỏ hạt cà phê (kiểu trục, đĩa hoặc lưỡi dao)",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:126",
+   "chuGiai": "(2) Máy bóc vỏ hạt cà phê (kiểu trục, đĩa hoặc lưỡi dao)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8438:ct:127#máy chiết xuất, loại có con lăn có đinh ",
+   "ten": "Máy chiết xuất, loại có con lăn có đinh nhọn, để chiết xuất tinh dầu từ cam",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:127",
+   "chuGiai": "(3) Máy chiết xuất, loại có con lăn có đinh nhọn, để chiết xuất tinh dầu từ cam."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8438:ct:128#máy cắt hoặc cán lá chè",
+   "ten": "Máy cắt hoặc cán lá chè",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:128",
+   "chuGiai": "(4) Máy cắt hoặc cán lá chè."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8438:ct:14#máy cắt lát bánh mì, bánh ngọt",
+   "ten": "Máy cắt lát bánh mì, bánh ngọt",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:14",
+   "chuGiai": "(4) Máy cắt lát bánh mì, bánh ngọt,.v.v.."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8438:ct:15#máy được thiết kế để \"làm vụn\" bánh mì k",
+   "ten": "Máy được thiết kế để \"làm vụn\" bánh mì khô",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:15",
+   "chuGiai": "(5) Máy được thiết kế để \"làm vụn\" bánh mì khô."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8438:ct:16#máy cắt, tạo hình, cưa hoặc làm đầy bánh",
+   "ten": "Máy cắt, tạo hình, cưa hoặc làm đầy bánh bích quy, bánh ngọt",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:16",
+   "chuGiai": "(6) Máy cắt, tạo hình, cưa hoặc làm đầy bánh bích quy, bánh ngọt,.v.v.."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8438:ct:17#máy cán bánh để định số lượng nhất định ",
+   "ten": "Máy cán bánh để định số lượng nhất định bột bánh nhào thành những chiếc bánh",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:17",
+   "chuGiai": "(7) Máy cán bánh để định số lượng nhất định bột bánh nhào thành những chiếc bánh."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8438:ct:23#máy trộn để chế biến bột mì macaroni dạn",
+   "ten": "Máy trộn để chế biến bột mì macaroni dạng nhão",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:23",
+   "chuGiai": "(1) Máy trộn để chế biến bột mì macaroni dạng nhão."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8438:ct:25#máy ép đùn liên tục mì macaroni, spaghet",
+   "ten": "Máy ép đùn liên tục mì macaroni, spaghetti",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:25",
+   "chuGiai": "(3) Máy ép đùn liên tục mì macaroni, spaghetti,.v.v... Chữ, con số và những hình thù đặc biệt khác có thể được tạo ra bằng máy ép đùn được trang bị những khuôn dập hình dạng phù hợp; sau đó bột được cắt ra tới một độ dầy đã định bằng một con dao xoay được gắn cố định trên phía ngoài của (khuôn kéo dây)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8438:ct:26#máy làm đầy món ravioli",
+   "ten": "Máy làm đầy món ravioli",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:26",
+   "chuGiai": "(4) Máy làm đầy món ravioli,.v.v.."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8438:ct:27#máy xoắn mì macaroni, mì sợi, v",
+   "ten": "Máy xoắn mì macaroni, mì sợi, v",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:27",
+   "chuGiai": "(5) Máy xoắn mì macaroni, mì sợi, v.v.. Máy xoắn mì macaroin, mì sợi, v.v.. thành cuộn, v.v.."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8438:ct:33#máy nghiền hoặc nghiền nát để chế biến đ",
+   "ten": "Máy nghiền hoặc nghiền nát để chế biến đường dạng bột",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:33",
+   "chuGiai": "(1) Máy nghiền hoặc nghiền nát để chế biến đường dạng bột."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8438:ct:34#máy trộn mứt kẹo",
+   "ten": "Máy trộn mứt kẹo",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:34",
+   "chuGiai": "(2) Máy trộn mứt kẹo. Những máy này chủ yếu thường bao gồm những thùng chứa được gắn với những thiết bị khuấy hoặc nghiền cơ khí, và thường được gắn với những cuộn dây hoặc bao làm nóng hoặc làm mát."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8438:ct:35#máy “kéo dài” được dùng để nhào trộn hỗn",
+   "ten": "Máy “kéo dài” được dùng để nhào trộn hỗn hợp đường dẻo bằng cách quay tròn những tay quay",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:35",
+   "chuGiai": "(3) Máy “kéo dài” được dùng để nhào trộn hỗn hợp đường dẻo bằng cách quay tròn những tay quay."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8438:ct:36#chảo làm kẹo bọc đường",
+   "ten": "Chảo làm kẹo bọc đường",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:36",
+   "chuGiai": "(4) Chảo làm kẹo bọc đường. Những chảo này gồm những chảo hình bán cầu, thường bằng đồng đỏ hoặc thủy tinh, xoay trên một trục nghiêng và như vậy bao phủ những nhân cứng (ví dụ: quả hạnh đào) băng đường, sô cô la,... Nhóm này bao gồm những chảo kéo hoặc được làm nóng từ nguồn bên ngoài (luồng khí nóng, bếp ga, v.v.. ), hoặc những chảo này tự chúng có kèm theo các bộ phận gia nhiệt."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8438:ct:37#máy được thiết kế để đúc khuôn, cắt hoặc",
+   "ten": "Máy được thiết kế để đúc khuôn, cắt hoặc tạo hình mứt kẹo",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:37",
+   "chuGiai": "(5) Máy được thiết kế để đúc khuôn, cắt hoặc tạo hình mứt kẹo."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8438:ct:41#máy bóc vỏ, loại bỏ mầm, hoặc nghiền hạt",
+   "ten": "Máy bóc vỏ, loại bỏ mầm, hoặc nghiền hạt ca cao rang thành dạng \"hạt đầu nhọn\"",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:41",
+   "chuGiai": "(1) Máy bóc vỏ, loại bỏ mầm, hoặc nghiền hạt ca cao rang thành dạng \"hạt đầu nhọn\"."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8438:ct:42#máy trộn, nhào hoặc nghiền hạt đã được n",
+   "ten": "Máy trộn, nhào hoặc nghiền hạt đã được nghiền thô và bột nhão để tạo thành \"khối ca cao\"",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:42",
+   "chuGiai": "(2) Máy trộn, nhào hoặc nghiền hạt đã được nghiền thô và bột nhão để tạo thành \"khối ca cao\"."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8438:ct:43#máy ép để chiết suất bơ ca cao từ \"khối ",
+   "ten": "Máy ép để chiết suất bơ ca cao từ \"khối ca cao\"",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:43",
+   "chuGiai": "(3) Máy ép để chiết suất bơ ca cao từ \"khối ca cao\". Những máy này luôn luôn được chuẩn bị sẵn để làm nóng bột nhão để tạo điều kiện cho việc chiết suất bơ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8438:ct:44#máy chế biến bột ca cao bằng cách nghiền",
+   "ten": "Máy chế biến bột ca cao bằng cách nghiền những bánh còn lại sau khi chiết suất bơ ca cao",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:44",
+   "chuGiai": "(4) Máy chế biến bột ca cao bằng cách nghiền những bánh còn lại sau khi chiết suất bơ ca cao. Thông thường những máy này rây và phân loại bột, và đôi khi trộn bột với những sản phẩm khác để có thêm mùi thơm hoặc độ hòa tan."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8438:ct:45#máy trộn bơ ca cao, bột ca cao, đường, v",
+   "ten": "Máy trộn bơ ca cao, bột ca cao, đường, v",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:45",
+   "chuGiai": "(5) Máy trộn bơ ca cao, bột ca cao, đường, v.v.. Những máy này thường kèm các thiết bị để cân đo số lượng được trộn."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8438:ct:46#máy cán và lọc hỗn hợp",
+   "ten": "Máy cán và lọc hỗn hợp",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:46",
+   "chuGiai": "(6) Máy cán và lọc hỗn hợp."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8438:ct:47#máy hoàn thiện sô cô la",
+   "ten": "Máy hoàn thiện sô cô la",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:47",
+   "chuGiai": "(7) Máy hoàn thiện sô cô la. Những máy này chủ yếu bao gồm những thùng đựng được gắn với thiết bị làm nóng và những con lăn, máy nghiền, v.v.. có động lực, do đó những bộ phận cấu thành của hỗn hợp được hòa trộn và xử lý nhiệt."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8438:ct:49#máy tạo bánh và đổ khuôn, thường kèm các",
+   "ten": "Máy tạo bánh và đổ khuôn, thường kèm các thiết bị làm rung",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:49",
+   "chuGiai": "(9) Máy tạo bánh và đổ khuôn, thường kèm các thiết bị làm rung. Những máy này cũng thường chứa đựng những bộ phận làm nóng trong phần đổ khuôn và làm lạnh các khuôn."
+  }
+ ]
+}

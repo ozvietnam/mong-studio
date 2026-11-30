@@ -1,0 +1,206 @@
+{
+ "goi": "g-054",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2907:ct:15#thymol (5-methyl-2-isopropylphenol)",
+   "ten": "Thymol (5-methyl-2-isopropylphenol)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:15",
+   "chuGiai": "(5) Thymol (5-methyl-2-isopropylphenol). Tìm thấy trong dầu thyme (tinh dầu rau thơm). Tinh thể không màu, có mùi của loại rau thơm; dùng làm thuốc, sản xuất nước hoa..."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2907:ct:16#carvacrol (2-methyl-5-isopropylphenol)",
+   "ten": "Carvacrol (2-methyl-5-isopropylphenol)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:16",
+   "chuGiai": "(6) Carvacrol (2-methyl-5-isopropylphenol). Là một đồng phân của thymol thu được từ dầu của origanum; dạng chất lỏng nhớt có mùi hắc."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2907:ct:18#các naphthol (c10h7oh)*",
+   "ten": "Các naphthol (C10H7OH)*",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:18",
+   "chuGiai": "(1) Các naphthol (C10H7OH)*. Chúng là những phenol xuất phát từ naphtalen. Có 2 đồng phân"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2907:ct:21#o-phenylphenol",
+   "ten": "o-Phenylphenol",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:21",
+   "chuGiai": "(2) o-Phenylphenol."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2907:ct:23#resorcinol (m-dihydroxybenzen)*",
+   "ten": "Resorcinol (m-dihydroxybenzen)*",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:23",
+   "chuGiai": "(1) Resorcinol (m-dihydroxybenzen)*. Dihydric phenol; kết tinh ở dạng viên hay hình kim; không màu nhưng khi tiếp xúc với không khí có màu nâu. Hơi có mùi của phenol. Dùng để sản xuất thuốc nhuộm tổng hợp và thuốc nổ, và trong y học và trong phim ảnh."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2907:ct:24#hydroquinon (quinol, p-dihydroxybenzene)",
+   "ten": "Hydroquinon (quinol, p-dihydroxybenzene)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:24",
+   "chuGiai": "(2) Hydroquinon (quinol, p-dihydroxybenzene). Ở dạng vảy kết tinh nhỏ lóng lánh. Được dùng để điều chế thuốc nhuộm hữu cơ, trong y học và trong phim ảnh, hoặc như 1à chất chống oxy hóa đặc biệt cho quá trình sản xuất cao su."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2907:ct:25#4,4'-isopropylidenediphenol (bisphenol a",
+   "ten": "4,4'-Isopropylidenediphenol (bisphenol A, diphenylolpropane)*",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:25",
+   "chuGiai": "(3) 4,4'-Isopropylidenediphenol (bisphenol A, diphenylolpropane)*. Dạng vảy trắng."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2907:ct:26#pyrocatechol (o-dihydroxybenzene)",
+   "ten": "Pyrocatechol (o-dihydroxybenzene)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:26",
+   "chuGiai": "(4) Pyrocatechol (o-dihydroxybenzene). Dạng kết tinh sáng hình kim hoặc viên không màu, hơi có mùi của phenol; dùng cho quá trình sản suất sản phẩm ngành dược và phim ảnh."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2907:ct:27#hexylresorcinol",
+   "ten": "Hexylresorcinol",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:27",
+   "chuGiai": "(5) Hexylresorcinol."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2907:ct:28#heptylresorcinol",
+   "ten": "Heptylresorcinol",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:28",
+   "chuGiai": "(6) Heptylresorcinol."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2907:ct:29#2,5-dimethylhydroquinone (2,5-dimethylqu",
+   "ten": "2,5-Dimethylhydroquinone (2,5-dimethylquinol)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:29",
+   "chuGiai": "(7) 2,5-Dimethylhydroquinone (2,5-dimethylquinol)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2907:ct:30#pyrogallol",
+   "ten": "Pyrogallol",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:30",
+   "chuGiai": "(8) Pyrogallol. Dạng vảy nhỏ hoặc bột kết tinh màu sáng trắng, nhẹ và không mùi; khi tiếp xúc với không khí và ánh sáng thì có màu nâu và là chất độc. Nó dùng để sản xuất thuốc nhuộm, như một chất cẩn màu, trong ngành ảnh, …"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2907:ct:31#phloroglucinol",
+   "ten": "Phloroglucinol",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:31",
+   "chuGiai": "(9) Phloroglucinol. Dạng tinh thể lớn không màu, phát quang trong dung dịch nước; dùng làm thuốc thử cho phân tích hóa học, trong y học, trong phim ảnh, …"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2907:ct:32#hydroxyhydroquinone (1,2,4-trihydroxyben",
+   "ten": "Hydroxyhydroquinone (1,2,4-trihydroxybenzene)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:32",
+   "chuGiai": "(10) Hydroxyhydroquinone (1,2,4-trihydroxybenzene). Dạng tinh thể rất nhỏ hoặc bột không màu, sậm màu khi phơi ra ánh sáng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2907:ct:33#dihydroxynaphthalenes (c10h6(oh)2)",
+   "ten": "Dihydroxynaphthalenes (C10H6(OH)2)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:33",
+   "chuGiai": "(11) Dihydroxynaphthalenes (C10H6(OH)2). Một nhóm gồm 10 hợp chất thu được bằng cách thay thế 2 nguyên tử hydro trong vòng phân tử naphtalen bằng 2 nhóm hydroxyl. Một số được dùng trong sản xuất thuốc nhuộm."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2907:ct:7#phenol (hydroxybenzene) (c6h5oh)",
+   "ten": "Phenol (hydroxybenzene) (C6H5OH)",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:7",
+   "chuGiai": "(1) Phenol (hydroxybenzene) (C6H5OH). Tạo thành từ quá trình chưng cất phân đoạn hắc ín than đá, hoặc từ quá trình tổng hợp. Dạng tinh thể trắng, có mùi đặc trưng, chuyển thành màu hơi đỏ khi cho ra ánh sáng, hoặc có thể ở dạng dung dịch. Nó là chất sát trùng trong dược. Nó cũng dùng để sản xuất thuốc nổ, nhựa tổng hợp, plastic, chất hóa dẻo và thuốc nhuộm."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2907:ct:9#cresols (ch3c6h4oh)*",
+   "ten": "Cresols (CH3C6H4OH)*",
+   "nhom": "2907",
+   "nguon": "nhom:2907:ct:9",
+   "chuGiai": "(2) Cresols (CH3C6H4OH)*. Các phenol này xuất phát từ toluen được tìm thấy trong dầu hắc ín than đá với những tỷ lệ khác nhau."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2908:ct:10#axit phenolsulphonic (hoc6h4so3h), thu đ",
+   "ten": "Axit phenolsulphonic (HOC6H4SO3H), thu được từ quá trình sulphonat hóa phenol",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:10",
+   "chuGiai": "(1) Axit phenolsulphonic (HOC6H4SO3H), thu được từ quá trình sulphonat hóa phenol."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2908:ct:18#o-, m- và p-nitrophenols (hoc6h4no2)",
+   "ten": "o-, m- và p-Nitrophenols (HOC6H4NO2)",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:18",
+   "chuGiai": "(1) o-, m- và p-Nitrophenols (HOC6H4NO2). Dạng tinh thể hơi vàng; dùng cho sản xuất thuốc nhuộm hữu cơ và sản phẩm dược."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2908:ct:19#dinitrophenols (hoc6h3(no2)2)",
+   "ten": "Dinitrophenols (HOC6H3(NO2)2)",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:19",
+   "chuGiai": "(2) Dinitrophenols (HOC6H3(NO2)2). Dạng bột kết tinh; dùng trong sản xuất thuốc nổ, thuốc nhuộm sulphur,..."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2908:ct:20#trinitrophenol (picric axit) (hoc6h2(no2",
+   "ten": "Trinitrophenol (picric axit) (HOC6H2(NO2)3)",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:20",
+   "chuGiai": "(3) Trinitrophenol (picric axit) (HOC6H2(NO2)3). Dạng tinh thể vàng sáng lấp lánh, không có mùi và độc. Dùng để trị bỏng và cũng được dùng như thuốc nổ; các muối của chúng được biết như picrat."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2908:ct:21#dinitro-o-cresols",
+   "ten": "Dinitro-o-cresols",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:21",
+   "chuGiai": "(4) Dinitro-o-cresols."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2908:ct:22#trinitroxylenols",
+   "ten": "Trinitroxylenols",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:22",
+   "chuGiai": "(5) Trinitroxylenols."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2908:ct:24#o-, m- và p-nitrosophenols",
+   "ten": "o-, m- và p-Nitrosophenols",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:24",
+   "chuGiai": "(1) o-, m- và p-Nitrosophenols. Trên thực tế việc nitrosophenol có thể phản ứng khi ở dạng hỗ biến của oxim quinon không ảnh hưởng đến việc phân loại chúng vào nhóm này."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2908:ct:25#nitrosonaphthols",
+   "ten": "Nitrosonaphthols",
+   "nhom": "2908",
+   "nguon": "nhom:2908:ct:25",
+   "chuGiai": "(2) Nitrosonaphthols."
+  }
+ ]
+}

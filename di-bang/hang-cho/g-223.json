@@ -1,0 +1,158 @@
+{
+ "goi": "g-223",
+ "thuVien": "thu-vien/97-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9705:ct:11#thú nhồi cho các bộ sưu tập",
+   "ten": "thú nhồi cho các bộ sưu tập",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:11",
+   "chuGiai": "(1) Động vật chết thuộc bất kỳ loài nào được bảo quản khô hay trong dung dịch; thú nhồi cho các bộ sưu tập."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9705:ct:11#động vật chết thuộc bất kỳ loài nào được",
+   "ten": "Động vật chết thuộc bất kỳ loài nào được bảo quản khô hay trong dung dịch",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:11",
+   "chuGiai": "(1) Động vật chết thuộc bất kỳ loài nào được bảo quản khô hay trong dung dịch; thú nhồi cho các bộ sưu tập."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9705:ct:13#hạt và cây phơi khô hoặc bảo quản trong ",
+   "ten": "Hạt và cây phơi khô hoặc bảo quản trong dung dịch",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:13",
+   "chuGiai": "(3) Hạt và cây phơi khô hoặc bảo quản trong dung dịch; tập bách thảo."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9705:ct:13#tập bách thảo",
+   "ten": "tập bách thảo",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:13",
+   "chuGiai": "(3) Hạt và cây phơi khô hoặc bảo quản trong dung dịch; tập bách thảo."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9705:ct:14#các khoáng chất (trừ đá quý hoặc bán quý",
+   "ten": "Các khoáng chất (trừ đá quý hoặc bán quý thuộc Chương 71)",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:14",
+   "chuGiai": "(4) Các khoáng chất (trừ đá quý hoặc bán quý thuộc Chương 71); hoá thạch."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9705:ct:14#hoá thạch",
+   "ten": "hoá thạch",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:14",
+   "chuGiai": "(4) Các khoáng chất (trừ đá quý hoặc bán quý thuộc Chương 71); hoá thạch."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9705:ct:15#các mẫu vật khoa xương (bộ xương, sọ, xư",
+   "ten": "Các mẫu vật khoa xương (bộ xương, sọ, xương)",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:15",
+   "chuGiai": "(5) Các mẫu vật khoa xương (bộ xương, sọ, xương)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9705:ct:16#các mẫu vật giải phẫu và bệnh học",
+   "ten": "Các mẫu vật giải phẫu và bệnh học",
+   "nhom": "9705",
+   "nguon": "nhom:9705:ct:16",
+   "chuGiai": "(6) Các mẫu vật giải phẫu và bệnh học"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9706:ct:10#đèn chùm và đèn",
+   "ten": "Đèn chùm và đèn",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:10",
+   "chuGiai": "(8) Đèn chùm và đèn."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9706:ct:11#các sản phẩm của thợ sắt, thợ khoá",
+   "ten": "Các sản phẩm của thợ sắt, thợ khoá",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:11",
+   "chuGiai": "(9) Các sản phẩm của thợ sắt, thợ khoá."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9706:ct:13#nhạc cụ",
+   "ten": "Nhạc cụ",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:13",
+   "chuGiai": "(11) Nhạc cụ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9706:ct:14#đồng hồ các loại",
+   "ten": "Đồng hồ các loại",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:14",
+   "chuGiai": "(12) Đồng hồ các loại."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9706:ct:3#các đồ đạc, khung và panen cổ",
+   "ten": "Các đồ đạc, khung và panen cổ",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:3",
+   "chuGiai": "(1) Các đồ đạc, khung và panen cổ."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9706:ct:4#các sản phẩm của công nghiệp in",
+   "ten": "Các sản phẩm của công nghiệp in",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:4",
+   "chuGiai": "(2) Các sản phẩm của công nghiệp in: sách in cổ trước năm 1500 và các sách khác, âm nhạc, bản đồ, bản khắc (trừ loại thuộc nhóm 97.02)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9706:ct:5#bình và các đồ vật bằng sứ khác",
+   "ten": "Bình và các đồ vật bằng sứ khác",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:5",
+   "chuGiai": "(3) Bình và các đồ vật bằng sứ khác."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9706:ct:6#các sản phẩm dệt",
+   "ten": "Các sản phẩm dệt",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:6",
+   "chuGiai": "(4) Các sản phẩm dệt: thảm, hàng thêu đăng ten và vải khác."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9706:ct:7#các đồ kim hoàn",
+   "ten": "Các đồ kim hoàn",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:7",
+   "chuGiai": "(5) Các đồ kim hoàn."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9706:ct:8#các sản phẩm của thợ vàng hoặc thợ bạc (",
+   "ten": "Các sản phẩm của thợ vàng hoặc thợ bạc (bình nước, cốc, đèn, lọ, khay",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:8",
+   "chuGiai": "(6) Các sản phẩm của thợ vàng hoặc thợ bạc (bình nước, cốc, đèn, lọ, khay...)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9706:ct:9#cửa kính trong hoặc kính màu",
+   "ten": "Cửa kính trong hoặc kính màu",
+   "nhom": "9706",
+   "nguon": "nhom:9706:ct:9",
+   "chuGiai": "(7) Cửa kính trong hoặc kính màu."
+  }
+ ]
+}

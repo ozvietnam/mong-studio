@@ -1,0 +1,206 @@
+{
+ "goi": "g-153",
+ "thuVien": "thu-vien/84-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8421:ct:10#máy ly tâm dùng để lọc dầu, rượu vang, r",
+   "ten": "Máy ly tâm dùng để lọc dầu, rượu vang, rượu mạnh",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:10",
+   "chuGiai": "(4) Máy ly tâm dùng để lọc dầu, rượu vang, rượu mạnh..."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8421:ct:11#máy ly tâm dùng để khử nước và khử paraf",
+   "ten": "Máy ly tâm dùng để khử nước và khử parafin trong các sản phẩm dầu mỏ",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:11",
+   "chuGiai": "(5) Máy ly tâm dùng để khử nước và khử parafin trong các sản phẩm dầu mỏ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8421:ct:12#máy ly tâm dùng để khử nước trong rượu, ",
+   "ten": "Máy ly tâm dùng để khử nước trong rượu, mỡ động vật, bột hồ",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:12",
+   "chuGiai": "(6) Máy ly tâm dùng để khử nước trong rượu, mỡ động vật, bột hồ..."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8421:ct:13#máy ly tâm nitơ hoá dùng trong sản xuất ",
+   "ten": "Máy ly tâm nitơ hoá dùng trong sản xuất bông thuốc nổ/ bông thuốc súng",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:13",
+   "chuGiai": "(7) Máy ly tâm nitơ hoá dùng trong sản xuất bông thuốc nổ/ bông thuốc súng."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8421:ct:14#máy tách ly tâm trong nuôi trồng men",
+   "ten": "Máy tách ly tâm trong nuôi trồng men",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:14",
+   "chuGiai": "(8) Máy tách ly tâm trong nuôi trồng men."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8421:ct:17#máy ly tâm dùng để tách huyết tương từ m",
+   "ten": "Máy ly tâm dùng để tách huyết tương từ máu",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:17",
+   "chuGiai": "(11) Máy ly tâm dùng để tách huyết tương từ máu."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8421:ct:18#máy ly tâm dùng để sấy khô chất kết tủa ",
+   "ten": "Máy ly tâm dùng để sấy khô chất kết tủa phóng xạ",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:18",
+   "chuGiai": "(12) Máy ly tâm dùng để sấy khô chất kết tủa phóng xạ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8421:ct:19#máy ly tâm dùng để tách mật ong",
+   "ten": "Máy ly tâm dùng để tách mật ong",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:19",
+   "chuGiai": "(13) Máy ly tâm dùng để tách mật ong."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8421:ct:37#thiết bị lọc nước dùng trong gia đình",
+   "ten": "Thiết bị lọc nước dùng trong gia đình",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:37",
+   "chuGiai": "(1) Thiết bị lọc nước dùng trong gia đình. Loại thiết bị lọc dùng trong gia đình kiểu áp lực được thiết kế để gắn vào hệ thống ống hoặc vòi, thường gồm một bộ phận lọc bằng gốm sứ hình trụ, lắp trong một thân kim loại. Loại thiết bị hoạt động nhờ trọng lực cũng có cấu tạo tương tự nhưng thường có kích thước lớn hơn. Nhóm này loại trừ thiết bị lọc được làm chủ yếu bằng gốm hoặc thủy tinh (tương ứng thuộc Chương 69 hoặc Chương 70)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8421:ct:38#nến lọc dùng cho sản xuất sợi nhân tạo",
+   "ten": "Nến lọc dùng cho sản xuất sợi nhân tạo",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:38",
+   "chuGiai": "(2) Nến lọc dùng cho sản xuất sợi nhân tạo. Loại thiết bị này gồm một vỏ chứa chống ăn mòn, bên trong có chất liệu vải để lọc dung dịch được quay tròn."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8421:ct:39#thiết bị lọc dầu dùng cho động cơ đốt tr",
+   "ten": "Thiết bị lọc dầu dùng cho động cơ đốt trong, cho các loại máy công cụ khác",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:39",
+   "chuGiai": "(3) Thiết bị lọc dầu dùng cho động cơ đốt trong, cho các loại máy công cụ khác,.... Các loại thiết bị này có hai kiểu chính như sau:"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8421:ct:42#thiết bị lọc nước của nồi hơi",
+   "ten": "Thiết bị lọc nước của nồi hơi",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:42",
+   "chuGiai": "(4) Thiết bị lọc nước của nồi hơi."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8421:ct:44#thiết bị ép lọc",
+   "ten": "Thiết bị ép lọc",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:44",
+   "chuGiai": "(5) Thiết bị ép lọc. Gồm một chuỗi các ngăn lọc xếp cạnh nhau, được tạo bởi các đĩa và khung lọc xếp thẳng đứng và tháo rời được; chúng được phủ bởi chất liệu lọc (vải, xen lu lô) và được cố định bằng vít hoặc ép cơ khí. Chất lỏng được đẩy qua các ngăn bằng bơm, và các ngăn có thể được làm nóng từ bên trong bằng hơi nước... Chất lỏng được lọc sẽ được thu hồi và phần cặn sẽ tích tụ dưới dạng bánh giữa các đĩa. Loại này thường được dùng để lọc và tinh chế nhiều loại chất lỏng (dùng trong công nghiệp hoá học hoặc dệt sợi nhân tạo, ngành sản xuất đường, nhà máy bia, rượu, lọc dầu, sản xuất gốm sứ, sợi nhân tạo...)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8421:ct:45#thiết bị lọc quay chân không",
+   "ten": "Thiết bị lọc quay chân không",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:45",
+   "chuGiai": "(6) Thiết bị lọc quay chân không. Gồm có một xi lanh được bao bọc bởi một lớp vải lọc hoặc lưới kim loại, được gắn trong thùng chứa chất lỏng cần lọc. Chất lỏng được hút vào trong trống lọc và các thiết bị cơ khí sẽ loại bỏ chất cặn rắn trên bề mặt màng lọc."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8421:ct:46#thiết bị lọc chân không gián đoạn",
+   "ten": "Thiết bị lọc chân không gián đoạn",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:46",
+   "chuGiai": "(7) Thiết bị lọc chân không gián đoạn. Thiết bị này có các “lá” hoặc ngăn được bọc lop lọc bằng vải và kết nối với ống chân không. Thiết bị lọc này được nhúng vào thùng chất lỏng và lọc trong môi trường chân không."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8421:ct:48#thiết bị tinh chế nước bằng điện từ",
+   "ten": "Thiết bị tinh chế nước bằng điện từ",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:48",
+   "chuGiai": "(9) Thiết bị tinh chế nước bằng điện từ. Ở thiết bị này, tác động của trường điện từ xoay chiều làm cản sự kết tinh và sự đọng lại của chất muối vôi trên thành ống, thay vào đó, các muối chuyển sang dạng bùn và rất dễ loại bỏ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8421:ct:53#loại này được chia nhỏ làm hai loại",
+   "ten": "loại này được chia nhỏ làm hai loại",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:53",
+   "chuGiai": "(1) Thiết bị lọc và tinh chế hoạt động đơn thuần bằng nguyên lý cơ học hoặc vật lý; loại này được chia nhỏ làm hai loại. Loại thứ nhất, như các thiết bị lọc chất lỏng, các thành phần tách bao gồm một bề mặt hoặc khối xốp (vải dạ, vải thường, sợi thủy tinh, bông kim loại...). Loại thứ hai, việc phân tách được thực hiện bằng cách làm giảm tốc độ đột ngột của các phần nằm trong chất khí cần lọc, để thu lấy các phần tử này bằng cơ chế trọng lực và bị giữ lại trên các bề mặt có dầu... Các thiết bị loại này thường có các quạt gió hoặc các dụng cụ phụ để phun nước."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8421:ct:53#thiết bị lọc và tinh chế hoạt động đơn t",
+   "ten": "Thiết bị lọc và tinh chế hoạt động đơn thuần bằng nguyên lý cơ học hoặc vật lý",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:53",
+   "chuGiai": "(1) Thiết bị lọc và tinh chế hoạt động đơn thuần bằng nguyên lý cơ học hoặc vật lý; loại này được chia nhỏ làm hai loại. Loại thứ nhất, như các thiết bị lọc chất lỏng, các thành phần tách bao gồm một bề mặt hoặc khối xốp (vải dạ, vải thường, sợi thủy tinh, bông kim loại...). Loại thứ hai, việc phân tách được thực hiện bằng cách làm giảm tốc độ đột ngột của các phần nằm trong chất khí cần lọc, để thu lấy các phần tử này bằng cơ chế trọng lực và bị giữ lại trên các bề mặt có dầu... Các thiết bị loại này thường có các quạt gió hoặc các dụng cụ phụ để phun nước."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8421:ct:62#các thiết bị lọc tĩnh điện cho không khí",
+   "ten": "Các thiết bị lọc tĩnh điện cho không khí hoặc các loại khí khác",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:62",
+   "chuGiai": "(2) Các thiết bị lọc tĩnh điện cho không khí hoặc các loại khí khác. Trong đó bộ phận chính thường được tạo bởi một loạt các dây tĩnh điện theo chiều thẳng đứng. Bụi trong không khí chuyển động qua sẽ bị hút và giữ lại bởi các dây tích điện, và sẽ được loại bỏ khỏi các dây này theo chu kỳ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8421:ct:63#tháp lọc hoặc hấp thu khí",
+   "ten": "Tháp lọc hoặc hấp thu khí",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:63",
+   "chuGiai": "(3) Tháp lọc hoặc hấp thu khí. Được sử dụng để tinh chế khí các loại hoặc khí than. Chúng bao gồm các cột cao bằng kim loại bên trong có chứa than cốc hoặc các chất liệu khác, phía trên có gắn thiết bị phun nước dạng tia."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8421:ct:8#máy ly tâm dùng để tinh cất đường",
+   "ten": "Máy ly tâm dùng để tinh cất đường",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:8",
+   "chuGiai": "(2) Máy ly tâm dùng để tinh cất đường."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8421:ct:9#máy tách kem và máy lọc ly tâm dùng tron",
+   "ten": "Máy tách kem và máy lọc ly tâm dùng trong xử lý sữa",
+   "nhom": "8421",
+   "nguon": "nhom:8421:ct:9",
+   "chuGiai": "(3) Máy tách kem và máy lọc ly tâm dùng trong xử lý sữa."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8422:ct:5#máy đóng và hàn nắp đồ hộp (kể cả loại h",
+   "ten": "máy đóng và hàn nắp đồ hộp (kể cả loại hàn nóng chảy)",
+   "nhom": "8422",
+   "nguon": "nhom:8422:ct:5",
+   "chuGiai": "(3) Máy đóng, làm kín nút, máy đóng nút lie hoặc chụp nắp chai lọ các loại; máy đóng và hàn nắp đồ hộp (kể cả loại hàn nóng chảy)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8422:ct:5#máy đóng, làm kín nút, máy đóng nút lie ",
+   "ten": "Máy đóng, làm kín nút, máy đóng nút lie hoặc chụp nắp chai lọ các loại",
+   "nhom": "8422",
+   "nguon": "nhom:8422:ct:5",
+   "chuGiai": "(3) Máy đóng, làm kín nút, máy đóng nút lie hoặc chụp nắp chai lọ các loại; máy đóng và hàn nắp đồ hộp (kể cả loại hàn nóng chảy)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8422:ct:7#máy dán nhãn, kể cả loại gồm các chức nă",
+   "ten": "Máy dán nhãn, kể cả loại gồm các chức năng in, cắt, dán nhãn",
+   "nhom": "8422",
+   "nguon": "nhom:8422:ct:7",
+   "chuGiai": "(5) Máy dán nhãn, kể cả loại gồm các chức năng in, cắt, dán nhãn."
+  }
+ ]
+}

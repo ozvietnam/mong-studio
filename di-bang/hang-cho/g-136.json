@@ -1,0 +1,54 @@
+{
+ "goi": "g-136",
+ "thuVien": "thu-vien/73-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7319:ct:9#kim đan lưới, được mài nhọn ở một hoặc c",
+   "ten": "Kim đan lưới, được mài nhọn ở một hoặc cả hai đầu",
+   "nhom": "7319",
+   "nguon": "nhom:7319:ct:9",
+   "chuGiai": "(6) Kim đan lưới, được mài nhọn ở một hoặc cả hai đầu."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7321:ct:10#các lò có kèm theo các phần tử đốt nóng ",
+   "ten": "Các lò có kèm theo các phần tử đốt nóng (ví dụ để nung, làm bánh ngọt và bánh mỳ)",
+   "nhom": "7321",
+   "nguon": "nhom:7321:ct:10",
+   "chuGiai": "(4) Các lò có kèm theo các phần tử đốt nóng (ví dụ để nung, làm bánh ngọt và bánh mỳ)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7321:ct:11#bếp dùng cồn hoặc các lò áp suất, bếp lò",
+   "ten": "Bếp dùng cồn hoặc các lò áp suất, bếp lò dùng cho cắm trại, bếp du lịch",
+   "nhom": "7321",
+   "nguon": "nhom:7321:ct:11",
+   "chuGiai": "(5) Bếp dùng cồn hoặc các lò áp suất, bếp lò dùng cho cắm trại, bếp du lịch,...; lò ga hình vòng (xéc măng ga); dụng cụ hâm nóng dạng tấm có kèm theo nguồn dự trữ cho các phần tử đốt nóng."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7321:ct:12#nồi giặt hơi với lò đốt hoặc các phần tử",
+   "ten": "Nồi giặt hơi với lò đốt hoặc các phần tử đốt nóng khác",
+   "nhom": "7321",
+   "nguon": "nhom:7321:ct:12",
+   "chuGiai": "(6) Nồi giặt hơi với lò đốt hoặc các phần tử đốt nóng khác."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7321:ct:8#lò sưởi dầu và khí có kèm theo các phần ",
+   "ten": "Lò sưởi dầu và khí có kèm theo các phần tử đốt nóng, sử dụng cho cùng công dụng",
+   "nhom": "7321",
+   "nguon": "nhom:7321:ct:8",
+   "chuGiai": "(2) Lò sưởi dầu và khí có kèm theo các phần tử đốt nóng, sử dụng cho cùng công dụng."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7321:ct:9#bếp có lò nướng, bếp lò và bếp nấu trong",
+   "ten": "Bếp có lò nướng, bếp lò và bếp nấu trong nhà bếp",
+   "nhom": "7321",
+   "nguon": "nhom:7321:ct:9",
+   "chuGiai": "(3) Bếp có lò nướng, bếp lò và bếp nấu trong nhà bếp."
+  }
+ ]
+}

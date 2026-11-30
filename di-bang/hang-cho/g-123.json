@@ -1,0 +1,206 @@
+{
+ "goi": "g-123",
+ "thuVien": "thu-vien/63-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:6302:ct:3#khăn trải giường, ví dụ như",
+   "ten": "Khăn trải giường, ví dụ như",
+   "nhom": "6302",
+   "nguon": "nhom:6302:ct:3",
+   "chuGiai": "(1) Khăn trải giường, ví dụ như: tấm trải giường, gối, ống gối, chăn lông vịt và tấm phủ nệm, đệm."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:6302:ct:4#khăn trải bàn, ví dụ như",
+   "ten": "Khăn trải bàn, ví dụ như",
+   "nhom": "6302",
+   "nguon": "nhom:6302:ct:4",
+   "chuGiai": "(2) Khăn trải bàn, ví dụ như: vải trải bàn, bộ khăn trang trí bàn ăn, vải phủ khay, khăn dùng để phủ giữa bàn ăn, khăn ăn, khăn dùng để uống trà, hộp đựng khăn ăn, khăn lót để dưới bát ăn, cốc."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:6302:ct:7#khăn dùng cho nhà bếp",
+   "ten": "Khăn dùng cho nhà bếp",
+   "nhom": "6302",
+   "nguon": "nhom:6302:ct:7",
+   "chuGiai": "(4) Khăn dùng cho nhà bếp: Như khăn trải đựng cho bộ đồ trà và đồ thủy tinh. Các mặt hàng như: khăn lau sàn nhà, khăn lau đĩa, khăn lau chùi sạch, khăn lau bụi và khăn lau chùi tương tự, các sản phẩm này thường được làm bằng các vật liệu thô dày, không được xem là phù hợp với miêu tả “Khăn dùng cho nhà bếp” được loại ra khỏi nhóm này (nhóm 63.07)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:6303:ct:2#màn che (kể cả rèm trang trí), được sử d",
+   "ten": "Màn che (kể cả rèm trang trí), được sử dụng như, ví dụ",
+   "nhom": "6303",
+   "nguon": "nhom:6303:ct:2",
+   "chuGiai": "(1) Màn che (kể cả rèm trang trí), được sử dụng như, ví dụ: để che bên trong của cửa sổ hoặc để che, đóng sân khấu khi nghỉ giải lao,... thuật ngữ \"màn che\" bao gồm các sản phẩm nhẹ và trong suốt hoặc bán trong suốt và các sản phẩm làm bằng vải dày."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:6306:ct:10#các sản phẩm dùng cho cắm trại",
+   "ten": "Các sản phẩm dùng cho cắm trại",
+   "nhom": "6306",
+   "nguon": "nhom:6306:ct:10",
+   "chuGiai": "(5) Các sản phẩm dùng cho cắm trại. Nhóm này bao gồm các sản phẩm bằng vải bạt như gầu, túi đựng nước, bồn rửa, tấm trải trên mặt đất, nệm, đệm khí, gối và đệm (trừ các sản phẩm thuộc nhóm 40.16); võng (trừ các sản phẩm thuộc nhóm 56.08)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:6306:ct:2#tấm vải chống thấm nước",
+   "ten": "Tấm vải chống thấm nước",
+   "nhom": "6306",
+   "nguon": "nhom:6306:ct:2",
+   "chuGiai": "(1) Tấm vải chống thấm nước. Các sản phẩm này được sử dụng để bảo vệ hàng hóa được cất giữ ở ngoài trời hoặc đã được chất lên tàu hoặc toa xe, xe tải,... để chống lại thời tiết xấu. Chúng thường được làm từ vải sợi nhân tạo được phủ, tráng hoặc không, hoặc vải bạt dệt tương đối dày (bằng sợi cây gai dầu, sợi đay, sợi lanh hoặc bông). Các sản phẩm loại này không thấm nước. Các sản phẩm làm từ vải bạt thường được làm chống thấm nước hoặc chống mục nát bằng cách xử lý tẩm nhựa đường hắc ín hoặc tẩm các hóa chất. Tấm vải chống thấm nước loại này thường ở dạng tấm hình chữ nhật, được may viền dọc theo các cạnh, và có thể được gắn lỗ xâu, dây thừng nhỏ, dây đai,... Tấm vải chống thấm nước có hình dạng đặc biệt (dùng để phủ, che đống cỏ khô, bong của tàu loại nhỏ, xe tải,...) cũng nằm trong thuộc"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:6306:ct:5#tấm hiên, tấm che nắng (dùng cho cửa hàn",
+   "ten": "Tấm hiên, tấm che nắng (dùng cho cửa hàng, quán cafe",
+   "nhom": "6306",
+   "nguon": "nhom:6306:ct:5",
+   "chuGiai": "(3) Tấm hiên, tấm che nắng (dùng cho cửa hàng, quán cafe,...). Các sản phẩm này dùng để chống nắng; chúng thường làm bằng vải bạt thô, chắc và có sọc hoặc đơn màu, và có thể được gắn trên con lăn hoặc thiết bị gấp lại. Các sản phẩm này vẫn được phân loại trong nhóm này thậm chí khi chúng được đặt vào khung, như đối với tấm che nắng cửa sổ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:6307:ct:10#tấm bảo vệ loại phẳng (loại trừ tấm vải ",
+   "ten": "Tấm bảo vệ loại phẳng (loại trừ tấm vải bạt chống nước và tấm trải sàn thuộc nhóm 63",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:10",
+   "chuGiai": "(8) Tấm bảo vệ loại phẳng (loại trừ tấm vải bạt chống nước và tấm trải sàn thuộc nhóm 63.06)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:6307:ct:11#cái lọc cà phê làm bằng vải dệt, túi ướp",
+   "ten": "Cái lọc cà phê làm bằng vải dệt, túi ướp lạnh",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:11",
+   "chuGiai": "(9) Cái lọc cà phê làm bằng vải dệt, túi ướp lạnh."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:6307:ct:12#miếng đánh bóng giầy (loại trừ các sản p",
+   "ten": "Miếng đánh bóng giầy (loại trừ các sản phẩm thuộc nhóm 34",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:12",
+   "chuGiai": "(10) Miếng đánh bóng giầy (loại trừ các sản phẩm thuộc nhóm 34.05)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:6307:ct:13#đệm khí, hơi (loại trừ đồ dùng để cắm tr",
+   "ten": "Đệm khí, hơi (loại trừ đồ dùng để cắm trại thuộc nhóm 63",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:13",
+   "chuGiai": "(11) Đệm khí, hơi (loại trừ đồ dùng để cắm trại thuộc nhóm 63.06)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:6307:ct:14#vỏ bọc ngoài của ấm ủ trà cho nóng (tea ",
+   "ten": "Vỏ bọc ngoài của ấm ủ trà cho nóng (tea cosy)",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:14",
+   "chuGiai": "(12) Vỏ bọc ngoài của ấm ủ trà cho nóng (tea cosy)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:6307:ct:15#cái gối nhỏ để cắm ghim kim (của thợ may",
+   "ten": "Cái gối nhỏ để cắm ghim kim (của thợ may)",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:15",
+   "chuGiai": "(13) Cái gối nhỏ để cắm ghim kim (của thợ may)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:6307:ct:16#dây cột giầy boot (ủng), giầy, coóc xê",
+   "ten": "Dây cột Giầy boot (ủng), giầy, coóc xê",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:16",
+   "chuGiai": "(14) Dây cột Giầy boot (ủng), giầy, coóc xê,... có các đầu mút khớp nhau; nhưng dây từ sợi bện hoặc dây thừng có các đầu mút khớp nhau bị loại trừ khỏi nhóm này (nhóm 56.09)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:6307:ct:18#nôi di động, nôi xách tay và các sản phẩ",
+   "ten": "Nôi di động, nôi xách tay và các sản phẩm tương tự dành cho trẻ em",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:18",
+   "chuGiai": "(16) Nôi di động, nôi xách tay và các sản phẩm tương tự dành cho trẻ em. Ghế của trẻ sơ sinh loại dùng để mắc vào vật khác (như đặt vào ghế sau của xe ô tô) bị loại trừ ra khỏi nhóm này (thuộc nhóm 94.01)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:6307:ct:19#vỏ bọc vả túi đựng của ô cầm tay và ô lo",
+   "ten": "Vỏ bọc vả túi đựng của ô cầm tay và ô loại lớn dùng cho bãi biển",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:19",
+   "chuGiai": "(17) Vỏ bọc vả túi đựng của ô cầm tay và ô loại lớn dùng cho bãi biển"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:6307:ct:23#quai kiếm và các sản phẩm tương tự",
+   "ten": "quai kiếm và các sản phẩm tương tự",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:23",
+   "chuGiai": "(21) Đồ trang trí của ô cầm tay và ô loại lớn, gậy, …; quai kiếm và các sản phẩm tương tự."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:6307:ct:23#đồ trang trí của ô cầm tay và ô loại lớn",
+   "ten": "Đồ trang trí của ô cầm tay và ô loại lớn, gậy, …",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:23",
+   "chuGiai": "(21) Đồ trang trí của ô cầm tay và ô loại lớn, gậy, …; quai kiếm và các sản phẩm tương tự."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:6307:ct:24#mạng che mặt chất liệu dệt của bác sĩ ph",
+   "ten": "Mạng che mặt chất liệu dệt của bác sĩ phẫu thuật dùng trong khi tiến hành phẫu thuật",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:24",
+   "chuGiai": "(22) Mạng che mặt chất liệu dệt của bác sĩ phẫu thuật dùng trong khi tiến hành phẫu thuật."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:6307:ct:25#mạng che mặt dùng để che bụi, mùi",
+   "ten": "Mạng che mặt dùng để che bụi, mùi",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:25",
+   "chuGiai": "(23) Mạng che mặt dùng để che bụi, mùi,..., không được lắp các bộ phận lọc thể thay thế được, nhưng có nhiều lớp làm từ vật liệu không dệt, được hoặc không được xử lý bằng than hoạt tính hoặc có 1 lớp giữa bằng sợi tổng hợp."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:6307:ct:27#mảnh vải dệt dải đã trải qua một vài quá",
+   "ten": "Mảnh vải dệt dải đã trải qua một vài quá trình gia công, chế biến (chẳng hạn như",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:27",
+   "chuGiai": "(25) Mảnh vải dệt dải đã trải qua một vài quá trình gia công, chế biến (chẳng hạn như: làm viền hoặc tạo đường viền cổ áo phụ nữ), dùng để sản xuất áo quần nhưng chưa đủ để phân biệt là áo quần hoặc các bộ phận của áo quần."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:6307:ct:4#áo cứu sinh và đai cứu sinh",
+   "ten": "Áo cứu sinh và đai cứu sinh",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:4",
+   "chuGiai": "(2) Áo cứu sinh và đai cứu sinh."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:6307:ct:5#mẫu quần áo, thường làm bằng vải bạt loạ",
+   "ten": "Mẫu quần áo, thường làm bằng vải bạt loại cứng",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:5",
+   "chuGiai": "(3) Mẫu quần áo, thường làm bằng vải bạt loại cứng; đôi khi gồm có các bộ phận được khâu lại với nhau tạo thành dạng áo quần."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:6307:ct:5#đôi khi gồm có các bộ phận được khâu lại",
+   "ten": "đôi khi gồm có các bộ phận được khâu lại với nhau tạo thành dạng áo quần",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:5",
+   "chuGiai": "(3) Mẫu quần áo, thường làm bằng vải bạt loại cứng; đôi khi gồm có các bộ phận được khâu lại với nhau tạo thành dạng áo quần."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:6307:ct:9#tấm phủ xe máy, máy móc, vali, vợt tenni",
+   "ten": "Tấm phủ xe máy, máy móc, vali, vợt tennis",
+   "nhom": "6307",
+   "nguon": "nhom:6307:ct:9",
+   "chuGiai": "(7) Tấm phủ xe máy, máy móc, vali, vợt tennis ..."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-061",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2915:ct:60#kẽm stearat, dùng trong y học, trong côn",
+   "ten": "Kẽm stearat, dùng trong y học, trong công nghiệp cao su và plastic, và sản xuất vải dầu",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:60",
+   "chuGiai": "(3) Kẽm stearat, dùng trong y học, trong công nghiệp cao su và plastic, và sản xuất vải dầu."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2915:ct:61#nhôm stearat, dùng với mục đích giống nh",
+   "ten": "Nhôm stearat, dùng với mục đích giống như nhôm palmitat",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:61",
+   "chuGiai": "(4) Nhôm stearat, dùng với mục đích giống như nhôm palmitat."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2915:ct:62#đồng stearat, dùng phủ đồng và như chất ",
+   "ten": "Đồng stearat, dùng phủ đồng và như chất chống gỉ",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:62",
+   "chuGiai": "(5) Đồng stearat, dùng phủ đồng và như chất chống gỉ."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2915:ct:63#chì stearat, dùng như chất làm khô",
+   "ten": "Chì stearat, dùng như chất làm khô",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:63",
+   "chuGiai": "(6) Chì stearat, dùng như chất làm khô."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2915:ct:7#nhôm format (hcoo)3al)",
+   "ten": "Nhôm format (HCOO)3Al)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:7",
+   "chuGiai": "(3) Nhôm format (HCOO)3Al). Dạng bột trắng dùng trong công nghiệp dệt như làm chất cẩn màu và làm chất chống thấm. Đây cũng là một format bazơ thường ở dạng dung dịch nước."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2915:ct:8#nickel format ((hcoo)2ni)",
+   "ten": "Nickel format ((HCOO)2Ni)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:8",
+   "chuGiai": "(4) Nickel format ((HCOO)2Ni). Dùng làm chất xúc tác cho quá trình hydro hóa dầu."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2916:ct:11#axit cyclohexanecarboxylic",
+   "ten": "Axit cyclohexanecarboxylic",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:11",
+   "chuGiai": "(1) Axit cyclohexanecarboxylic."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2916:ct:12#axit cyclopentenylacetic",
+   "ten": "Axit cyclopentenylacetic",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:12",
+   "chuGiai": "(2) Axit cyclopentenylacetic."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2916:ct:14#axit benzoic (c6h5cooh)*",
+   "ten": "Axit benzoic (C6H5COOH)*",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:14",
+   "chuGiai": "(1) Axit benzoic (C6H5COOH)*. Tìm thấy trong một số nhựa cây và nhựa thơm. Dùng cho quá trình tổng hợp; kết tinh hình kim trắng hay dạng vảy trắng sáng, không có mùi nếu là axit tinh khiết; là chất khử trùng và chất chống thối rữa."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2916:ct:24#axit phenylaxetic (c6h5ch2cooh)",
+   "ten": "Axit phenylaxetic (C6H5CH2COOH)",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:24",
+   "chuGiai": "(2) Axit phenylaxetic (C6H5CH2COOH). Dạng tấm tinh thể màu trắng sáng với hương cây cỏ. Được sử dụng trong nước hoa và hương liệu, trong việc sản xuất penicillin G và thuốc diệt nấm, trong tổng hợp hữu cơ và cũng như là một tiền chất để sản xuất amphetamine (xem danh sách các tiền chất ở cuối Chương 29)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2916:ct:26#các axit phenylpropioic, naphtloic",
+   "ten": "Các axit phenylpropioic, naphtloic",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:26",
+   "chuGiai": "(3) Các axit phenylpropioic, naphtloic."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2916:ct:3#axit acrylic (ch2 = chcooh)*",
+   "ten": "Axit acrylic (CH2 = CHCOOH)*",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:3",
+   "chuGiai": "(1) Axit acrylic (CH2 = CHCOOH)*. Ở dạng lỏng không màu, có mùi hăng. Dễ dàng bị polyme hóa; là một monome của các axit polyacrylic và các polyme acrylic khác."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2916:ct:4#methacrylic axit",
+   "ten": "Methacrylic axit",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:4",
+   "chuGiai": "(2) Methacrylic axit. Các polyme của các este của axit này tạo thành plastic (Chương 39)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2916:ct:5#axit oleic (c18h34o2)",
+   "ten": "Axit oleic (C18H34O2)",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:5",
+   "chuGiai": "(3) Axit oleic (C18H34O2). Tìm thấy trong chất béo và dầu như là một glycerit. Ở dạng chất lỏng không màu, không mùi; kết tinh thành hình kim ở nhiệt độ khoảng 4°C."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2916:ct:7#axit linoleic (c18h32o2)",
+   "ten": "Axit linoleic (C18H32O2)",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:7",
+   "chuGiai": "(4) Axit linoleic (C18H32O2). Có trong dầu hạt lanh như là một glycerit; là một axit khô."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2916:ct:8#axit linolenic (c18h30o2)",
+   "ten": "Axit linolenic (C18H30O2)",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:8",
+   "chuGiai": "(5) Axit linolenic (C18H30O2)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2916:ct:9#các axit heptonoic và octynoic",
+   "ten": "Các axit heptonoic và octynoic",
+   "nhom": "2916",
+   "nguon": "nhom:2916:ct:9",
+   "chuGiai": "(6) Các axit heptonoic và octynoic."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2917:ct:10#axit maleic (hoocch=chcooh)",
+   "ten": "Axit maleic (HOOCCH=CHCOOH)",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:10",
+   "chuGiai": "(6) Axit maleic (HOOCCH=CHCOOH). Dạng tinh thể lớn không màu, hoặc dạng khối; dùng trong sản xuất một số plastic (ví dụ, polyeste)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2917:ct:11#axit malonic (hoocch2cooh)",
+   "ten": "Axit malonic (HOOCCH2COOH)",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:11",
+   "chuGiai": "(7) Axit malonic (HOOCCH2COOH). Kết tinh thành vảy lớn không màu."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2917:ct:13#axit succinic (hoocc(ch2)2cooh)",
+   "ten": "Axit succinic (HOOCC(CH2)2COOH)",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:13",
+   "chuGiai": "(8) Axit succinic (HOOCC(CH2)2COOH). Tinh thể trong suốt không màu, không mùi. Dùng cho tổng hợp hữu cơ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2917:ct:16#anhydrit phthalic (c6h4(co)2o)*",
+   "ten": "Anhydrit phthalic (C6H4(CO)2O)*",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:16",
+   "chuGiai": "(1) Anhydrit phthalic (C6H4(CO)2O)*. Kết tinh hình kim trắng trong mờ, các khối kết tinh hoặc dạng vảy trắng; kích thước lớn và rất nhẹ, với một mùi đặc trưng. Được sử dụng trong tổng hợp hữu cơ (của plastic (nhựa alkyd) và của các chất hóa dẻo,...)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2917:ct:17#các axit benzenedicarboxylic (o-, m-, p-",
+   "ten": "Các axit benzenedicarboxylic (o-, m-, p-) (C6H4(COOH)2)",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:17",
+   "chuGiai": "(2) Các axit benzenedicarboxylic (o-, m-, p-) (C6H4(COOH)2). Axit ortho - benzenedicarboxylic có tên gọi thông thường là axit phthalic (axit octhophthalic). Axit meta -benzenedicarboxylic có tên gọi thông thường là axit isophthalic và axit para- benzenedicarboxylic có tên gọi thông thường là axit terephthalic. Dạng tinh thể. Chúng được sử dụng cho điều chế chất màu tổng hợp, plastic (nhựa alkyt) và chất hóa dẻo."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2917:ct:19#axit diclorophthalic và tetraclorophthal",
+   "ten": "Axit diclorophthalic và tetraclorophthalic và anhydrit của chúng",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:19",
+   "chuGiai": "(3) Axit diclorophthalic và tetraclorophthalic và anhydrit của chúng."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2917:ct:3#axit oxalic (hooccooh)",
+   "ten": "Axit oxalic (HOOCCOOH)",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:3",
+   "chuGiai": "(1) Axit oxalic (HOOCCOOH). Dạng tinh thể mịn, không màu, trong suốt và không mùi; là chất độc. Dùng như một tác nhân tẩy trắng cho vải dệt và da sống, như một chất cẩn màu trong công nghiệp dệt, và trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2917:ct:6#axit adipic (hooc(ch2)4cooh)",
+   "ten": "Axit adipic (HOOC(CH2)4COOH)",
+   "nhom": "2917",
+   "nguon": "nhom:2917:ct:6",
+   "chuGiai": "(2) Axit adipic (HOOC(CH2)4COOH). Kết tinh hình kim không màu; dùng cho sản xuất một số plastic như polyamit."
+  }
+ ]
+}

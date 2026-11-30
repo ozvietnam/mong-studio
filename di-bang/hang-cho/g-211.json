@@ -1,0 +1,46 @@
+{
+ "goi": "g-211",
+ "thuVien": "thu-vien/90-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9032:ct:23#một thành phần nhạy cảm với những thay đ",
+   "ten": "Một thành phần nhạy cảm với những thay đổi nhiệt độ, chúng hoạt động phụ thuộc vào",
+   "nhom": "9032",
+   "nguon": "nhom:9032:ct:23",
+   "chuGiai": "(1) Một thành phần nhạy cảm với những thay đổi nhiệt độ, chúng hoạt động phụ thuộc vào:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9032:ct:29#một tang trống, đĩa hoặc bất cứ một cơ c",
+   "ten": "Một tang trống, đĩa hoặc bất cứ một cơ cấu khác để tạo sẵn nhiệt độ danh định",
+   "nhom": "9032",
+   "nguon": "nhom:9032:ct:29",
+   "chuGiai": "(2) Một tang trống, đĩa hoặc bất cứ một cơ cấu khác để tạo sẵn nhiệt độ danh định."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9032:ct:45#thiết bị đo bằng điện nói chung thuộc cá",
+   "ten": "Thiết bị đo bằng điện nói chung thuộc các nhóm 90",
+   "nhom": "9032",
+   "nguon": "nhom:9032:ct:45",
+   "chuGiai": "(1) Thiết bị đo bằng điện nói chung thuộc các nhóm 90.25, 90.26 hoặc 90.30."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9032:ct:47#thiết bị khởi động, ngắt hoặc vận hành n",
+   "ten": "Thiết bị khởi động, ngắt hoặc vận hành nói chung thuộc nhóm 85",
+   "nhom": "9032",
+   "nguon": "nhom:9032:ct:47",
+   "chuGiai": "(3) Thiết bị khởi động, ngắt hoặc vận hành nói chung thuộc nhóm 85.36 (ngắt mạch, chuyển mạch, rơ le...)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9033:ct:2#những mặt hàng nêu trong chú giải 1 của ",
+   "ten": "Những mặt hàng nêu trong Chú giải 1 của Chương này như",
+   "nhom": "9033",
+   "nguon": "nhom:9033:ct:2",
+   "chuGiai": "(1) Những mặt hàng nêu trong Chú giải 1 của Chương này như:"
+  }
+ ]
+}

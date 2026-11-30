@@ -1,0 +1,142 @@
+{
+ "goi": "g-134",
+ "thuVien": "thu-vien/72-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7202:ct:10#fero - silic",
+   "ten": "Fero - silic",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:10",
+   "chuGiai": "(2) Fero - silic"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7202:ct:11#fero - silic - mangan",
+   "ten": "Fero - silic - mangan",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:11",
+   "chuGiai": "(3) Fero - silic - mangan"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7202:ct:12#fero - crôm",
+   "ten": "Fero - crôm",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:12",
+   "chuGiai": "(4) Fero - crôm"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7202:ct:13#fero - silic - crôm",
+   "ten": "Fero - silic - crôm",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:13",
+   "chuGiai": "(5) Fero - silic - crôm"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7202:ct:14#fero - niken",
+   "ten": "Fero - niken",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:14",
+   "chuGiai": "(6) Fero - niken"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7202:ct:15#fero - molipđen",
+   "ten": "Fero - molipđen",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:15",
+   "chuGiai": "(7) Fero - molipđen"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7202:ct:16#fero - vonfram và fero - silic - vonfram",
+   "ten": "Fero - vonfram và fero - silic - vonfram",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:16",
+   "chuGiai": "(8) Fero - vonfram và fero - silic - vonfram"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:7202:ct:17#fero - titan và fero - silic - titan",
+   "ten": "Fero - titan và fero - silic - titan",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:17",
+   "chuGiai": "(9) Fero - titan và fero - silic - titan"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:7202:ct:18#fero - vanadi",
+   "ten": "Fero - vanadi",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:18",
+   "chuGiai": "(10) Fero - vanadi"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:7202:ct:19#fero - niobi",
+   "ten": "Fero - niobi",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:19",
+   "chuGiai": "(11) Fero - niobi"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:7202:ct:20#fero - silico - magiê và fero - silico -",
+   "ten": "Fero - silico - magiê và fero - silico - canxi",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:20",
+   "chuGiai": "(12) Fero - silico - magiê và fero - silico - canxi."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:7202:ct:9#fero - mangan",
+   "ten": "Fero - mangan",
+   "nhom": "7202",
+   "nguon": "nhom:7202:ct:9",
+   "chuGiai": "(1) Fero - mangan"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:7204:ct:4#phế liệu và mảnh vụn từ sản xuất hoặc gi",
+   "ten": "Phế liệu và mảnh vụn từ sản xuất hoặc gia công cơ khí sắt hoặc thép (ví dụ",
+   "nhom": "7204",
+   "nguon": "nhom:7204:ct:4",
+   "chuGiai": "(1) Phế liệu và mảnh vụn từ sản xuất hoặc gia công cơ khí sắt hoặc thép (ví dụ: đầu mẩu, mạt giũa, phoi tiện)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:7208:ct:5#đánh bóng, miết bóng hoặc các xử lý tươn",
+   "ten": "Đánh bóng, miết bóng hoặc các xử lý tương tự",
+   "nhom": "7208",
+   "nguon": "nhom:7208:ct:5",
+   "chuGiai": "(3) Đánh bóng, miết bóng hoặc các xử lý tương tự."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:7208:ct:7#xử lý bề mặt bằng các phương pháp hoá họ",
+   "ten": "Xử lý bề mặt bằng các phương pháp hoá học, như",
+   "nhom": "7208",
+   "nguon": "nhom:7208:ct:7",
+   "chuGiai": "(5) Xử lý bề mặt bằng các phương pháp hoá học, như:"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:7214:ct:10#lấy những phần nhỏ kim loại cho các mục ",
+   "ten": "Lấy những phần nhỏ kim loại cho các mục đích thử nghiệm",
+   "nhom": "7214",
+   "nguon": "nhom:7214:ct:10",
+   "chuGiai": "(3) Lấy những phần nhỏ kim loại cho các mục đích thử nghiệm."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:7214:ct:14#các thanh và que có đục lỗ đơn nhằm làm ",
+   "ten": "Các thanh và que có đục lỗ đơn nhằm làm việc vận chuyển được thuận tiện",
+   "nhom": "7214",
+   "nguon": "nhom:7214:ct:14",
+   "chuGiai": "(3) Các thanh và que có đục lỗ đơn nhằm làm việc vận chuyển được thuận tiện."
+  }
+ ]
+}

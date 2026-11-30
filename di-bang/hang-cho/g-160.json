@@ -1,0 +1,158 @@
+{
+ "goi": "g-160",
+ "thuVien": "thu-vien/84-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8438:ct:56#máy nghiền, chủ yếu bao gồm các con lăn ",
+   "ten": "Máy nghiền, chủ yếu bao gồm các con lăn kim loại có thể điều chỉnh được, có nếp",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:56",
+   "chuGiai": "(3) Máy nghiền, chủ yếu bao gồm các con lăn kim loại có thể điều chỉnh được, có nếp. Một số máy kết hợp các hoạt động xé vụn và nghiền."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8438:ct:59#máy rửa bao gồm máy khuấy hoặc máy móc t",
+   "ten": "Máy rửa bao gồm máy khuấy hoặc máy móc tương tự hoạt động trong những máng, thùng chứa lớn",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:59",
+   "chuGiai": "(1) Máy rửa bao gồm máy khuấy hoặc máy móc tương tự hoạt động trong những máng, thùng chứa lớn,.v.v.."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8438:ct:60#máy cắt lát",
+   "ten": "Máy cắt lát",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:60",
+   "chuGiai": "(2) Máy cắt lát. Những máy này có thể là những ống hình trụ lớn mà đáy của chúng bao gồm những đĩa xoay được gắn với những lưỡi cắt, hoặc bao gồm những trống xoay mà những bề mặt bên trong của chúng được gắn dao mà những dao này ngược với hướng củ cải đường được đưa vào, bằng những cái đĩa được thiết kế đặc biệt hoặc bằng lực ly tâm."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8438:ct:61#thiết bị khuếch tán để chiết xuất nước t",
+   "ten": "Thiết bị khuếch tán để chiết xuất nước từ củ cải đường đã được thái bằng cách thẩm thấu",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:61",
+   "chuGiai": "(3) Thiết bị khuếch tán để chiết xuất nước từ củ cải đường đã được thái bằng cách thẩm thấu. Mỗi máy khuếch tán bao gồm một \"thiết bị phát nhiệt\" trong đó nước được đun nóng bằng một cuộn dây hơi nước và một thùng khuếch tán lớn trong đó đường được chiết xuất từ những mẩu củ cải đường bằng nước nóng. Nhóm này còn bao gồm thùng khuếch tán được trình bày riêng rẽ. Tuy nhiên, loại trừ \"thiết bị phát nhiệt\" được trình bày riêng rẽ (nhóm 84.19)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8438:ct:62#máy ép bã",
+   "ten": "Máy ép bã",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:62",
+   "chuGiai": "(4) Máy ép bã."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8438:ct:65#máy kết tinh được gắn với những thiết bị",
+   "ten": "Máy kết tinh được gắn với những thiết bị khuấy chậm",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:65",
+   "chuGiai": "(2) Máy kết tinh được gắn với những thiết bị khuấy chậm. Khối mật (\"masse cuite\") từ bộ phận làm đặc được làm lạnh ở đây bởi không khí bao quanh, và quá trình kết tinh đã được bắt đầu ở bộ phận đó được hoàn thành."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8438:ct:66#máy cưa hoặc chặt đường thành từng miếng",
+   "ten": "Máy cưa hoặc chặt đường thành từng miếng",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:66",
+   "chuGiai": "(3) Máy cưa hoặc chặt đường thành từng miếng,.v.v.."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8438:ct:73#xilanh xoay để loại bỏ chồi (mầm) ra khỏ",
+   "ten": "Xilanh xoay để loại bỏ chồi (mầm) ra khỏi mạch nha sau khi qua máy sấy và sàng",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:73",
+   "chuGiai": "(2) Xilanh xoay để loại bỏ chồi (mầm) ra khỏi mạch nha sau khi qua máy sấy và sàng."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8438:ct:74#máy tán mạch nha",
+   "ten": "Máy tán mạch nha",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:74",
+   "chuGiai": "(3) Máy tán mạch nha."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8438:ct:75#thùng ủ với điều kiện chúng chứa đựng nh",
+   "ten": "Thùng ủ với điều kiện chúng chứa đựng những bộ khuấy cơ khí, v",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:75",
+   "chuGiai": "(4) Thùng ủ với điều kiện chúng chứa đựng những bộ khuấy cơ khí, v.v.. và không có bộ phận làm nóng. Trong những máy này mạch nha đã được ép được ngâm ủ với nước do đó hàm lượng tinh bột được chuyển hóa thành đường (sac -ca -rin hóa)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8438:ct:84#máy mổ và máy xử lý các bước tiếp theo d",
+   "ten": "Máy mổ và máy xử lý các bước tiếp theo dùng cho động vật",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:84",
+   "chuGiai": "(1) Máy mổ và máy xử lý các bước tiếp theo dùng cho động vật."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8438:ct:85#máy làm sạch lông lợn",
+   "ten": "Máy làm sạch lông lợn",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:85",
+   "chuGiai": "(2) Máy làm sạch lông lợn. Những máy này bao gồm một cái giá đỡ xoay giữ thịt súc vật, và bao gồm một loạt thiết bị cạo chuyển động không ngừng hướng đối diện vào giá đỡ."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8438:ct:86#máy cắt hoặc chặt thịt để chia nhỏ thịt ",
+   "ten": "Máy cắt hoặc chặt thịt để chia nhỏ thịt súc vật",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:86",
+   "chuGiai": "(3) Máy cắt hoặc chặt thịt để chia nhỏ thịt súc vật,... bằng những cưa chuyển động vòng tròn, bằng những dao xoay,.v.v.."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8438:ct:87#máy cưa hoặc chặt xương",
+   "ten": "Máy cưa hoặc chặt xương",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:87",
+   "chuGiai": "(4) Máy cưa hoặc chặt xương."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8438:ct:89#máy băm hoặc thái nhỏ thịt",
+   "ten": "Máy băm hoặc thái nhỏ thịt",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:89",
+   "chuGiai": "(6) Máy băm hoặc thái nhỏ thịt."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8438:ct:90#máy làm sạch lòng",
+   "ten": "Máy làm sạch lòng",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:90",
+   "chuGiai": "(7) Máy làm sạch lòng."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8438:ct:91#máy nhồi xúc xích",
+   "ten": "Máy nhồi xúc xích",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:91",
+   "chuGiai": "(8) Máy nhồi xúc xích. Những máy này chủ yếu bao gồm một khoang trục mà từ đó thịt được nhồi vào xúc xích bằng pit tông."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8438:ct:92#máy thái lát thịt hoặc thịt lợn muối",
+   "ten": "Máy thái lát thịt hoặc thịt lợn muối",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:92",
+   "chuGiai": "(9) Máy thái lát thịt hoặc thịt lợn muối."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8438:ct:93#máy ép khuôn thịt hoặc mỡ",
+   "ten": "Máy ép khuôn thịt hoặc mỡ",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:93",
+   "chuGiai": "(10) Máy ép khuôn thịt hoặc mỡ."
+  }
+ ]
+}

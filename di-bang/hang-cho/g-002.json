@@ -1,0 +1,54 @@
+{
+ "goi": "g-002",
+ "thuVien": "thu-vien/03-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0304:ct:2#phi-lê cá",
+   "ten": "Phi-lê cá",
+   "nhom": "0304",
+   "nguon": "nhom:0304:ct:2",
+   "chuGiai": "(1) Phi-lê cá."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0305:ct:2#đã được làm khô",
+   "ten": "đã được làm khô",
+   "nhom": "0305",
+   "nguon": "nhom:0305:ct:2",
+   "chuGiai": "(1) đã được làm khô;"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0305:ct:3#hoặc",
+   "ten": "hoặc",
+   "nhom": "0305",
+   "nguon": "nhom:0305:ct:3",
+   "chuGiai": "(2) đã được muối hoặc ngâm nước muối; hoặc"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0305:ct:3#đã được muối hoặc ngâm nước muối",
+   "ten": "đã được muối hoặc ngâm nước muối",
+   "nhom": "0305",
+   "nguon": "nhom:0305:ct:3",
+   "chuGiai": "(2) đã được muối hoặc ngâm nước muối; hoặc"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0305:ct:4#đã được hun khói",
+   "ten": "đã được hun khói",
+   "nhom": "0305",
+   "nguon": "nhom:0305:ct:4",
+   "chuGiai": "(3) đã được hun khói."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0306:ct:4#chúng cũng có thể được ướp lạnh, đông lạ",
+   "ten": "chúng cũng có thể được ướp lạnh, đông lạnh, làm khô, muối hoặc ngâm nước muối",
+   "nhom": "0306",
+   "nguon": "nhom:0306:ct:4",
+   "chuGiai": "(3) Động vật giáp xác chưa bóc mai, vỏ, đã hấp chín hoặc luộc chín trong nước (có hoặc không bổ sung một lượng nhỏ hoá chất bảo quản tạm thời); chúng cũng có thể được ướp lạnh, đông lạnh, làm khô, muối hoặc ngâm nước muối."
+  }
+ ]
+}

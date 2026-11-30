@@ -1,0 +1,54 @@
+{
+ "goi": "g-101",
+ "thuVien": "thu-vien/41-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4103:ct:4#dê và dê non (trừ dê và dê non thuộc loạ",
+   "ten": "Dê và dê non (trừ dê và dê non thuộc loại Yemen, Mông Cổ hoặc Tây Tạng)",
+   "nhom": "4103",
+   "nguon": "nhom:4103:ct:4",
+   "chuGiai": "(1) Dê và dê non (trừ dê và dê non thuộc loại Yemen, Mông Cổ hoặc Tây Tạng)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4103:ct:5#lợn, kể cả lợn lòi pecari",
+   "ten": "Lợn, kể cả lợn lòi Pecari",
+   "nhom": "4103",
+   "nguon": "nhom:4103:ct:5",
+   "chuGiai": "(2) Lợn, kể cả lợn lòi Pecari."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4103:ct:6#sơn dương, linh dương và lạc đà (kể cả l",
+   "ten": "Sơn dương, linh dương và lạc đà (kể cả lạc đà một bướu)",
+   "nhom": "4103",
+   "nguon": "nhom:4103:ct:6",
+   "chuGiai": "(3) Sơn dương, linh dương và lạc đà (kể cả lạc đà một bướu)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4103:ct:7#giống nai sừng tấm ở bắc âu và bắc mỹ, t",
+   "ten": "Giống nai sừng tấm ở Bắc Âu và Bắc Mỹ, tuần lộc, hoẵng đực và các loại hươu nai khác",
+   "nhom": "4103",
+   "nguon": "nhom:4103:ct:7",
+   "chuGiai": "(4) Giống nai sừng tấm ở Bắc Âu và Bắc Mỹ, tuần lộc, hoẵng đực và các loại hươu nai khác."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4103:ct:8#chó",
+   "ten": "Chó",
+   "nhom": "4103",
+   "nguon": "nhom:4103:ct:8",
+   "chuGiai": "(5) Chó."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4115:ct:6#do đó, bột thu được tạo thành tấm bằng c",
+   "ten": "do đó, bột thu được tạo thành tấm bằng cách sàng, cuộn và cán láng",
+   "nhom": "4115",
+   "nguon": "nhom:4115:ct:6",
+   "chuGiai": "(3) Phân nhỏ những mẩu vụn và mẩu thừa thành sợi mỏng bằng cách đun trong nước nóng (không cần chất kết dính, như giấy); do đó, bột thu được tạo thành tấm bằng cách sàng, cuộn và cán láng."
+  }
+ ]
+}

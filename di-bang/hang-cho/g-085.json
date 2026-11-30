@@ -1,0 +1,182 @@
+{
+ "goi": "g-085",
+ "thuVien": "thu-vien/31-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3101:ct:10#các sản phẩm thu được từ việc xử lý da t",
+   "ten": "Các sản phẩm thu được từ việc xử lý da thuộc với axit sulphuric",
+   "nhom": "3101",
+   "nguon": "nhom:3101:ct:10",
+   "chuGiai": "(5) Các sản phẩm thu được từ việc xử lý da thuộc với axit sulphuric."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3101:ct:12#các loại cặn của quá trình tẩy sạch len",
+   "ten": "Các loại cặn của quá trình tẩy sạch len",
+   "nhom": "3101",
+   "nguon": "nhom:3101:ct:12",
+   "chuGiai": "(7) Các loại cặn của quá trình tẩy sạch len."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3101:ct:13#các hỗn hợp của máu khô và bột xương",
+   "ten": "Các hỗn hợp của máu khô và bột xương",
+   "nhom": "3101",
+   "nguon": "nhom:3101:ct:13",
+   "chuGiai": "(8) Các hỗn hợp của máu khô và bột xương."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3101:ct:14#bùn cống đã ổn định từ những nhà máy xử ",
+   "ten": "Bùn cống đã ổn định từ những nhà máy xử lý nước đô thị",
+   "nhom": "3101",
+   "nguon": "nhom:3101:ct:14",
+   "chuGiai": "(9) Bùn cống đã ổn định từ những nhà máy xử lý nước đô thị. Bùn cống đã ổn định thu được bằng cách cho dòng nước cứng qua chấn song để tách các vật liệu lớn và để lắng sạn và những cắn vô cơ nặng. Bùn còn lại sau đó được phơi khô ngoài không khí hoặc được lọc. Bùn đã ổn định bằng cách như vậy có chứa một tỷ lệ cao các chất hữu cơ cũng như một số nguyên tố dùng làm phân bón (ví dụ, phôt pho và ni tơ). Tuy nhiên, loại bùn chứa những vật liệu khác (ví dụ, kim loại nặng) ở nồng độ cao, điều này làm cho bùn đã ổn định không phù hợp đối với việc sử dụng làm phân bón, bị loại trừ (nhóm 38.25)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3101:ct:8#những sản phẩm thực vật bị mục thối, chỉ",
+   "ten": "Những sản phẩm thực vật bị mục thối, chỉ phù hợp cho sử dụng làm phân bón",
+   "nhom": "3101",
+   "nguon": "nhom:3101:ct:8",
+   "chuGiai": "(3) Những sản phẩm thực vật bị mục thối, chỉ phù hợp cho sử dụng làm phân bón."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3101:ct:9#phân chim đã phân hủy",
+   "ten": "Phân chim đã phân hủy",
+   "nhom": "3101",
+   "nguon": "nhom:3101:ct:9",
+   "chuGiai": "(4) Phân chim đã phân hủy."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3102:ct:10#ure (diamit của axít carbonic), tinh khi",
+   "ten": "Ure (diamit của axít carbonic), tinh khiết hoặc không tinh khiết",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:10",
+   "chuGiai": "(8) Ure (diamit của axít carbonic), tinh khiết hoặc không tinh khiết. Chúng được dùng chủ yếu như là một loại phân bón nhưng cũng như làm thức ăn cho động vật, để sản xuất các loại nhựa ure - fomaldehyt, trong tổng hợp hữu cơ, v.v."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3102:ct:3#nitrat natri, tinh khiết hoặc không tinh",
+   "ten": "Nitrat natri, tinh khiết hoặc không tinh khiết",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:3",
+   "chuGiai": "(1) Nitrat natri, tinh khiết hoặc không tinh khiết."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3102:ct:4#amoni nitrat, tinh khiết hoặc không tinh",
+   "ten": "Amoni nitrat, tinh khiết hoặc không tinh khiết",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:4",
+   "chuGiai": "(2) Amoni nitrat, tinh khiết hoặc không tinh khiết."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3102:ct:5#muối kép, (tinh khiết hoặc không tinh kh",
+   "ten": "Muối kép, (tinh khiết hoặc không tinh khiết) của amoni sulphat và amoni nitrat",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:5",
+   "chuGiai": "(3) Muối kép, (tinh khiết hoặc không tinh khiết) của amoni sulphat và amoni nitrat."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3102:ct:6#amoni sulphat, tinh khiết hoặc không tin",
+   "ten": "Amoni sulphat, tinh khiết hoặc không tinh khiết",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:6",
+   "chuGiai": "(4) Amoni sulphat, tinh khiết hoặc không tinh khiết."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3102:ct:7#muối kép, (tinh khiết không tinh khiết) ",
+   "ten": "Muối kép, (tinh khiết không tinh khiết) hoặc hỗn hợp canxi nitrat và amoni nitrat",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:7",
+   "chuGiai": "(5) Muối kép, (tinh khiết không tinh khiết) hoặc hỗn hợp canxi nitrat và amoni nitrat. Một số hỗn hợp canxi nitrat và amoni nitrat có thể được bán dưới tên gọi “phân bón canxi nitrat”."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3102:ct:8#muối kép, (tinh khiết hoặc không tinh kh",
+   "ten": "Muối kép, (tinh khiết hoặc không tinh khiết) hoặc hỗn hợp canxi nitrat và magie nitrat",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:8",
+   "chuGiai": "(6) Muối kép, (tinh khiết hoặc không tinh khiết) hoặc hỗn hợp canxi nitrat và magie nitrat. Sản phẩm này thu được bằng việc xử lý khoáng dolomit với axít nitric."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3102:ct:9#canxi xianamit, tinh khiết hoặc không ti",
+   "ten": "Canxi xianamit, tinh khiết hoặc không tinh khiết hoặc đã được xử lý với dầu",
+   "nhom": "3102",
+   "nguon": "nhom:3102:ct:9",
+   "chuGiai": "(7) Canxi xianamit, tinh khiết hoặc không tinh khiết hoặc đã được xử lý với dầu."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3103:ct:3#các loại supephosphat (đơn, kép hoặc ba)",
+   "ten": "Các loại supephosphat (đơn, kép hoặc ba) (phosphat tan được)",
+   "nhom": "3103",
+   "nguon": "nhom:3103:ct:3",
+   "chuGiai": "(1) Các loại supephosphat (đơn, kép hoặc ba) (phosphat tan được). Supephosphat đơn thu được từ phản ứng của axit sulphuric với các phosphat tự nhiên hoặc bột xương. Các loại superphosphat kép và ba thu được từ phản ứng của axít phosphoric với các nguyên liệu này."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3103:ct:5#các loại phosphat tự nhiên thuộc nhóm 25",
+   "ten": "Các loại phosphat tự nhiên thuộc nhóm 25",
+   "nhom": "3103",
+   "nguon": "nhom:3103:ct:5",
+   "chuGiai": "(3) Các loại phosphat tự nhiên thuộc nhóm 25.10, đã nung hoặc xử lý bằng nhiệt để loại bỏ các tạp chất."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3104:ct:4#kali sulphat, tinh khiết hoặc không",
+   "ten": "Kali sulphat, tinh khiết hoặc không",
+   "nhom": "3104",
+   "nguon": "nhom:3104:ct:4",
+   "chuGiai": "(2) Kali sulphat, tinh khiết hoặc không."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3104:ct:5#các loại muối kali tự nhiên dạng thô (ca",
+   "ten": "Các loại muối kali tự nhiên dạng thô (carnalit, kainit, sylvit,…)",
+   "nhom": "3104",
+   "nguon": "nhom:3104:ct:5",
+   "chuGiai": "(3) Các loại muối kali tự nhiên dạng thô (carnalit, kainit, sylvit,…)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3104:ct:6#magie kali sufat, tinh khiết hoặc không ",
+   "ten": "Magie kali sufat, tinh khiết hoặc không tinh khiết",
+   "nhom": "3104",
+   "nguon": "nhom:3104:ct:6",
+   "chuGiai": "(4) Magie kali sufat, tinh khiết hoặc không tinh khiết."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3105:ct:12#cả hai quá trình trộn và xử lý hóa học",
+   "ten": "Cả hai quá trình trộn và xử lý hóa học",
+   "nhom": "3105",
+   "nguon": "nhom:3105:ct:12",
+   "chuGiai": "(3) Cả hai quá trình trộn và xử lý hóa học."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3105:ct:16#phân bón nitrat natri kali tự nhiên, hỗn",
+   "ten": "Phân bón nitrat natri kali tự nhiên, hỗn hợp tự nhiên của nitrat natri và của nitrat kali",
+   "nhom": "3105",
+   "nguon": "nhom:3105:ct:16",
+   "chuGiai": "(2) Phân bón nitrat natri kali tự nhiên, hỗn hợp tự nhiên của nitrat natri và của nitrat kali."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3105:ct:17#hỗn hợp phân bón từ động vật và thực vật",
+   "ten": "Hỗn hợp phân bón từ động vật và thực vật với phân hóa học hay phân khoáng",
+   "nhom": "3105",
+   "nguon": "nhom:3105:ct:17",
+   "chuGiai": "(3) Hỗn hợp phân bón từ động vật và thực vật với phân hóa học hay phân khoáng."
+  }
+ ]
+}

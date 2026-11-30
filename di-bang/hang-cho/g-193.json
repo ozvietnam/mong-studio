@@ -1,0 +1,102 @@
+{
+ "goi": "g-193",
+ "thuVien": "thu-vien/86-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8608:ct:19#máy kiểm tra ghi",
+   "ten": "Máy kiểm tra ghi",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:19",
+   "chuGiai": "(5) Máy kiểm tra ghi. Chúng hoạt động bởi việc di chuyển của chính các ghi tàu; chuyển động của chúng được truyền lại hộp tín hiệu mà nhờ đó người điều khiển ghi tàu biết được các ghi tàu đã được đặt đúng vị trí."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8608:ct:20#bộ đóng ghi và then khóa ghi",
+   "ten": "Bộ đóng ghi và then khóa ghi",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:20",
+   "chuGiai": "(6) Bộ đóng ghi và then khóa ghi. Các thiết bị này, được trang bị riêng cho các đường ray, và bảo đảm việc đoàn tàu chạy qua sẽ tự động khoá các ghi tàu, để chúng không thể bị thay đổi từ hộp tín hiệu cho đến khi tàu chạy qua."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8608:ct:21#các phanh ray",
+   "ten": "Các phanh ray",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:21",
+   "chuGiai": "(7) Các phanh ray. Các thiết bị này được sử dụng để làm chậm hoặc dừng các toa xe (ví dụ, giảm tốc các toa tàu khi vào các đường ray bên của bãi chứa dồn toa). Chúng thường gồm chủ yếu một cặp thanh được gắn với mỗi ray của đường ray; dưới tác động điều khiển bằng thủy lực hoặc khí nén, các thanh này có thể tạo một áp lực phanh lên bánh xe của toa tàu đi trên đường đường ray."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8608:ct:22#thiết bị rẽ bánh và dừng tàu",
+   "ten": "Thiết bị rẽ bánh và dừng tàu",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:22",
+   "chuGiai": "(8) Thiết bị rẽ bánh và dừng tàu. Khi được đặt trên đường ray, những thiết bị này có thể cho toa xe đi qua, nhưng khi đặt ngang trên đường ray chúng trở thành một thiết bị dừng tàu hoặc như một lưỡi cắt làm “rẽ nhánh” toa xe khỏi đường ray."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8608:ct:23#hệ thống dừng tàu",
+   "ten": "Hệ thống dừng tàu",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:23",
+   "chuGiai": "(9) Hệ thống dừng tàu. Chúng thường bao gồm một thiết bị thanh hình chữ T được gắn cố định dọc chiều dài đường ray và được hoạt động bằng khí nén. Thanh này được kết nối với tín hiệu nên khi tín hiệu báo nguy hiểm, thanh chữ T được nâng lên một vị trí để nó sẽ “đóng ngắt” cần điều khiển phanh trên bất cứ đoàn tàu đoàn tàu đi qua vùng cảnh báo."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8608:ct:24#thiết bị cảnh báo sương mù tự động",
+   "ten": "Thiết bị cảnh báo sương mù tự động",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:24",
+   "chuGiai": "(10) Thiết bị cảnh báo sương mù tự động. Những thiết bị này, cũng thường vận hành bằng khí động lực, tự động đặt pháo hiệu khi có sương mù trên đường ray mỗi khi có tín hiệu nguy hiểm."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8608:ct:25#các thiết bị điều khiển chỗ chắn tàu để ",
+   "ten": "Các thiết bị điều khiển chỗ chắn tàu để nâng và hạ, hoặc mở và đóng cổng",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:25",
+   "chuGiai": "(11) Các thiết bị điều khiển chỗ chắn tàu để nâng và hạ, hoặc mở và đóng cổng. Thiết bị này thường gồm có bánh quay hoạt động bằng tay và thiết bị bánh răng, hoặc bằng một hệ thống cần gạt được điều khiển từ hộp tín hiệu như trường hợp các tín hiệu, các ghi tàu."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8608:ct:3#các đường ray đã lắp ráp, ví dụ, đường r",
+   "ten": "Các đường ray đã lắp ráp, ví dụ, đường ray đã cố định vào tà vẹt hoặc các giá đỡ khác",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:3",
+   "chuGiai": "(1) Các đường ray đã lắp ráp, ví dụ, đường ray đã cố định vào tà vẹt hoặc các giá đỡ khác. Các đường ray này thường ở dạng khớp nối, cái ghi (switch) hoặc điểm cắt giao nhau, các đoạn cong hoặc thẳng, v.v..."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8608:ct:4#hầu hết thường được trang bị các con lăn",
+   "ten": "hầu hết thường được trang bị các con lăn bên vành của bệ này",
+   "nhom": "8608",
+   "nguon": "nhom:8608:ct:4",
+   "chuGiai": "(2) Vòng quay, có hoặc không hoạt động bằng điện, ví dụ, một bệ rộng thường là hình tròn, nó có thể quay quanh trung tâm, và nó được nối với đường ray đường sắt hoặc tàu điện; hầu hết thường được trang bị các con lăn bên vành của bệ này."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8609:ct:4#các công ten nơ dùng để chuyển đồ đồ đạc",
+   "ten": "Các công ten nơ dùng để chuyển đồ đồ đạc",
+   "nhom": "8609",
+   "nguon": "nhom:8609:ct:4",
+   "chuGiai": "(1) Các công ten nơ dùng để chuyển đồ đồ đạc."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8609:ct:5#các công ten nơ kín để chuyên chở thực p",
+   "ten": "Các công ten nơ kín để chuyên chở thực phẩm hoặc hàng dễ hỏng",
+   "nhom": "8609",
+   "nguon": "nhom:8609:ct:5",
+   "chuGiai": "(2) Các công ten nơ kín để chuyên chở thực phẩm hoặc hàng dễ hỏng."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8609:ct:6#các công te nơ (thường có hình trụ) để v",
+   "ten": "Các công te nơ (thường có hình trụ) để vận chuyển chất lỏng hoặc khí",
+   "nhom": "8609",
+   "nguon": "nhom:8609:ct:6",
+   "chuGiai": "(3) Các công te nơ (thường có hình trụ) để vận chuyển chất lỏng hoặc khí. Các cong ten nơ này chỉ được xếp ở nhóm này nếu chúng kết hợp một giá đỡ cho phép chúng được lắp với các loại phương tiện vận tải hay tàu thuyền; Nếu không thì chúng được phân loại theo nguyên liệu cấu thành nên chúng."
+  }
+ ]
+}

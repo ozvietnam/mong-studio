@@ -1,0 +1,78 @@
+{
+ "goi": "g-178",
+ "thuVien": "thu-vien/84-8.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8481:ct:17#van nhiều cửa (ví dụ, van ba cửa và van ",
+   "ten": "Van nhiều cửa (ví dụ, van ba cửa và van kiểu \"cây nô en\")",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:17",
+   "chuGiai": "(5) Van nhiều cửa (ví dụ, van ba cửa và van kiểu \"cây nô en\")."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8481:ct:18#khóa vòi điều khiển, khóa nổ và van đóng",
+   "ten": "Khóa vòi điều khiển, khóa nổ và van đóng,v",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:18",
+   "chuGiai": "(6) Khóa vòi điều khiển, khóa nổ và van đóng,v.v.. dùng cho đồng hồ đo mức độ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8481:ct:19#vòi tháo nước của bộ tản nhiệt",
+   "ten": "Vòi tháo nước của bộ tản nhiệt",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:19",
+   "chuGiai": "(7) Vòi tháo nước của bộ tản nhiệt."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8481:ct:20#van săm",
+   "ten": "Van săm",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:20",
+   "chuGiai": "(8) Van săm."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8481:ct:21#van điều khiển bằng phao",
+   "ten": "Van điều khiển bằng phao",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:21",
+   "chuGiai": "(9) Van điều khiển bằng phao."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8481:ct:27#khoá vòi của các thiết bị đường biển và ",
+   "ten": "Khoá vòi của các thiết bị đường biển và các van, khoá vòi dưới nước,v",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:27",
+   "chuGiai": "(14) Khoá vòi của các thiết bị đường biển và các van, khoá vòi dưới nước,v.v.. dùng cho tàu thủy."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8481:ct:29#van chai nước sô đa",
+   "ten": "Van chai nước sô đa",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:29",
+   "chuGiai": "(16) Van chai nước sô đa."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8481:ct:31#vòi và khoá vòi để gắn trong lỗ đổ vào h",
+   "ten": "Vòi và khoá vòi để gắn trong lỗ đổ vào hoặc rót ra của thùng rượu hoặc thùng tròn",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:31",
+   "chuGiai": "(18) Vòi và khoá vòi để gắn trong lỗ đổ vào hoặc rót ra của thùng rượu hoặc thùng tròn."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8481:ct:32#vòi của máy đóng chai, được thiết kế để ",
+   "ten": "Vòi của máy đóng chai, được thiết kế để đóng tự động khi mực chất lỏng đầy lên miệng chai",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:32",
+   "chuGiai": "(19) Vòi của máy đóng chai, được thiết kế để đóng tự động khi mực chất lỏng đầy lên miệng chai."
+  }
+ ]
+}

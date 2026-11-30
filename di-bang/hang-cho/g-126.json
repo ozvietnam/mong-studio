@@ -1,0 +1,174 @@
+{
+ "goi": "g-126",
+ "thuVien": "thu-vien/65-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:6504:ct:9#các loại thân mũ thuộc nhóm 65",
+   "ten": "Các loại thân mũ thuộc nhóm 65",
+   "nhom": "6504",
+   "nguon": "nhom:6504:ct:9",
+   "chuGiai": "(3) Các loại thân mũ thuộc nhóm 65.02, đơn giản được gò dựng theo khuôn hoặc làm vành, và các loại thân mũ chưa dụng theo khuôn, chưa làm vành, nhưng đã được lót hoặc trang trí (bằng ruy bằng, dây thắt, v.v...)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:6505:ct:11#các loại mũ và các vật đội đầu khác được",
+   "ten": "Các loại mũ và các vật đội đầu khác được làm bằng vải dệt thoi, vải ren, vải lưới, vv",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:11",
+   "chuGiai": "(6) Các loại mũ và các vật đội đầu khác được làm bằng vải dệt thoi, vải ren, vải lưới, vv., như là các loại mũ của người đầu bếp, vật đội đầu của nữ tu sĩ, mũ của y tá hoặc mũ của nữ hầu bàn, có những đặc tính rõ ràng của mũ và các đội đầu."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:6505:ct:12#các loại mũ bảo hiểm (helmet) bằng li-e ",
+   "ten": "Các loại mũ bảo hiểm (helmet) bằng li-e hay bằng lõi xốp, được bọc ngoài bằng vải dệt",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:12",
+   "chuGiai": "(7) Các loại mũ bảo hiểm (helmet) bằng li-e hay bằng lõi xốp, được bọc ngoài bằng vải dệt."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:6505:ct:13#các loại mũ không thấm nước bằng vải dầu",
+   "ten": "Các loại mũ không thấm nước bằng vải dầu có vành rộng ở phía sau để bảo vệ cổ",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:13",
+   "chuGiai": "(8) Các loại mũ không thấm nước bằng vải dầu có vành rộng ở phía sau để bảo vệ cổ."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:6505:ct:14#các loại mũ trùm đầu (mũ được đính vào c",
+   "ten": "Các loại mũ trùm đầu (mũ được đính vào cổ áo)",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:14",
+   "chuGiai": "(9) Các loại mũ trùm đầu (mũ được đính vào cổ áo)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:6505:ct:16#các loại mũ có đỉnh cao và các loại mũ c",
+   "ten": "Các loại mũ có đỉnh cao và các loại mũ chóp cao (của đàn ông)",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:16",
+   "chuGiai": "(10) Các loại mũ có đỉnh cao và các loại mũ chóp cao (của đàn ông)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:6505:ct:7#các loại mũ nồi, mũ bê rê (của người ê-c",
+   "ten": "Các loại mũ nồi, mũ bê rê (của người Ê-cốt), mũ chỏm đầu và các loại mũ tương tự",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:7",
+   "chuGiai": "(2) Các loại mũ nồi, mũ bê rê (của người Ê-cốt), mũ chỏm đầu và các loại mũ tương tự. Những chiếc mũ này thường được làm trực tiếp bằng cách dệt kim hoặc móc, và thường được xếp nhiều nếp (ví dụ, mũ nồi Baxcơ)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:6505:ct:8#một số loại mũ và vật đội đầu của người ",
+   "ten": "Một số loại mũ và vật đội đầu của người phương đông (ví dụ",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:8",
+   "chuGiai": "(3) Một số loại mũ và vật đội đầu của người phương đông (ví dụ: mũ đuôi seo). Những chiếc mũ này thường được làm trực tiếp bằng cách dệt kim hoặc móc, và thường được xếp nhiều nếp."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:6505:ct:9#các loại mũ lưỡi hai (mũ đồng phục,v",
+   "ten": "Các loại mũ lưỡi hai (mũ đồng phục,v",
+   "nhom": "6505",
+   "nguon": "nhom:6505:ct:9",
+   "chuGiai": "(4) Các loại mũ lưỡi hai (mũ đồng phục,v.v.)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:6506:ct:3#mũ và vật đội đầu bằng cao su hoặc bằng ",
+   "ten": "Mũ và vật đội đầu bằng cao su hoặc bằng plastic (ví dụ, mũ trùm đầu khi tắm, mũ trùm đầu)",
+   "nhom": "6506",
+   "nguon": "nhom:6506:ct:3",
+   "chuGiai": "(1) Mũ và vật đội đầu bằng cao su hoặc bằng plastic (ví dụ, mũ trùm đầu khi tắm, mũ trùm đầu)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:6506:ct:4#mũ và vật đội đầu bằng da hoặc da tổng h",
+   "ten": "Mũ và vật đội đầu bằng da hoặc da tổng hợp",
+   "nhom": "6506",
+   "nguon": "nhom:6506:ct:4",
+   "chuGiai": "(2) Mũ và vật đội đầu bằng da hoặc da tổng hợp."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:6506:ct:5#mũ và vật đội đầu bằng da lông tự nhiên ",
+   "ten": "Mũ và vật đội đầu bằng da lông tự nhiên hoặc bằng da lông nhân tạo",
+   "nhom": "6506",
+   "nguon": "nhom:6506:ct:5",
+   "chuGiai": "(3) Mũ và vật đội đầu bằng da lông tự nhiên hoặc bằng da lông nhân tạo."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:6506:ct:6#mũ và vật đội đầu bằng lông vũ hoặc bằng",
+   "ten": "Mũ và vật đội đầu bằng lông vũ hoặc bằng các loại hoa giả",
+   "nhom": "6506",
+   "nguon": "nhom:6506:ct:6",
+   "chuGiai": "(4) Mũ và vật đội đầu bằng lông vũ hoặc bằng các loại hoa giả."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:6506:ct:7#mũ và vật đội đầu bằng kim loại",
+   "ten": "Mũ và vật đội đầu bằng kim loại",
+   "nhom": "6506",
+   "nguon": "nhom:6506:ct:7",
+   "chuGiai": "(5) Mũ và vật đội đầu bằng kim loại."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:6507:ct:2#các dải băng lót vành được gắn vào mép t",
+   "ten": "Các dải băng lót vành được gắn vào mép trong của chóp mũ",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:2",
+   "chuGiai": "(1) Các dải băng lót vành được gắn vào mép trong của chóp mũ. Những sản phẩm này thường được làm bằng da thuộc, nhưng cũng có thể được làm bằng da thuộc tổng hợp, bằng vải dầu hoặc vải đã tráng, phủ khác, v.v... Chúng được xếp vào nhóm này chỉ khi đã được cắt ra theo chiều dài hoặc bằng cách khác đã được làm để sẵn sàng lắp ráp vào mũ và các vật đội đầu. Chúng thường mang một dòng chữ về tên của nhà sản xuất, v.v."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:6507:ct:5#lớp bọc mũ, thông thường bằng vải dệt ho",
+   "ten": "Lớp bọc mũ, thông thường bằng vải dệt hoặc plastic",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:5",
+   "chuGiai": "(3) Lớp bọc mũ, thông thường bằng vải dệt hoặc plastic."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:6507:ct:6#các loại cốt mũ",
+   "ten": "Các loại cốt mũ",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:6",
+   "chuGiai": "(4) Các loại cốt mũ; các loại cốt mũ này có thể được làm bằng vải dệt đã được gia cố (ví dụ, vải thô hồ cứng), bằng bìa giấy, giấy bồi, li-e, lõi xốp, kìm loại.v.v."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:6507:ct:7#khung mũ, v",
+   "ten": "Khung mũ, v",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:7",
+   "chuGiai": "(5) Khung mũ, v.v.„, ví dụ, khung dây (đôi khi được quấn bằng vải dệt hoặc chất liệu khác) và khung lò xo để làm các loại mũ chóp cao."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:6507:ct:8#các loại lưỡi trai (ví dụ, dùng với đồng",
+   "ten": "Các loại lưỡi trai (ví dụ, dùng với đồng phục hoặc mũ lưỡi trai khác)",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:8",
+   "chuGiai": "(6) Các loại lưỡi trai (ví dụ, dùng với đồng phục hoặc mũ lưỡi trai khác). Các loại lưỡi trai được thiết kế chủ yếu đội để che mắt được phân loại như mũ và các vật đội đầu nếu chúng được thiết kế một mảnh đầu (chóp), nếu không chúng sẽ được phân loại theo vật liệu cấu thành."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:6507:ct:9#các loại quai mũ",
+   "ten": "Các loại quai mũ",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:9",
+   "chuGiai": "(7) Các loại quai mũ; những dải băng hẹp hoặc đai (kể cả dải băng tết) được làm bằng da thuộc, vải dệt, plastic...v.v... Các quai mũ này thường được làm để chúng có thể điều chỉnh theo độ dài yêu cầu. Các sản phẩm này cũng có thể được dùng như một vật trang trí. Các loại quai mũ được xếp vào nhóm này chỉ khi chúng đã được làm sẵn phù hợp để ghép vào mũ và vật đội đầu."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:6507:ct:9#những dải băng hẹp hoặc đai (kể cả dải b",
+   "ten": "những dải băng hẹp hoặc đai (kể cả dải băng tết) được làm bằng da thuộc, vải dệt, plastic",
+   "nhom": "6507",
+   "nguon": "nhom:6507:ct:9",
+   "chuGiai": "(7) Các loại quai mũ; những dải băng hẹp hoặc đai (kể cả dải băng tết) được làm bằng da thuộc, vải dệt, plastic...v.v... Các quai mũ này thường được làm để chúng có thể điều chỉnh theo độ dài yêu cầu. Các sản phẩm này cũng có thể được dùng như một vật trang trí. Các loại quai mũ được xếp vào nhóm này chỉ khi chúng đã được làm sẵn phù hợp để ghép vào mũ và vật đội đầu."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-032",
+ "thuVien": "thu-vien/28-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2811:ct:17#hydro bromua (hbr)",
+   "ten": "Hydro bromua (HBr)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:17",
+   "chuGiai": "(1) Hydro bromua (HBr). Là dạng khí không màu, mùi mạnh, cay. Nó có thể được giữ ở dạng khí nén, hoặc hòa tan trong dung dịch nước (axit hydrobromic) nó bị phân hủy chậm ngoài không khí (đặc biệt dưới tác động của ánh sáng). Axit hydrobromic được dùng để chế các bromua và trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2811:ct:18#axit bromic (hbro3)",
+   "ten": "Axit bromic (HBrO3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:18",
+   "chuGiai": "(2) Axit bromic (HBrO3). Chỉ tồn tại trong các dung dịch nước; được dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2811:ct:20#hydro iodua (hi)",
+   "ten": "Hydro iodua (HI)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:20",
+   "chuGiai": "(1) Hydro iodua (HI). Là dạng khí không màu, gây nghẹt thở, dễ bị phân hủy. Nó là chất gây ăn mòn, dạng dung dịch nước (axit hydriodic) khi ở trạng thái đậm đặc nó bốc khói mạnh. Được sử dụng trong tổng hợp hữu cơ như một tác nhân khử hoặc như một môi trường để cố định iốt."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2811:ct:22#axit periodic (hio4",
+   "ten": "Axit Periodic (HIO4",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:22",
+   "chuGiai": "(3) Axit Periodic (HIO4. 2H2O). Có thuộc tính tương tự như axit iodic."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2811:ct:24#hydro sulphua (h2s)",
+   "ten": "Hydro sulphua (H2S)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:24",
+   "chuGiai": "(1) Hydro sulphua (H2S). Là dạng khí không màu, rất độc với mùi của trứng thối. Được nén trong các bình thép hoặc dưới dạng dung dịch nước (axit sulphuahydric). Nó được sử dụng trong phân tích, tinh chế axit sulphuric (H2SO4) hoặc axit clohydric (HCl), cho điều chế lưu huỳnh dioxit hoặc lưu huỳnh tái sinh v.v."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2811:ct:25#axit peroxosunphuric (persunphuric axit)",
+   "ten": "Axit peroxosunphuric (persunphuric axit), tồn tại dưới dạng kết tinh",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:25",
+   "chuGiai": "(2) Axit peroxosunphuric (persunphuric axit), tồn tại dưới dạng kết tinh:"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2811:ct:28#axit thionic",
+   "ten": "Axit thionic",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:28",
+   "chuGiai": "(3) Axit thionic. Chỉ tồn tại dưới dạng dung dịch nước: axit dithionic (H2S2O6): axit trithionic (H2S2O6); axit tetrathionic (H2S4O6); axit pentathionic (H2S5O6)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2811:ct:29#axit aminosulphonic (axit sulphamic) (so",
+   "ten": "Axit aminosulphonic (axit sulphamic) (SO2(OH)NH2)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:29",
+   "chuGiai": "(4) Axit aminosulphonic (axit sulphamic) (SO2(OH)NH2). Được điều chế bằng cách cho hòa tan urê trong axit sulphuric (H2SO4), sunphua trioxit SO3 hoặc oleum; là dạng kết tinh, hòa tan ít trong nước nhưng hòa tan nhanh trong rượu. Được sử dụng để sản xuất quần áo chống cháy, trong thuộc da và mạ điện và trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2811:ct:30#lưu huỳnh dioxit (so2)",
+   "ten": "Lưu huỳnh dioxit (SO2)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:30",
+   "chuGiai": "(5) Lưu huỳnh dioxit (SO2). Được điều chế bằng cách nung lưu huỳnh sulphua tự nhiên (đặc biệt là pyrit sắt), hoặc bằng cách nung canxi sunphat tự nhiên (ví dụ, anhydrit) với đất sét và than cốc. Đó là dạng khí không màu, gây ngạt thở."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2811:ct:33#lưu huỳnh trioxit (anhydrit sulphuric so",
+   "ten": "Lưu huỳnh trioxit (anhydrit sulphuric SO3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:33",
+   "chuGiai": "(6) Lưu huỳnh trioxit (anhydrit sulphuric SO3). Dạng tinh thể hình kim, rắn, màu trắng, hơi giống như amiang về diện mạo. Bốc khói ngoài không khí ẩm; hút nước và tạo phản ứng mạnh nước. Nó được đóng gói trong các dụng cụ kín bằng sắt thép hoặc trong các bình sánh sứ hoặc thủy tinh, là các dụng cụ phù hợp để chứa chất hấp thụ vô cơ. Nó được sử dụng để sản xuất oleum (nhóm 28.07) và phèn (nhóm 28.33)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2811:ct:34#disulphua trioxit (s2o3)",
+   "ten": "Disulphua trioxit (S2O3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:34",
+   "chuGiai": "(7) Disulphua trioxit (S2O3). Là dạng tinh thể xanh, chảy rữa, bị phân hủy bởi nước và hòa tan trong rượu; được sử dụng như tác nhân khử trong sản xuất thuốc nhuộm tổng hợp."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2811:ct:36#hydro selenit (h2se)",
+   "ten": "Hydro selenit (H2Se)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:36",
+   "chuGiai": "(1) Hydro selenit (H2Se). Là dạng khí gây buồn nôn, nguy hiểm khi hít phải vì nó làm liệt thần kinh khứu giác. Chúng không bền trong dung dịch nước."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2811:ct:37#axit selenious (h2seo3) và anhydirt của ",
+   "ten": "Axit selenious (H2SeO3) và anhydirt của nó (SeO2)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:37",
+   "chuGiai": "(2) Axit selenious (H2SeO3) và anhydirt của nó (SeO2). Là dạng tinh thể lục giác màu trắng, chảy rữa, rất dễ hòa tan trong nước; được sử dụng trong công nghệ tráng phủ men."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2811:ct:38#axit selenious (h2seo4)",
+   "ten": "Axit selenious (H2SeO4)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:38",
+   "chuGiai": "(3) Axit selenious (H2SeO4). Là dạng tinh thể màu trắng, khan hoặc hydrat (ngậm nước)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2811:ct:42#hydro azit (hydrazoic axit) (hn3)",
+   "ten": "Hydro azit (hydrazoic axit) (HN3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:42",
+   "chuGiai": "(1) Hydro azit (hydrazoic axit) (HN3). Là chất lỏng, độc, không màu với mùi ngạt thở; rất dễ hòa tan trong nước; không bền vững, với đặc tính gây nổ. Các muối của nó (azit) được phân loại trong nhóm 28.50, và không ở Phân Chương V."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2811:ct:43#dinitơ oxit (nitrous oxit) (n2o)",
+   "ten": "Dinitơ oxit (nitrous oxit) (N2O)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:43",
+   "chuGiai": "(2) Dinitơ oxit (nitrous oxit) (N2O). Là dạng khí có vị ngọt, hòa tan trong nước và tồn tại ở dạng lỏng. Được sử dụng ở dạng khí để gây tê, gây mê, và được sử dụng ở dạng lỏng hoặc dạng rắn như tác nhân làm lạnh."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2811:ct:44#nitơ dioxit (nitroxyl, khí nitrơ, “nitơ ",
+   "ten": "Nitơ dioxit (nitroxyl, khí nitrơ, “nitơ peoxit”) (NO2)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:44",
+   "chuGiai": "(3) Nitơ dioxit (nitroxyl, khí nitrơ, “nitơ peoxit”) (NO2). Là dạng lỏng không màu ở nhiệt độ 0oC, ở nhiệt độ cao hơn có màu nâu da cam; điểm sôi ở khoảng 22oC (khi đó bốc khói màu đỏ). Đây là dạng oxit nitơ bền vững nhất. Là tác nhân oxy hóa rất mạnh."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2811:ct:46#axit photphinic (hypophosphorous axit) (",
+   "ten": "Axit photphinic (hypophosphorous axit) (H3PO2)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:46",
+   "chuGiai": "(1) Axit photphinic (hypophosphorous axit) (H3PO2). Là dạng tinh thể phiến mỏng, điểm nóng chảy ở khoảng 25oC, bị oxy hóa khi để ngoài không khí; là tác nhân khử mạnh."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2811:ct:47#axit phosphonic (phosphorous axit) (h3po",
+   "ten": "Axit phosphonic (phosphorous axit) (H3PO3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:47",
+   "chuGiai": "(2) Axit phosphonic (phosphorous axit) (H3PO3). Là dạng tinh thể cháy rữa, điểm nóng chảy ở khoảng 71°C, hòa tan trong nước. Anhydrit của nó (P2O3 hoặc P4O6) cũng là dạng tinh thể, điểm chảy ở 24°C, khi để ngoài ánh sáng lúc đầu chuyển vàng sau đó chuyển sang đỏ, bị phân hủy từ từ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2811:ct:49#diasen trioxit (asenic sesquioxide, arse",
+   "ten": "Diasen trioxit (asenic sesquioxide, arsenious oxit, asen trắng) (As2O3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:49",
+   "chuGiai": "(1) Diasen trioxit (asenic sesquioxide, arsenious oxit, asen trắng) (As2O3). Bị hiểu sai là “axit arsenious”. Được điều chế bằng cách nung quặng asenfero của niken và bạc hoặc quặng pyrit asenic. Đôi khi nó có thể chứa tạp chất (arsenic sulphua, lưu huỳnh, antimon oxit,...)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2811:ct:5#hydro florua (hf)",
+   "ten": "Hydro florua (HF)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:5",
+   "chuGiai": "(1) Hydro florua (HF). Được điều chế bằng cách cho tác dụng giữa axit sunphuric với canxi florua tự nhiên (flourite) hoặc với cryolite. Nó được tinh chế bằng cách xử lý với kali carbonat hoặc bằng cách chưng cất (đôi khi có lượng nhỏ của silicat và axít flosilicic được coi là tạp chất). Ở trạng thái khan HF là chất lỏng hút ẩm rất mạnh, (điểm sôi ở 18/20 °C); nó bay hơi ở môi trường không khí ẩm. Ở trạng thái khan và ở dạng dung dịch đậm đặc (axit hydrofloric) nó gây bỏng nặng cho da và carbon hóa các hợp chất hữu cơ. Nó được đóng trong các bình kim loại được tráng bằng chì, nhựa két hoặc sáp ong, hoặc trong các thùng bằng cao su hoặc nhựa; axit rất tinh khiết thì được đựng trong bình bạc."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2811:ct:52#diasenic pentaoxit (as2o5)",
+   "ten": "Diasenic pentaoxit (As2O5)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:52",
+   "chuGiai": "(2) Diasenic pentaoxit (As2O5). Điều chế bằng cách oxy hóa asen trioxit hoặc bằng cách khử nước của axit asenic; là dạng bột màu trắng, có độc tính cao, hòa tan chậm trong nước, tạo ra axit asenic. Nó được sử dụng để điều chế axit asenic, như một tác nhân oxy hóa,……"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2811:ct:53#axit asenic",
+   "ten": "Axit asenic",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:53",
+   "chuGiai": "(3) Axit asenic. Cái tên “axit asenic” được đặt cho axit ortho- asenic (H3AsO4.1/2H2O) và các dạng hydrat khác của asen pentaoxit (pyro- hoặc meta- asenic axit,...). Chúng kết tinh ở dạng tinh thể hình kim không màu và là chất độc gây chết người."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2811:ct:57#carbon monoxit (co)",
+   "ten": "Carbon monoxit (CO)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:57",
+   "chuGiai": "(1) Carbon monoxit (CO). Là dạng khí không vị và không màu, độc; thường được bảo quản ở dạng khí nén. Nhờ tính khử của nó nên được sử dụng trong luyện kim."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2811:ct:58#carbon dioxit (co2)",
+   "ten": "Carbon dioxit (CO2)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:58",
+   "chuGiai": "(2) Carbon dioxit (CO2). Bị gọi một cách không chính xác là \"axit carbonic\". Được điều chế bằng cách đốt cháy carbon, hoặc nung đá vôi hoặc xử lý chúng với axit."
+  }
+ ]
+}

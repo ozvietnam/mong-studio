@@ -1,0 +1,118 @@
+{
+ "goi": "g-121",
+ "thuVien": "thu-vien/61-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:6112:ct:8#bộ đồ trượt tuyết liền quần có thể có tú",
+   "ten": "bộ đồ trượt tuyết liền quần có thể có túi hoặc dây đai chân ngoài tay áo và cổ áo",
+   "nhom": "6112",
+   "nguon": "nhom:6112:ct:8",
+   "chuGiai": "(1) một \"bộ đồ trượt tuyết liền quần\", là, bộ đồ liền được thiết kế để che phần trên và dưới của cơ thể; bộ đồ trượt tuyết liền quần có thể có túi hoặc dây đai chân ngoài tay áo và cổ áo; hoặc"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:6112:ct:8#hoặc",
+   "ten": "hoặc",
+   "nhom": "6112",
+   "nguon": "nhom:6112:ct:8",
+   "chuGiai": "(1) một \"bộ đồ trượt tuyết liền quần\", là, bộ đồ liền được thiết kế để che phần trên và dưới của cơ thể; bộ đồ trượt tuyết liền quần có thể có túi hoặc dây đai chân ngoài tay áo và cổ áo; hoặc"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:6114:ct:4#bộ quần áo của mục sư hoặc thầy tu và cá",
+   "ten": "Bộ quần áo của mục sư hoặc thầy tu và các áo lễ phục, (ví dụ",
+   "nhom": "6114",
+   "nguon": "nhom:6114:ct:4",
+   "chuGiai": "(2) Bộ quần áo của mục sư hoặc thầy tu và các áo lễ phục, (ví dụ: áo dài của thầy tu, áo chùng của các giáo sĩ, áo lễ của tu sĩ, áo tế)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:6114:ct:5#áo choàng của các giáo sư hoặc học giả",
+   "ten": "Áo choàng của các giáo sư hoặc học giả",
+   "nhom": "6114",
+   "nguon": "nhom:6114:ct:5",
+   "chuGiai": "(3) Áo choàng của các giáo sư hoặc học giả."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:6114:ct:6#áo quần đặc biệt cho các nhà du hành vũ ",
+   "ten": "Áo quần đặc biệt cho các nhà du hành vũ trụ v",
+   "nhom": "6114",
+   "nguon": "nhom:6114:ct:6",
+   "chuGiai": "(4) Áo quần đặc biệt cho các nhà du hành vũ trụ v.v. (ví dụ như: áo quần được làm nóng bằng điện của các nhà du hành vũ trụ)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:6115:ct:3#bít tất dài (trên đầu gối) và bít tất ng",
+   "ten": "Bít tất dài (trên đầu gối) và bít tất ngắn (kể cả bít tất che mắt cá chân)",
+   "nhom": "6115",
+   "nguon": "nhom:6115:ct:3",
+   "chuGiai": "(2) Bít tất dài (trên đầu gối) và bít tất ngắn (kể cả bít tất che mắt cá chân)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:6115:ct:4#tất dùng bên trong bít tất dài, được dùn",
+   "ten": "Tất dùng bên trong bít tất dài, được dùng chủ yếu để bảo vệ khỏi lạnh",
+   "nhom": "6115",
+   "nguon": "nhom:6115:ct:4",
+   "chuGiai": "(3) Tất dùng bên trong bít tất dài, được dùng chủ yếu để bảo vệ khỏi lạnh"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:6115:ct:5#nịt chân, ví dụ, dùng cho người dãn tĩnh",
+   "ten": "Nịt chân, ví dụ, dùng cho người dãn tĩnh mạch",
+   "nhom": "6115",
+   "nguon": "nhom:6115:ct:5",
+   "chuGiai": "(4) Nịt chân, ví dụ, dùng cho người dãn tĩnh mạch."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:6117:ct:13#khăn tay",
+   "ten": "Khăn tay",
+   "nhom": "6117",
+   "nguon": "nhom:6117:ct:13",
+   "chuGiai": "(11) Khăn tay."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:6117:ct:14#dải buộc đầu, dùng để chống lạnh, để giữ",
+   "ten": "Dải buộc đầu, dùng để chống lạnh, để giữ tóc, v",
+   "nhom": "6117",
+   "nguon": "nhom:6117:ct:14",
+   "chuGiai": "(12) Dải buộc đầu, dùng để chống lạnh, để giữ tóc, v.v."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:6117:ct:4#cà vạt, nơ con bướm và cravat",
+   "ten": "Cà vạt, nơ con bướm và cravat",
+   "nhom": "6117",
+   "nguon": "nhom:6117:ct:4",
+   "chuGiai": "(2) Cà vạt, nơ con bướm và cravat."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:6117:ct:5#các miếng độn của quần áo, vai áo hoặc c",
+   "ten": "Các miếng độn của quần áo, vai áo hoặc các tấm lót khác",
+   "nhom": "6117",
+   "nguon": "nhom:6117:ct:5",
+   "chuGiai": "(3) Các miếng độn của quần áo, vai áo hoặc các tấm lót khác."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:6117:ct:8#các bộ phận bảo vệ tay áo",
+   "ten": "Các bộ phận bảo vệ tay áo",
+   "nhom": "6117",
+   "nguon": "nhom:6117:ct:8",
+   "chuGiai": "(6) Các bộ phận bảo vệ tay áo."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:6117:ct:9#băng đầu gối, trừ các sản phẩm thuộc nhó",
+   "ten": "Băng đầu gối, trừ các sản phẩm thuộc nhóm 95",
+   "nhom": "6117",
+   "nguon": "nhom:6117:ct:9",
+   "chuGiai": "(7) Băng đầu gối, trừ các sản phẩm thuộc nhóm 95.06 dùng trong thể thao."
+  }
+ ]
+}

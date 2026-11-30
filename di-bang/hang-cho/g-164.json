@@ -1,0 +1,206 @@
+{
+ "goi": "g-164",
+ "thuVien": "thu-vien/84-5.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8447:ct:21#máy viền",
+   "ten": "Máy viền",
+   "nhom": "8447",
+   "nguon": "nhom:8447:ct:21",
+   "chuGiai": "(6) Máy viền. Những máy này cuốn một sợi theo hình xoắn trôn ốc khép kín quanh một lõi thông thường dầy hơn (ví dụ, bằng dây kim loại, chỉ cao su, sợi chưa được xe, hoặc bằng một hoặc nhiều sợi dệt thô). Những máy này cũng có thể được sử dụng để viền dây điện tinh xảo."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8447:ct:24#máy bọc cúc, lõi tua chỉ, v",
+   "ten": "Máy bọc cúc, lõi tua chỉ, v",
+   "nhom": "8447",
+   "nguon": "nhom:8447:ct:24",
+   "chuGiai": "(8) Máy bọc cúc, lõi tua chỉ, v.v.. bằng sợi dệt"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8448:ct:12#bộ phận ngưng sợi dọc và bộ phận ngưng s",
+   "ten": "Bộ phận ngưng sợi dọc và bộ phận ngưng sợi ngang",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:12",
+   "chuGiai": "(6) Bộ phận ngưng sợi dọc và bộ phận ngưng sợi ngang. Những bộ phận này làm cho máy dệt dừng ngay khi một sợi dọc hoặc một sợi ngang bị đứt; cũng như cơ cấu điều khiển bô bin dung để cung cấp liên tục sợi ngang bằng cách làm đầy cuộn khi cần thiết. Nhóm này bao gồm các thiết bị của máy móc thuộc loại này có hoặc không hoạt động bằng điện."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8448:ct:13#máy thắt sợi dọc",
+   "ten": "Máy thắt sợi dọc",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:13",
+   "chuGiai": "(7) Máy thắt sợi dọc; những máy nhỏ được đặt trên một máy dệt thoi bên trên tấm sợi dọc, và được sử dụng để nối các sợi dọc nếu chúng đứt trong khi dệt."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8448:ct:16#thiết bị con thoi quay",
+   "ten": "Thiết bị con thoi quay",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:16",
+   "chuGiai": "(9) Thiết bị con thoi quay; những thiết bị kèm theo này tạo điều kiện cho con thoi được đi qua giữa một số sợi dọc để tạo thành các mẫu dệt nổi."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8448:ct:18#máy phân chia đường biên vải",
+   "ten": "Máy phân chia đường biên vải",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:18",
+   "chuGiai": "(11) Máy phân chia đường biên vải. Khi một máy dệt khổ rộng được sử dụng để sản xuất đồng thời một số vải khổ hẹp, những máy này tạo ra một sản phim dệt sợi dọc xoắn hoặc chèn một mẫu may nối vắt chỗ mà các sợi ngang được cắt thành các vải khổ hẹp."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8448:ct:20#bộ phận thay đổi ống cuộn chỉ tự động ch",
+   "ten": "Bộ phận thay đổi ống cuộn chỉ tự động cho máy dệt",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:20",
+   "chuGiai": "(13) Bộ phận thay đổi ống cuộn chỉ tự động cho máy dệt."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8448:ct:21#máy đặt các tấm mỏng trong bộ phận ngưng",
+   "ten": "Máy đặt các tấm mỏng trong bộ phận ngưng tự động",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:21",
+   "chuGiai": "(14) Máy đặt các tấm mỏng trong bộ phận ngưng tự động."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8448:ct:22#bộ bảo vệ sợi dọc của máy mắc sợi dọc, m",
+   "ten": "Bộ bảo vệ sợi dọc của máy mắc sợi dọc, máy hồ sợi dọc và máy dệt kim",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:22",
+   "chuGiai": "(15) Bộ bảo vệ sợi dọc của máy mắc sợi dọc, máy hồ sợi dọc và máy dệt kim."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8448:ct:23#bộ phận đỡ ống cuộn",
+   "ten": "Bộ phận đỡ ống cuộn",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:23",
+   "chuGiai": "(16) Bộ phận đỡ ống cuộn."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8448:ct:24#màn và thiết bị đập (cánh đập) của thiết",
+   "ten": "Màn và thiết bị đập (cánh đập) của thiết bị mở và thiết bị đập của máy khâu cơ khí",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:24",
+   "chuGiai": "(17) Màn và thiết bị đập (cánh đập) của thiết bị mở và thiết bị đập của máy khâu cơ khí."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8448:ct:25#ống hình trụ và trống của máy khâu cơ kh",
+   "ten": "Ống hình trụ và trống của máy khâu cơ khí, máy chải thô hoặc chải kỹ",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:25",
+   "chuGiai": "(18) Ống hình trụ và trống của máy khâu cơ khí, máy chải thô hoặc chải kỹ."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8448:ct:26#máy trộn, trống và ống hình trụ của máy ",
+   "ten": "Máy trộn, trống và ống hình trụ của máy tẩy dầu mỡ ở len hoặc của máy tra dầu mỡ bôi trơn",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:26",
+   "chuGiai": "(19) Máy trộn, trống và ống hình trụ của máy tẩy dầu mỡ ở len hoặc của máy tra dầu mỡ bôi trơn."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8448:ct:32#giá dùng để giữ cuộn sợi trong khi mắc s",
+   "ten": "Giá dùng để giữ cuộn sợi trong khi mắc sợi dọc",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:32",
+   "chuGiai": "(1) Giá dùng để giữ cuộn sợi trong khi mắc sợi dọc."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8448:ct:33#con suốt và bánh đà con suốt của khung x",
+   "ten": "Con suốt và bánh đà con suốt của khung xe sợi",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:33",
+   "chuGiai": "(2) Con suốt và bánh đà con suốt của khung xe sợi."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8448:ct:35#bàn chải của máy chải kỹ",
+   "ten": "Bàn chải của máy chải kỹ",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:35",
+   "chuGiai": "(4) Bàn chải của máy chải kỹ; thanh mang kim hoặc “móc ghim”, là thanh có răng được sử dụng trong hộp móc ghim."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8448:ct:35#thanh mang kim hoặc “móc ghim”, là thanh",
+   "ten": "thanh mang kim hoặc “móc ghim”, là thanh có răng được sử dụng trong hộp móc ghim",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:35",
+   "chuGiai": "(4) Bàn chải của máy chải kỹ; thanh mang kim hoặc “móc ghim”, là thanh có răng được sử dụng trong hộp móc ghim."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8448:ct:38#bộ phận rút sợi, bộ phận xe chỉ, v",
+   "ten": "Bộ phận rút sợi, bộ phận xe chỉ, v",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:38",
+   "chuGiai": "(7) Bộ phận rút sợi, bộ phận xe chỉ, v.v.. được sử dụng để rút các sợi nhân tạo, kể cả những sợi bằng kim loại quý nhưng loại trừ sợi gốm (nhóm 69.09) hoặc sợi thủy tinh (nhóm 70.20)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8448:ct:39#ống dẫn sợi (nhưng không phải thủy tinh ",
+   "ten": "Ống dẫn sợi (nhưng không phải thủy tinh hoặc gốm, xem các nhóm 70",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:39",
+   "chuGiai": "(8) Ống dẫn sợi (nhưng không phải thủy tinh hoặc gốm, xem các nhóm 70.20 và 69.09, mà cũng không phải bằng đá mã não hoặc bằng các loại đá quý và đá bán quý khác, xem nhóm 71.16)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8448:ct:40#trục sợi dọc, mà từ trục đó các sợi dọc ",
+   "ten": "Trục sợi dọc, mà từ trục đó các sợi dọc được tháo ra trong khi dệt",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:40",
+   "chuGiai": "(9) Trục sợi dọc, mà từ trục đó các sợi dọc được tháo ra trong khi dệt."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8448:ct:41#lược dệt (kể cả bàn chải kỹ to có thể đi",
+   "ten": "Lược dệt (kể cả bàn chải kỹ to có thể điều chỉnh)",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:41",
+   "chuGiai": "(10) Lược dệt (kể cả bàn chải kỹ to có thể điều chỉnh). Những lược này đập mỗi dòng sợi ngang với một dòng kế tiếp tạo thành sản phẩm dệt."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8448:ct:42#khung mà trong đó go của máy dệt được gắ",
+   "ten": "Khung mà trong đó go của máy dệt được gắn vào",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:42",
+   "chuGiai": "(11) Khung mà trong đó go của máy dệt được gắn vào."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8448:ct:43#con thoi, nhưng loại trừ các bo bin mà t",
+   "ten": "Con thoi, nhưng loại trừ các bo bin mà trên đó sợi dệt được cuộn",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:43",
+   "chuGiai": "(12) Con thoi, nhưng loại trừ các bo bin mà trên đó sợi dệt được cuộn."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8448:ct:48#móc jacquard",
+   "ten": "Móc Jacquard",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:48",
+   "chuGiai": "(16) Móc Jacquard. Phần lớn các móc nối được gài khít chuyên dùng này được sử dụng trên Jacquard để gắn liền dây của Jacquard với các dây của bộ dây khung go."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8448:ct:50#bộ phận trượt, bàn chải, thanh trượt, v",
+   "ten": "Bộ phận trượt, bàn chải, thanh trượt, v",
+   "nhom": "8448",
+   "nguon": "nhom:8448:ct:50",
+   "chuGiai": "(18) Bộ phận trượt, bàn chải, thanh trượt, v.v.. của máy sản xuất tuyn, máy ren và máy thêu."
+  }
+ ]
+}

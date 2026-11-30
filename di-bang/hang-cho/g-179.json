@@ -1,0 +1,206 @@
+{
+ "goi": "g-179",
+ "thuVien": "thu-vien/84-9.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8482:ct:13#bi không phù hợp theo định nghĩa này đượ",
+   "ten": "bi không phù hợp theo định nghĩa này được phân loại vào nhóm 73",
+   "nhom": "8482",
+   "nguon": "nhom:8482:ct:13",
+   "chuGiai": "(1) Bi bằng thép đã đánh bóng (dùng hoặc không dùng cho ổ bi thuộc nhóm này), đường kính tối đa và tối thiểu của chúng không khác với đường kính danh nghĩa hơn 1% hoặc hơn 0,05mm tùy theo cái nhỏ hơn; bi không phù hợp theo định nghĩa này được phân loại vào nhóm 73.26 (xem Chú giải 7 của Chương)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8482:ct:14#bi của ổ bi bằng đồng, đồng thiếc, plast",
+   "ten": "Bi của ổ bi bằng đồng, đồng thiếc, plastic",
+   "nhom": "8482",
+   "nguon": "nhom:8482:ct:14",
+   "chuGiai": "(2) Bi của ổ bi bằng đồng, đồng thiếc, plastic,..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8482:ct:15#kim hoặc con lăn dùng cho ổ bi, bất kỳ d",
+   "ten": "Kim hoặc con lăn dùng cho ổ bi, bất kỳ dạng hình gì",
+   "nhom": "8482",
+   "nguon": "nhom:8482:ct:15",
+   "chuGiai": "(3) Kim hoặc con lăn dùng cho ổ bi, bất kỳ dạng hình gì."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8482:ct:16#vòng, lồng cố định, ống lót cố định",
+   "ten": "Vòng, lồng cố định, ống lót cố định",
+   "nhom": "8482",
+   "nguon": "nhom:8482:ct:16",
+   "chuGiai": "(4) Vòng, lồng cố định, ống lót cố định,..."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8483:ct:11#tay quay và trục khuỷu",
+   "ten": "Tay quay và trục khuỷu",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:11",
+   "chuGiai": "(5) Tay quay và trục khuỷu. Những bộ phận này có thể hoặc được làm thành một khối hoặc được lắp ráp từ một số bộ phận. Chúng nhận một chuyển động tịnh tiến (ví dụ từ một động cơ piston) và chuyển đổi chuyển động đó thành chuyển động quay tròn, hoặc ngược lại."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8483:ct:12#trục cam và trục không đồng tâm",
+   "ten": "Trục cam và trục không đồng tâm",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:12",
+   "chuGiai": "(6) Trục cam và trục không đồng tâm."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8483:ct:33#hộp số là một cơ cấu gồm rất nhiều các b",
+   "ten": "Hộp số là một cơ cấu gồm rất nhiều các bánh răng có thể được lựa chọn bất kỳ",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:33",
+   "chuGiai": "(1) Hộp số là một cơ cấu gồm rất nhiều các bánh răng có thể được lựa chọn bất kỳ; vì vậy tốc độ truyền động có thể thay đổi theo sự sắp xếp của bộ bánh răng."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8483:ct:33#vì vậy tốc độ truyền động có thể thay đổ",
+   "ten": "vì vậy tốc độ truyền động có thể thay đổi theo sự sắp xếp của bộ bánh răng",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:33",
+   "chuGiai": "(1) Hộp số là một cơ cấu gồm rất nhiều các bánh răng có thể được lựa chọn bất kỳ; vì vậy tốc độ truyền động có thể thay đổi theo sự sắp xếp của bộ bánh răng."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8483:ct:35#biến mô thủy lực, bao gồm cả bộ chuyển đ",
+   "ten": "Biến mô thủy lực, bao gồm cả bộ chuyển đổi mô men xoắn thủy lực",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:35",
+   "chuGiai": "(3) Biến mô thủy lực, bao gồm cả bộ chuyển đổi mô men xoắn thủy lực. Việc điều tốc được tiến hành thông qua chuyển động quay tròn của các cánh quạt của bộ phận truyền chuyển động bằng chất lỏng (thường là dầu), tương tác với các cánh quạt cố định hoặc có thể di chuyển được của bộ phận được truyền chuyển động. Lực được truyền hoặc bằng áp lực (bộ điều chỉnh thủy lực tĩnh) hoặc bằng dòng chảy (bộ điều chỉnh hoặc bộ biến đổi mô men xoắn thủy lực động)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8483:ct:7#trục chính và trục chuyển động được kéo ",
+   "ten": "Trục chính và trục chuyển động được kéo trực tiếp bằng động cơ",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:7",
+   "chuGiai": "(1) Trục chính và trục chuyển động được kéo trực tiếp bằng động cơ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8483:ct:9#trục nối (hoặc trục khớp), bao gồm hai h",
+   "ten": "Trục nối (hoặc trục khớp), bao gồm hai hoặc nhiều trục nối với nhau bằng bi và khớp nối",
+   "nhom": "8483",
+   "nguon": "nhom:8483:ct:9",
+   "chuGiai": "(3) Trục nối (hoặc trục khớp), bao gồm hai hoặc nhiều trục nối với nhau bằng bi và khớp nối, ..."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8485:ct:3#máy phun chất kết dính sử dụng bột và ch",
+   "ten": "Máy phun chất kết dính sử dụng bột và chất kết dính lỏng để tạo ra các vật thể",
+   "nhom": "8485",
+   "nguon": "nhom:8485:ct:3",
+   "chuGiai": "(1) Máy phun chất kết dính sử dụng bột và chất kết dính lỏng để tạo ra các vật thể. Bột (ví dụ: kim loại, plastic, cao su hoặc thủy tinh) được trải thành từng lớp và mỗi lớp được thêm chất kết dính lỏng để dán bột lại với nhau. Bằng cách này, các lớp được làm cứng và liên kết với nhau để tạo thành vật thể, sau đó vật thể này được làm sạch và xử lý."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8485:ct:4#máy công nghệ stereolithography tạo lớp ",
+   "ten": "Máy công nghệ stereolithography tạo lớp vật liệu lỏng (ví dụ",
+   "nhom": "8485",
+   "nguon": "nhom:8485:ct:4",
+   "chuGiai": "(2) Máy công nghệ stereolithography tạo lớp vật liệu lỏng (ví dụ: nhựa photopolyme hoặc plastic). Tia laser UV quét và làm cứng lớp plastic đầu tiên, sau đó lớp nền nổi lên cho phép các lớp plastic tiếp theo được làm cứng."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8486:ct:23#thiết bị tẩy rửa và khắc axít, dùng để t",
+   "ten": "Thiết bị tẩy rửa và khắc axít, dùng để tẩy hoặc làm sạch bề mặt của tấm bán dẫn, như",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:23",
+   "chuGiai": "(3) Thiết bị tẩy rửa và khắc axít, dùng để tẩy hoặc làm sạch bề mặt của tấm bán dẫn, như:"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8486:ct:37#thiết bị xử lý các tấm bán dẫn mỏng đã đ",
+   "ten": "Thiết bị xử lý các tấm bán dẫn mỏng đã được phơi sáng hiện ảnh",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:37",
+   "chuGiai": "(5) Thiết bị xử lý các tấm bán dẫn mỏng đã được phơi sáng hiện ảnh. Những thiết bị này bao gồm cả các bồn đựng hóa chất tương tự như loại được sử dụng trong phòng ảnh"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8486:ct:46#thiết bị khắc axit, xử lý, tẩy rửa hoặc ",
+   "ten": "Thiết bị khắc axit, xử lý, tẩy rửa hoặc làm sạch",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:46",
+   "chuGiai": "(1) Thiết bị khắc axit, xử lý, tẩy rửa hoặc làm sạch."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8486:ct:47#thiết bị chiếu, vẽ hoặc mạ mẫu mạch",
+   "ten": "Thiết bị chiếu, vẽ hoặc mạ mẫu mạch",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:47",
+   "chuGiai": "(2) Thiết bị chiếu, vẽ hoặc mạ mẫu mạch."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8486:ct:48#thiết bị sấy khô bằng phương pháp xoay l",
+   "ten": "Thiết bị sấy khô bằng phương pháp xoay ly tâm và các thiết bị sấy khô khác",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:48",
+   "chuGiai": "(3) Thiết bị sấy khô bằng phương pháp xoay ly tâm và các thiết bị sấy khô khác."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8486:ct:49#máy (máy xoay) được thiết kế để phủ nhũ ",
+   "ten": "Máy (máy xoay) được thiết kế để phủ nhũ tương ảnh",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:49",
+   "chuGiai": "(4) Máy (máy xoay) được thiết kế để phủ nhũ tương ảnh."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8486:ct:50#thiết bị cấy ion để pha thêm phụ gia",
+   "ten": "Thiết bị cấy ion để pha thêm phụ gia",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:50",
+   "chuGiai": "(5) Thiết bị cấy ion để pha thêm phụ gia."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8486:ct:51#lò nung, lò và các thiết bị khác để khuế",
+   "ten": "Lò nung, lò và các thiết bị khác để khuếch tán, oxi hóa, nung hoặc gia nhiệt nhanh",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:51",
+   "chuGiai": "(6) Lò nung, lò và các thiết bị khác để khuếch tán, oxi hóa, nung hoặc gia nhiệt nhanh."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8486:ct:52#thiết bị kết tủa khí hóa và thiết bị kết",
+   "ten": "Thiết bị kết tủa khí hóa và thiết bị kết tủa vật lý",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:52",
+   "chuGiai": "(7) Thiết bị kết tủa khí hóa và thiết bị kết tủa vật lý."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8486:ct:53#máy nghiền và đánh bóng",
+   "ten": "Máy nghiền và đánh bóng",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:53",
+   "chuGiai": "(8) Máy nghiền và đánh bóng."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8486:ct:54#máy cưa, khía hoặc rạch",
+   "ten": "Máy cưa, khía hoặc rạch",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:54",
+   "chuGiai": "(9) Máy cưa, khía hoặc rạch."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8486:ct:58#thiết bị lắp ráp linh kiện bán dẫn hoặc ",
+   "ten": "Thiết bị lắp ráp linh kiện bán dẫn hoặc mạch tích hợp điện tử, ví dụ",
+   "nhom": "8486",
+   "nguon": "nhom:8486:ct:58",
+   "chuGiai": "(2) Thiết bị lắp ráp linh kiện bán dẫn hoặc mạch tích hợp điện tử, ví dụ:"
+  }
+ ]
+}

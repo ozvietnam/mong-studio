@@ -1,0 +1,118 @@
+{
+ "goi": "g-113",
+ "thuVien": "thu-vien/53-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5301:ct:10#hoặc",
+   "ten": "hoặc",
+   "nhom": "5301",
+   "nguon": "nhom:5301:ct:10",
+   "chuGiai": "(3) ngâm cây trong thùng rộng có nước ấm; hoặc"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5301:ct:10#ngâm cây trong thùng rộng có nước ấm",
+   "ten": "ngâm cây trong thùng rộng có nước ấm",
+   "nhom": "5301",
+   "nguon": "nhom:5301:ct:10",
+   "chuGiai": "(3) ngâm cây trong thùng rộng có nước ấm; hoặc"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5301:ct:11#xử lý cây trong hơi nước hoặc với hoá ch",
+   "ten": "xử lý cây trong hơi nước hoặc với hoá chất, hoặc men vi sinh",
+   "nhom": "5301",
+   "nguon": "nhom:5301:ct:11",
+   "chuGiai": "(4) xử lý cây trong hơi nước hoặc với hoá chất, hoặc men vi sinh."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5301:ct:8#phơi cây ngoài sương hoặc nơi ẩm ướt",
+   "ten": "phơi cây ngoài sương hoặc nơi ẩm ướt",
+   "nhom": "5301",
+   "nguon": "nhom:5301:ct:8",
+   "chuGiai": "(1) phơi cây ngoài sương hoặc nơi ẩm ướt;"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5301:ct:9#ngâm cây ở nơi suối chay nhẹ hoặc sông, ",
+   "ten": "ngâm cây ở nơi suối chay nhẹ hoặc sông, hoặc trong hào nước đọng hoặc trong vũng nước",
+   "nhom": "5301",
+   "nguon": "nhom:5301:ct:9",
+   "chuGiai": "(2) ngâm cây ở nơi suối chay nhẹ hoặc sông, hoặc trong hào nước đọng hoặc trong vũng nước;"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:5302:ct:11#gai tampico (nhóm 14",
+   "ten": "Gai Tampico (nhóm 14",
+   "nhom": "5302",
+   "nguon": "nhom:5302:ct:11",
+   "chuGiai": "(1) Gai Tampico (nhóm 14.04 hoặc 53.05)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:5302:ct:3#gai thô đã được thu hoạch, đã hoặc chưa ",
+   "ten": "Gai thô đã được thu hoạch, đã hoặc chưa ngắt lá và tách hạt",
+   "nhom": "5302",
+   "nguon": "nhom:5302:ct:3",
+   "chuGiai": "(1) Gai thô đã được thu hoạch, đã hoặc chưa ngắt lá và tách hạt."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:5302:ct:7#xơ gai thô và phế liệu gai",
+   "ten": "Xơ gai thô và phế liệu gai",
+   "nhom": "5302",
+   "nguon": "nhom:5302:ct:7",
+   "chuGiai": "(5) Xơ gai thô và phế liệu gai. Loại này bao gồm các phế liệu thu được trong quá trình đập hoặc chải kỹ, sợi phế liệu thu được trong quá trình kéo sợi, dệt vải, v.v ... và nguyên liệu tái chế thu được từ đầu mẩu, đoạn đứt của dây thừng hoặc chão bện, v.v... Xơ gai và gai phế liệu được phân loại ở nhóm này hoặc thích hợp dùng để kéo thành sợi (có dạng hoặc không có dạng cúi sợi (sliver) hoặc dạng sợi thô (roving)), hoặc thích hợp chỉ dùng như nguyên liệu lót, độn, nhồi nhét, làm giấy..."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:5303:ct:11#sida, chủ yếu được biết như gai escobill",
+   "ten": "Sida, chủ yếu được biết như gai Escobilla, Malvaisco, Queensland hoặc đay Cuba",
+   "nhom": "5303",
+   "nguon": "nhom:5303:ct:11",
+   "chuGiai": "(8) Sida, chủ yếu được biết như gai Escobilla, Malvaisco, Queensland hoặc đay Cuba."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:5303:ct:12#thespesia, được biết như polompon (việt ",
+   "ten": "Thespesia, được biết như Polompon (Việt Nam)",
+   "nhom": "5303",
+   "nguon": "nhom:5303:ct:12",
+   "chuGiai": "(9) Thespesia, được biết như Polompon (Việt Nam)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:5303:ct:13#abroma augusta, được biết như bông devil",
+   "ten": "Abroma augusta, được biết như bông Devil hoặc lanh Ấn Độ",
+   "nhom": "5303",
+   "nguon": "nhom:5303:ct:13",
+   "chuGiai": "(10) Abroma augusta, được biết như bông Devil hoặc lanh Ấn Độ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:5303:ct:14#clappertonia ficifolia, được biết như đa",
+   "ten": "Clappertonia ficifolia, được biết như đay Punga (Côngô) hoặc Guaxima (Bra-xin)",
+   "nhom": "5303",
+   "nguon": "nhom:5303:ct:14",
+   "chuGiai": "(11) Clappertonia ficifolia, được biết như đay Punga (Côngô) hoặc Guaxima (Bra-xin)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:5303:ct:15#triumfetta, được biết như đay punga (côn",
+   "ten": "Triumfetta, được biết như đay Punga (Côngô) hoặc Carapicho (Bra-xin)",
+   "nhom": "5303",
+   "nguon": "nhom:5303:ct:15",
+   "chuGiai": "(12) Triumfetta, được biết như đay Punga (Côngô) hoặc Carapicho (Bra-xin)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:5303:ct:16#nettles",
+   "ten": "Nettles",
+   "nhom": "5303",
+   "nguon": "nhom:5303:ct:16",
+   "chuGiai": "(13) Nettles."
+  }
+ ]
+}

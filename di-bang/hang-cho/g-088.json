@@ -1,0 +1,166 @@
+{
+ "goi": "g-088",
+ "thuVien": "thu-vien/33-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3301:ct:4#ép (như là, tinh dầu chanh từ vỏ chanh)",
+   "ten": "Ép (như là, tinh dầu chanh từ vỏ chanh)",
+   "nhom": "3301",
+   "nguon": "nhom:3301:ct:4",
+   "chuGiai": "(1) Ép (như là, tinh dầu chanh từ vỏ chanh)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3301:ct:5#chưng cất hơi nước",
+   "ten": "Chưng cất hơi nước",
+   "nhom": "3301",
+   "nguon": "nhom:3301:ct:5",
+   "chuGiai": "(2) Chưng cất hơi nước."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3302:ct:2#các hỗn hợp của các tinh dầu",
+   "ten": "Các hỗn hợp của các tinh dầu",
+   "nhom": "3302",
+   "nguon": "nhom:3302:ct:2",
+   "chuGiai": "(1) Các hỗn hợp của các tinh dầu"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3302:ct:3#các hỗn hợp của các chất tựa nhựa",
+   "ten": "Các hỗn hợp của các chất tựa nhựa",
+   "nhom": "3302",
+   "nguon": "nhom:3302:ct:3",
+   "chuGiai": "(2) Các hỗn hợp của các chất tựa nhựa."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3302:ct:4#các hỗn hợp của các nhựa dầu đã được chi",
+   "ten": "Các hỗn hợp của các nhựa dầu đã được chiết xuất",
+   "nhom": "3302",
+   "nguon": "nhom:3302:ct:4",
+   "chuGiai": "(3) Các hỗn hợp của các nhựa dầu đã được chiết xuất."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3302:ct:5#các hỗn hợp của các chất thơm tổng hợp",
+   "ten": "Các hỗn hợp của các chất thơm tổng hợp",
+   "nhom": "3302",
+   "nguon": "nhom:3302:ct:5",
+   "chuGiai": "(4) Các hỗn hợp của các chất thơm tổng hợp."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3304:ct:3#các loại son môi và các chế phẩm khác dù",
+   "ten": "Các loại son môi và các chế phẩm khác dùng để trang điểm môi",
+   "nhom": "3304",
+   "nguon": "nhom:3304:ct:3",
+   "chuGiai": "(1) Các loại son môi và các chế phẩm khác dùng để trang điểm môi."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3305:ct:4#các chế phẩm uốn tóc hoặc duỗi tóc",
+   "ten": "Các chế phẩm uốn tóc hoặc duỗi tóc",
+   "nhom": "3305",
+   "nguon": "nhom:3305:ct:4",
+   "chuGiai": "(2) Các chế phẩm uốn tóc hoặc duỗi tóc."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3305:ct:5#keo xịt tóc (đôi khi gọi là “keo vuốt tó",
+   "ten": "Keo xịt tóc (đôi khi gọi là “keo vuốt tóc”)",
+   "nhom": "3305",
+   "nguon": "nhom:3305:ct:5",
+   "chuGiai": "(3) Keo xịt tóc (đôi khi gọi là “keo vuốt tóc”)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3305:ct:6#các chế phẩm dùng cho tóc khác, như là c",
+   "ten": "Các chế phẩm dùng cho tóc khác, như là các sáp chải tóc",
+   "nhom": "3305",
+   "nguon": "nhom:3305:ct:6",
+   "chuGiai": "(4) Các chế phẩm dùng cho tóc khác, như là các sáp chải tóc; các loại dầu, các loại kem (pomades) và các chất định hình; các loại thuốc nhuộm tóc và các chế phẩm tẩy màu tóc; kem nhuộm tóc."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3305:ct:6#các loại dầu, các loại kem (pomades) và ",
+   "ten": "các loại dầu, các loại kem (pomades) và các chất định hình",
+   "nhom": "3305",
+   "nguon": "nhom:3305:ct:6",
+   "chuGiai": "(4) Các chế phẩm dùng cho tóc khác, như là các sáp chải tóc; các loại dầu, các loại kem (pomades) và các chất định hình; các loại thuốc nhuộm tóc và các chế phẩm tẩy màu tóc; kem nhuộm tóc."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3305:ct:6#các loại thuốc nhuộm tóc và các chế phẩm",
+   "ten": "các loại thuốc nhuộm tóc và các chế phẩm tẩy màu tóc",
+   "nhom": "3305",
+   "nguon": "nhom:3305:ct:6",
+   "chuGiai": "(4) Các chế phẩm dùng cho tóc khác, như là các sáp chải tóc; các loại dầu, các loại kem (pomades) và các chất định hình; các loại thuốc nhuộm tóc và các chế phẩm tẩy màu tóc; kem nhuộm tóc."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3305:ct:6#kem nhuộm tóc",
+   "ten": "kem nhuộm tóc",
+   "nhom": "3305",
+   "nguon": "nhom:3305:ct:6",
+   "chuGiai": "(4) Các chế phẩm dùng cho tóc khác, như là các sáp chải tóc; các loại dầu, các loại kem (pomades) và các chất định hình; các loại thuốc nhuộm tóc và các chế phẩm tẩy màu tóc; kem nhuộm tóc."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3306:ct:3#các loại kem đánh răng và các chế phẩm d",
+   "ten": "Các loại kem đánh răng và các chế phẩm dùng cho răng khác",
+   "nhom": "3306",
+   "nguon": "nhom:3306:ct:3",
+   "chuGiai": "(1) Các loại kem đánh răng và các chế phẩm dùng cho răng khác. Đó là các chất hoặc các chế phẩm được sử dụng với một bàn chải răng, được dùng để làm sạch hoặc đánh bóng bề mặt răng hoặc cho mục đích khác như là phòng bệnh sâu răng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3307:ct:14#các loại thuốc làm rụng lông",
+   "ten": "Các loại thuốc làm rụng lông",
+   "nhom": "3307",
+   "nguon": "nhom:3307:ct:14",
+   "chuGiai": "(1) Các loại thuốc làm rụng lông."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3307:ct:15#các loại túi thơm chứa hương liệu thơm t",
+   "ten": "Các loại túi thơm chứa hương liệu thơm từ thực vật được sử dụng làm thơm tủ đựng quần áo",
+   "nhom": "3307",
+   "nguon": "nhom:3307:ct:15",
+   "chuGiai": "(2) Các loại túi thơm chứa hương liệu thơm từ thực vật được sử dụng làm thơm tủ đựng quần áo."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3307:ct:16#các loại giấy thơm và giấy đã thấm tẩm h",
+   "ten": "Các loại giấy thơm và giấy đã thấm tẩm hoặc được phủ mỹ phẩm",
+   "nhom": "3307",
+   "nguon": "nhom:3307:ct:16",
+   "chuGiai": "(3) Các loại giấy thơm và giấy đã thấm tẩm hoặc được phủ mỹ phẩm."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3307:ct:17#các loại dung dịch dùng cho mắt nhân tạo",
+   "ten": "Các loại dung dịch dùng cho mắt nhân tạo hoặc kính áp tròng",
+   "nhom": "3307",
+   "nguon": "nhom:3307:ct:17",
+   "chuGiai": "(4) Các loại dung dịch dùng cho mắt nhân tạo hoặc kính áp tròng. Chúng có thể dùng để làm sạch, khử trùng, ngâm hoặc gia tăng sự dễ chịu khi đeo kính."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3307:ct:18#mền xơ, nỉ và các sản phẩm không dệt đã ",
+   "ten": "Mền xơ, nỉ và các sản phẩm không dệt đã thấm thấm, tráng hoặc phủ nước hoa hoặc mỹ phẩm",
+   "nhom": "3307",
+   "nguon": "nhom:3307:ct:18",
+   "chuGiai": "(5) Mền xơ, nỉ và các sản phẩm không dệt đã thấm thấm, tráng hoặc phủ nước hoa hoặc mỹ phẩm."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3307:ct:19#các chế phẩm vệ sinh dùng cho động vật, ",
+   "ten": "Các chế phẩm vệ sinh dùng cho động vật, như dầu gội cho chó, và nước để làm mượt lông chim",
+   "nhom": "3307",
+   "nguon": "nhom:3307:ct:19",
+   "chuGiai": "(6) Các chế phẩm vệ sinh dùng cho động vật, như dầu gội cho chó, và nước để làm mượt lông chim."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "goi": "g-017",
+ "thuVien": "thu-vien/16-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1601:ct:5#xúc xích gan (kể cả làm từ gan gia cầm)",
+   "ten": "Xúc xích gan (kể cả làm từ gan gia cầm)",
+   "nhom": "1601",
+   "nguon": "nhom:1601:ct:5",
+   "chuGiai": "(2) Xúc xích gan (kể cả làm từ gan gia cầm)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1601:ct:6#dồi đen và dồi trắng",
+   "ten": "Dồi đen và dồi trắng",
+   "nhom": "1601",
+   "nguon": "nhom:1601:ct:6",
+   "chuGiai": "(3) Dồi đen và dồi trắng."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1602:ct:6#các chế phẩm từ tiết, trừ dồi đen (dồi t",
+   "ten": "Các chế phẩm từ tiết, trừ dồi đen (dồi tiết) và sản phẩm tương tự thuộc nhóm 16",
+   "nhom": "1602",
+   "nguon": "nhom:1602:ct:6",
+   "chuGiai": "(4) Các chế phẩm từ tiết, trừ dồi đen (dồi tiết) và sản phẩm tương tự thuộc nhóm 16.01."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1603:ct:3#sản phẩm chiết xuất từ thịt",
+   "ten": "Sản phẩm chiết xuất từ thịt",
+   "nhom": "1603",
+   "nguon": "nhom:1603:ct:3",
+   "chuGiai": "(1) Sản phẩm chiết xuất từ thịt. Các sản phẩm này là các chất cô đặc thường được chiết ra bằng cách luộc hay hấp thịt dưới áp suất và cô đặc lượng chất lỏng thu được sau khi đã loại bỏ chất béo bằng cách lọc hoặc li tâm. Các sản phẩm chiết xuất có thể ở dạng lỏng hay đặc tuỳ theo mức độ cô đặc."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1603:ct:4#nước thịt ép thu được bằng cách ép thịt ",
+   "ten": "Nước thịt ép thu được bằng cách ép thịt sống",
+   "nhom": "1603",
+   "nguon": "nhom:1603:ct:4",
+   "chuGiai": "(2) Nước thịt ép thu được bằng cách ép thịt sống."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1604:ct:2#cá được luộc, hấp, nướng, chiên, quay ho",
+   "ten": "Cá được luộc, hấp, nướng, chiên, quay hoặc làm chín bằng các cách khác",
+   "nhom": "1604",
+   "nguon": "nhom:1604:ct:2",
+   "chuGiai": "(1) Cá được luộc, hấp, nướng, chiên, quay hoặc làm chín bằng các cách khác; tuy nhiên phải lưu ý là cá hun khói đã được làm chín trước hoặc trong quá trình hun khói vẫn được phân loại trong nhóm 03.05 miễn là nó chưa được chế biến bằng bất cứ một cách nào khác."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1604:ct:3#cá được chế biến hoặc bảo quản trong dầu",
+   "ten": "Cá được chế biến hoặc bảo quản trong dầu, dấm",
+   "nhom": "1604",
+   "nguon": "nhom:1604:ct:3",
+   "chuGiai": "(2) Cá được chế biến hoặc bảo quản trong dầu, dấm .v.v; cá dầm nước xốt (cá dầm trong rượu, dấm vv… có bổ sung gia vị hoặc các thành phần khác); xúc xích cá; cá xay nhuyễn; sản phẩm có tên “cá trỏng xay nhuyễn” và “cá hồi xay nhuyễn” (cá xay nhuyễn được làm từ các loại cá này có bổ sung chất béo)..."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1604:ct:6#trứng cá tầm muối",
+   "ten": "Trứng cá tầm muối",
+   "nhom": "1604",
+   "nguon": "nhom:1604:ct:6",
+   "chuGiai": "(5) Trứng cá tầm muối. Sản phẩm này được chế biến từ bọc trứng cá tầm, loại cá sống ở sông của một số vùng (Thổ Nhĩ Kỳ, Iran, Italia, Alaska và Nga); chủ yếu là các loại cá tầm có tên Beluga, Schip, Ossiotr và Sewruga. Trứng cá tầm muối thường ở dạng khối các hạt trứng nhỏ, mềm có đường kính từ 2 đến 4 mm và có màu từ xám bạc đến đen ngả xanh lục; nó có mùi đặc trưng và vị hơi mặn. Trứng cá tầm muối có thể còn được làm dưới dạng nén, tức là cô lại thành dạng nhuyễn, cũng có khi thành bánh nhỏ hình trụ hoặc đựng trong các hộp nhỏ."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1604:ct:7#các sản phẩm thay thế trứng cá tầm muối",
+   "ten": "Các sản phẩm thay thế trứng cá tầm muối",
+   "nhom": "1604",
+   "nguon": "nhom:1604:ct:7",
+   "chuGiai": "(6) Các sản phẩm thay thế trứng cá tầm muối. Các sản phẩm này được dùng như trứng cá tầm muối, nhưng được chế biến từ trứng các loại cá khác không phải là cá tầm (như cá hồi, cá chép, cá chó, cá ngừ đại dương, cá đối, cá tuyết, cá vây tròn), trứng cá được rửa sạch, tẩy các màng dính, sau đó ướp muối và cũng có khi ép hoặc làm khô. Các loại trứng cá này có thể cho thêm gia vị hoặc chất màu."
+  }
+ ]
+}

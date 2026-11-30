@@ -1,0 +1,206 @@
+{
+ "goi": "g-205",
+ "thuVien": "thu-vien/90-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9018:ct:47#dụng cụ đo tỷ lệ trao đổi hô hấp (để xác",
+   "ten": "Dụng cụ đo tỷ lệ trao đổi hô hấp (để xác định sự chuyển hoá cơ sở)",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:47",
+   "chuGiai": "(2) Dụng cụ đo tỷ lệ trao đổi hô hấp (để xác định sự chuyển hoá cơ sở)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9018:ct:48#máy đo áp lực động mạch, huyết áp kế và ",
+   "ten": "Máy đo áp lực động mạch, huyết áp kế và dao động kế (để đo huyết áp)",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:48",
+   "chuGiai": "(3) Máy đo áp lực động mạch, huyết áp kế và dao động kế (để đo huyết áp)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9018:ct:49#phế dung kế (để xác định dung lượng của ",
+   "ten": "Phế dung kế (để xác định dung lượng của phổi)",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:49",
+   "chuGiai": "(4) Phế dung kế (để xác định dung lượng của phổi)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9018:ct:50#thước đo đầu",
+   "ten": "Thước đo đầu",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:50",
+   "chuGiai": "(5) Thước đo đầu."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9018:ct:51#thước đo khung chậu",
+   "ten": "Thước đo khung chậu",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:51",
+   "chuGiai": "(6) Thước đo khung chậu."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9018:ct:53#dụng cụ phẫu thuật như khoan trephine ch",
+   "ten": "Dụng cụ phẫu thuật như khoan trephine cho giác mạc, dụng cụ mổ giác mạc",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:53",
+   "chuGiai": "(1) Dụng cụ phẫu thuật như khoan trephine cho giác mạc, dụng cụ mổ giác mạc."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9018:ct:54#banh mắt",
+   "ten": "banh mắt",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:54",
+   "chuGiai": "(2) Dụng cụ chẩn đoán như kính soi đáy mắt; kính lúp hai mắt có vòng giữ quanh đầu và kính hiển vi hai mắt, gồm một kính hiển vi, một đèn điện có khe và một cái tựa đầu, tất cả đặt trên một giá điều chỉnh được, để khám mắt; nhãn áp kế (để đo áp lực máu trong nhãn cầu); banh mắt."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9018:ct:54#dụng cụ chẩn đoán như kính soi đáy mắt",
+   "ten": "Dụng cụ chẩn đoán như kính soi đáy mắt",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:54",
+   "chuGiai": "(2) Dụng cụ chẩn đoán như kính soi đáy mắt; kính lúp hai mắt có vòng giữ quanh đầu và kính hiển vi hai mắt, gồm một kính hiển vi, một đèn điện có khe và một cái tựa đầu, tất cả đặt trên một giá điều chỉnh được, để khám mắt; nhãn áp kế (để đo áp lực máu trong nhãn cầu); banh mắt."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9018:ct:54#nhãn áp kế (để đo áp lực máu trong nhãn ",
+   "ten": "nhãn áp kế (để đo áp lực máu trong nhãn cầu)",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:54",
+   "chuGiai": "(2) Dụng cụ chẩn đoán như kính soi đáy mắt; kính lúp hai mắt có vòng giữ quanh đầu và kính hiển vi hai mắt, gồm một kính hiển vi, một đèn điện có khe và một cái tựa đầu, tất cả đặt trên một giá điều chỉnh được, để khám mắt; nhãn áp kế (để đo áp lực máu trong nhãn cầu); banh mắt."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9018:ct:74#banh má hay môi, đè lưỡi, kẹp kéo lưỡi",
+   "ten": "banh má hay môi, đè lưỡi, kẹp kéo lưỡi",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:74",
+   "chuGiai": "(1) Găng tay của các bác sĩ phẫu thuật (nối với nhau hay không) và cái banh miệng; banh má hay môi, đè lưỡi, kẹp kéo lưỡi."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9018:ct:74#găng tay của các bác sĩ phẫu thuật (nối ",
+   "ten": "Găng tay của các bác sĩ phẫu thuật (nối với nhau hay không) và cái banh miệng",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:74",
+   "chuGiai": "(1) Găng tay của các bác sĩ phẫu thuật (nối với nhau hay không) và cái banh miệng; banh má hay môi, đè lưỡi, kẹp kéo lưỡi."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9018:ct:77#các dụng cụ để đào và thông răng",
+   "ten": "các dụng cụ để đào và thông răng",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:77",
+   "chuGiai": "(4) Kéo và giũa xương; đục và chuỳ để cắt hàm hoặc xoang hàm; thìa nạo; dao mổ, các loại dao và kéo chuyên dụng; các loại kìm chuyên dùng cho nha sĩ; các dụng cụ để đào và thông răng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9018:ct:77#các loại kìm chuyên dùng cho nha sĩ",
+   "ten": "các loại kìm chuyên dùng cho nha sĩ",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:77",
+   "chuGiai": "(4) Kéo và giũa xương; đục và chuỳ để cắt hàm hoặc xoang hàm; thìa nạo; dao mổ, các loại dao và kéo chuyên dụng; các loại kìm chuyên dùng cho nha sĩ; các dụng cụ để đào và thông răng."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9018:ct:77#dao mổ, các loại dao và kéo chuyên dụng",
+   "ten": "dao mổ, các loại dao và kéo chuyên dụng",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:77",
+   "chuGiai": "(4) Kéo và giũa xương; đục và chuỳ để cắt hàm hoặc xoang hàm; thìa nạo; dao mổ, các loại dao và kéo chuyên dụng; các loại kìm chuyên dùng cho nha sĩ; các dụng cụ để đào và thông răng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9018:ct:77#kéo và giũa xương",
+   "ten": "Kéo và giũa xương",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:77",
+   "chuGiai": "(4) Kéo và giũa xương; đục và chuỳ để cắt hàm hoặc xoang hàm; thìa nạo; dao mổ, các loại dao và kéo chuyên dụng; các loại kìm chuyên dùng cho nha sĩ; các dụng cụ để đào và thông răng."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9018:ct:77#thìa nạo",
+   "ten": "thìa nạo",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:77",
+   "chuGiai": "(4) Kéo và giũa xương; đục và chuỳ để cắt hàm hoặc xoang hàm; thìa nạo; dao mổ, các loại dao và kéo chuyên dụng; các loại kìm chuyên dùng cho nha sĩ; các dụng cụ để đào và thông răng."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9018:ct:77#đục và chuỳ để cắt hàm hoặc xoang hàm",
+   "ten": "đục và chuỳ để cắt hàm hoặc xoang hàm",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:77",
+   "chuGiai": "(4) Kéo và giũa xương; đục và chuỳ để cắt hàm hoặc xoang hàm; thìa nạo; dao mổ, các loại dao và kéo chuyên dụng; các loại kìm chuyên dùng cho nha sĩ; các dụng cụ để đào và thông răng."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9018:ct:78#các dụng cụ chuyên dụng để cọ rửa lợi ha",
+   "ten": "Các dụng cụ chuyên dụng để cọ rửa lợi hay ổ răng",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:78",
+   "chuGiai": "(5) Các dụng cụ chuyên dụng để cọ rửa lợi hay ổ răng; dụng cụ nạo cao răng, dụng cụ nạo và nạy men răng."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9018:ct:78#dụng cụ nạo cao răng, dụng cụ nạo và nạy",
+   "ten": "dụng cụ nạo cao răng, dụng cụ nạo và nạy men răng",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:78",
+   "chuGiai": "(5) Các dụng cụ chuyên dụng để cọ rửa lợi hay ổ răng; dụng cụ nạo cao răng, dụng cụ nạo và nạy men răng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9018:ct:79#các loại ống thông dò",
+   "ten": "Các loại ống thông dò",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:79",
+   "chuGiai": "(6) Các loại ống thông dò; kim (chích ap-xe, tiêm dưới da, khâu, đặt bông, v.v...); khay đựng bông và nút gạc; quả bơm hơi; gương nha khoa."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9018:ct:79#kim (chích ap-xe, tiêm dưới da, khâu, đặ",
+   "ten": "kim (chích ap-xe, tiêm dưới da, khâu, đặt bông, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:79",
+   "chuGiai": "(6) Các loại ống thông dò; kim (chích ap-xe, tiêm dưới da, khâu, đặt bông, v.v...); khay đựng bông và nút gạc; quả bơm hơi; gương nha khoa."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9018:ct:80#dụng cụ hàn răng vàng (dụng cụ trám răng",
+   "ten": "Dụng cụ hàn răng vàng (dụng cụ trám răng, đục răng, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:80",
+   "chuGiai": "(7) Dụng cụ hàn răng vàng (dụng cụ trám răng, đục răng, v.v...); những dụng cụ để hàn (dao phết xi-măng hay dao hàn xi măng, dụng cụ trám và đục, khay trộn, v.v...); khay ấn dấu."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9019:ct:10#dụng cụ cho các bài tập toàn thân",
+   "ten": "Dụng cụ cho các bài tập toàn thân",
+   "nhom": "9019",
+   "nguon": "nhom:9019:ct:10",
+   "chuGiai": "(5) Dụng cụ cho các bài tập toàn thân."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9019:ct:32#một ống kín chứa đầy khí nối máy thổi vớ",
+   "ten": "Một ống kín chứa đầy khí nối máy thổi với lồng phổi nhân tạo",
+   "nhom": "9019",
+   "nguon": "nhom:9019:ct:32",
+   "chuGiai": "(3) Một ống kín chứa đầy khí nối máy thổi với lồng phổi nhân tạo."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9019:ct:5#những dụng cụ cho các bài tập quay cổ ta",
+   "ten": "Những dụng cụ cho các bài tập quay cổ tay",
+   "nhom": "9019",
+   "nguon": "nhom:9019:ct:5",
+   "chuGiai": "(1) Những dụng cụ cho các bài tập quay cổ tay."
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "goi": "g-222",
+ "thuVien": "thu-vien/96-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9612:ct:9#tấm mực dấu đã hoặc chưa tẩm mực, dùng c",
+   "ten": "Tấm mực dấu đã hoặc chưa tẩm mực, dùng cho con dấu đóng ngày tháng",
+   "nhom": "9612",
+   "nguon": "nhom:9612:ct:9",
+   "chuGiai": "(2) Tấm mực dấu đã hoặc chưa tẩm mực, dùng cho con dấu đóng ngày tháng,.... Nói chung chúng làm bằng chất liệu dạ, nỉ hoặc các chất liệu hút mực khác trên một giá bằng gỗ, bằng kim loại hoặc bằng plastic (thường ở dạng hộp)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9613:ct:2#các bật lửa cơ",
+   "ten": "Các bật lửa cơ",
+   "nhom": "9613",
+   "nguon": "nhom:9613:ct:2",
+   "chuGiai": "(1) Các bật lửa cơ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9613:ct:4#các bật lửa điện",
+   "ten": "Các bật lửa điện",
+   "nhom": "9613",
+   "nguon": "nhom:9613:ct:4",
+   "chuGiai": "(2) Các bật lửa điện:"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9613:ct:6#các bật lửa hoá học",
+   "ten": "Các bật lửa hoá học",
+   "nhom": "9613",
+   "nguon": "nhom:9613:ct:6",
+   "chuGiai": "(3) Các bật lửa hoá học."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9613:ct:8#các bật lửa không dùng cơ",
+   "ten": "Các bật lửa không dùng cơ",
+   "nhom": "9613",
+   "nguon": "nhom:9613:ct:8",
+   "chuGiai": "(4) Các bật lửa không dùng cơ."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9614:ct:3#bát điếu",
+   "ten": "Bát điếu",
+   "nhom": "9614",
+   "nguon": "nhom:9614:ct:3",
+   "chuGiai": "(2) Bát điếu."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9614:ct:4#đót thuốc lá và xì gà",
+   "ten": "Đót thuốc lá và xì gà",
+   "nhom": "9614",
+   "nguon": "nhom:9614:ct:4",
+   "chuGiai": "(3) Đót thuốc lá và xì gà."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9614:ct:5#khối gỗ nhỏ hoặc rễ cây thạch thảo trắng",
+   "ten": "Khối gỗ nhỏ hoặc rễ cây thạch thảo trắng được đẽo gọt thô thành hình để làm tẩu",
+   "nhom": "9614",
+   "nguon": "nhom:9614:ct:5",
+   "chuGiai": "(4) Khối gỗ nhỏ hoặc rễ cây thạch thảo trắng được đẽo gọt thô thành hình để làm tẩu."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9615:ct:2#lược vệ sinh các loại, kể cả lược chải c",
+   "ten": "Lược vệ sinh các loại, kể cả lược chải cho động vật",
+   "nhom": "9615",
+   "nguon": "nhom:9615:ct:2",
+   "chuGiai": "(1) Lược vệ sinh các loại, kể cả lược chải cho động vật."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9615:ct:3#lược chải tóc các loại, cho trang điểm c",
+   "ten": "Lược chải tóc các loại, cho trang điểm cá nhân hoặc để giữ tóc theo nếp",
+   "nhom": "9615",
+   "nguon": "nhom:9615:ct:3",
+   "chuGiai": "(2) Lược chải tóc các loại, cho trang điểm cá nhân hoặc để giữ tóc theo nếp."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9615:ct:4#trâm cài tóc và các loại tương tự để tóc",
+   "ten": "Trâm cài tóc và các loại tương tự để tóc theo nếp hoặc để trang điểm",
+   "nhom": "9615",
+   "nguon": "nhom:9615:ct:4",
+   "chuGiai": "(3) Trâm cài tóc và các loại tương tự để tóc theo nếp hoặc để trang điểm."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9615:ct:6#kẹp tóc",
+   "ten": "Kẹp tóc",
+   "nhom": "9615",
+   "nguon": "nhom:9615:ct:6",
+   "chuGiai": "(4) Kẹp tóc."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9615:ct:7#kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc v",
+   "ten": "Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85",
+   "nhom": "9615",
+   "nguon": "nhom:9615:ct:7",
+   "chuGiai": "(5) Kẹp uốn tóc, cặp uốn tóc, cuộn uốn tóc và các loại tương tự, trừ loại thuộc nhóm 85.16, đã hoặc chưa bọc hoặc lót bằng vật liệu dệt, cao su hoặc bằng các vật liệu khác."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9616:ct:2#bình xịt nước hoa, gôm chải tóc và các l",
+   "ten": "Bình xịt nước hoa, gôm chải tóc và các loại bình xịt tương tự",
+   "nhom": "9616",
+   "nguon": "nhom:9616:ct:2",
+   "chuGiai": "(1) Bình xịt nước hoa, gôm chải tóc và các loại bình xịt tương tự... loại để bàn, hoặc bỏ túi, và loại dùng cho cá nhân hoặc chuyên ngành. Chúng bao gồm một bình chứa, nói chung dạng lọ (bằng thuỷ tinh, plastic, kim loại hoặc chất liệu khác), trên lọ có gắn vòi; vòi này gắn chặt với một đầu (với cơ chế tạo bụi nước) và một quả bóp áp lực hơi (đôi khi bọc trong lưới làm bằng chất liệu dệt) hoặc một thiết bị píttông."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9616:ct:3#vòi bình xịt vệ sinh",
+   "ten": "Vòi bình xịt vệ sinh",
+   "nhom": "9616",
+   "nguon": "nhom:9616:ct:3",
+   "chuGiai": "(2) Vòi bình xịt vệ sinh."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9616:ct:4#đầu của vòi bình xịt vệ sinh",
+   "ten": "Đầu của vòi bình xịt vệ sinh",
+   "nhom": "9616",
+   "nguon": "nhom:9616:ct:4",
+   "chuGiai": "(3) Đầu của vòi bình xịt vệ sinh."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9617:ct:2#các phích chân không và các bình chân kh",
+   "ten": "Các phích chân không và các bình chân không tương tự khác, với điều kiện chúng hoàn chỉnh",
+   "nhom": "9617",
+   "nguon": "nhom:9617:ct:2",
+   "chuGiai": "(1) Các phích chân không và các bình chân không tương tự khác, với điều kiện chúng hoàn chỉnh. Nhóm này bao gồm các bình chân không, bình có tay cầm, lọ ... được thiết kế để giữ các chất lỏng, các đồ ăn hoặc các sản phẩm khác ở nhiệt độ tương đối ổn định trong một thời gian hợp lý. Các mặt hàng thường này gồm một bình có hai lớp vách ngăn (bên trong), thường bằng thủy tinh, với lớp chân không ở giữa hai vách ngăn đó, phía ngoài có một lớp vỏ bảo vệ bằng kim loại, bằng plastic, hoặc vật liệu khác, đôi khi được bọc bởi lớp giấy, da, vải giả da. Khoảng không giữa bình thuỷ tinh và vỏ phích có thể được nhồi các vật liệu cách nhiệt (sợi thuỷ tinh, li-e hoặc phớt). Nhóm này cũng bao gồm các bình cách nhiệt chân không bằng thép không gỉ hai lớp không có vỏ bảo vệ bên ngoài, có chức năng giữ nhiệt"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9617:ct:3#vỏ ngoài, nắp đậy và cốc uống bằng kim l",
+   "ten": "Vỏ ngoài, nắp đậy và cốc uống bằng kim loại, plastic",
+   "nhom": "9617",
+   "nguon": "nhom:9617:ct:3",
+   "chuGiai": "(2) Vỏ ngoài, nắp đậy và cốc uống bằng kim loại, plastic... dùng cho phích chân không hoặc các loại bình chân không khác."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9618:ct:2#ma-nơ-canh dùng trong ngành may",
+   "ten": "Ma-nơ-canh dùng trong ngành may",
+   "nhom": "9618",
+   "nguon": "nhom:9618:ct:2",
+   "chuGiai": "(1) Ma-nơ-canh dùng trong ngành may."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9618:ct:4#các manơcanh khác và các vật tương tự",
+   "ten": "Các manơcanh khác và các vật tương tự",
+   "nhom": "9618",
+   "nguon": "nhom:9618:ct:4",
+   "chuGiai": "(2) Các manơcanh khác và các vật tương tự."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9618:ct:7#mô hình tự động và các vật trưng bày cử ",
+   "ten": "Mô hình tự động và các vật trưng bày cử động được khác dùng cho cửa hàng may mặc",
+   "nhom": "9618",
+   "nguon": "nhom:9618:ct:7",
+   "chuGiai": "(3) Mô hình tự động và các vật trưng bày cử động được khác dùng cho cửa hàng may mặc."
+  }
+ ]
+}

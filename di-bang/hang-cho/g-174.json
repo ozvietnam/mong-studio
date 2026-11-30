@@ -1,0 +1,206 @@
+{
+ "goi": "g-174",
+ "thuVien": "thu-vien/84-8.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8474:ct:13#máy chuyên dùng các loại dùng để tách đá",
+   "ten": "Máy chuyên dùng các loại dùng để tách đá, v",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:13",
+   "chuGiai": "(4) Máy chuyên dùng các loại dùng để tách đá, v.v.. khỏi than."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8474:ct:14#máy rửa, tách hoặc gạn bằng thủy lực",
+   "ten": "Máy rửa, tách hoặc gạn bằng thủy lực",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:14",
+   "chuGiai": "(5) Máy rửa, tách hoặc gạn bằng thủy lực. Một số loại đơn giản là rửa sạch các tạp chất; một số loại khác tách ra khỏi hoặc gạn phần nặng hơn không nổi lên trên mặt nước."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8474:ct:15#máy tuyển nổi, chủ yếu dùng để làm giàu ",
+   "ten": "Máy tuyển nổi, chủ yếu dùng để làm giàu quặng",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:15",
+   "chuGiai": "(6) Máy tuyển nổi, chủ yếu dùng để làm giàu quặng. Quặng được trộn với nước và một số chất hoạt động bề mặt (dầu hoặc nhiều hóa chất khác). Một màng tạo ra trên một số hạt chất khoáng và sau đó chúng nổi trên bề mặt và được tách ra; trong một số trường hợp, phản ứng này được thực hiện nhanh hơn bằng cách thổi không khí vào hỗn hợp"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8474:ct:20#máy nghiền quay theo hướng thẳng đứng",
+   "ten": "Máy nghiền quay theo hướng thẳng đứng",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:20",
+   "chuGiai": "(1) Máy nghiền quay theo hướng thẳng đứng. Về cơ bản, những máy này bao gồm một thùng đựng trong đó một chóp nón quay tròn, đôi khi chuyển động không đồng tâm, vật liệu được nghiền giữa chóp nón và thành của thùng đựng."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8474:ct:21#máy nghiền hàm các loại",
+   "ten": "Máy nghiền hàm các loại",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:21",
+   "chuGiai": "(2) Máy nghiền hàm các loại. Vật liệu được nghiền rơi giữa hai hàm rãnh thẳng đứng, một hàm cố định và hàm còn lại có thể chuyển động."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8474:ct:22#máy nghiền trống",
+   "ten": "Máy nghiền trống",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:22",
+   "chuGiai": "(3) Máy nghiền trống. Vật liệu được nâng lên đỉnh của một trống và bị vỡ ra khi rơi xuống đáy."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8474:ct:24#máy xay kiểu va chạm",
+   "ten": "Máy xay kiểu va chạm",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:24",
+   "chuGiai": "(5) Máy xay kiểu va chạm. Vật liệu được văng mạnh (ví dụ, bằng tay quay nhanh) vào thành của máy."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8474:ct:25#máy nghiền loại búa",
+   "ten": "Máy nghiền loại búa",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:25",
+   "chuGiai": "(6) Máy nghiền loại búa"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8474:ct:26#máy nghiền bằng bi hoặc thanh",
+   "ten": "Máy nghiền bằng bi hoặc thanh",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:26",
+   "chuGiai": "(7) Máy nghiền bằng bi hoặc thanh. Những máy này bao gồm một trống quay có một số vật tròn hoặc thanh ngắn (ví dụ, bằng thép hoặc sứ). Vật liệu được đặt trong trống quay và được nghiền hoặc xay bởi tác động của bi nghiền hoặc thanh."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8474:ct:27#máy xay loại thớt cối",
+   "ten": "Máy xay loại thớt cối",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:27",
+   "chuGiai": "(8) Máy xay loại thớt cối."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8474:ct:28#máy nghiền búa thả (được biết đến như má",
+   "ten": "Máy nghiền búa thả (được biết đến như máy nghiền dập)",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:28",
+   "chuGiai": "(9) Máy nghiền búa thả (được biết đến như máy nghiền dập): được sử dụng chủ yếu để nghiền quặng. Một dãy búa thả hoạt động bằng trục cam, thường được sắp xếp theo mức tăng dần, đập vật liệu tới độ mịn yêu cầu."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8474:ct:29#máy dùng để cắt và nhào đất sét trước kh",
+   "ten": "Máy dùng để cắt và nhào đất sét trước khi gia công thêm trong công nghiệp gốm",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:29",
+   "chuGiai": "(10) Máy dùng để cắt và nhào đất sét trước khi gia công thêm trong công nghiệp gốm."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8474:ct:31#máy trộn bê tông hoặc vữa",
+   "ten": "Máy trộn bê tông hoặc vữa",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:31",
+   "chuGiai": "(1) Máy trộn bê tông hoặc vữa. Tuy nhiên, máy trộn bê tông được gắn cố định vào xe goòng hoặc trên khung gầm xe tải không được xếp vào nhóm này (nhóm 86.04 hoặc 87.05)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8474:ct:32#máy móc dùng để trộn những chất khoáng (",
+   "ten": "Máy móc dùng để trộn những chất khoáng (đá, sỏi, đá vôi,v",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:32",
+   "chuGiai": "(2) Máy móc dùng để trộn những chất khoáng (đá, sỏi, đá vôi,v.v.. đã vỡ hoặc nghiền) với nhựa đường, để làm ra vật liệu trải mặt đường. Ví dụ, chúng có thể ở dạng lắp đặt bao gồm một nhóm các bộ phận riêng biệt (phễu cấp, máy làm khô, máy hút bụi, máy trộn, máy nâng, v.v..) được gắn vào một cái khung chung, hoặc các bộ chức năng mà trong đó các bộ phận được đặt cạnh nhau (thiết bị dải nhựa đường cố định hoặc di động)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8474:ct:33#máy trộn quặng",
+   "ten": "Máy trộn quặng",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:33",
+   "chuGiai": "(3) Máy trộn quặng."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8474:ct:34#máy dùng để trộn bụi than v",
+   "ten": "Máy dùng để trộn bụi than v",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:34",
+   "chuGiai": "(4) Máy dùng để trộn bụi than v.v.. với các chất dính trong quá trình sản xuất nhiên liệu kết tụ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8474:ct:36#máy trộn dùng trong việc chuẩn bị đúc kh",
+   "ten": "Máy trộn dùng trong việc chuẩn bị đúc khuôn cát",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:36",
+   "chuGiai": "(6) Máy trộn dùng trong việc chuẩn bị đúc khuôn cát."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8474:ct:46#máy đúc khuôn ngói, kể cả những máy dùng",
+   "ten": "Máy đúc khuôn ngói, kể cả những máy dùng để xén rìa ngoài",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:46",
+   "chuGiai": "(2) Máy đúc khuôn ngói, kể cả những máy dùng để xén rìa ngoài."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8474:ct:47#máy dùng để tạo khuôn hoặc đùn ra những ",
+   "ten": "Máy dùng để tạo khuôn hoặc đùn ra những ống bằng đất nung",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:47",
+   "chuGiai": "(3) Máy dùng để tạo khuôn hoặc đùn ra những ống bằng đất nung."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8474:ct:48#máy sản xuất bricanion lati",
+   "ten": "Máy sản xuất Bricanion lati",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:48",
+   "chuGiai": "(4) Máy sản xuất Bricanion lati. Trong máy này, lưới thép được chuyền qua các con lăn và được trải ra ở điểm giao cắt với đất sét."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8474:ct:50#máy dùng để tạo khuôn răng nhân tạo bằng",
+   "ten": "Máy dùng để tạo khuôn răng nhân tạo bằng sứ",
+   "nhom": "8474",
+   "nguon": "nhom:8474:ct:50",
+   "chuGiai": "(6) Máy dùng để tạo khuôn răng nhân tạo bằng sứ."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8475:ct:13#máy dùng để làm thủy tinh tấm bằng cách ",
+   "ten": "Máy dùng để làm thủy tinh tấm bằng cách kéo dài các dải phẳng",
+   "nhom": "8475",
+   "nguon": "nhom:8475:ct:13",
+   "chuGiai": "(1) Máy dùng để làm thủy tinh tấm bằng cách kéo dài các dải phẳng. Tấm thủy tinh đã được tạo hình thô được nâng lên bằng một thiết bị đặc biệt; sau đó được giữ chặt bằng các con lăn và được kéo theo chiều dọc hoặc chiều ngang khi nó đi qua một lò luyện. Dải liên tục được cắt thành các tấm (bằng cơ cấu cơ khí hoặc bằng một dây thép nung điện)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8475:ct:14#máy dùng để sản xuất thủy tinh nổi",
+   "ten": "Máy dùng để sản xuất thủy tinh nổi",
+   "nhom": "8475",
+   "nguon": "nhom:8475:ct:14",
+   "chuGiai": "(2) Máy dùng để sản xuất thủy tinh nổi. Trong quá trình làm nổi, thủy tinh được làm nổi theo phương ngang trên một môi trường nóng chảy, để tạo ra ruy băng thủy tinh vô tận, cái mà sau đó theo quy trình được cắt thành từng miếng."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8475:ct:17#máy làm chai, lọ, v",
+   "ten": "Máy làm chai, lọ, v",
+   "nhom": "8475",
+   "nguon": "nhom:8475:ct:17",
+   "chuGiai": "(1) Máy làm chai, lọ, v.v.. Những máy này được sắp xếp từ những thiết bị cơ khí đơn giản để thu thập và thổi (hoạt động bằng cách hút hoặc khí nén và dùng khuôn tách biệt), cho đến máy cung cấp tự động liên tục (với hai mâm quay tròn, một mâm với khuôn đúc thô, một mâm với khuôn hoàn thiện)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8475:ct:21#máy để làm xơ và sợi thủy tinh",
+   "ten": "Máy để làm xơ và sợi thủy tinh",
+   "nhom": "8475",
+   "nguon": "nhom:8475:ct:21",
+   "chuGiai": "(5) Máy để làm xơ và sợi thủy tinh. Những máy này rơi vào ba nhóm chính sau :"
+  }
+ ]
+}

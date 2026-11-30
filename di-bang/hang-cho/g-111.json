@@ -1,0 +1,62 @@
+{
+ "goi": "g-111",
+ "thuVien": "thu-vien/50-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5004:ct:6#những sợi này được sử dụng như những sợi",
+   "ten": "những sợi này được sử dụng như những sợi dệt ngang",
+   "nhom": "5004",
+   "nguon": "nhom:5004:ct:6",
+   "chuGiai": "(2) Sợi khổ thu được bằng cách xoắn lỏng hai hay nhiều sợi chỉ tơ thô chưa xe; những sợi này được sử dụng như những sợi dệt ngang."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5004:ct:6#sợi khổ thu được bằng cách xoắn lỏng hai",
+   "ten": "Sợi khổ thu được bằng cách xoắn lỏng hai hay nhiều sợi chỉ tơ thô chưa xe",
+   "nhom": "5004",
+   "nguon": "nhom:5004:ct:6",
+   "chuGiai": "(2) Sợi khổ thu được bằng cách xoắn lỏng hai hay nhiều sợi chỉ tơ thô chưa xe; những sợi này được sử dụng như những sợi dệt ngang."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5004:ct:7#“sợi nhiều xoắn” là sợi khổ được xoắn ch",
+   "ten": "“Sợi nhiều xoắn” là sợi khổ được xoắn chặt",
+   "nhom": "5004",
+   "nguon": "nhom:5004:ct:7",
+   "chuGiai": "(3) “Sợi nhiều xoắn” là sợi khổ được xoắn chặt."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5007:ct:3#vải habutai, sơn đông, tuytso và viễn đô",
+   "ten": "Vải Habutai, Sơn Đông, Tuytso và Viễn Đông khác",
+   "nhom": "5007",
+   "nguon": "nhom:5007:ct:3",
+   "chuGiai": "(1) Vải Habutai, Sơn Đông, Tuytso và Viễn Đông khác."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5007:ct:4#crếp",
+   "ten": "Crếp",
+   "nhom": "5007",
+   "nguon": "nhom:5007:ct:4",
+   "chuGiai": "(2) Crếp"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:5007:ct:5#hàng dệt mỏng như muslin, sa, voan",
+   "ten": "Hàng dệt mỏng như muslin, sa, voan",
+   "nhom": "5007",
+   "nguon": "nhom:5007:ct:5",
+   "chuGiai": "(3) Hàng dệt mỏng như muslin, sa, voan."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:5007:ct:6#hàng dệt dầy như vải taphota, satanh, lụ",
+   "ten": "Hàng dệt dầy như vải Taphota, satanh, lụa phay, moa rê và hàng dệt Đamat",
+   "nhom": "5007",
+   "nguon": "nhom:5007:ct:6",
+   "chuGiai": "(4) Hàng dệt dầy như vải Taphota, satanh, lụa phay, moa rê và hàng dệt Đamat."
+  }
+ ]
+}

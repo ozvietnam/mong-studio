@@ -1,0 +1,206 @@
+{
+ "goi": "g-161",
+ "thuVien": "thu-vien/84-5.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8439:ct:5#máy nghiền giấy loại hoặc bìa",
+   "ten": "Máy nghiền giấy loại hoặc bìa",
+   "nhom": "8439",
+   "nguon": "nhom:8439:ct:5",
+   "chuGiai": "(1) Máy nghiền giấy loại hoặc bìa."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8439:ct:6#máy dỡ hoặc máy làm sạch rơm và các vật ",
+   "ten": "Máy dỡ hoặc máy làm sạch rơm và các vật liệu tương tự",
+   "nhom": "8439",
+   "nguon": "nhom:8439:ct:6",
+   "chuGiai": "(2) Máy dỡ hoặc máy làm sạch rơm và các vật liệu tương tự."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8439:ct:7#máy nghiền tre và máy cắt rơm đặc biệt đ",
+   "ten": "Máy nghiền tre và máy cắt rơm đặc biệt để phục vụ trong công nghiệp chế biến giấy",
+   "nhom": "8439",
+   "nguon": "nhom:8439:ct:7",
+   "chuGiai": "(3) Máy nghiền tre và máy cắt rơm đặc biệt để phục vụ trong công nghiệp chế biến giấy."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8439:ct:8#máy cắt mẩu gỗ và máy phân loại gỗ vụn b",
+   "ten": "Máy cắt mẩu gỗ và máy phân loại gỗ vụn bằng rung",
+   "nhom": "8439",
+   "nguon": "nhom:8439:ct:8",
+   "chuGiai": "(4) Máy cắt mẩu gỗ và máy phân loại gỗ vụn bằng rung."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8439:ct:9#máy nghiền gỗ khúc",
+   "ten": "Máy nghiền gỗ khúc",
+   "nhom": "8439",
+   "nguon": "nhom:8439:ct:9",
+   "chuGiai": "(5) Máy nghiền gỗ khúc."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8440:ct:11#máy để dán những bìa giấy lên trên những",
+   "ten": "Máy để dán những bìa giấy lên trên những quyển sách, cuốn sách nhỏ, v",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:11",
+   "chuGiai": "(9) Máy để dán những bìa giấy lên trên những quyển sách, cuốn sách nhỏ, v.v.. rẻ tiền."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8440:ct:12#máy sản xuất bìa sách",
+   "ten": "Máy sản xuất bìa sách",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:12",
+   "chuGiai": "(10) Máy sản xuất bìa sách. Những máy này thường bao gồm những giá đỡ để đưa vào những tờ giấy, tờ bìa, tờ vải sách,... cần thiết, một thiết bị dán và một thiết bị ép, và đôi khi cũng bao gồm cả thiết bị làm nóng và làm khô."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8440:ct:13#máy làm phẳng những bìa sách đã hoàn thi",
+   "ten": "Máy làm phẳng những bìa sách đã hoàn thiện",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:13",
+   "chuGiai": "(11) Máy làm phẳng những bìa sách đã hoàn thiện. Những máy này bao gồm một hệ thống trục lăn và những cái bàn."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8440:ct:14#máy dùng để gắn những tập sách, v",
+   "ten": "Máy dùng để gắn những tập sách, v",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:14",
+   "chuGiai": "(12) Máy dùng để gắn những tập sách, v.v.. đã được khâu vào những tấm bìa bằng cách dán và ép. Một số máy được trang bị một thiết bị để chèn những bức tranh, những thiết kế, bản đồ rời hoặc những cái tương tự."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8440:ct:15#máy mạ vàng hoặc son màu gờ sách",
+   "ten": "Máy mạ vàng hoặc son màu gờ sách",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:15",
+   "chuGiai": "(13) Máy mạ vàng hoặc son màu gờ sách."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8440:ct:17#máy đánh số trang (ví dụ, dùng để đánh s",
+   "ten": "Máy đánh số trang (ví dụ, dùng để đánh số trang sổ đăng ký và sổ cái)",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:17",
+   "chuGiai": "(15) Máy đánh số trang (ví dụ, dùng để đánh số trang sổ đăng ký và sổ cái)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8440:ct:3#máy gấp giấy để đóng sách",
+   "ten": "Máy gấp giấy để đóng sách",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:3",
+   "chuGiai": "(1) Máy gấp giấy để đóng sách. Những máy này gấp tờ giấy lớn nhiều lần để tạo ra một kích cỡ phù hợp đối với các trang. Những máy đó vẫn thuộc nhóm này ngay cả khi chúng được sử dụng cho các hoạt động gấp khác."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8440:ct:5#máy gom và khâu",
+   "ten": "Máy gom và khâu",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:5",
+   "chuGiai": "(3) Máy gom và khâu. Trong những máy này, tờ giấy được xếp bằng tay trên một băng chuyền, được gom lại thành các phần, được sắp cho thẳng đầu và sau đó được chuyển tới đầu của máy khâu."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8440:ct:6#máy cán hoặc đóng sách",
+   "ten": "Máy cán hoặc đóng sách",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:6",
+   "chuGiai": "(4) Máy cán hoặc đóng sách. Những máy này ép những tờ giấy đã được gấp của những tập chưa được đóng trước khi khâu."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8440:ct:9#máy làm phẳng hoặc làm tròn gáy sách trư",
+   "ten": "Máy làm phẳng hoặc làm tròn gáy sách trước khi bọc bìa",
+   "nhom": "8440",
+   "nguon": "nhom:8440:ct:9",
+   "chuGiai": "(7) Máy làm phẳng hoặc làm tròn gáy sách trước khi bọc bìa."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8441:ct:10#máy khác dùng để làm hộp bằng bìa giấy v",
+   "ten": "Máy khác dùng để làm hộp bằng bìa giấy và hộp khác",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:10",
+   "chuGiai": "(8) Máy khác dùng để làm hộp bằng bìa giấy và hộp khác."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8441:ct:12#máy làm thành các tách, hộp đựng",
+   "ten": "Máy làm thành các tách, hộp đựng",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:12",
+   "chuGiai": "(10) Máy làm thành các tách, hộp đựng,... bằng giấy sáp, thường có một thiết bị khâu và dán rìa."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8441:ct:15#máy xếp thành chồng để xếp các tờ giấy, ",
+   "ten": "Máy xếp thành chồng để xếp các tờ giấy, thẻ",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:15",
+   "chuGiai": "(13) Máy xếp thành chồng để xếp các tờ giấy, thẻ,... thành các chồng theo trật tự."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8441:ct:16#máy đục lỗ, kể cả những máy đục lỗ thành",
+   "ten": "Máy đục lỗ, kể cả những máy đục lỗ thành hàng (đục lỗ kim, đục lỗ hình chữ nhật (hoặc khe",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:16",
+   "chuGiai": "(14) Máy đục lỗ, kể cả những máy đục lỗ thành hàng (đục lỗ kim, đục lỗ hình chữ nhật (hoặc khe,.v.v..) đối với tem, giấy vệ sinh,.v.v.."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8441:ct:17#máy gấp, trừ máy gấp trang thuộc nhóm 84",
+   "ten": "Máy gấp, trừ máy gấp trang thuộc nhóm 84",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:17",
+   "chuGiai": "(15) Máy gấp, trừ máy gấp trang thuộc nhóm 84.40."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8441:ct:18#máy liên hợp dùng để cắt, gấp, nhét tờ r",
+   "ten": "Máy liên hợp dùng để cắt, gấp, nhét tờ rời vào giữa các trang và cuốn giấy thuốc lá",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:18",
+   "chuGiai": "(16) Máy liên hợp dùng để cắt, gấp, nhét tờ rời vào giữa các trang và cuốn giấy thuốc lá."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8441:ct:3#máy cắt xén giấy (kể cả máy cắt nhiều lư",
+   "ten": "Máy cắt xén giấy (kể cả máy cắt nhiều lưỡi) để cắt rời các tờ giấy",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:3",
+   "chuGiai": "(1) Máy cắt xén giấy (kể cả máy cắt nhiều lưỡi) để cắt rời các tờ giấy. Những máy này bao gồm các máy cắt thành cuộn và máy cắt thành hình vuông được sử dụng cùng với máy sản xuất giấy, máy cắt xén sách hoặc cuốn sách nhỏ, máy xén tròn các góc sách hoặc máy tạo phụ lục rời, và kéo cắt giấy lớn, \"máy xén\", và thiết bị cắt ảnh in trên khuôn hình giấy hoặc khuôn hình bìa giấy để tạo thành ảnh, trừ máy và thiết bị cắt phim thuộc loại được sử dụng trong các phòng làm ảnh hoặc phòng điện ảnh (nhóm 90.10)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8441:ct:4#máy cắt dập (hoa giấy, nhãn hiệu, bộ phi",
+   "ten": "Máy cắt dập (hoa giấy, nhãn hiệu, bộ phiếu thư mục, phong bì có cửa sổ, hình hộp",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:4",
+   "chuGiai": "(2) Máy cắt dập (hoa giấy, nhãn hiệu, bộ phiếu thư mục, phong bì có cửa sổ, hình hộp,.v.v..)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8441:ct:5#máy cắt, kẻ hoặc rạch thành khe bìa giấy",
+   "ten": "Máy cắt, kẻ hoặc rạch thành khe bìa giấy đối với hộp bằng giấy bìa, hộp, kẹp tài liệu",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:5",
+   "chuGiai": "(3) Máy cắt, kẻ hoặc rạch thành khe bìa giấy đối với hộp bằng giấy bìa, hộp, kẹp tài liệu,.v.v.."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8441:ct:6#máy làm túi giấy",
+   "ten": "Máy làm túi giấy",
+   "nhom": "8441",
+   "nguon": "nhom:8441:ct:6",
+   "chuGiai": "(4) Máy làm túi giấy."
+  }
+ ]
+}

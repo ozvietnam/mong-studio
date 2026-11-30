@@ -1,0 +1,206 @@
+{
+ "goi": "g-033",
+ "thuVien": "thu-vien/28-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2811:ct:61#hydro xyanua (axit cyanhydric, prussic a",
+   "ten": "Hydro xyanua (axit cyanhydric, prussic axit) (HCN)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:61",
+   "chuGiai": "(3) Hydro xyanua (axit cyanhydric, prussic axit) (HCN): Được điều chế bằng cách cho acid sulphuric (H2SO4) tác dụng với muối xyanua, hoặc bằng phản ứng bởi hỗn hợp amoniac và hydrocarbon với sự có mặt của chất xúc tác."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2811:ct:64#isoxyanic, thioxyanic hoặc axit fulminic",
+   "ten": "Isoxyanic, thioxyanic hoặc axit fulminic",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:64",
+   "chuGiai": "(4) Isoxyanic, thioxyanic hoặc axit fulminic."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2811:ct:7#fluoroacids",
+   "ten": "Fluoroacids",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:7",
+   "chuGiai": "(2) Fluoroacids. Bao gồm:"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2812:ct:13#asen clorua",
+   "ten": "Asen clorua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:13",
+   "chuGiai": "(4) Asen clorua."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2812:ct:15#silic clorua",
+   "ten": "Silic clorua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:15",
+   "chuGiai": "(5) Silic clorua."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2812:ct:21#oxit clorua lưu huỳnh(sulphur chloride o",
+   "ten": "Oxit clorua lưu huỳnh(Sulphur chloride oxides)",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:21",
+   "chuGiai": "(1) Oxit clorua lưu huỳnh(Sulphur chloride oxides)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2812:ct:25#selenium dichloride oxide",
+   "ten": "Selenium dichloride oxide",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:25",
+   "chuGiai": "(2) Selenium dichloride oxide."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2812:ct:27#nitrosyl chloride (nitrogen chloride oxi",
+   "ten": "Nitrosyl chloride (nitrogen chloride oxide) (NOCl)",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:27",
+   "chuGiai": "(3) Nitrosyl chloride (nitrogen chloride oxide) (NOCl)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2812:ct:29#phospho oxit clorua (phospho triclorua o",
+   "ten": "Phospho oxit clorua (phospho triclorua oxit, phosphoryI clorua) (POCl3)",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:29",
+   "chuGiai": "(4) Phospho oxit clorua (phospho triclorua oxit, phosphoryI clorua) (POCl3)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2812:ct:3#iot clorua",
+   "ten": "Iot clorua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:3",
+   "chuGiai": "(1) Iot clorua."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2812:ct:31#carbonyl diclorua (phosgene, carbon clor",
+   "ten": "Carbonyl diclorua (phosgene, carbon clorua oxit, carbonyl clorua) (COCl2)",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:31",
+   "chuGiai": "(5) Carbonyl diclorua (phosgene, carbon clorua oxit, carbonyl clorua) (COCl2)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2812:ct:36#florua",
+   "ten": "Florua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:36",
+   "chuGiai": "(1) Florua."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2812:ct:40#bromua",
+   "ten": "Bromua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:40",
+   "chuGiai": "(2) Bromua."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2812:ct:45#iodua",
+   "ten": "Iodua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:45",
+   "chuGiai": "(3) Iodua."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2812:ct:53#halogenua oxit trừ loại oxit clorua",
+   "ten": "Halogenua oxit trừ loại oxit clorua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:53",
+   "chuGiai": "(4) Halogenua oxit trừ loại oxit clorua."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2812:ct:6#sulphur clorua",
+   "ten": "Sulphur clorua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:6",
+   "chuGiai": "(2) Sulphur clorua."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2812:ct:9#phospho clorua",
+   "ten": "Phospho clorua",
+   "nhom": "2812",
+   "nguon": "nhom:2812:ct:9",
+   "chuGiai": "(3) Phospho clorua."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2813:ct:13#phospho sulphua",
+   "ten": "Phospho sulphua",
+   "nhom": "2813",
+   "nguon": "nhom:2813:ct:13",
+   "chuGiai": "(4) Phospho sulphua."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2813:ct:2#carbon disulphua (cs2)",
+   "ten": "Carbon disulphua (CS2)",
+   "nhom": "2813",
+   "nguon": "nhom:2813:ct:2",
+   "chuGiai": "(1) Carbon disulphua (CS2)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2813:ct:5#silic disulphua (sis2)",
+   "ten": "Silic disulphua (SiS2)",
+   "nhom": "2813",
+   "nguon": "nhom:2813:ct:5",
+   "chuGiai": "(2) Silic disulphua (SiS2)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2813:ct:7#asen sulphua",
+   "ten": "Asen sulphua",
+   "nhom": "2813",
+   "nguon": "nhom:2813:ct:7",
+   "chuGiai": "(3) Asen sulphua."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2814:ct:3#amoniac khan (nh3), là dạng khí không mà",
+   "ten": "Amoniac khan (NH3), là dạng khí không màu",
+   "nhom": "2814",
+   "nguon": "nhom:2814:ct:3",
+   "chuGiai": "(1) Amoniac khan (NH3), là dạng khí không màu. Nó nhẹ hơn không khí và dễ hóa lỏng khi nén. Được đựng trong các bình kim loại."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2816:ct:10#bari oxit (baryta khan) (bao)",
+   "ten": "Bari oxit (baryta khan) (BaO)",
+   "nhom": "2816",
+   "nguon": "nhom:2816:ct:10",
+   "chuGiai": "(1) Bari oxit (baryta khan) (BaO). Sản phẩm này không được nhầm lẫn với bari sulphat tự nhiên, đôi khi được hiểu là dạng baryte. Nó thu được bằng cách nung bari nitrat kết tủa hoặc bari carbonat kết tủa, hoặc bằng cách thủy phân bari silicat. Bari oxit tương tự như stronti oxit, nhưng nó nặng hơn (tỷ trọng khoảng 5,5) và có thể ở dạng kết tinh. Được sử dụng để điều chế bari hydroxit Ba(OH)2 và bari peroxit và bari kim loại."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2816:ct:12#bari hydroxit (ba(oh)2)",
+   "ten": "Bari hydroxit (Ba(OH)2)",
+   "nhom": "2816",
+   "nguon": "nhom:2816:ct:12",
+   "chuGiai": "(2) Bari hydroxit (Ba(OH)2). Thường ở dạng tinh thể phiến mỏng màu trắng và vân hoa (ngậm 8 phân tử nước) hoặc ở dạng dung dịch nước (nước baryta).). Được sử dụng: trong sản xuất thủy tinh, để sản xuất tấm chắn tia X bằng thủy tinh; trong đồ gốm; tinh chế nước; sản xuất KOH và các dạng hợp chất bari khác nhau."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2816:ct:13#bari peroxit (bao2)",
+   "ten": "Bari peroxit (BaO2)",
+   "nhom": "2816",
+   "nguon": "nhom:2816:ct:13",
+   "chuGiai": "(3) Bari peroxit (BaO2). Được điều chế bằng nung nóng bari oxit ở môi trường không khí không có CO2. Là bột màu trắng hoặc dạng tảng màu xám không hòa tan được (tỷ trọng khoảng 5). Khi phân ly bởi nước sẽ tạo ra hydro peroxit; được sử dụng cho sản xuất chất hydro peroxit."
+  }
+ ]
+}

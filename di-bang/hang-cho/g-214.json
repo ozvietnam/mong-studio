@@ -1,0 +1,86 @@
+{
+ "goi": "g-214",
+ "thuVien": "thu-vien/92-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9209:ct:14#ruột súc vật (thường là ruột cừu)",
+   "ten": "Ruột súc vật (thường là ruột cừu)",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:14",
+   "chuGiai": "(1) Ruột súc vật (thường là ruột cừu). Dây gồm một số sợi tùy theo yêu cầu về độ dày, mỗi sợi là một mảng cắt theo chiều dọc, hoặc cả đoạn ruột."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9209:ct:16#sợi đơn từ những vật liệu sợi nhân tạo (",
+   "ten": "Sợi đơn từ những vật liệu sợi nhân tạo (thường là nilông)",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:16",
+   "chuGiai": "(3) Sợi đơn từ những vật liệu sợi nhân tạo (thường là nilông)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9209:ct:17#dây thép (thường là thép không gỉ), nhôm",
+   "ten": "Dây thép (thường là thép không gỉ), nhôm, bạc, đồng, vv",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:17",
+   "chuGiai": "(4) Dây thép (thường là thép không gỉ), nhôm, bạc, đồng, vv... Dây thép có thể là dây đơn hay dây gồm một lõi kim loại và lớp dây cuốn bọc ngoài cũng bằng kim loại. Những dây thuộc loại này được gọi là “dây bọc kim loại”."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9209:ct:24#các bộ phận đàn pianô, organ, đàn đạp hơ",
+   "ten": "Các bộ phận đàn pianô, organ, đàn đạp hơi hay những nhạc cụ tương tự, ví dụ như",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:24",
+   "chuGiai": "(1) Các bộ phận đàn pianô, organ, đàn đạp hơi hay những nhạc cụ tương tự, ví dụ như:"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9209:ct:28#các bộ phận và phụ kiện của những nhạc c",
+   "ten": "Các bộ phận và phụ kiện của những nhạc cụ thuộc nhóm 92",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:28",
+   "chuGiai": "(2) Các bộ phận và phụ kiện của những nhạc cụ thuộc nhóm 92.02 (nhạc cụ có dây) như:"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9209:ct:30#các bộ phận và phụ kiện của những nhạc c",
+   "ten": "Các bộ phận và phụ kiện của những nhạc cụ thuộc nhóm 92",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:30",
+   "chuGiai": "(3) Các bộ phận và phụ kiện của những nhạc cụ thuộc nhóm 92.07 như:"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9209:ct:33#các bộ phận và phụ kiện của những nhạc c",
+   "ten": "Các bộ phận và phụ kiện của những nhạc cụ hơi làm bằng gỗ thuộc nhóm 92",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:33",
+   "chuGiai": "(4) Các bộ phận và phụ kiện của những nhạc cụ hơi làm bằng gỗ thuộc nhóm 92.05, như:"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9209:ct:35#các bộ phận và phụ kiện của các nhạc cụ ",
+   "ten": "Các bộ phận và phụ kiện của các nhạc cụ bộ gõ, như",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:35",
+   "chuGiai": "(5) Các bộ phận và phụ kiện của các nhạc cụ bộ gõ, như:"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9209:ct:38#các bộ phận cơ để chơi dụng cụ âm nhạc",
+   "ten": "Các bộ phận cơ để chơi dụng cụ âm nhạc",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:38",
+   "chuGiai": "(2) Các bộ phận cơ để chơi dụng cụ âm nhạc. Chúng là những thiết bị phụ sử dụng cho những nhạc cụ có bàn phím để những nhạc cụ này có thể chơi theo cách cơ học bằng các thẻ, đĩa hoặc trục quay; những thiết bị này được điều khiển bằng tay quay, bàn đạp hoặc ống gió, hoặc có thể chạy bằng cơ học hay sử dụng điện. Chúng có thể được đặt bên trong hay bên ngoài nhạc cụ (thường là pianô hay đàn đạp hơi)"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9209:ct:39#thẻ, đĩa hay trục quay cho các nhạc cụ t",
+   "ten": "Thẻ, đĩa hay trục quay cho các nhạc cụ tự động",
+   "nhom": "9209",
+   "nguon": "nhom:9209:ct:39",
+   "chuGiai": "(3) Thẻ, đĩa hay trục quay cho các nhạc cụ tự động; các mặt hàng này được phân loại vào nhóm này cho dù chúng được để cùng với các thiết bị sử dụng chúng hay không (xem Chú giải 2 của Chương này).\n***"
+  }
+ ]
+}

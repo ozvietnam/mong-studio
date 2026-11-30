@@ -1,0 +1,30 @@
+{
+ "goi": "g-007",
+ "thuVien": "thu-vien/07-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0709:ct:7#rau chân vịt, kể cả rau chân vịt new zea",
+   "ten": "Rau chân vịt, kể cả rau chân vịt New Zealand và rau chân vịt lê (trồng trong vườn)",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:7",
+   "chuGiai": "(6) Rau chân vịt, kể cả rau chân vịt New Zealand và rau chân vịt lê (trồng trong vườn)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0709:ct:8#hoa a-ti-sô",
+   "ten": "Hoa a-ti-sô",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:8",
+   "chuGiai": "(7) Hoa a-ti-sô."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0709:ct:9#ngô ngọt (zea mays var",
+   "ten": "Ngô ngọt (Zea mays var",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:9",
+   "chuGiai": "(8) Ngô ngọt (Zea mays var. saccharata), còn hoặc không còn trên bắp."
+  }
+ ]
+}

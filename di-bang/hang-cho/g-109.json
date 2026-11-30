@@ -1,0 +1,206 @@
+{
+ "goi": "g-109",
+ "thuVien": "thu-vien/48-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4816:ct:6#giấy than và các loại giấy dùng để sao c",
+   "ten": "Giấy than và các loại giấy dùng để sao chụp tương tự",
+   "nhom": "4816",
+   "nguon": "nhom:4816:ct:6",
+   "chuGiai": "(1) Giấy than và các loại giấy dùng để sao chụp tương tự."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4818:ct:2#ở dạng dải hoặc cuộn có chiều rộng không",
+   "ten": "ở dạng dải hoặc cuộn có chiều rộng không quá 36cm",
+   "nhom": "4818",
+   "nguon": "nhom:4818:ct:2",
+   "chuGiai": "(1) ở dạng dải hoặc cuộn có chiều rộng không quá 36cm;"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4818:ct:4#được cắt theo hình dạng trừ hình chữ nhậ",
+   "ten": "được cắt theo hình dạng trừ hình chữ nhật (kể cả hình vuông)",
+   "nhom": "4818",
+   "nguon": "nhom:4818:ct:4",
+   "chuGiai": "(3) được cắt theo hình dạng trừ hình chữ nhật (kể cả hình vuông)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4820:ct:10#các mặt hàng văn phòng phẩm khác như tập",
+   "ten": "Các mặt hàng văn phòng phẩm khác như tập giấy thấm (gấp hoặc không)",
+   "nhom": "4820",
+   "nguon": "nhom:4820:ct:10",
+   "chuGiai": "(7) Các mặt hàng văn phòng phẩm khác như tập giấy thấm (gấp hoặc không)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4820:ct:4#vở bài tập",
+   "ten": "Vở bài tập",
+   "nhom": "4820",
+   "nguon": "nhom:4820:ct:4",
+   "chuGiai": "(2) Vở bài tập. Vở có thể chứa giản đơn là các tờ giấy có kẻ hàng nhưng cũng có thể có các mẫu viết tay in sẵn để sao chép lại bằng tay."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4820:ct:7#biểu mẫu thương mại nhiều liên",
+   "ten": "Biểu mẫu thương mại nhiều liên",
+   "nhom": "4820",
+   "nguon": "nhom:4820:ct:7",
+   "chuGiai": "(4) Biểu mẫu thương mại nhiều liên: đây là một tập hợp mẫu nhiều phần hoặc được in trên giấy tự nhân bản hoặc được chèn ở giữa bằng giấy than. Các mẫu này được dùng để làm ra nhiều bản sao và có thể liên tục hay không liên tục. Chúng chứa các nội dung được in, nội dung này yêu cầu điền thêm thông tin để hoàn thành."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4820:ct:8#tập giấy ghi chép có chèn giấy than",
+   "ten": "Tập giấy ghi chép có chèn giấy than",
+   "nhom": "4820",
+   "nguon": "nhom:4820:ct:8",
+   "chuGiai": "(5) Tập giấy ghi chép có chèn giấy than: Chúng cũng giống như các biểu mẫu thương mại nhiều liên nhưng chúng hoặc không chứa nội dung in sẵn hoặc chỉ chứa thông tin nhận dạng như là phần in đầu giấy viết thư. Chúng được sử dụng rộng rãi để đánh máy thành nhiều bản sao và như hầu hết biểu mẫu thương mại nhiều liên được gắn với nhau bằng cuống gắn keo và đục lỗ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4820:ct:9#album để mẫu hay để các bộ sưu tập khác ",
+   "ten": "Album để mẫu hay để các bộ sưu tập khác (ví dụ, tem, ảnh)",
+   "nhom": "4820",
+   "nguon": "nhom:4820:ct:9",
+   "chuGiai": "(6) Album để mẫu hay để các bộ sưu tập khác (ví dụ, tem, ảnh)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4823:ct:10#đĩa số đã được in, trừ dạng hình chữ nhậ",
+   "ten": "Đĩa số đã được in, trừ dạng hình chữ nhật (kể cả hình vuông), cho thiết bị tự ghi",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:10",
+   "chuGiai": "(2) Đĩa số đã được in, trừ dạng hình chữ nhật (kể cả hình vuông), cho thiết bị tự ghi."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4823:ct:12#khay, bát, đĩa, cốc, chén và các vật phẩ",
+   "ten": "Khay, bát, đĩa, cốc, chén và các vật phẩm tương tự bằng giấy hoặc bìa",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:12",
+   "chuGiai": "(4) Khay, bát, đĩa, cốc, chén và các vật phẩm tương tự bằng giấy hoặc bìa."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4823:ct:13#các sản phẩm bằng bột giấy được đúc khuô",
+   "ten": "Các sản phẩm bằng bột giấy được đúc khuôn hoặc nén",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:13",
+   "chuGiai": "(5) Các sản phẩm bằng bột giấy được đúc khuôn hoặc nén."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4823:ct:15#len giấy (tức là, các dải hẹp ở dạng khố",
+   "ten": "Len giấy (tức là, các dải hẹp ở dạng khối rối, được dùng để bao gói)",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:15",
+   "chuGiai": "(7) Len giấy (tức là, các dải hẹp ở dạng khối rối, được dùng để bao gói)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4823:ct:16#giấy gói mứt, kẹo, giấy gói trái cây và ",
+   "ten": "Giấy gói mứt, kẹo, giấy gói trái cây và giấy bao gói khác đã cắt theo kích thước",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:16",
+   "chuGiai": "(8) Giấy gói mứt, kẹo, giấy gói trái cây và giấy bao gói khác đã cắt theo kích thước."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4823:ct:17#giấy đã tạo hình làm túi",
+   "ten": "giấy đã tạo hình làm túi",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:17",
+   "chuGiai": "(9) Tấm đế và giấy để đặt bánh; nắp lọ mứt; giấy đã tạo hình làm túi."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4823:ct:17#nắp lọ mứt",
+   "ten": "nắp lọ mứt",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:17",
+   "chuGiai": "(9) Tấm đế và giấy để đặt bánh; nắp lọ mứt; giấy đã tạo hình làm túi."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4823:ct:17#tấm đế và giấy để đặt bánh",
+   "ten": "Tấm đế và giấy để đặt bánh",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:17",
+   "chuGiai": "(9) Tấm đế và giấy để đặt bánh; nắp lọ mứt; giấy đã tạo hình làm túi."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4823:ct:19#diềm cho kệ, giá",
+   "ten": "diềm cho kệ, giá",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:19",
+   "chuGiai": "(11) Đăng ten và đồ thêu giấy; diềm cho kệ, giá."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4823:ct:19#đăng ten và đồ thêu giấy",
+   "ten": "Đăng ten và đồ thêu giấy",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:19",
+   "chuGiai": "(11) Đăng ten và đồ thêu giấy; diềm cho kệ, giá."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4823:ct:20#miếng đệm và vòng đệm bằng giấy",
+   "ten": "Miếng đệm và vòng đệm bằng giấy",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:20",
+   "chuGiai": "(12) Miếng đệm và vòng đệm bằng giấy."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4823:ct:21#khung con dấu, góc khung ảnh và khung ản",
+   "ten": "Khung con dấu, góc khung ảnh và khung ảnh, góc gia cố cho valy",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:21",
+   "chuGiai": "(13) Khung con dấu, góc khung ảnh và khung ảnh, góc gia cố cho valy."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4823:ct:22#các bình, can bằng sợi dệt xe",
+   "ten": "Các bình, can bằng sợi dệt xe",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:22",
+   "chuGiai": "(14) Các bình, can bằng sợi dệt xe; thẻ phẳng được tạo hình cho việc quấn sợi, ruy băng…, các tờ đã tạo khuôn để đựng trứng."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4823:ct:22#thẻ phẳng được tạo hình cho việc quấn sợ",
+   "ten": "thẻ phẳng được tạo hình cho việc quấn sợi, ruy băng…, các tờ đã tạo khuôn để đựng trứng",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:22",
+   "chuGiai": "(14) Các bình, can bằng sợi dệt xe; thẻ phẳng được tạo hình cho việc quấn sợi, ruy băng…, các tờ đã tạo khuôn để đựng trứng."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4823:ct:23#vỏ xúc xích",
+   "ten": "Vỏ xúc xích",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:23",
+   "chuGiai": "(15) Vỏ xúc xích."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4823:ct:24#mẫu hình cho quần áo, mẫu khuôn, đã hoặc",
+   "ten": "Mẫu hình cho quần áo, mẫu khuôn, đã hoặc chưa lắp ráp",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:24",
+   "chuGiai": "(16) Mẫu hình cho quần áo, mẫu khuôn, đã hoặc chưa lắp ráp."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4823:ct:9#giấy và bìa lọc (gấp hoặc không)",
+   "ten": "Giấy và bìa lọc (gấp hoặc không)",
+   "nhom": "4823",
+   "nguon": "nhom:4823:ct:9",
+   "chuGiai": "(1) Giấy và bìa lọc (gấp hoặc không). Thông thường, các sản phẩm này có hình khác với hình chữ nhật (kể cả hình vuông), chẳng hạn trong trường hợp giấy lọc và tấm lọc hình tròn."
+  }
+ ]
+}

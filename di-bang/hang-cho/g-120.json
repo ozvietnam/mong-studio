@@ -1,0 +1,22 @@
+{
+ "goi": "g-120",
+ "thuVien": "thu-vien/60-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:6001:ct:4#một máy dệt kim sợi dọc chuyên biệt đan ",
+   "ten": "một máy dệt kim sợi dọc chuyên biệt đan 2 mảnh vải đối diện nhau bằng sợi vòng lông chung",
+   "nhom": "6001",
+   "nguon": "nhom:6001:ct:4",
+   "chuGiai": "(2) một máy dệt kim sợi dọc chuyên biệt đan 2 mảnh vải đối diện nhau bằng sợi vòng lông chung; sau đó 2 mảnh vải này được tách ra bằng cách cắt để làm thành 2 tấm vải với vòng lông cắt;"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:6001:ct:4#sau đó 2 mảnh vải này được tách ra bằng ",
+   "ten": "sau đó 2 mảnh vải này được tách ra bằng cách cắt để làm thành 2 tấm vải với vòng lông cắt",
+   "nhom": "6001",
+   "nguon": "nhom:6001:ct:4",
+   "chuGiai": "(2) một máy dệt kim sợi dọc chuyên biệt đan 2 mảnh vải đối diện nhau bằng sợi vòng lông chung; sau đó 2 mảnh vải này được tách ra bằng cách cắt để làm thành 2 tấm vải với vòng lông cắt;"
+  }
+ ]
+}

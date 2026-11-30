@@ -1,0 +1,206 @@
+{
+ "goi": "g-050",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2902:ct:44#p-cymen (ch3c6h4ch(ch3)2)*",
+   "ten": "p-Cymen (CH3C6H4CH(CH3)2)*",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:44",
+   "chuGiai": "(4) p-Cymen (CH3C6H4CH(CH3)2)*. Tìm thấy nhiều trong một số loại tinh dầu. Là chất lỏng không màu với một mùi dễ chịu."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2902:ct:46#tetrahydronaphthalene (tetralin) (c10h12",
+   "ten": "Tetrahydronaphthalene (tetralin) (C10H12)",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:46",
+   "chuGiai": "(5) Tetrahydronaphthalene (tetralin) (C10H12). Được tạo thành từ một quá trình hydogen hóa xúc tác của naphtalen. Là chất lỏng không màu, với mùi giống terpen, được dùng như một dung môi,…."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2902:ct:60#acenaphthene",
+   "ten": "Acenaphthene",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:60",
+   "chuGiai": "(1) Acenaphthene."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2902:ct:61#methylanthracenes",
+   "ten": "Methylanthracenes",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:61",
+   "chuGiai": "(2) Methylanthracenes."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2902:ct:62#fluorene",
+   "ten": "Fluorene",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:62",
+   "chuGiai": "(3) Fluorene."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2902:ct:63#fluoranthene",
+   "ten": "Fluoranthene",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:63",
+   "chuGiai": "(4) Fluoranthene."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2902:ct:64#pyrene",
+   "ten": "Pyrene",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:64",
+   "chuGiai": "(5) Pyrene."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2902:ct:8#ví dụ",
+   "ten": "ví dụ",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:8",
+   "chuGiai": "(1) Những xyclan đơn vòng gồm có hydrocacbon polymetylen và naphthen tìm thấy trong một số loại dầu mỏ; ví dụ:"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2903:ct:10#diclorobutan",
+   "ten": "Diclorobutan",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:10",
+   "chuGiai": "(8) Diclorobutan."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2903:ct:15#vinyl clorua (chloroethylene)",
+   "ten": "Vinyl clorua (chloroethylene)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:15",
+   "chuGiai": "(1) Vinyl clorua (chloroethylene). Chất khí, có mùi cloroform; tồn tại ở dạng chất lỏng trong các bình chứa bằng thép; được dùng trong sản xuất poly(vinylclorua) của nhóm 39.04."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2903:ct:16#tricloroetylen",
+   "ten": "Tricloroetylen",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:16",
+   "chuGiai": "(2) Tricloroetylen. Là chất lỏng không màu, có mùi cloroform; làm dung môi cho vecni, dầu và chất béo; được dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2903:ct:17#chất lỏng không màu được dùng như một du",
+   "ten": "chất lỏng không màu được dùng như một dung môi lau khô",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:17",
+   "chuGiai": "(3) Tetracloroetylen (perchloroethylene); chất lỏng không màu được dùng như một dung môi lau khô."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2903:ct:17#tetracloroetylen (perchloroethylene)",
+   "ten": "Tetracloroetylen (perchloroethylene)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:17",
+   "chuGiai": "(3) Tetracloroetylen (perchloroethylene); chất lỏng không màu được dùng như một dung môi lau khô."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2903:ct:18#vinylidene chloride",
+   "ten": "Vinylidene chloride",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:18",
+   "chuGiai": "(4) Vinylidene chloride."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2903:ct:24#bromometan (methyl bromua)",
+   "ten": "Bromometan (methyl bromua)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:24",
+   "chuGiai": "(1) Bromometan (methyl bromua). Chất khí, hóa lỏng trong bình đựng đặc biệt; được dùng trong bình chữa cháy và được dùng như một chất làm lạnh."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2903:ct:25#bromoetan (ethyl bromua)",
+   "ten": "Bromoetan (ethyl bromua)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:25",
+   "chuGiai": "(2) Bromoetan (ethyl bromua). Chất lỏng không màu, mùi tương tự như mùi cloroform; được dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2903:ct:26#bromoform",
+   "ten": "Bromoform",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:26",
+   "chuGiai": "(3) Bromoform. Chất lỏng không màu, có mùi đặc trưng; được dùng như thuốc an thần."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2903:ct:27#allyl bromua",
+   "ten": "Allyl bromua",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:27",
+   "chuGiai": "(4) Allyl bromua."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2903:ct:28#iodometan (methyl iodua) và iodoetan (et",
+   "ten": "Iodometan (methyl iodua) và iodoetan (ethyl iodua)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:28",
+   "chuGiai": "(5) Iodometan (methyl iodua) và iodoetan (ethyl iodua). Chất lỏng, được dùng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2903:ct:29#di-iodometan (methylen iodua)",
+   "ten": "Di-iodometan (methylen iodua)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:29",
+   "chuGiai": "(6) Di-iodometan (methylen iodua)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2903:ct:30#iodoform",
+   "ten": "Iodoform",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:30",
+   "chuGiai": "(7) Iodoform. Là chất bột màu vàng hoặc tinh thể màu vàng với mùi đặc trưng; được dùng trong ngành y như thuốc sát trùng."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2903:ct:31#allyl iodua (3-iodopropen)",
+   "ten": "Allyl iodua (3-iodopropen)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:31",
+   "chuGiai": "(8) Allyl iodua (3-iodopropen)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2903:ct:37#1,2,3,4,5,6-hexaclorocyclohexan (hch (is",
+   "ten": "1,2,3,4,5,6-Hexaclorocyclohexan (HCH (ISO)), bao gồm lindane (ISO, INN)",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:37",
+   "chuGiai": "(1) 1,2,3,4,5,6-Hexaclorocyclohexan (HCH (ISO)), bao gồm lindane (ISO, INN). Dạng bột hoặc vảy màu vàng nhạt hoặc trắng; là chất diệt côn trùng mạnh."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2903:ct:38#dẫn xuất halogen hóa của xyclopropan hoặ",
+   "ten": "Dẫn xuất halogen hóa của xyclopropan hoặc xyclobutan",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:38",
+   "chuGiai": "(2) Dẫn xuất halogen hóa của xyclopropan hoặc xyclobutan."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2903:ct:39#octaclorotetrahydro-4,7-endometyleneinda",
+   "ten": "Octaclorotetrahydro-4,7-endometyleneindan, cũng là chất diệt côn trùng mạnh",
+   "nhom": "2903",
+   "nguon": "nhom:2903:ct:39",
+   "chuGiai": "(3) Octaclorotetrahydro-4,7-endometyleneindan, cũng là chất diệt côn trùng mạnh."
+  }
+ ]
+}

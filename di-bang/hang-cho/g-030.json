@@ -1,0 +1,198 @@
+{
+ "goi": "g-030",
+ "thuVien": "thu-vien/27-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2709:ct:3#lắng cặn",
+   "ten": "Lắng cặn",
+   "nhom": "2709",
+   "nguon": "nhom:2709:ct:3",
+   "chuGiai": "(1) Lắng cặn"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2709:ct:4#khử muối",
+   "ten": "Khử muối",
+   "nhom": "2709",
+   "nguon": "nhom:2709:ct:4",
+   "chuGiai": "(2) Khử muối"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2709:ct:5#loại nước",
+   "ten": "Loại nước",
+   "nhom": "2709",
+   "nguon": "nhom:2709:ct:5",
+   "chuGiai": "(3) Loại nước"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2709:ct:6#ổn định nhằm bình thường hóa áp suất hơi",
+   "ten": "Ổn định nhằm bình thường hóa áp suất hơi",
+   "nhom": "2709",
+   "nguon": "nhom:2709:ct:6",
+   "chuGiai": "(4) Ổn định nhằm bình thường hóa áp suất hơi"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2710:ct:10#dầu nhiên liệu (dầu mazut)",
+   "ten": "Dầu nhiên liệu (dầu mazut)",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:10",
+   "chuGiai": "(5) Dầu nhiên liệu (dầu mazut)"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2710:ct:11#dầu tra trục quay và dầu bôi trơn",
+   "ten": "Dầu tra trục quay và dầu bôi trơn",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:11",
+   "chuGiai": "(6) Dầu tra trục quay và dầu bôi trơn"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2710:ct:12#dầu trắng",
+   "ten": "Dầu trắng",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:12",
+   "chuGiai": "(7) Dầu trắng."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2710:ct:22#dầu mỏ trắng có chứa thêm những lượng nh",
+   "ten": "Dầu mỏ trắng có chứa thêm những lượng nhỏ các sản phẩm chống kích nổ (ví dụ",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:22",
+   "chuGiai": "(1) Dầu mỏ trắng có chứa thêm những lượng nhỏ các sản phẩm chống kích nổ (ví dụ: tetraethyl chì, dibromoethane) và chất chống oxi hóa (ví dụ: para-butylaminophenol)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2710:ct:23#dầu bôi trơn (lubricants)",
+   "ten": "Dầu bôi trơn (Lubricants)",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:23",
+   "chuGiai": "(2) Dầu bôi trơn (Lubricants): bao gồm các hỗn hợp của loại dầu bôi trơn với lượng dao động đa dạng của các sản phẩm khác (ví dụ các sản phẩm nhằm tăng đặc tính bôi trơn của chúng) (như dầu, chất béo thực vật), chất chống oxi hóa, chất chống gỉ, chất khử bọt như silicone. Những loại dầu bôi trơn này bao gồm các loại dầu hỗn hợp, dầu cho công việc chịu tải nặng, dầu trộn với graphite (dung dịch huyền phù graphite trong dầu mỏ hoặc trong các loại dầu thu được từ khoáng chất có chứa bitum, dầu bôi trơn cylinder, dầu cho công nghiệp dệt, và dầu bôi trơn dạng rắn (mỡ) gồm dầu bôi trơn với khoảng 10 - 15% xà phòng nhôm, canxi, lithium ..."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2710:ct:25#dầu cắt được sử dụng để làm lạnh các dụn",
+   "ten": "Dầu cắt được sử dụng để làm lạnh các dụng cụ cắt",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:25",
+   "chuGiai": "(4) Dầu cắt được sử dụng để làm lạnh các dụng cụ cắt, ... và các vật liệu được gia công. Chúng bao gồm dầu nặng với sự thêm vào khoảng 10 - 15% tác nhân nhũ hóa (ví dụ: alkali sulphoricinoleate) và được sử dụng làm chất nhũ tương trong nước."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2710:ct:26#dầu làm sạch được sử dụng để làm sạch cá",
+   "ten": "Dầu làm sạch được sử dụng để làm sạch các mô tơ, động cơ và các thiết bị khác",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:26",
+   "chuGiai": "(5) Dầu làm sạch được sử dụng để làm sạch các mô tơ, động cơ và các thiết bị khác. Đây là loại dầu nặng thường có chứa thêm những lượng nhỏ các tác nhân pepti hóa để dễ dàng loại bỏ keo dính, cặn carbon ... được tạo ra trong quá trình vận hành máy."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2710:ct:27#dầu tách khuôn đúc được sử dụng nhằm lấy",
+   "ten": "Dầu tách khuôn đúc được sử dụng nhằm lấy dễ dàng các sản phẩm gốm, cột betông",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:27",
+   "chuGiai": "(6) Dầu tách khuôn đúc được sử dụng nhằm lấy dễ dàng các sản phẩm gốm, cột betông... từ khuôn đúc. Chúng bao gồm dầu nặng có chứa, ví dụ khoảng 10% chất béo thực vật."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2710:ct:28#dầu phanh thủy lực v",
+   "ten": "Dầu phanh thủy lực v",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:28",
+   "chuGiai": "(7) Dầu phanh thủy lực v.v. bao gồm các loại dầu nặng, có thêm một số phụ gia để tăng tính bôi trơn của chúng, các chất chống oxy hóa, chống gỉ và chống tạo bọt (chất khử bọt)..."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2710:ct:6#dầu mỏ trắng",
+   "ten": "Dầu mỏ trắng",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:6",
+   "chuGiai": "(1) Dầu mỏ trắng"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2710:ct:7#dung môi trắng (white spirit)",
+   "ten": "Dung môi trắng (White spirit)",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:7",
+   "chuGiai": "(2) Dung môi trắng (White spirit)"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2710:ct:8#kerosene",
+   "ten": "Kerosene",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:8",
+   "chuGiai": "(3) Kerosene"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2710:ct:9#dầu khí đốt (gas-oils)",
+   "ten": "Dầu khí đốt (gas-oils)",
+   "nhom": "2710",
+   "nguon": "nhom:2710:ct:9",
+   "chuGiai": "(4) Dầu khí đốt (gas-oils)"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2713:ct:4#các chất chiết thu được từ việc xử lý cá",
+   "ten": "Các chất chiết thu được từ việc xử lý các dầu bôi trơn với các dung môi chọn lọc",
+   "nhom": "2713",
+   "nguon": "nhom:2713:ct:4",
+   "chuGiai": "(1) Các chất chiết thu được từ việc xử lý các dầu bôi trơn với các dung môi chọn lọc."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2713:ct:5#gồm dầu mỏ và các loại chất nhựa khác th",
+   "ten": "Gồm dầu mỏ và các loại chất nhựa khác thu được từ dầu mỏ",
+   "nhom": "2713",
+   "nguon": "nhom:2713:ct:5",
+   "chuGiai": "(2) Gồm dầu mỏ và các loại chất nhựa khác thu được từ dầu mỏ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2713:ct:6#cặn axit và các loại đất sử dụng tẩy trắ",
+   "ten": "Cặn axit và các loại đất sử dụng tẩy trắng có chứa một phần dầu",
+   "nhom": "2713",
+   "nguon": "nhom:2713:ct:6",
+   "chuGiai": "(3) Cặn axit và các loại đất sử dụng tẩy trắng có chứa một phần dầu."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2714:ct:3#đá sét phiến chứa dầu hoặc có chứa bitum",
+   "ten": "Đá sét phiến chứa dầu hoặc có chứa bitum và cát hắc ín",
+   "nhom": "2714",
+   "nguon": "nhom:2714:ct:3",
+   "chuGiai": "(1) Đá sét phiến chứa dầu hoặc có chứa bitum và cát hắc ín"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2714:ct:4#asphaltites",
+   "ten": "Asphaltites",
+   "nhom": "2714",
+   "nguon": "nhom:2714:ct:4",
+   "chuGiai": "(2) Asphaltites"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2714:ct:5#đá vôi asphaltic và các đá asphaltic khá",
+   "ten": "Đá vôi asphaltic và các đá asphaltic khác",
+   "nhom": "2714",
+   "nguon": "nhom:2714:ct:5",
+   "chuGiai": "(3) Đá vôi asphaltic và các đá asphaltic khác."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2715:ct:2#cut-backs (nhựa đường pha) thường chứa 6",
+   "ten": "Cut-backs (nhựa đường pha) thường chứa 60% hoặc hơn bitum hòa trong dung môi",
+   "nhom": "2715",
+   "nguon": "nhom:2715:ct:2",
+   "chuGiai": "(1) Cut-backs (nhựa đường pha) thường chứa 60% hoặc hơn bitum hòa trong dung môi. Chúng được sử dụng cho rải mặt đường."
+  }
+ ]
+}

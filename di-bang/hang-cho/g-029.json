@@ -1,0 +1,134 @@
+{
+ "goi": "g-029",
+ "thuVien": "thu-vien/26-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2617:ct:11#quặng bismuth",
+   "ten": "Quặng bismuth",
+   "nhom": "2617",
+   "nguon": "nhom:2617:ct:11",
+   "chuGiai": "(3) Quặng bismuth:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2617:ct:15#quặng germanium",
+   "ten": "Quặng Germanium",
+   "nhom": "2617",
+   "nguon": "nhom:2617:ct:15",
+   "chuGiai": "(4) Quặng Germanium."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2617:ct:18#quặng thuỷ ngân",
+   "ten": "Quặng thuỷ ngân",
+   "nhom": "2617",
+   "nguon": "nhom:2617:ct:18",
+   "chuGiai": "(5) Quặng thuỷ ngân:"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2617:ct:2#quặng antimony",
+   "ten": "Quặng antimony",
+   "nhom": "2617",
+   "nguon": "nhom:2617:ct:2",
+   "chuGiai": "(1) Quặng antimony"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2617:ct:8#quặng beryllium",
+   "ten": "Quặng Beryllium",
+   "nhom": "2617",
+   "nguon": "nhom:2617:ct:8",
+   "chuGiai": "(2) Quặng Beryllium:"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2620:ct:10#chất xúc tác thải có thể sử dụng chỉ để ",
+   "ten": "Chất xúc tác thải có thể sử dụng chỉ để tách kim loại hoặc để sản xuất hóa chất",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:10",
+   "chuGiai": "(8) Chất xúc tác thải có thể sử dụng chỉ để tách kim loại hoặc để sản xuất hóa chất."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2620:ct:11#cặn từ dung dịch kiềm thải, chủ yếu được",
+   "ten": "Cặn từ dung dịch kiềm thải, chủ yếu được sử dụng để điều chế magiê chloride",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:11",
+   "chuGiai": "(9) Cặn từ dung dịch kiềm thải, chủ yếu được sử dụng để điều chế magiê chloride."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2620:ct:13#khói bụi từ kẽm, chì hoặc đồng luyện",
+   "ten": "Khói bụi từ kẽm, chì hoặc đồng luyện",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:13",
+   "chuGiai": "(11) Khói bụi từ kẽm, chì hoặc đồng luyện. Nói chung, arsenic có trong bụi khói từ luyện đồng và luyện chì, và thallium có trong bụi khói từ luyện chì và kẽm."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2620:ct:15#xỉ, tro và cặn chứa antimony, beryllium,",
+   "ten": "Xỉ, tro và cặn chứa antimony, beryllium, cadmium, crom hoặc các hỗn hợp của chúng",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:15",
+   "chuGiai": "(13) Xỉ, tro và cặn chứa antimony, beryllium, cadmium, crom hoặc các hỗn hợp của chúng. Nó thường ở dạng chất thải phát sinh từ chế biến (ví dụ như xử lý nhiệt) hàng hóa có chứa các kim loại này."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2620:ct:5#cặn thu từ bể điện phân sau khi tuyển ho",
+   "ten": "Cặn thu từ bể điện phân sau khi tuyển hoặc tinh chế kim loại và cặn mạ điện",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:5",
+   "chuGiai": "(3) Cặn thu từ bể điện phân sau khi tuyển hoặc tinh chế kim loại và cặn mạ điện."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2620:ct:6#các cặn ắc quy",
+   "ten": "Các cặn ắc quy",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:6",
+   "chuGiai": "(4) Các cặn ắc quy"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2620:ct:8#cặn từ sản xuất đồng sunfat",
+   "ten": "Cặn từ sản xuất đồng sunfat",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:8",
+   "chuGiai": "(6) Cặn từ sản xuất đồng sunfat"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2620:ct:9#coban oxit không tinh khiết thu được từ ",
+   "ten": "Coban oxit không tinh khiết thu được từ quá trình xử lý quặng có chứa bạc",
+   "nhom": "2620",
+   "nguon": "nhom:2620:ct:9",
+   "chuGiai": "(7) Coban oxit không tinh khiết thu được từ quá trình xử lý quặng có chứa bạc."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2621:ct:11#tro xương thu được từ việc nung xương tr",
+   "ten": "Tro xương thu được từ việc nung xương trong không gian thoáng khí",
+   "nhom": "2621",
+   "nguon": "nhom:2621:ct:11",
+   "chuGiai": "(3) Tro xương thu được từ việc nung xương trong không gian thoáng khí. Ngoài công dụng để cải tạo đất, sản phẩm này cũng được sử dụng để bọc khuôn đúc thép thỏi trong việc luyện đồng. Nhóm này loại trừ muội động vật, thu được từ việc nung xương trong các thùng kín (nhóm 38.02)"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2621:ct:13#tro và cặn thu được từ quá trình đốt rác",
+   "ten": "Tro và cặn thu được từ quá trình đốt rác thải đô thị (xem chú giải 4 của chương 38)",
+   "nhom": "2621",
+   "nguon": "nhom:2621:ct:13",
+   "chuGiai": "(5) Tro và cặn thu được từ quá trình đốt rác thải đô thị (xem chú giải 4 của chương 38). Tro và cặn này thường là hỗn hợp của clinker và một số kim loại độc (như chì) và thường thích hợp để dùng làm vật liệu vá các lỗ hổng trên đường tạm. Hàm lượng kim loại có trong loại tro và cặn này không đảm bảo cho việc thu hồi kim loại hoặc các hợp chất kim loại."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2621:ct:9#tro tảo bẹ hoặc tro thực vật khác",
+   "ten": "Tro tảo bẹ hoặc tro thực vật khác",
+   "nhom": "2621",
+   "nguon": "nhom:2621:ct:9",
+   "chuGiai": "(2) Tro tảo bẹ hoặc tro thực vật khác. Trong nhóm này Tro Tảo bẹ là vật liệu được tạo ra bằng cách đốt ra tro một số loại rong biển. Ở trạng thái nguyên liệu thô, nó thường nặng, thô ráp hoặc hơi đen nhưng khi tinh chế, nó là dạng bột trắng đục mờ. Nó được sử dụng chính cho chiết iốt hoặc trong công nghiệp thuỷ tinh."
+  }
+ ]
+}

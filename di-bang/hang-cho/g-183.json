@@ -1,0 +1,206 @@
+{
+ "goi": "g-183",
+ "thuVien": "thu-vien/85-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8514:ct:16#lò nướng bánh mì, bánh ngọt, bánh bích q",
+   "ten": "Lò nướng bánh mì, bánh ngọt, bánh bích quy",
+   "nhom": "8514",
+   "nguon": "nhom:8514:ct:16",
+   "chuGiai": "(1) Lò nướng bánh mì, bánh ngọt, bánh bích quy."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8514:ct:17#lò nha khoa",
+   "ten": "Lò nha khoa",
+   "nhom": "8514",
+   "nguon": "nhom:8514:ct:17",
+   "chuGiai": "(2) Lò nha khoa"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8514:ct:18#lò hỏa táng",
+   "ten": "Lò hỏa táng",
+   "nhom": "8514",
+   "nguon": "nhom:8514:ct:18",
+   "chuGiai": "(3) Lò hỏa táng"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8514:ct:19#lò đốt chất phế thải",
+   "ten": "Lò đốt chất phế thải",
+   "nhom": "8514",
+   "nguon": "nhom:8514:ct:19",
+   "chuGiai": "(4) Lò đốt chất phế thải."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8514:ct:20#lò nung hoặc lò nướng để ủ hoặc tôi kính",
+   "ten": "Lò nung hoặc lò nướng để ủ hoặc tôi kính",
+   "nhom": "8514",
+   "nguon": "nhom:8514:ct:20",
+   "chuGiai": "(5) Lò nung hoặc lò nướng để ủ hoặc tôi kính."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8514:ct:26#máy sấy sơ bộ các vật liệu đúc tôi cứng ",
+   "ten": "máy sấy sơ bộ các vật liệu đúc tôi cứng bằng nhiệt ở dưới dạng viên hoặc bột",
+   "nhom": "8514",
+   "nguon": "nhom:8514:ct:26",
+   "chuGiai": "(2) Các máy với các điện cực đóng vai trò như là một tụ điện (ví dụ ở dạng tấm, thanh) cho việc làm nóng bằng điện môi (điện dung) của các vật làm từ các vật liệu không dẫn điện hoặc dẫn điện kém, bởi các nguồn tần số cao (ví dụ máy sấy gỗ; máy sấy sơ bộ các vật liệu đúc tôi cứng bằng nhiệt ở dưới dạng viên hoặc bột...)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8515:ct:14#hàn hồ quang",
+   "ten": "Hàn hồ quang",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:14",
+   "chuGiai": "(1) Hàn hồ quang."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8515:ct:17#hàn hồ quang plasma",
+   "ten": "Hàn hồ quang plasma",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:17",
+   "chuGiai": "(2) Hàn hồ quang plasma"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8515:ct:28#hàn bằng tia lade",
+   "ten": "Hàn bằng tia lade",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:28",
+   "chuGiai": "(1) Hàn bằng tia lade."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8515:ct:30#hàn bằng chùm tia sáng",
+   "ten": "Hàn bằng chùm tia sáng",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:30",
+   "chuGiai": "(2) Hàn bằng chùm tia sáng."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8515:ct:33#hàn với khí được làm nóng bằng điện (hàn",
+   "ten": "Hàn với khí được làm nóng bằng điện (hàn khí nóng)",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:33",
+   "chuGiai": "(1) Hàn với khí được làm nóng bằng điện (hàn khí nóng)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8515:ct:35#hàn với các yếu tố làm nóng bằng điện (l",
+   "ten": "Hàn với các yếu tố làm nóng bằng điện (làm nóng vật hàn)",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:35",
+   "chuGiai": "(2) Hàn với các yếu tố làm nóng bằng điện (làm nóng vật hàn)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8515:ct:37#máy hàn cao tần",
+   "ten": "Máy hàn cao tần",
+   "nhom": "8515",
+   "nguon": "nhom:8515:ct:37",
+   "chuGiai": "(3) Máy hàn cao tần."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8516:ct:10#thiết bị điện để đun nước",
+   "ten": "Thiết bị điện để đun nước",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:10",
+   "chuGiai": "(6) Thiết bị điện để đun nước."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8516:ct:16#thiết bị bức xạ điện",
+   "ten": "Thiết bị bức xạ điện",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:16",
+   "chuGiai": "(3) Thiết bị bức xạ điện. Đây là các thiết bị mà trong đó bộ phận điện làm nóng một chất lỏng (ví dụ dầu) mà nó tuần hoàn trong thiết bị bức xạ và sau đó bức xạ nhiệt ra môi trường xung quanh."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8516:ct:17#các thiết bị nhiệt đối lưu",
+   "ten": "Các thiết bị nhiệt đối lưu",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:17",
+   "chuGiai": "(4) Các thiết bị nhiệt đối lưu. Chúng tuần hoàn không khí bởi dòng đối lưu, đôi khi được hỗ trợ bởi một quạt."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8516:ct:19#các thiết bị làm nóng dùng cho xe ô tô, ",
+   "ten": "Các thiết bị làm nóng dùng cho xe ô tô, xe lửa, phương tiện bay…",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:19",
+   "chuGiai": "(6) Các thiết bị làm nóng dùng cho xe ô tô, xe lửa, phương tiện bay…., ngoại trừ thiết bị gạt và chống tạo sương và tuyết."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8516:ct:21#thiết bị làm nóng động cơ để đặt dưới xe",
+   "ten": "Thiết bị làm nóng động cơ để đặt dưới xe ô tô để dễ dàng khởi động",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:21",
+   "chuGiai": "(8) Thiết bị làm nóng động cơ để đặt dưới xe ô tô để dễ dàng khởi động."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8516:ct:26#thiết bị cuộn tóc và thiết bị uốn tóc cố",
+   "ten": "Thiết bị cuộn tóc và thiết bị uốn tóc cố định dùng điện",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:26",
+   "chuGiai": "(2) Thiết bị cuộn tóc và thiết bị uốn tóc cố định dùng điện."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8516:ct:27#thiết bị làm nóng kiểu kẹp tóc",
+   "ten": "Thiết bị làm nóng kiểu kẹp tóc",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:27",
+   "chuGiai": "(3) Thiết bị làm nóng kiểu kẹp tóc."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8516:ct:28#máy làm khô tay",
+   "ten": "Máy làm khô tay",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:28",
+   "chuGiai": "(4) Máy làm khô tay."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8516:ct:3#thiết bị đun nước nóng trong đó nước đượ",
+   "ten": "Thiết bị đun nước nóng trong đó nước được làm nóng khi chảy qua nó",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:3",
+   "chuGiai": "(1) Thiết bị đun nước nóng trong đó nước được làm nóng khi chảy qua nó."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8516:ct:34#lò vi sóng",
+   "ten": "Lò vi sóng",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:34",
+   "chuGiai": "(1) Lò vi sóng."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8516:ct:36#máy pha chè hoặc cà phê (bao gồm cả bình",
+   "ten": "Máy pha chè hoặc cà phê (bao gồm cả bình pha cà phê)",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:36",
+   "chuGiai": "(3) Máy pha chè hoặc cà phê (bao gồm cả bình pha cà phê)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8516:ct:38#bình ủ để làm nóng sữa, súp và các loại ",
+   "ten": "bình ủ để làm nóng sữa, súp và các loại tương tự",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:38",
+   "chuGiai": "(5) Ấm, chảo, nồi hơi; bình ủ để làm nóng sữa, súp và các loại tương tự"
+  }
+ ]
+}

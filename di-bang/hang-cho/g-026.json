@@ -1,0 +1,46 @@
+{
+ "goi": "g-026",
+ "thuVien": "thu-vien/24-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2402:ct:3#xì gà, xì gà xén hai đầu, xì gà nhỏ, có ",
+   "ten": "Xì gà, xì gà xén hai đầu, xì gà nhỏ, có chứa lá thuốc lá",
+   "nhom": "2402",
+   "nguon": "nhom:2402:ct:3",
+   "chuGiai": "(1) Xì gà, xì gà xén hai đầu, xì gà nhỏ, có chứa lá thuốc lá."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2402:ct:5#thuốc lá điếu có chứa lá thuốc lá",
+   "ten": "Thuốc lá điếu có chứa lá thuốc lá",
+   "nhom": "2402",
+   "nguon": "nhom:2402:ct:5",
+   "chuGiai": "(2) Thuốc lá điếu có chứa lá thuốc lá"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2403:ct:3#lá thuốc lá để nhai, thường được ủ men v",
+   "ten": "Lá thuốc lá để nhai, thường được ủ men và tẩm rượu nhiều",
+   "nhom": "2403",
+   "nguon": "nhom:2403:ct:3",
+   "chuGiai": "(2) Lá thuốc lá để nhai, thường được ủ men và tẩm rượu nhiều."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2403:ct:4#lá thuốc lá để hít được ướp hương ít hoặ",
+   "ten": "Lá thuốc lá để hít được ướp hương ít hoặc nhiều",
+   "nhom": "2403",
+   "nguon": "nhom:2403:ct:4",
+   "chuGiai": "(3) Lá thuốc lá để hít được ướp hương ít hoặc nhiều."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2403:ct:5#lá thuốc lá nén hoặc tẩm rượu, để sản xu",
+   "ten": "Lá thuốc lá nén hoặc tẩm rượu, để sản xuất lá thuốc lá để hít",
+   "nhom": "2403",
+   "nguon": "nhom:2403:ct:5",
+   "chuGiai": "(4) Lá thuốc lá nén hoặc tẩm rượu, để sản xuất lá thuốc lá để hít."
+  }
+ ]
+}

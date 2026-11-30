@@ -1,0 +1,94 @@
+{
+ "goi": "g-209",
+ "thuVien": "thu-vien/90-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9029:ct:19#công tơ bi-a",
+   "ten": "Công tơ bi-a",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:19",
+   "chuGiai": "(5) Công tơ bi-a."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9029:ct:23#đồng hồ tính tiền xe taxi (máy đếm cây s",
+   "ten": "Đồng hồ tính tiền xe taxi (máy đếm cây số để tính tiền taxi)",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:23",
+   "chuGiai": "(7) Đồng hồ tính tiền xe taxi (máy đếm cây số để tính tiền taxi)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9029:ct:25#công tơ hành trình (công tơ cây số)",
+   "ten": "Công tơ hành trình (công tơ cây số)",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:25",
+   "chuGiai": "(8) Công tơ hành trình (công tơ cây số)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9029:ct:27#lộ trình kế (cũng gọi là thước đếm bước,",
+   "ten": "Lộ trình kế (cũng gọi là thước đếm bước, máy đo đường đi, công tơ bước)",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:27",
+   "chuGiai": "(9) Lộ trình kế (cũng gọi là thước đếm bước, máy đo đường đi, công tơ bước)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9029:ct:29#công tơ cầm tay",
+   "ten": "Công tơ cầm tay",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:29",
+   "chuGiai": "(10) Công tơ cầm tay."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9029:ct:34#hệ thống đo thời gian",
+   "ten": "Hệ thống đo thời gian",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:34",
+   "chuGiai": "(1) Hệ thống đo thời gian."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9029:ct:36#hệ thống ly tâm",
+   "ten": "Hệ thống ly tâm",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:36",
+   "chuGiai": "(2) Hệ thống ly tâm."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9029:ct:38#hệ thống rung",
+   "ten": "Hệ thống rung",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:38",
+   "chuGiai": "(3) Hệ thống rung."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9029:ct:40#hệ thống từ tính (cảm ứng)",
+   "ten": "Hệ thống từ tính (cảm ứng)",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:40",
+   "chuGiai": "(4) Hệ thống từ tính (cảm ứng)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9029:ct:42#các hệ thống điện",
+   "ten": "Các hệ thống điện",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:42",
+   "chuGiai": "(5) Các hệ thống điện."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9029:ct:7#máy đếm vòng",
+   "ten": "Máy đếm vòng",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:7",
+   "chuGiai": "(1) Máy đếm vòng."
+  }
+ ]
+}

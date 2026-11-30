@@ -1,0 +1,206 @@
+{
+ "goi": "g-203",
+ "thuVien": "thu-vien/90-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9015:ct:18#đồ hình tọa độ, những loại được sử dụng ",
+   "ten": "Đồ hình tọa độ, những loại được sử dụng cùng với các dụng cụ khôi phục",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:18",
+   "chuGiai": "(3) Đồ hình tọa độ, những loại được sử dụng cùng với các dụng cụ khôi phục; máy này có bản đồ kèm theo, trên đó bút vẽ được điều khiển theo máy ghi vẽ địa hình lập thể hoặc máy vẽ bản đồ lập thể theo sự chỉ dẫn."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9015:ct:24#chúng chủ yếu gồm một cái phao và bộ phậ",
+   "ten": "chúng chủ yếu gồm một cái phao và bộ phận ghi",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:24",
+   "chuGiai": "(1) Máy đo và ghi mực nước chuyên dụng, là những máy móc dùng để ghi lại sự dao động của mức nước trên các sông hoặc hồ; chúng chủ yếu gồm một cái phao và bộ phận ghi."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9015:ct:25#các máy đo lưu tốc thủy học dùng để đo t",
+   "ten": "Các máy đo lưu tốc thủy học dùng để đo tốc độ dòng chảy của sông, kênh v",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:25",
+   "chuGiai": "(2) Các máy đo lưu tốc thủy học dùng để đo tốc độ dòng chảy của sông, kênh v.v..."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9015:ct:26#các dụng cụ ghi sóng lừng hay thủy triều",
+   "ten": "Các dụng cụ ghi sóng lừng hay thủy triều",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:26",
+   "chuGiai": "(3) Các dụng cụ ghi sóng lừng hay thủy triều."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9015:ct:32#phong kế, tức là các dụng cụ khí tượng h",
+   "ten": "Phong kế, tức là các dụng cụ khí tượng học để đo tốc độ gió",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:32",
+   "chuGiai": "(2) Phong kế, tức là các dụng cụ khí tượng học để đo tốc độ gió. Trong đó có một loại thường cấu tạo dưới dạng một rôto quay có ba cánh hình cốc lắp trên một trục dọc, việc ghi tốc độ được thực hiện bằng một máy đếm. Một loại dụng cụ thông dụng khác gồm có một cái chong chóng gió được lắp trong một ống, ở đó áp lực của gió sẽ được đo bằng hai thước tính áp suất vi sai chia theo đơn vị vận tốc. Nhóm này cũng kể đến những phong kế mà trong đó một máy phát sẽ tạo ra một điện áp biến thiên mà sau đó sẽ được chỉ ra trên một vôn kế có đơn vị đo theo đơn vị vận tốc gió."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9015:ct:34#các dụng cụ đo sự bay hơi (loại piche, c",
+   "ten": "Các dụng cụ đo sự bay hơi (loại Piche, cân bằng bay hơi v",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:34",
+   "chuGiai": "(3) Các dụng cụ đo sự bay hơi (loại Piche, cân bằng bay hơi v.v...)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9015:ct:35#đồng hồ đo ánh sáng mặt trời (các loại b",
+   "ten": "Đồng hồ đo ánh sáng mặt trời (các loại bằng quả cầu thủy tinh, bằng giấy phủ chất nhạy v",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:35",
+   "chuGiai": "(4) Đồng hồ đo ánh sáng mặt trời (các loại bằng quả cầu thủy tinh, bằng giấy phủ chất nhạy v.v...)"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9015:ct:36#máy trắc vân, để xác định tốc độ và hướn",
+   "ten": "Máy trắc vân, để xác định tốc độ và hướng di chuyển của các đám mây",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:36",
+   "chuGiai": "(5) Máy trắc vân, để xác định tốc độ và hướng di chuyển của các đám mây."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9015:ct:39#các đồng hồ chỉ báo và dụng cụ đo lượng ",
+   "ten": "Các đồng hồ chỉ báo và dụng cụ đo lượng mưa, để đo lượng mưa rơi xuống một nơi nhất định",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:39",
+   "chuGiai": "(8) Các đồng hồ chỉ báo và dụng cụ đo lượng mưa, để đo lượng mưa rơi xuống một nơi nhất định. Dụng cụ đơn giản nhất gồm một phễu tròn có đường kính đã biết được gắn vào một bình để hứng nước mưa và sau đó lượng mưa này sẽ được đo trong một ống chia độ."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9015:ct:43#các máy kinh vĩ dùng để ghi lại các vị t",
+   "ten": "Các máy kinh vĩ dùng để ghi lại các vị trí liên tiếp của các khí cầu thám trắc",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:43",
+   "chuGiai": "(11) Các máy kinh vĩ dùng để ghi lại các vị trí liên tiếp của các khí cầu thám trắc."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9015:ct:51#dụng cụ để đo độ dốc của lỗ khoan",
+   "ten": "Dụng cụ để đo độ dốc của lỗ khoan",
+   "nhom": "9015",
+   "nguon": "nhom:9015:ct:51",
+   "chuGiai": "(5) Dụng cụ để đo độ dốc của lỗ khoan."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9016:ct:6#cân phân tích (ví dụ, cân hiển vi hoá họ",
+   "ten": "Cân phân tích (ví dụ, cân hiển vi hoá học, cân vi tiểu, cân phân tích không chu kỳ",
+   "nhom": "9016",
+   "nguon": "nhom:9016:ct:6",
+   "chuGiai": "(1) Cân phân tích (ví dụ, cân hiển vi hoá học, cân vi tiểu, cân phân tích không chu kỳ...) để sử dụng chủ yếu cho phân tích hóa học định lượng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9016:ct:7#cân thử nghiệm, để phân tích kim loại qu",
+   "ten": "Cân thử nghiệm, để phân tích kim loại quý",
+   "nhom": "9016",
+   "nguon": "nhom:9016:ct:7",
+   "chuGiai": "(2) Cân thử nghiệm, để phân tích kim loại quý."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9016:ct:8#cân đá quý, chia thành ca-ra",
+   "ten": "Cân đá quý, chia thành ca-ra",
+   "nhom": "9016",
+   "nguon": "nhom:9016:ct:8",
+   "chuGiai": "(3) Cân đá quý, chia thành ca-ra."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9017:ct:15#khuôn trổ, những dụng cụ kẻ vẽ chuyên dụ",
+   "ten": "Khuôn trổ, những dụng cụ kẻ vẽ chuyên dụng rất dễ nhận biết",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:15",
+   "chuGiai": "(6) Khuôn trổ, những dụng cụ kẻ vẽ chuyên dụng rất dễ nhận biết. Những khuôn trổ không chuyên dụng khác được phân loại theo vật liệu cấu thành của chúng."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9017:ct:18#dụng cụ vạch đường song song (của thợ gi",
+   "ten": "Dụng cụ vạch đường song song (của thợ gia công kim loại, thợ mộc",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:18",
+   "chuGiai": "(1) Dụng cụ vạch đường song song (của thợ gia công kim loại, thợ mộc...) có chia độ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9017:ct:19#mũi nhọn để vạch đường và dùi để đánh dấ",
+   "ten": "Mũi nhọn để vạch đường và dùi để đánh dấu",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:19",
+   "chuGiai": "(2) Mũi nhọn để vạch đường và dùi để đánh dấu."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9017:ct:21#thước chữ v và chữ x để đỡ các chi tiết ",
+   "ten": "Thước chữ V và chữ X để đỡ các chi tiết hình ống",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:21",
+   "chuGiai": "(4) Thước chữ V và chữ X để đỡ các chi tiết hình ống."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9017:ct:31#com pa trượt (có vạch, mặt số hay com pa",
+   "ten": "Com pa trượt (có vạch, mặt số hay com pa điện tử), để đo đường kính, độ dày, chiều sâu v",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:31",
+   "chuGiai": "(2) Com pa trượt (có vạch, mặt số hay com pa điện tử), để đo đường kính, độ dày, chiều sâu v.v..."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9017:ct:32#dụng cụ đo, có cơ cấu điều chỉnh",
+   "ten": "Dụng cụ đo, có cơ cấu điều chỉnh",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:32",
+   "chuGiai": "(3) Dụng cụ đo, có cơ cấu điều chỉnh."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9017:ct:35#các thước thanh (có hay không chia độ, t",
+   "ten": "Các thước thanh (có hay không chia độ, thẳng hoặc gấp), và các thước dây (ví dụ",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:35",
+   "chuGiai": "(5) Các thước thanh (có hay không chia độ, thẳng hoặc gấp), và các thước dây (ví dụ: thước cuộn có lò xo, thước vải, thước cuộn tròn) gồm có thước chuẩn, thước thanh và những thước tương tự."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9017:ct:37#thước chia độ (thước trong học tập, v",
+   "ten": "Thước chia độ (thước trong học tập, v",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:37",
+   "chuGiai": "(6) Thước chia độ (thước trong học tập, v.v...) kể cả thước chữ V có chia độ để đo đường kính các vật cong và dụng cụ đo thẳng đứng với con trượt (crosshead) có thể di chuyển."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9017:ct:38#dụng cụ đo biểu đồ (thước đo đường cong)",
+   "ten": "Dụng cụ đo biểu đồ (thước đo đường cong)",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:38",
+   "chuGiai": "(7) Dụng cụ đo biểu đồ (thước đo đường cong); những dụng cụ nhỏ, có hay không có mặt số để đo khoảng cách trên bản đồ, sơ đồ, v.v..."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9017:ct:38#những dụng cụ nhỏ, có hay không có mặt s",
+   "ten": "những dụng cụ nhỏ, có hay không có mặt số để đo khoảng cách trên bản đồ, sơ đồ, v",
+   "nhom": "9017",
+   "nguon": "nhom:9017:ct:38",
+   "chuGiai": "(7) Dụng cụ đo biểu đồ (thước đo đường cong); những dụng cụ nhỏ, có hay không có mặt số để đo khoảng cách trên bản đồ, sơ đồ, v.v..."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9018:ct:100#dụng cụ và đồ dùng cho vú",
+   "ten": "Dụng cụ và đồ dùng cho vú",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:100",
+   "chuGiai": "(1) Dụng cụ và đồ dùng cho vú: dụng cụ mở núm vú và ống thông (để mở núm vú bò cho dễ vắt sữa); dụng cụ điều trị bệnh sốt sản (sốt khi đẻ) của bò."
+  }
+ ]
+}

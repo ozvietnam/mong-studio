@@ -1,0 +1,206 @@
+{
+ "goi": "g-036",
+ "thuVien": "thu-vien/28-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2826:ct:18#canxi hexaflorosilicat (canxi florosilic",
+   "ten": "Canxi hexaflorosilicat (canxi florosilicat) (CaSiF6)",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:18",
+   "chuGiai": "(3) Canxi hexaflorosilicat (canxi florosilicat) (CaSiF6). Bột kết tinh màu trắng; rất ít hòa tan trong nước; được sử dụng làm chất màu trắng trong gốm."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2826:ct:19#đồng hexaflorosilicat (đồng florosilicat",
+   "ten": "Đồng hexaflorosilicat (đồng florosilicat) (CuSiF6",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:19",
+   "chuGiai": "(4) Đồng hexaflorosilicat (đồng florosilicat) (CuSiF6.6H2O). Dạng bột kết tinh màu xanh, hòa tan trong nước và độc. Được sử dụng trong việc tạo hiệu ứng đốm hoặc thuốc diệt nấm."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2826:ct:20#kẽm hexaflorosilicat (kẽm florosilicat) ",
+   "ten": "Kẽm hexaflorosilicat (kẽm florosilicat) (ZnSiF6",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:20",
+   "chuGiai": "(5) Kẽm hexaflorosilicat (kẽm florosilicat) (ZnSiF6.6H2O). Là dạng bột kết tinh màu trắng, hòa tan trong nước; phản ứng với hợp chất canxi để tạo màng canxi florua. Được sử dụng cho bê tông cứng, làm bản cực kẽm, làm chất diệt côn trùng hoặc diệt nấm (nhiễm trùng gỗ)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2826:ct:21#bari hexaflorosilicat (bari florosilicat",
+   "ten": "Bari hexaflorosilicat (bari florosilicat) (BaSiF6)",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:21",
+   "chuGiai": "(6) Bari hexaflorosilicat (bari florosilicat) (BaSiF6). Dạng bột trắng được sử dụng chống lại bọ cánh cứng Colorado và các loại côn trùng khác, và cũng để diệt động vật có hại."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2826:ct:22#các loại florosilicat khác",
+   "ten": "Các loại florosilicat khác",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:22",
+   "chuGiai": "(7) Các loại florosilicat khác. Magie florosilicat và nhôm florosilicat; cũng giống như kẽm florosilicat, đây là những chất được sử dụng làm cứng bê tông. Crom florosilicat và sắt florosilicat được sử dụng trong công nghiệp thuốc nhuộm."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2826:ct:26#floroborat",
+   "ten": "Floroborat",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:26",
+   "chuGiai": "(2) Floroborat. Natri floroborat (chất khử trùng), kali floroborat (dùng trong men sứ), crom floroborat và niken floroborat (dùng trong mạ điện), v.v."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2826:ct:27#florosulphat",
+   "ten": "Florosulphat",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:27",
+   "chuGiai": "(3) Florosulphat. Đặc biệt là amoni antimon florosulphat ((NH4)2SO4SbF3 ) hoặc \"muối Haen\"; là dạng tinh thể dễ tan, ăn mòn thủy tinh và kim loại. Được sử dụng làm chất cẩn màu trong nhuộm."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2826:ct:28#florophosphat, ví dụ, được điều chế từ m",
+   "ten": "Florophosphat, ví dụ, được điều chế từ magie florophosphat tự nhiên (wagnerite) (nhóm 25",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:28",
+   "chuGiai": "(4) Florophosphat, ví dụ, được điều chế từ magie florophosphat tự nhiên (wagnerite) (nhóm 25.30) hoặc nhôm liti florophosphat (amblygonite) (nhóm 25.30)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2826:ct:29#florotantalate (thu được trong luyện tan",
+   "ten": "Florotantalate (thu được trong luyện tantan)",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:29",
+   "chuGiai": "(5) Florotantalate (thu được trong luyện tantan); florotitanate, florogermanate, floroniobat, florozirconat (thu được trong luyện zircon), florostannat, v.v."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2826:ct:4#amoni florua",
+   "ten": "Amoni florua",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:4",
+   "chuGiai": "(1) Amoni florua: florua trung tính (NH4F) và florua axit (NH4F.HF). Các muối này tồn tại ở dạng tinh thể chảy nước, không màu, độc, hòa tan trong nước. Cách sử dụng bao gồm cả: làm chất sát khuẩn (để bảo quản da sống hoặc bảo quản gỗ); điều khiển quá trình lên men (thay cho axit flohydric (HF)); trong nhuộm (thuốc cẩn màu); cho khắc thủy tinh (chủ yếu axit flohydric (HF)); cho tẩy sạch đồng; trong luyện kim (phân tách quặng, điều chế Platin), ...."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2826:ct:5#natri florua",
+   "ten": "Natri florua",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:5",
+   "chuGiai": "(2) Natri florua: Dạng florua trung tính (NaF) và florua axit (NaF.HF). Thu được bằng cách nung canxi florua tự nhiên thuộc nhóm 25.29 (fluorspar hoặc florit) với một muối natri. Đó là dạng tinh thể không màu, không dễ hòa tan trong nước, độc. Giống như dạng muối amoni florua, chúng được sử dụng làm chất sát khuẩn (để bảo quản da sống, gỗ, trứng), cho việc điều khiển quá trình lên men và cho khắc hoặc làm bóng thủy tinh. Chúng cũng được sử dụng trong sản xuất men sứ trong suốt hoặc diệt ký sinh trùng."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2826:ct:6#nhôm florua (alf3)",
+   "ten": "Nhôm florua (AlF3)",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:6",
+   "chuGiai": "(3) Nhôm florua (AlF3). Được điều chế từ quặng boxit và axit flohydric. Là dạng tinh thể không màu, không hòa tan trong nước. Nó được sử dụng như chất làm chảy trong công nghiệp men sứ hoặc gốm sứ và tinh chế hydroperoxit."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2826:ct:7#kali florua",
+   "ten": "Kali florua",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:7",
+   "chuGiai": "(4) Kali florua. Dạng muối kali florua trung tính (KF.2H2O) thực tế là dạng tinh thể không màu, dễ chảy rữa, độc, rất dễ hòa tan trong nước. Cũng tồn tại dạng florua axit (KF.HF). Được ứng dụng như Natri florua. Ngoài ra, HF được sử dụng trong luyện zircon hoặc tantan."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2826:ct:8#canxi florua (caf2)",
+   "ten": "Canxi florua (CaF2)",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:8",
+   "chuGiai": "(5) Canxi florua (CaF2). Được điều chế từ canxi florua tự nhiên (florit, fluospar) của nhóm 25.29. Là dạng tinh thể không màu, không hòa tan trong nước; hoặc có thể tồn tại ở trạng thái keo gelatin. Được sử dụng như chất làm chảy trong luyện kim (đặc biệt trong điện phân magiê từ cacnalit), và trong sản xuất thủy tinh hoặc gốm."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2826:ct:9#crom triflorua (crf3",
+   "ten": "Crom triflorua (CrF3",
+   "nhom": "2826",
+   "nguon": "nhom:2826:ct:9",
+   "chuGiai": "(6) Crom triflorua (CrF3.4H2O). Là dạng bột màu xanh thẫm, hòa tan trong nước. Trong dung dịch nước nó ăn mòn thủy tinh. Được sử dụng làm chất cẩn màu trong thuốc nhuộm."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2827:ct:10#nhôm clorua (alumi clorua) (alcl3)",
+   "ten": "Nhôm clorua (alumi clorua) (AlCl3)",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:10",
+   "chuGiai": "(4) Nhôm clorua (alumi clorua) (AlCl3). Được điều chế bằng cách cho clo tác dụng với nhôm hoặc hydro clorua (HCl) tác dụng với oxit nhôm (Al2O3) là dạng khan hoặc tinh thể; hoặc dạng dung dịch nước đặc như Xiro. Dạng muối khan bốc khói ngoài không khí. Dạng muối clo rắn được sử dụng trong tổng hợp hữu cơ, cũng như làm chất cẩn màu trong nhuộm,.... Dạng dung dịch nước được sử dụng để bảo quản gỗ, làm bóng len, như một chất khử trùng, v.v."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2827:ct:11#sắt clorua",
+   "ten": "Sắt Clorua",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:11",
+   "chuGiai": "(5) Sắt Clorua."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2827:ct:14#coban diclorua (coban ii clorua) (cocl2",
+   "ten": "Coban diclorua (coban II clorua) (CoCl2",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:14",
+   "chuGiai": "(6) Coban diclorua (coban II clorua) (CoCl2.6H2O). Tinh thể tím, đỏ hoặc hồng chuyển sang màu xanh khi bị đun nóng; hòa tan trong nước. Được sử dụng trong sản xuất máy đo độ ẩm, như mực đổi màu hoặc làm chất hấp phụ trong mặt nạ khí."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2827:ct:15#niken diclorua (nicl2)",
+   "ten": "Niken diclorua (NiCl2)",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:15",
+   "chuGiai": "(7) Niken diclorua (NiCl2). Dạng khan, vảy hoặc mảnh màu vàng, hoặc ngậm nước (với 6 H2O) ở dạng tinh thể màu xanh chảy nước, rất dễ hòa tan trong nước. Được sử dụng làm chất cẩn màu trong nhuộm, trong điện phân (bể mạ niken) cũng như làm chất hấp phụ trong mặt nạ khí."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2827:ct:16#kẽm clorua (zncl2)",
+   "ten": "Kẽm clorua (ZnCl2)",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:16",
+   "chuGiai": "(8) Kẽm clorua (ZnCl2). Kẽm clorua thu được khi thổi khí HCl lên quặng kẽm nung (blende hoặc calamine) (nhóm 26.08); hoặc nó có thể được chiết từ tro và cặn thuộc nhóm 26.20. Dạng khối kết tinh (bơ kẽm), được nung chảy hay được kết dạng hạt. Nó chảy rữa rất mạnh, hòa tan trong nước, ăn da và rất độc. Được sử dụng làm chất sát trùng, diệt nấm, tác nhân khử nước, làm gỗ chống cháy, bảo quản da, làm cứng xelluloza (chế phẩm sợi lưu hóa), và trong tổng hợp hữu cơ. Nó cũng được sử dụng như chất làm chảy trong hàn, làm chất cẩn màu trong nhuộm hoặc in, cho tinh chế dầu và cho sản xuất xi măng hàn răng hoặc trong y học (đốt khử trùng)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2827:ct:17#thiếc clorua",
+   "ten": "Thiếc clorua",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:17",
+   "chuGiai": "(9) Thiếc clorua."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2827:ct:20#bari clorua (bacl2)",
+   "ten": "Bari clorua (BaCl2)",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:20",
+   "chuGiai": "(10) Bari clorua (BaCl2). Được điều chế từ bari carbonat tự nhiên (witherite) hoặc muối sulphat (barytes). Hòa tan trong nước; có thể ở dạng khan hoặc nung chảy (bột màu vàng) hoặc dạng ngậm 2H2O (dạng tinh thể lá mỏng hoặc viên). Được sử dụng trong nhuộm, trong gốm, như một chất diệt ký sinh trùng hoặc làm thuốc diệt chuột, cho tinh chế nước công nghiệp,...."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2827:ct:21#titan clorua",
+   "ten": "Titan clorua",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:21",
+   "chuGiai": "(11) Titan clorua. Quan trọng nhất là titan tetra clorua (TiCl4) thu được trong luyện titan bởi phản ứng của clo với hỗn hợp cacbon và titan dioxit tự nhiên (rutite, brookite, anatase). Dạng lỏng màu hơi vàng hoặc không màu với mùi cay; bốc hơi ở không khí ẩm; hấp thu và bị thủy phân bởi nước. Được sử dụng trong sản xuất chất cẩn màu cho nhuộm (cẩn màu titan), cho gốm sứ hiện ra màu óng ánh, tạo màn khói hoặc trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2827:ct:22#crom clorua",
+   "ten": "Crom clorua",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:22",
+   "chuGiai": "(12) Crom clorua."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2827:ct:25#mangan diclorua (mncl2)",
+   "ten": "Mangan diclorua (MnCl2)",
+   "nhom": "2827",
+   "nguon": "nhom:2827:ct:25",
+   "chuGiai": "(13) Mangan diclorua (MnCl2). Thu được bằng cách xử lý muối carbonat, rhodocrosite hoặc dialogite tự nhiên (nhóm 26.02) với HCl. Là dạng màu hồng đỏ, khối kết tinh khi khan; hoặc ngậm nước (ví dụ ngậm 4H2O) ở dạng tinh thể màu hồng đỏ, dễ chảy rữa và hòa tan trong nước. Được sử dụng trong sản xuất chất màu nâu hoặc trong một số loại dược phẩm, như một chất xúc tác và trong in vải dệt."
+  }
+ ]
+}

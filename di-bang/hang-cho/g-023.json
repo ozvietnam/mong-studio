@@ -1,0 +1,206 @@
+{
+ "goi": "g-023",
+ "thuVien": "thu-vien/22-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2201:ct:10#các loại nước có lưu huỳnh",
+   "ten": "Các loại nước có lưu huỳnh",
+   "nhom": "2201",
+   "nguon": "nhom:2201:ct:10",
+   "chuGiai": "(4) Các loại nước có lưu huỳnh."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2201:ct:11#các loại nước có arsen",
+   "ten": "Các loại nước có arsen",
+   "nhom": "2201",
+   "nguon": "nhom:2201:ct:11",
+   "chuGiai": "(5) Các loại nước có arsen."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2201:ct:12#các loại nước có sắt",
+   "ten": "Các loại nước có sắt",
+   "nhom": "2201",
+   "nguon": "nhom:2201:ct:12",
+   "chuGiai": "(6) Các loại nước có sắt."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2201:ct:7#các loại nước có kiềm",
+   "ten": "Các loại nước có kiềm",
+   "nhom": "2201",
+   "nguon": "nhom:2201:ct:7",
+   "chuGiai": "(1) Các loại nước có kiềm."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2201:ct:8#các loại nước có sunfat",
+   "ten": "Các loại nước có sunfat",
+   "nhom": "2201",
+   "nguon": "nhom:2201:ct:8",
+   "chuGiai": "(2) Các loại nước có sunfat."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2201:ct:9#các loại nước có hợp chất halogen và một",
+   "ten": "Các loại nước có hợp chất halogen và một nguyên tố hoặc gốc khác (halide water)",
+   "nhom": "2201",
+   "nguon": "nhom:2201:ct:9",
+   "chuGiai": "(3) Các loại nước có hợp chất halogen và một nguyên tố hoặc gốc khác (halide water)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2202:ct:4#các loại nước khoáng (tự nhiên hoặc nhân",
+   "ten": "Các loại nước khoáng (tự nhiên hoặc nhân tạo) đã được làm ngọt hoặc pha hương liệu",
+   "nhom": "2202",
+   "nguon": "nhom:2202:ct:4",
+   "chuGiai": "(1) Các loại nước khoáng (tự nhiên hoặc nhân tạo) đã được làm ngọt hoặc pha hương liệu."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2202:ct:7#bia làm từ mạch nha, nồng độ cồn tính th",
+   "ten": "Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn",
+   "nhom": "2202",
+   "nguon": "nhom:2202:ct:7",
+   "chuGiai": "(1) Bia làm từ mạch nha, nồng độ cồn tính theo thể tích giảm xuống còn 0,5% hoặc ít hơn."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2202:ct:8#bia gừng và bia thảo mộc, có nồng độ cồn",
+   "ten": "Bia gừng và bia thảo mộc, có nồng độ cồn không quá 0,5% tính theo thể tích",
+   "nhom": "2202",
+   "nguon": "nhom:2202:ct:8",
+   "chuGiai": "(2) Bia gừng và bia thảo mộc, có nồng độ cồn không quá 0,5% tính theo thể tích."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2204:ct:16#bằng sử dụng tác động của axit salicylic",
+   "ten": "Bằng sử dụng tác động của axit salicylic hoặc của một số chất diệt khuẩn khác",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:16",
+   "chuGiai": "(1) Bằng sử dụng tác động của axit salicylic hoặc của một số chất diệt khuẩn khác."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2204:ct:17#bằng cách cho vào hèm nho dioxide lưu hu",
+   "ten": "Bằng cách cho vào hèm nho dioxide lưu huỳnh",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:17",
+   "chuGiai": "(2) Bằng cách cho vào hèm nho dioxide lưu huỳnh."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2204:ct:18#bằng cách pha thêm cồn",
+   "ten": "Bằng cách pha thêm cồn",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:18",
+   "chuGiai": "(3) Bằng cách pha thêm cồn. Dòng sản phẩm này thường được uống ngay như rượu vang mà không cần qua công đoạn xử lý nào khác nữa. Một số khác, được gọi là hèm nho đã ngưng lên men, được sử dụng để sản xuất rượu vang mùi và rượu khai vị..."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2204:ct:19#bằng cách làm lạnh",
+   "ten": "Bằng cách làm lạnh",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:19",
+   "chuGiai": "(4) Bằng cách làm lạnh."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2204:ct:4#rượu vang thông thường (vang đỏ, hồng ho",
+   "ten": "Rượu vang thông thường (vang đỏ, hồng hoặc trắng)",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:4",
+   "chuGiai": "(1) Rượu vang thông thường (vang đỏ, hồng hoặc trắng)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2204:ct:5#rượu vang được làm cao độ với cồn",
+   "ten": "Rượu vang được làm cao độ với cồn",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:5",
+   "chuGiai": "(2) Rượu vang được làm cao độ với cồn."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2204:ct:6#rượu vang nổ",
+   "ten": "Rượu vang nổ",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:6",
+   "chuGiai": "(3) Rượu vang nổ. Các loại rượu vang này được nạp thêm khí carbon dioxide, hoặc từ quá trình lên men cuối cùng trong bình kín (các loại rượu vang nổ chính hiệu), hoặc bằng cách nạp thêm khí nhân tạo sau khi đóng chai (các loại vang có ga)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2204:ct:7#các loại rượu vang ngọt tráng miệng (đôi",
+   "ten": "Các loại rượu vang ngọt tráng miệng (đôi khi được gọi là rượu vang mùi)",
+   "nhom": "2204",
+   "nguon": "nhom:2204:ct:7",
+   "chuGiai": "(4) Các loại rượu vang ngọt tráng miệng (đôi khi được gọi là rượu vang mùi). Các loại này có nồng độ cồn cao và thường thu được từ hèm có lượng đường cao, chỉ một phần của lượng đường này được chuyển hoá thành cồn trong khi lên men. Trong một số trường hợp các loại này được làm cao độ bằng cách cho thêm cồn, hoặc thêm hèm cô đặc pha thêm cồn. Các loại rượu vang ngọt tráng miệng (hoặc rượu mùi) này có thể kể đến canary, cyprus, lacryma christi, madeira, malaga, malmsey, marsala, port, samos và sherry."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2206:ct:10#rượu sa kê hoặc rượu vang làm từ gạo",
+   "ten": "Rượu sa kê hoặc rượu vang làm từ gạo",
+   "nhom": "2206",
+   "nguon": "nhom:2206:ct:10",
+   "chuGiai": "(8) Rượu sa kê hoặc rượu vang làm từ gạo."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2206:ct:11#vang cọ, được chế từ nhựa của một số cây",
+   "ten": "Vang cọ, được chế từ nhựa của một số cây cọ",
+   "nhom": "2206",
+   "nguon": "nhom:2206:ct:11",
+   "chuGiai": "(9) Vang cọ, được chế từ nhựa của một số cây cọ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2206:ct:3#vang táo, là loại đồ uống có cồn thu đượ",
+   "ten": "Vang táo, là loại đồ uống có cồn thu được từ quá trình lên men của nước ép táo",
+   "nhom": "2206",
+   "nguon": "nhom:2206:ct:3",
+   "chuGiai": "(1) Vang táo, là loại đồ uống có cồn thu được từ quá trình lên men của nước ép táo."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2206:ct:4#vang lê, là loại đồ uống được lên men tư",
+   "ten": "Vang lê, là loại đồ uống được lên men tương tự như vang táo thu được từ nước ép lê",
+   "nhom": "2206",
+   "nguon": "nhom:2206:ct:4",
+   "chuGiai": "(2) Vang lê, là loại đồ uống được lên men tương tự như vang táo thu được từ nước ép lê."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2206:ct:6#vang nho khô",
+   "ten": "Vang nho khô",
+   "nhom": "2206",
+   "nguon": "nhom:2206:ct:6",
+   "chuGiai": "(4) Vang nho khô."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2207:ct:3#cồn ê-ti-lích chưa biến tính có nồng độ ",
+   "ten": "Cồn ê-ti-lích chưa biến tính có nồng độ cồn tính theo thể tích từ 80% trở lên",
+   "nhom": "2207",
+   "nguon": "nhom:2207:ct:3",
+   "chuGiai": "(1) Cồn ê-ti-lích chưa biến tính có nồng độ cồn tính theo thể tích từ 80% trở lên."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2207:ct:4#cồn ê-ti-lích và rượu mạnh khác, đã biến",
+   "ten": "Cồn ê-ti-lích và rượu mạnh khác, đã biến tính, ở mọi nồng độ",
+   "nhom": "2207",
+   "nguon": "nhom:2207:ct:4",
+   "chuGiai": "(2) Cồn ê-ti-lích và rượu mạnh khác, đã biến tính, ở mọi nồng độ."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2208:ct:13#các loại rượu mùi được gọi cremes",
+   "ten": "Các loại rượu mùi được gọi cremes",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:13",
+   "chuGiai": "(7) Các loại rượu mùi được gọi cremes. Sở dĩ được gọi như vậy vì độ đặc hoặc màu của rượu, các loại rượu này thường có nồng độ cồn thấp và rất ngọt (ví dụ, rượu kem cacao, chuối, vani, cà phê). Nhóm này cũng bao gồm cả rượu mạnh gồm thể nhũ tương của rượu mạnh với các sản phẩm như lòng đỏ trứng hoặc với kem."
+  }
+ ]
+}

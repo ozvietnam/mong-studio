@@ -1,0 +1,46 @@
+{
+ "goi": "g-106",
+ "thuVien": "thu-vien/45-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4501:ct:2#lie tự nhiên, thô hoặc đã sơ chế",
+   "ten": "Lie tự nhiên, thô hoặc đã sơ chế",
+   "nhom": "4501",
+   "nguon": "nhom:4501:ct:2",
+   "chuGiai": "(1) Lie tự nhiên, thô hoặc đã sơ chế. Lie thô có trong vỏ bóc hình vòng cung khi được bóc từ cây lie. Lie tự nhiên, sơ chế, gồm lie được bỏ bề mặt hoặc làm sạch cách khác (ví dụ, bằng việc đốt bề mặt ngoài), lớp ngoài bị gẫy nứt vẫn còn lại, hoặc các bờ rìa được làm sạch để loại bỏ những phần không thích hợp sử dụng (lie đã tỉa). Lie đã được xử lý bằng thuốc diệt nấm hoặc được làm phẳng bằng cách ép sau khi xử lý trong nước sôi hoặc hơi nước nóng cũng vẫn ở nhóm này; tuy nhiên, lie được bóc vỏ (lấy đi lớp vỏ ngoài cùng), hoặc đẽo thô thành hình vuông bị loại trừ (nhóm 45.02)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4502:ct:2#hoặc",
+   "ten": "hoặc",
+   "nhom": "4502",
+   "nguon": "nhom:4502:ct:2",
+   "chuGiai": "(1) Với toàn bộ vỏ ngoài được cưa hoặc được lấy ra theo cách khác từ bề mặt bên ngoài (lie bị bóc vỏ); hoặc"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4503:ct:2#nút và nắp đậy các loại, bằng lie tự nhi",
+   "ten": "Nút và nắp đậy các loại, bằng lie tự nhiên, kể cả phôi có các cạnh đã cắt gọt tròn",
+   "nhom": "4503",
+   "nguon": "nhom:4503:ct:2",
+   "chuGiai": "(1) Nút và nắp đậy các loại, bằng lie tự nhiên, kể cả phôi có các cạnh đã cắt gọt tròn. Các nút đậy bằng lie đôi khi có thể được lắp với nắp mũ bằng kim loại, bằng plastic,... Tuy nhiên, các nút kiêm chức năng rót, nút kiêm chức năng đo liều lượng và các sản phẩm khác trong đó nút chai lie chỉ là một thành phần thứ yếu thì được phân loại ở nơi khác tùy theo loại mặt hàng hoặc vật liệu cho nó đặc trưng cơ bản."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4503:ct:5#cán cầm tay các loại (chuôi dao",
+   "ten": "Cán cầm tay các loại (chuôi dao",
+   "nhom": "4503",
+   "nguon": "nhom:4503:ct:5",
+   "chuGiai": "(4) Cán cầm tay các loại (chuôi dao,...), vòng đệm và miếng đệm (trừ các sản phẩm nằm trong một bộ hỗn hợp thuộc nhóm 84.84)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4504:ct:3#không có chất dính được thêm vào ở nhiệt",
+   "ten": "Không có chất dính được thêm vào ở nhiệt độ khoảng 300°C",
+   "nhom": "4504",
+   "nguon": "nhom:4504:ct:3",
+   "chuGiai": "(2) Không có chất dính được thêm vào ở nhiệt độ khoảng 300°C. Trong trường hợp này, chất gôm tự nhiên chứa trong lie đóng vai trò như chất dính."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-196",
+ "thuVien": "thu-vien/87-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8714:ct:20#tấm phản quang (có khung)",
+   "ten": "Tấm phản quang (có khung)",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:20",
+   "chuGiai": "(16) Tấm phản quang (có khung)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8714:ct:21#các bộ phận bảo vệ quần áo, (trừ các lướ",
+   "ten": "Các bộ phận bảo vệ quần áo, (trừ các lưới thuộc nhóm 56",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:21",
+   "chuGiai": "(17) Các bộ phận bảo vệ quần áo, (trừ các lưới thuộc nhóm 56.08), chắn xích; bàn để chân và bộ phận bảo vệ cẳng chân."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8714:ct:22#các chân chống xe môtô",
+   "ten": "Các chân chống xe môtô",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:22",
+   "chuGiai": "(18) Các chân chống xe môtô."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8714:ct:23#các mui che cho xe scooter, các nắp che ",
+   "ten": "Các mui che cho xe scooter, các nắp che bánh xe dự phòng của xe scooter",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:23",
+   "chuGiai": "(19) Các mui che cho xe scooter, các nắp che bánh xe dự phòng của xe scooter."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8714:ct:24#các ống giảm âm(tiêu âm) và các bộ phận",
+   "ten": "Các ống giảm âm(tiêu âm) và các bộ phận",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:24",
+   "chuGiai": "(20) Các ống giảm âm(tiêu âm) và các bộ phận."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8714:ct:25#các bình chứa nhiên liệu",
+   "ten": "Các bình chứa nhiên liệu",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:25",
+   "chuGiai": "(21) Các bình chứa nhiên liệu."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8714:ct:26#các kính chắn gió",
+   "ten": "Các kính chắn gió",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:26",
+   "chuGiai": "(22) Các kính chắn gió."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8714:ct:27#các giá đỡ hàng, giá lắp đèn, và giá tre",
+   "ten": "Các giá đỡ hàng, giá lắp đèn, và giá treo bi đông nước",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:27",
+   "chuGiai": "(23) Các giá đỡ hàng, giá lắp đèn, và giá treo bi đông nước."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8714:ct:6#khung gầm và khung xe, và các bộ phận củ",
+   "ten": "Khung gầm và khung xe, và các bộ phận của chúng",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:6",
+   "chuGiai": "(2) Khung gầm và khung xe, và các bộ phận của chúng."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8714:ct:8#bánh xe và bộ phận của chúng (moay-ơ (đù",
+   "ten": "Bánh xe và bộ phận của chúng (moay-ơ (đùm bạc đạn), vành, nan hoa, v",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:8",
+   "chuGiai": "(4) Bánh xe và bộ phận của chúng (moay-ơ (đùm bạc đạn), vành, nan hoa, v.v...)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8714:ct:9#líp đĩa xích xe (free-wheel sprocket-whe",
+   "ten": "Líp đĩa xích xe (Free-wheel sprocket-wheels)",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:9",
+   "chuGiai": "(5) Líp đĩa xích xe (Free-wheel sprocket-wheels)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8715:ct:8#khung gầm và bộ phận của nó",
+   "ten": "Khung gầm và bộ phận của nó",
+   "nhom": "8715",
+   "nguon": "nhom:8715:ct:8",
+   "chuGiai": "(2) Khung gầm và bộ phận của nó."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8715:ct:9#bánh xe (đã hoặc chưa lắp lốp), và bộ ph",
+   "ten": "Bánh xe (đã hoặc chưa lắp lốp), và bộ phận của nó",
+   "nhom": "8715",
+   "nguon": "nhom:8715:ct:9",
+   "chuGiai": "(3) Bánh xe (đã hoặc chưa lắp lốp), và bộ phận của nó."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8716:ct:12#rơmoóc tự dỡ hàng để chở các hàng hóa kh",
+   "ten": "Rơmoóc tự dỡ hàng để chở các hàng hóa khác nhau (rơm cỏ, phân tro, v",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:12",
+   "chuGiai": "(3) Rơmoóc tự dỡ hàng để chở các hàng hóa khác nhau (rơm cỏ, phân tro, v.v...), với một sàn di động cho mục đích dỡ hàng; các phương tiện này có thể gắn các thiết bị khác nhau (thiết bị nghiền phân bón, thiết bị cắt vụn rơm cỏ, v.v...) để làm cho chúng phù hợp dùng để rải phân, phân phối rơm cỏ hoặc rễ rơm cỏ."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8716:ct:13#các xe rơmoóc khác dùng để chở hàng như",
+   "ten": "Các xe rơmoóc khác dùng để chở hàng như",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:13",
+   "chuGiai": "(4) Các xe rơmoóc khác dùng để chở hàng như:"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8716:ct:26#các rơmoóc khác như",
+   "ten": "Các Rơmoóc khác như",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:26",
+   "chuGiai": "(5) Các Rơmoóc khác như:"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8716:ct:34#xe cút kít, xe chở hành lý, xe có thùng ",
+   "ten": "Xe cút kít, xe chở hành lý, xe có thùng hình phễu và xe có thùng lật",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:34",
+   "chuGiai": "(2) Xe cút kít, xe chở hành lý, xe có thùng hình phễu và xe có thùng lật"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8716:ct:35#xe thực phẩm, xe đẩy đồ ăn tự chọn (trừ ",
+   "ten": "Xe thực phẩm, xe đẩy đồ ăn tự chọn (trừ loại thuộc nhóm 94",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:35",
+   "chuGiai": "(3) Xe thực phẩm, xe đẩy đồ ăn tự chọn (trừ loại thuộc nhóm 94.03), kiểu dùng trong nhà ga xe lửa."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8716:ct:36#các xe đẩy tay ví dụ xe đổ rác",
+   "ten": "Các xe đẩy tay ví dụ xe đổ rác",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:36",
+   "chuGiai": "(4) Các xe đẩy tay ví dụ xe đổ rác."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8716:ct:37#xe kéo tay chở người (rickshaw)",
+   "ten": "Xe kéo tay chở người (Rickshaw)",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:37",
+   "chuGiai": "(5) Xe kéo tay chở người (Rickshaw)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8716:ct:38#xe ba gác nhỏ có vách cách nhiệt dùng để",
+   "ten": "Xe ba gác nhỏ có vách cách nhiệt dùng để bán kem",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:38",
+   "chuGiai": "(6) Xe ba gác nhỏ có vách cách nhiệt dùng để bán kem."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8716:ct:39#xe đẩy các kiểu để chở hàng",
+   "ten": "Xe đẩy các kiểu để chở hàng",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:39",
+   "chuGiai": "(7) Xe đẩy các kiểu để chở hàng. Các loại xe kết cấu nhỏ nhẹ này đôi khi được lắp thêm bánh hơi."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8716:ct:40#xe trượt (kéo tay) dùng để chở gỗ ở vùng",
+   "ten": "Xe trượt (kéo tay) dùng để chở gỗ ở vùng núi",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:40",
+   "chuGiai": "(8) Xe trượt (kéo tay) dùng để chở gỗ ở vùng núi."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8716:ct:49#xe tang",
+   "ten": "Xe tang",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:49",
+   "chuGiai": "(2) Xe tang."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8716:ct:50#xe đua ngựa (sulkys)",
+   "ten": "Xe đua ngựa (sulkys)",
+   "nhom": "8716",
+   "nguon": "nhom:8716:ct:50",
+   "chuGiai": "(3) Xe đua ngựa (sulkys)"
+  }
+ ]
+}

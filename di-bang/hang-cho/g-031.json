@@ -1,0 +1,206 @@
+{
+ "goi": "g-031",
+ "thuVien": "thu-vien/28-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2803:ct:5#naphthalen, các dạng nhựa, dầu (muội đèn",
+   "ten": "Naphthalen, các dạng nhựa, dầu (muội đèn)",
+   "nhom": "2803",
+   "nguon": "nhom:2803:ct:5",
+   "chuGiai": "(2) Naphthalen, các dạng nhựa, dầu (muội đèn)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2804:ct:10#argon (dạng khí không màu và không mùi đ",
+   "ten": "Argon (dạng khí không màu và không mùi được sử dụng tạo khí trơ trong bóng đèn điện tử)",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:10",
+   "chuGiai": "(3) Argon (dạng khí không màu và không mùi được sử dụng tạo khí trơ trong bóng đèn điện tử)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2804:ct:11#krypton (sử dụng tương tự như argon, hoặ",
+   "ten": "Krypton (sử dụng tương tự như argon, hoặc cho ánh sáng màu tím nhạt)",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:11",
+   "chuGiai": "(4) Krypton (sử dụng tương tự như argon, hoặc cho ánh sáng màu tím nhạt)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2804:ct:12#xenon (cho ánh sáng màu xanh)",
+   "ten": "Xenon (cho ánh sáng màu xanh)",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:12",
+   "chuGiai": "(5) Xenon (cho ánh sáng màu xanh)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2804:ct:17#nitơ",
+   "ten": "Nitơ",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:17",
+   "chuGiai": "(1) Nitơ."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2804:ct:20#ôxy",
+   "ten": "Ôxy",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:20",
+   "chuGiai": "(2) Ôxy."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2804:ct:28#telu",
+   "ten": "Telu",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:28",
+   "chuGiai": "(4) Telu."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2804:ct:30#silic",
+   "ten": "Silic",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:30",
+   "chuGiai": "(5) Silic."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2804:ct:34#photpho",
+   "ten": "Photpho",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:34",
+   "chuGiai": "(6) Photpho."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2804:ct:40#asen",
+   "ten": "Asen",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:40",
+   "chuGiai": "(7) Asen."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2804:ct:46#selen",
+   "ten": "Selen",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:46",
+   "chuGiai": "(8) Selen."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2804:ct:8#heli (không có khả năng cháy, ví dụ, đượ",
+   "ten": "Heli (không có khả năng cháy, ví dụ, được sử dụng cho bơm khinh khí cầu)",
+   "nhom": "2804",
+   "nguon": "nhom:2804:ct:8",
+   "chuGiai": "(1) Heli (không có khả năng cháy, ví dụ, được sử dụng cho bơm khinh khí cầu)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2805:ct:11#kali",
+   "ten": "Kali",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:11",
+   "chuGiai": "(3) Kali."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2805:ct:14#rubidi",
+   "ten": "Rubidi",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:14",
+   "chuGiai": "(4) Rubidi."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2805:ct:17#xezi",
+   "ten": "Xezi",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:17",
+   "chuGiai": "(5) Xezi."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2805:ct:22#canxi",
+   "ten": "Canxi",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:22",
+   "chuGiai": "(1) Canxi."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2805:ct:24#stronti",
+   "ten": "Stronti",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:24",
+   "chuGiai": "(2) Stronti."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2805:ct:26#bari",
+   "ten": "Bari",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:26",
+   "chuGiai": "(3) Bari."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2805:ct:3#liti",
+   "ten": "Liti",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:3",
+   "chuGiai": "(1) Liti."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2805:ct:6#natri",
+   "ten": "Natri",
+   "nhom": "2805",
+   "nguon": "nhom:2805:ct:6",
+   "chuGiai": "(2) Natri."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2809:ct:14#axit metaphotphoric",
+   "ten": "Axit metaphotphoric",
+   "nhom": "2809",
+   "nguon": "nhom:2809:ct:14",
+   "chuGiai": "(2) Axit metaphotphoric. Đây là những axit mạch vòng minh họa bằng axit cyclo-triphosphoric (HPO3)3 và axit cyclo-tetraphosphoric (HPO3)4, nó tồn tại như thành phần thứ yếu của hỗn hợp axit pholyphosphoric có nồng độ lớn hơn 86% P2O5. Axit polyphosphoric băng (axit metaphosphoric thương phẩm) là hỗn hợp không xác định về mặt hóa học của axit pholyphosphoric (chủ yếu mạch thẳng), trong đó cũng có thể chứa muối natri của chúng. Những hỗn hợp như vậy, cũng được phân loại ở đây, tồn tại dạng khối trong suốt, bay hơi khi nung đỏ và là dạng không kết tinh."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2809:ct:16#các axit polyphosphoric theo kiểu liên k",
+   "ten": "Các axit polyphosphoric theo kiểu liên kết P – O – P khác",
+   "nhom": "2809",
+   "nguon": "nhom:2809:ct:16",
+   "chuGiai": "(3) Các axit polyphosphoric theo kiểu liên kết P – O – P khác. Đây là dạng hỗn hợp thông thường, được biết với tên gọi là axit “polyphosphoric” hoặc axit “superphosphoric”, nó có chứa những loại cao hơn trong dãy như là loại axit triphosphoric (H5P3O10) và axit tetraphosphoric (H6P4O13). Những hỗn hợp này cũng được phân loại ở đây."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2811:ct:13#axit hypocloric (hclo)",
+   "ten": "Axit Hypocloric (HClO)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:13",
+   "chuGiai": "(1) Axit Hypocloric (HClO). Đây là sản phẩm nguy hiểm khi hít phải, nổ tung khi tiếp xúc với các chất hữu cơ. Dạng khí được hòa trong dung dịch nước, có màu vàng hoặc thỉnh thoảng hơi đỏ."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2811:ct:14#axit cloric (hclo3)",
+   "ten": "Axit cloric (HClO3)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:14",
+   "chuGiai": "(2) Axit cloric (HClO3). Axit này chỉ tồn tại ở dạng dung dịch nước không màu hoặc hơi vàng."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2811:ct:15#axit percloric (hclo4)",
+   "ten": "Axit percloric (HClO4)",
+   "nhom": "2811",
+   "nguon": "nhom:2811:ct:15",
+   "chuGiai": "(3) Axit percloric (HClO4). Sản phẩm này, ít hay nhiều có nồng độ đậm đặc cao, tạo ra vô số hydrat khác nhau. Nó gây tổn thương da. Được sử dụng trong phân tích."
+  }
+ ]
+}

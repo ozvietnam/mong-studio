@@ -1,0 +1,94 @@
+{
+ "goi": "g-187",
+ "thuVien": "thu-vien/85-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8531:ct:15#các chỉ báo dùng trên trường đua ngựa, s",
+   "ten": "Các chỉ báo dùng trên trường đua ngựa, sàn chơi bowling và sân bóng đá…",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:15",
+   "chuGiai": "(7) Các chỉ báo dùng trên trường đua ngựa, sàn chơi bowling và sân bóng đá…"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8531:ct:20#bằng hiệu ứng điện dung",
+   "ten": "Bằng hiệu ứng điện dung",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:20",
+   "chuGiai": "(2) Bằng hiệu ứng điện dung. Chúng thường được nối với két bạc; lúc này két bạc đóng vai trò như một bản cực của tụ điện, dung kháng của nó sẽ thay đổi khi tiếp xúc với cơ thể người, do đó nó sẽ tác động lên một mạch điện và bật bộ báo động."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8531:ct:21#các thiết bị quang điện",
+   "ten": "Các thiết bị quang điện",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:21",
+   "chuGiai": "(3) Các thiết bị quang điện. Một tia (thường là ánh sáng hồng ngoại) được tập trung vào một tế bào quang điện; khi tia này bị gián đoạn, nó sẽ làm dòng điện trong mạch quang điện thay đổi dẫn đến bật bộ báo động."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8531:ct:23#các thiết bị hoạt động nhờ các vật liệu ",
+   "ten": "Các thiết bị hoạt động nhờ các vật liệu dễ nóng, chảy (sáp hoặc hợp kim đặc biệt)",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:23",
+   "chuGiai": "(1) Các thiết bị hoạt động nhờ các vật liệu dễ nóng, chảy (sáp hoặc hợp kim đặc biệt). Các vật liệu này sẽ tan chảy khi nhiệt độ vượt quá một ngưỡng nào đó, do đó các tiếp điểm điện sẽ đóng và kích hoạt báo động."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8531:ct:24#các thiết bị hoạt động dựa trên sự giãn ",
+   "ten": "Các thiết bị hoạt động dựa trên sự giãn nở của miếng lưỡng kim, chất lỏng hoặc chất khí",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:24",
+   "chuGiai": "(2) Các thiết bị hoạt động dựa trên sự giãn nở của miếng lưỡng kim, chất lỏng hoặc chất khí. Khi chúng giãn nở vượt quá một ngưỡng nhất định sẽ kích hoạt báo động. Đối với một kiểu thiết bị, sự giãn nở của chất khí sẽ ép cho piston chuyển động trong xi lanh; một van được gắn vào để việc giãn nở chậm sẽ không kích hoạt báo động, nhưng khi nhiệt độ tăng bất thường khiến cho sự giãn nở đột ngột làm cho van này tác động lên bộ báo động."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8531:ct:26#các thiết bị hoạt động nhờ các tế bào qu",
+   "ten": "Các thiết bị hoạt động nhờ các tế bào quang điện",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:26",
+   "chuGiai": "(4) Các thiết bị hoạt động nhờ các tế bào quang điện. Một tia sáng được tập trung vào tế bào quang điện và, nếu như nó bị che khuất tới một mức xác định bởi khói, nó sẽ kích hoạt bộ báo động. Những thiết bị tương tự được gắn với bộ chỉ báo mức độ hoặc với hệ thống ghi âm được xếp phân loại vào Chương 90."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8531:ct:9#bảng chỉ báo phòng",
+   "ten": "Bảng chỉ báo phòng",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:9",
+   "chuGiai": "(1) Bảng chỉ báo phòng. Các bảng này là các bảng lớn có các con số tương ứng với số phòng. Khi nhấn nút tại phòng có yêu cầu, thì số tương ứng trên bảng sẽ sáng lên, hoặc được thể hiện bằng cách mở cửa chớp hoặc lật nắp che."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8533:ct:3#điện trở ngâm dầu",
+   "ten": "Điện trở ngâm dầu",
+   "nhom": "8533",
+   "nguon": "nhom:8533:ct:3",
+   "chuGiai": "(1) Điện trở ngâm dầu."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8533:ct:4#các đèn điện trở than, hình dáng giống đ",
+   "ten": "Các đèn điện trở than, hình dáng giống đèn sợi đốt với một sợi cacbon đặc biệt",
+   "nhom": "8533",
+   "nguon": "nhom:8533:ct:4",
+   "chuGiai": "(2) Các đèn điện trở than, hình dáng giống đèn sợi đốt với một sợi cacbon đặc biệt; tuy nhiên, đèn sợi đốt cácbon nhằm mục đích chiếu sáng bị loại trừ (nhóm 85.39)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8533:ct:4#tuy nhiên, đèn sợi đốt cácbon nhằm mục đ",
+   "ten": "tuy nhiên, đèn sợi đốt cácbon nhằm mục đích chiếu sáng bị loại trừ (nhóm 85",
+   "nhom": "8533",
+   "nguon": "nhom:8533:ct:4",
+   "chuGiai": "(2) Các đèn điện trở than, hình dáng giống đèn sợi đốt với một sợi cacbon đặc biệt; tuy nhiên, đèn sợi đốt cácbon nhằm mục đích chiếu sáng bị loại trừ (nhóm 85.39)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8533:ct:7#các điện trở phi tuyến",
+   "ten": "Các điện trở phi tuyến",
+   "nhom": "8533",
+   "nguon": "nhom:8533:ct:7",
+   "chuGiai": "(5) Các điện trở phi tuyến: phụ thuộc vào nhiệt độ (điện trở nhiệt) với hệ số nhiệt độ dương hoặc âm (thường được gắn vào những ống thủy tinh), và các điện trở phi tuyến phụ thuộc vào điện áp nhưng không bao gồm các điốt biến đổi theo điện áp (varistor), thuộc nhóm 85.41."
+  }
+ ]
+}

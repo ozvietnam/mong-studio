@@ -1,0 +1,62 @@
+{
+ "goi": "g-139",
+ "thuVien": "thu-vien/74-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7402:ct:2#đồng đen",
+   "ten": "Đồng đen",
+   "nhom": "7402",
+   "nguon": "nhom:7402:ct:2",
+   "chuGiai": "(1) Đồng đen. Sản phẩm này bao gồm dạng không tinh khiết của đồng tạo ra bằng cách nấu chảy quặng đồng đã ô xy hoá hoặc mảnh vụn đồng không tinh khiết trong lò cao. Hàm lượng đồng thay đổi đáng kể, thường ở khoảng xấp xỉ 60 đến 85% tính theo khối lượng."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7402:ct:3#đồng xốp",
+   "ten": "Đồng xốp",
+   "nhom": "7402",
+   "nguon": "nhom:7402:ct:3",
+   "chuGiai": "(2) Đồng xốp. Sản phẩm này bao gồm dạng không tinh khiết của đồng sản xuất bằng cách thổi luồng không khí qua sten đồng nung chảy. Trong quá trình đảo, lưu huỳnh, sắt và tạp chất khác bị ô xy hoá. Hàm lượng đồng thường ở khoảng 98% tính theo khối lượng."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7402:ct:4#anod đồng (đồng cực dương) dùng cho điện",
+   "ten": "Anod đồng (đồng cực dương) dùng cho điện phân tinh luyện",
+   "nhom": "7402",
+   "nguon": "nhom:7402:ct:4",
+   "chuGiai": "(3) Anod đồng (đồng cực dương) dùng cho điện phân tinh luyện."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7419:ct:11#lò xo trừ lò xo đồng hồ thời gian hoặc đ",
+   "ten": "Lò xo trừ lò xo đồng hồ thời gian hoặc đồng hồ cá nhân thuộc nhóm 91",
+   "nhom": "7419",
+   "nguon": "nhom:7419:ct:11",
+   "chuGiai": "(9) Lò xo trừ lò xo đồng hồ thời gian hoặc đồng hồ cá nhân thuộc nhóm 91.14."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7419:ct:5#các loại thùng chứa khí nén hoặc khí hóa",
+   "ten": "Các loại thùng chứa khí nén hoặc khí hóa lỏng (xem chú giải nhóm 73",
+   "nhom": "7419",
+   "nguon": "nhom:7419:ct:5",
+   "chuGiai": "(3) Các loại thùng chứa khí nén hoặc khí hóa lỏng (xem chú giải nhóm 73.11)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7419:ct:6#xích và các bộ phận của xích, bằng đồng ",
+   "ten": "Xích và các bộ phận của xích, bằng đồng (xem chú giải nhóm 73",
+   "nhom": "7419",
+   "nguon": "nhom:7419:ct:6",
+   "chuGiai": "(4) Xích và các bộ phận của xích, bằng đồng (xem chú giải nhóm 73.15), trừ xích mang đặc tính của đồ trang sức giả kim (ví dụ dây đồng hồ đeo tay và những dây nữ trang rẻ tiền) (nhóm 71.17)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7419:ct:7#các sản phẩm bằng đồng được liệt kê tron",
+   "ten": "Các sản phẩm bằng đồng được liệt kê trong các chú giải các nhóm 73",
+   "nhom": "7419",
+   "nguon": "nhom:7419:ct:7",
+   "chuGiai": "(5) Các sản phẩm bằng đồng được liệt kê trong các chú giải các nhóm 73.25 và 73.26."
+  }
+ ]
+}

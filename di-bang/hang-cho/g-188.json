@@ -1,0 +1,206 @@
+{
+ "goi": "g-188",
+ "thuVien": "thu-vien/85-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8536:ct:15#theo cách điều khiển điện",
+   "ten": "Theo cách điều khiển điện",
+   "nhom": "8536",
+   "nguon": "nhom:8536:ct:15",
+   "chuGiai": "(1) Theo cách điều khiển điện: các rơ le điện từ, rơ le nam châm vĩnh cửu, rơ le nhiệt, rơ le cảm ứng, rơ le tĩnh điện, rơ le quang điện, rơ le điện tử..."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8536:ct:16#theo điều kiện hoạt động được thiết kế t",
+   "ten": "Theo điều kiện hoạt động được thiết kế từ trước",
+   "nhom": "8536",
+   "nguon": "nhom:8536:ct:16",
+   "chuGiai": "(2) Theo điều kiện hoạt động được thiết kế từ trước: Các rơ le dòng điện cực đại, rơ le điện áp cực đại hoặc cực tiểu, rơ le vi sai, rơ le tác động nhanh, rơ le thời gian trễ..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8536:ct:26#các phích cắm và ổ cắm (kể cả những phíc",
+   "ten": "Các phích cắm và ổ cắm (kể cả những phích cắm, ổ cắm nối tới 2 dây đẫn mềm)",
+   "nhom": "8536",
+   "nguon": "nhom:8536:ct:26",
+   "chuGiai": "(1) Các phích cắm và ổ cắm (kể cả những phích cắm, ổ cắm nối tới 2 dây đẫn mềm). Một phích cắm có thể có một hoặc nhiều cực hoặc có cạnh tiếp xúc phù họp với các lỗ tương ứng hoặc các cạnh tương ứng trong ổ cắm, vỏ hoặc một trong số các cực phải được dùng cho mục đích nối đất."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8536:ct:28#đèn hoặc các ổ cắm và các đui đèn",
+   "ten": "Đèn hoặc các ổ cắm và các đui đèn",
+   "nhom": "8536",
+   "nguon": "nhom:8536:ct:28",
+   "chuGiai": "(3) Đèn hoặc các ổ cắm và các đui đèn. Các đui đèn thường có dạng hình cây nến gắn vào giá đỡ hoặc được thiết kế dưới dạng gắn vào tường; những thiết bị này vẫn được xếp vào đây với điều kiện chức năng chính của chúng đóng vai trò như những đui đèn."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8537:ct:5#các bảng chuyển mạch được lập trình để đ",
+   "ten": "Các bảng chuyển mạch được lập trình để điều khiển các thiết bị",
+   "nhom": "8537",
+   "nguon": "nhom:8537:ct:5",
+   "chuGiai": "(2) Các bảng chuyển mạch được lập trình để điều khiển các thiết bị; thiết bị này cho phép thay đổi các thao tác có lựa chọn. Thường thì chúng được sử dụng trong những thiết bị điện gia dụng như máy giặt và máy rửa bát."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8537:ct:5#thiết bị này cho phép thay đổi các thao ",
+   "ten": "thiết bị này cho phép thay đổi các thao tác có lựa chọn",
+   "nhom": "8537",
+   "nguon": "nhom:8537:ct:5",
+   "chuGiai": "(2) Các bảng chuyển mạch được lập trình để điều khiển các thiết bị; thiết bị này cho phép thay đổi các thao tác có lựa chọn. Thường thì chúng được sử dụng trong những thiết bị điện gia dụng như máy giặt và máy rửa bát."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8539:ct:14#các đèn hơi natri",
+   "ten": "Các đèn hơi natri",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:14",
+   "chuGiai": "(2) Các đèn hơi natri."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8539:ct:15#các đèn hơi thủy ngân",
+   "ten": "Các đèn hơi thủy ngân",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:15",
+   "chuGiai": "(3) Các đèn hơi thủy ngân."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8539:ct:17#các đèn halogen kim loại",
+   "ten": "Các đèn halogen kim loại",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:17",
+   "chuGiai": "(5) Các đèn halogen kim loại."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8539:ct:18#các đèn ống xenon và đèn ống chữ số",
+   "ten": "Các đèn ống xenon và đèn ống chữ số",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:18",
+   "chuGiai": "(6) Các đèn ống xenon và đèn ống chữ số."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8539:ct:19#đèn phóng điện quang phổ và đèn phóng đi",
+   "ten": "Đèn phóng điện quang phổ và đèn phóng điện phát sáng",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:19",
+   "chuGiai": "(7) Đèn phóng điện quang phổ và đèn phóng điện phát sáng."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8539:ct:36#đui dùng cho đèn huỳnh quang và đèn phón",
+   "ten": "Đui dùng cho đèn huỳnh quang và đèn phóng điện và bóng đèn",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:36",
+   "chuGiai": "(1) Đui dùng cho đèn huỳnh quang và đèn phóng điện và bóng đèn."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8539:ct:37#điện cực kim loại cho bóng và ống đèn ph",
+   "ten": "Điện cực kim loại cho bóng và ống đèn phóng",
+   "nhom": "8539",
+   "nguon": "nhom:8539:ct:37",
+   "chuGiai": "(2) Điện cực kim loại cho bóng và ống đèn phóng.\n*\n***"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8540:ct:14#các ống điện tử và các đèn điện tử khác",
+   "ten": "Các ống điện tử và các đèn điện tử khác",
+   "nhom": "8540",
+   "nguon": "nhom:8540:ct:14",
+   "chuGiai": "(4) Các ống điện tử và các đèn điện tử khác. Thông thường chúng đều thuộc kiểu chân không, và một số thuộc loại có nhiều điện cực. Chúng được dùng để tạo ra dao động tần số cao, như trong các bộ khuyếch đại, các bộ dò, các thiết bị quét hình (không sử dụng catốt quang điện), v.v...."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8540:ct:5#các đèn điện tử và ống điện tử chỉnh lưu",
+   "ten": "Các đèn điện tử và ống điện tử chỉnh lưu",
+   "nhom": "8540",
+   "nguon": "nhom:8540:ct:5",
+   "chuGiai": "(1) Các đèn điện tử và ống điện tử chỉnh lưu. Chúng được thiết kế để chỉnh lưu dòng xoay chiều AC thành dòng một chiều DC. Có thể phân loại chúng thành kiểu chân không, kiểu khí hoặc hơi (ví dụ, hơi thủy ngân) và nói chung có hai điện cực. Các kiểu cụ thể (ví dụ, thyraton) có lưới điều khiển để thay đổi chế độ làm việc và thậm chí đôi khi còn dùng để biến đổi ngược (chuyển từ DC sang AC)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8540:ct:6#các ống tia catốt",
+   "ten": "Các ống tia catốt",
+   "nhom": "8540",
+   "nguon": "nhom:8540:ct:6",
+   "chuGiai": "(2) Các ống tia catốt."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8541:ct:27#cảm biến dựa trên chất bán dẫn, được đin",
+   "ten": "Cảm biến dựa trên chất bán dẫn, được đinh nghĩa tại Chú giải 12 (a) (i) (3)",
+   "nhom": "8541",
+   "nguon": "nhom:8541:ct:27",
+   "chuGiai": "(1) Cảm biến dựa trên chất bán dẫn, được đinh nghĩa tại Chú giải 12 (a) (i) (3)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8541:ct:38#varactors (hoặc đi-ốt dung kháng thay đổ",
+   "ten": "Varactors (hoặc đi-ốt dung kháng thay đổi)",
+   "nhom": "8541",
+   "nguon": "nhom:8541:ct:38",
+   "chuGiai": "(4) Varactors (hoặc đi-ốt dung kháng thay đổi)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8541:ct:39#các linh kiện có hiệu ứng trường, như cá",
+   "ten": "Các linh kiện có hiệu ứng trường, như các griditors",
+   "nhom": "8541",
+   "nguon": "nhom:8541:ct:39",
+   "chuGiai": "(5) Các linh kiện có hiệu ứng trường, như các griditors."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8541:ct:40#các thiết bị có hiệu ứng \"gunn\"",
+   "ten": "Các thiết bị có hiệu ứng \"Gunn\"",
+   "nhom": "8541",
+   "nguon": "nhom:8541:ct:40",
+   "chuGiai": "(6) Các thiết bị có hiệu ứng \"Gunn\"."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8541:ct:68#gói đi-ốt phát quang (led)",
+   "ten": "Gói đi-ốt phát quang (LED)",
+   "nhom": "8541",
+   "nguon": "nhom:8541:ct:68",
+   "chuGiai": "(1) Gói đi-ốt phát quang (LED)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8541:ct:73#cụm đi-ốt phát quang (led)",
+   "ten": "Cụm đi-ốt phát quang (LED)",
+   "nhom": "8541",
+   "nguon": "nhom:8541:ct:73",
+   "chuGiai": "(2) Cụm đi-ốt phát quang (LED)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8543:ct:13#đôi khi chúng được kết hợp với bộ khuyếc",
+   "ten": "đôi khi chúng được kết hợp với bộ khuyếch đại",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:13",
+   "chuGiai": "(4) Các bộ trộn, được dùng trong ghi âm bằng cách kết hợp đường tín hiệu ra từ hai hoặc nhiều micro; đôi khi chúng được kết hợp với bộ khuyếch đại. Các bộ trộn và bộ điều chỉnh tần số cũng được phân loại trong nhóm này. Nhưng bộ trộn được thiết kế đặc biệt dùng cho điện ảnh thì bị loại trừ (nhóm 90.10)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8543:ct:14#các bộ giảm nhiễu, dùng cùng các máy ghi",
+   "ten": "Các bộ giảm nhiễu, dùng cùng các máy ghi âm",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:14",
+   "chuGiai": "(5) Các bộ giảm nhiễu, dùng cùng các máy ghi âm."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8543:ct:16#các thiết bị đồng bộ, được dùng khi một ",
+   "ten": "Các thiết bị đồng bộ, được dùng khi một số máy phát cấp nguồn cho một mạch điện chung",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:16",
+   "chuGiai": "(7) Các thiết bị đồng bộ, được dùng khi một số máy phát cấp nguồn cho một mạch điện chung."
+  }
+ ]
+}

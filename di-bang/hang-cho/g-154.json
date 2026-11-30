@@ -1,0 +1,206 @@
+{
+ "goi": "g-154",
+ "thuVien": "thu-vien/84-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8422:ct:8#máy nạp ga cho các loại đồ uống",
+   "ten": "Máy nạp ga cho các loại đồ uống",
+   "nhom": "8422",
+   "nguon": "nhom:8422:ct:8",
+   "chuGiai": "(6) Máy nạp ga cho các loại đồ uống. Thực tế, đây là loại máy dùng để rót đầy và đóng nắp và gồm có một thiết bị cấp khí cácboníc đồng thời với chất lỏng."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8423:ct:10#cân bàn xách tay hoặc di động",
+   "ten": "Cân bàn xách tay hoặc di động",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:10",
+   "chuGiai": "(5) Cân bàn xách tay hoặc di động."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8423:ct:11#cân cầu đường (bằng thủy lực hoặc loại k",
+   "ten": "Cân cầu đường (bằng thủy lực hoặc loại khác) và các loại sàn cân khác",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:11",
+   "chuGiai": "(6) Cân cầu đường (bằng thủy lực hoặc loại khác) và các loại sàn cân khác."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8423:ct:12#cân hàng hóa trên băng chuyền hoặc băng ",
+   "ten": "Cân hàng hóa trên băng chuyền hoặc băng tải treo cao",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:12",
+   "chuGiai": "(7) Cân hàng hóa trên băng chuyền hoặc băng tải treo cao,..."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8423:ct:13#cân đếm theo trọng lượng",
+   "ten": "Cân đếm theo trọng lượng",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:13",
+   "chuGiai": "(8) Cân đếm theo trọng lượng."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8423:ct:17#cân tự động để cân các chất lỏng chảy li",
+   "ten": "Cân tự động để cân các chất lỏng chảy liên tục",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:17",
+   "chuGiai": "(12) Cân tự động để cân các chất lỏng chảy liên tục."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8423:ct:6#cân lò xo",
+   "ten": "Cân lò xo",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:6",
+   "chuGiai": "(1) Cân lò xo."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8423:ct:7#cân dùng trong gia đình hoặc trong cửa h",
+   "ten": "Cân dùng trong gia đình hoặc trong cửa hàng",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:7",
+   "chuGiai": "(2) Cân dùng trong gia đình hoặc trong cửa hàng."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8423:ct:8#cân thư hoặc bưu kiện",
+   "ten": "Cân thư hoặc bưu kiện",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:8",
+   "chuGiai": "(3) Cân thư hoặc bưu kiện."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8423:ct:9#cân người (hoạt động bằng cách bỏ tiền x",
+   "ten": "Cân người (hoạt động bằng cách bỏ tiền xu hoặc không), kể cả cân trẻ em",
+   "nhom": "8423",
+   "nguon": "nhom:8423:ct:9",
+   "chuGiai": "(4) Cân người (hoạt động bằng cách bỏ tiền xu hoặc không), kể cả cân trẻ em."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8424:ct:18#thiết bị tưới hoặc phun nước cho các đồn",
+   "ten": "Thiết bị tưới hoặc phun nước cho các đồng cỏ, phong lan",
+   "nhom": "8424",
+   "nguon": "nhom:8424:ct:18",
+   "chuGiai": "(1) Thiết bị tưới hoặc phun nước cho các đồng cỏ, phong lan... (ví dụ như phun kiểu quay và phun theo chu kỳ quay)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8424:ct:19#các súng thủy lực, được thiết kế để tách",
+   "ten": "Các súng thủy lực, được thiết kế để tách khoáng chất (ví dụ vàng lẫn trong cát), từ núi đá",
+   "nhom": "8424",
+   "nguon": "nhom:8424:ct:19",
+   "chuGiai": "(2) Các súng thủy lực, được thiết kế để tách khoáng chất (ví dụ vàng lẫn trong cát), từ núi đá ..., bằng cách bắn các tia nước áp lực cao và các tia nước tách vỏ được sử dụng trong công nghiệp giấy."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8425:ct:15#hệ tời ngang dùng cho máy kéo",
+   "ten": "Hệ tời ngang dùng cho máy kéo",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:15",
+   "chuGiai": "(2) Hệ tời ngang dùng cho máy kéo,.v.v..."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8425:ct:17#hệ tời dọc dùng để vận hành bàn xoay, ho",
+   "ten": "Hệ tời dọc dùng để vận hành bàn xoay, hoặc rẽ đường ray xe goong",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:17",
+   "chuGiai": "(4) Hệ tời dọc dùng để vận hành bàn xoay, hoặc rẽ đường ray xe goong... Để rẽ, dây cáp thường được sử dụng dịch chuyển dọc theo các cột mốc quay tự do trên các ổ trục để tạo điều kiện cho sự kéo hàng. Các cột mốc này được phân loại ở nhóm 73.25 hoặc 73.26."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8425:ct:18#cụm máy kéo, rút dùng cho máy kéo, rút d",
+   "ten": "Cụm máy kéo, rút dùng cho máy kéo, rút dây (kim loại) và cuốn thành cuộn",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:18",
+   "chuGiai": "(5) Cụm máy kéo, rút dùng cho máy kéo, rút dây (kim loại) và cuốn thành cuộn."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8425:ct:23#kích xách tay dùng cho xe ô tô",
+   "ten": "Kích xách tay dùng cho xe ô tô",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:23",
+   "chuGiai": "(1) Kích xách tay dùng cho xe ô tô."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8425:ct:24#các kích dùng trong gara có gắn bánh xe,",
+   "ten": "Các kích dùng trong gara có gắn bánh xe, kích nâng kiện hàng",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:24",
+   "chuGiai": "(2) Các kích dùng trong gara có gắn bánh xe, kích nâng kiện hàng..."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8425:ct:25#hệ thống kích loại gắn trong gara sửa xe",
+   "ten": "Hệ thống kích loại gắn trong gara sửa xe, thường sử dụng thủy lực",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:25",
+   "chuGiai": "(3) Hệ thống kích loại gắn trong gara sửa xe, thường sử dụng thủy lực."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8425:ct:26#các kích được sử dụng trong cơ cấu lật d",
+   "ten": "Các kích được sử dụng trong cơ cấu lật dùng cho xe chở hàng",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:26",
+   "chuGiai": "(4) Các kích được sử dụng trong cơ cấu lật dùng cho xe chở hàng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8425:ct:27#kích dùng cho neo giữ chặt hệ cần trục, ",
+   "ten": "Kích dùng cho neo giữ chặt hệ cần trục, xe tải lớn, xưởng di động, súng hạng nặng",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:27",
+   "chuGiai": "(5) Kích dùng cho neo giữ chặt hệ cần trục, xe tải lớn, xưởng di động, súng hạng nặng..."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8425:ct:28#các loại kích nâng đường ray",
+   "ten": "Các loại kích nâng đường ray",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:28",
+   "chuGiai": "(6) Các loại kích nâng đường ray"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8425:ct:29#các loại kích dùng để nâng toa xe lửa ho",
+   "ten": "Các loại kích dùng để nâng toa xe lửa hoặc xe điện",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:29",
+   "chuGiai": "(7) Các loại kích dùng để nâng toa xe lửa hoặc xe điện."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8425:ct:30#kích tác động theo phương ngang dùng để ",
+   "ten": "Kích tác động theo phương ngang dùng để di chuyển các dầm, các phần của cấu trúc nhà cửa…",
+   "nhom": "8425",
+   "nguon": "nhom:8425:ct:30",
+   "chuGiai": "(8) Kích tác động theo phương ngang dùng để di chuyển các dầm, các phần của cấu trúc nhà cửa…"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8426:ct:12#các máy được lắp ráp trên các loại khung",
+   "ten": "Các máy được lắp ráp trên các loại khung gầm của xe ô tô hoặc xe tải",
+   "nhom": "8426",
+   "nguon": "nhom:8426:ct:12",
+   "chuGiai": "(2) Các máy được lắp ráp trên các loại khung gầm của xe ô tô hoặc xe tải."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8426:ct:27#cần trục vận tải, đặt cố định hoặc chạy ",
+   "ten": "Cần trục vận tải, đặt cố định hoặc chạy trên đường ray",
+   "nhom": "8426",
+   "nguon": "nhom:8426:ct:27",
+   "chuGiai": "(3) Cần trục vận tải, đặt cố định hoặc chạy trên đường ray. Những loại này đôi khi rất dài và thường có phần mở rộng cần cẩu (có thể hoặc không được nối bằng khớp) phía trên khoang tàu hoặc vùng dỡ hàng và được gắn với tời bánh xe hoặc tời nâng chạy dọc theo chiều dài của khung. Các loại đặc biệt này được dùng để xếp dỡ các tảng đá xây dựng hoặc container và dùng trong đóng tàu."
+  }
+ ]
+}

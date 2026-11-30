@@ -1,0 +1,182 @@
+{
+ "goi": "g-084",
+ "thuVien": "thu-vien/30-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3001:ct:7#chất tủy đỏ (sinh hồng cầu) được bảo quả",
+   "ten": "Chất tủy đỏ (sinh hồng cầu) được bảo quản trong glycerol",
+   "nhom": "3001",
+   "nguon": "nhom:3001:ct:7",
+   "chuGiai": "(1) Chất tủy đỏ (sinh hồng cầu) được bảo quản trong glycerol."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3002:ct:28#vacxin",
+   "ten": "Vacxin",
+   "nhom": "3002",
+   "nguon": "nhom:3002:ct:28",
+   "chuGiai": "(1) Vacxin."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3002:ct:35#các vi sinh nuôi cấy (trừ các loại men)",
+   "ten": "Các vi sinh nuôi cấy (trừ các loại men)",
+   "nhom": "3002",
+   "nguon": "nhom:3002:ct:35",
+   "chuGiai": "(3) Các vi sinh nuôi cấy (trừ các loại men). Các vi sinh nuôi cấy này bao gồm các chất lên men như lên men lactic được dùng để điều chế ra các dẫn xuất từ sữa (kephir, sữa chua, axít lactic) và các chất lên men axetic để làm dấm; mốc để sản xuất penicillin và các kháng sinh khác; và các vi sinh nuôi cấy dùng cho mục đích kỹ thuật (như là, để hỗ trợ sự tăng trưởng của cây)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3002:ct:37#virus, con người, động vật và thực vật v",
+   "ten": "Virus, con người, động vật và thực vật và kháng vi rút",
+   "nhom": "3002",
+   "nguon": "nhom:3002:ct:37",
+   "chuGiai": "(4) Virus, con người, động vật và thực vật và kháng vi rút"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3002:ct:38#các thể thực khuẩn",
+   "ten": "Các thể thực khuẩn",
+   "nhom": "3002",
+   "nguon": "nhom:3002:ct:38",
+   "chuGiai": "(5) Các thể thực khuẩn."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3003:ct:11#các nước cô đặc từ các nguồn muối (như n",
+   "ten": "Các nước cô đặc từ các nguồn muối (như nước Kreuznach) được sử dụng để chữa bệnh",
+   "nhom": "3003",
+   "nguon": "nhom:3003:ct:11",
+   "chuGiai": "(8) Các nước cô đặc từ các nguồn muối (như nước Kreuznach) được sử dụng để chữa bệnh; những hỗn hợp của muối được điều chế để làm các loại nước tắm y học (nước tắm có sulfua, iốt, v.v..), có hoặc không được tạo hương."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3003:ct:13#dầu long não, dầu phenolat,…",
+   "ten": "Dầu long não, dầu phenolat,…",
+   "nhom": "3003",
+   "nguon": "nhom:3003:ct:13",
+   "chuGiai": "(10) Dầu long não, dầu phenolat,…"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3003:ct:14#các sản phẩm trị hen suyễn, như giấy và ",
+   "ten": "Các sản phẩm trị hen suyễn, như giấy và bột chữa hen",
+   "nhom": "3003",
+   "nguon": "nhom:3003:ct:14",
+   "chuGiai": "(11) Các sản phẩm trị hen suyễn, như giấy và bột chữa hen."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3003:ct:9#hỗn hợp dùng làm thuốc của các cây hoặc ",
+   "ten": "Hỗn hợp dùng làm thuốc của các cây hoặc các bộ phận của cây thuộc nhóm 12",
+   "nhom": "3003",
+   "nguon": "nhom:3003:ct:9",
+   "chuGiai": "(6) Hỗn hợp dùng làm thuốc của các cây hoặc các bộ phận của cây thuộc nhóm 12.11."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3004:ct:10#các sản phẩm không pha trộn hòa tan tron",
+   "ten": "Các sản phẩm không pha trộn hòa tan trong nước",
+   "nhom": "3004",
+   "nguon": "nhom:3004:ct:10",
+   "chuGiai": "(1) Các sản phẩm không pha trộn hòa tan trong nước."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3004:ct:11#toàn bộ các sản phẩm thuộc chương 28 hoặ",
+   "ten": "Toàn bộ các sản phẩm thuộc Chương 28 hoặc 29",
+   "nhom": "3004",
+   "nguon": "nhom:3004:ct:11",
+   "chuGiai": "(2) Toàn bộ các sản phẩm thuộc Chương 28 hoặc 29. Trong số những sản phẩm này có cả keo lưu huỳnh và các loại dung dịch bền vững của hydro peroxit."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3004:ct:12#các chiết xuất thực vật đơn chất thuộc n",
+   "ten": "Các chiết xuất thực vật đơn chất thuộc nhóm 13",
+   "nhom": "3004",
+   "nguon": "nhom:3004:ct:12",
+   "chuGiai": "(3) Các chiết xuất thực vật đơn chất thuộc nhóm 13.02, chỉ đơn thuần được tiêu chuẩn hóa hoặc hòa tan trong dung môi bất kỳ (xem Chú giải Chi tiết nhóm 13.02)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3004:ct:18#poly(vinyl pyrrolidone) - iodine, là sản",
+   "ten": "Poly(vinyl pyrrolidone) - iodine, là sản phẩm phản ứng của iốt và poly(vinyl pyrrolidone)",
+   "nhom": "3004",
+   "nguon": "nhom:3004:ct:18",
+   "chuGiai": "(2) Poly(vinyl pyrrolidone) - iodine, là sản phẩm phản ứng của iốt và poly(vinyl pyrrolidone)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3006:ct:11#tảo nong vô trùng và nút tảo nong vô trù",
+   "ten": "Tảo nong vô trùng và nút tảo nong vô trùng",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:11",
+   "chuGiai": "(2) Tảo nong vô trùng và nút tảo nong vô trùng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3006:ct:15#sản phẩm cầm máu vô trùng tự tiêu sử dụn",
+   "ten": "Sản phẩm cầm máu vô trùng tự tiêu sử dụng trong phẫu thuật hay nha khoa",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:15",
+   "chuGiai": "(3) Sản phẩm cầm máu vô trùng tự tiêu sử dụng trong phẫu thuật hay nha khoa."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3006:ct:17#miếng chắn dính vô trùng dùng trong nha ",
+   "ten": "Miếng chắn dính vô trùng dùng trong nha khoa hoặc phẫu thuật, có hoặc không tự tiêu",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:17",
+   "chuGiai": "(4) Miếng chắn dính vô trùng dùng trong nha khoa hoặc phẫu thuật, có hoặc không tự tiêu."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3006:ct:22#xi măng nha khoa và các chất hàn răng kh",
+   "ten": "Xi măng nha khoa và các chất hàn răng khác và xi măng dùng để gắn xương",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:22",
+   "chuGiai": "(6) Xi măng nha khoa và các chất hàn răng khác và xi măng dùng để gắn xương."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3006:ct:29#hộp và bộ dụng cụ cấp cứu",
+   "ten": "Hộp và bộ dụng cụ cấp cứu",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:29",
+   "chuGiai": "(7) Hộp và bộ dụng cụ cấp cứu."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3006:ct:32#chế phẩm hóa học tránh thai dựa trên hor",
+   "ten": "Chế phẩm hóa học tránh thai dựa trên hormon, trên các sản phẩm khác thuộc nhóm 29",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:32",
+   "chuGiai": "(8) Chế phẩm hóa học tránh thai dựa trên hormon, trên các sản phẩm khác thuộc nhóm 29.37 hoặc trên chất diệt tinh trùng, đã hoặc chưa đóng gói để bán lẻ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3006:ct:36#các phế thải dược phẩm",
+   "ten": "Các phế thải dược phẩm",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:36",
+   "chuGiai": "(11) Các phế thải dược phẩm."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3006:ct:38#giả dược",
+   "ten": "Giả dược",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:38",
+   "chuGiai": "(12) Giả dược."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3006:ct:40#bộ dụng cụ thử nghiệm lâm sàng mù (hoặc ",
+   "ten": "Bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi)",
+   "nhom": "3006",
+   "nguon": "nhom:3006:ct:40",
+   "chuGiai": "(13) Bộ dụng cụ thử nghiệm lâm sàng mù (hoặc mù đôi)."
+  }
+ ]
+}

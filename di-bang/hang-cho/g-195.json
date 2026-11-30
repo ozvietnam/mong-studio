@@ -1,0 +1,206 @@
+{
+ "goi": "g-195",
+ "thuVien": "thu-vien/87-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8709:ct:17#khung gầm",
+   "ten": "Khung gầm",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:17",
+   "chuGiai": "(1) Khung gầm."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8709:ct:18#thân xe, sàn xe, thành xe (detachable si",
+   "ten": "Thân xe, sàn xe, thành xe (detachable sides), các loại thùng lật (tipping bodies)",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:18",
+   "chuGiai": "(2) Thân xe, sàn xe, thành xe (detachable sides), các loại thùng lật (tipping bodies)"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8709:ct:19#bánh xe, đã hoặc chưa có lốp",
+   "ten": "Bánh xe, đã hoặc chưa có lốp",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:19",
+   "chuGiai": "(3) Bánh xe, đã hoặc chưa có lốp."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8709:ct:20#bộ ly hợp",
+   "ten": "Bộ ly hợp",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:20",
+   "chuGiai": "(4) Bộ ly hợp."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8709:ct:21#hộp số, bộ vi sai",
+   "ten": "Hộp số, bộ vi sai",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:21",
+   "chuGiai": "(5) Hộp số, bộ vi sai."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8709:ct:22#trục xe",
+   "ten": "Trục xe",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:22",
+   "chuGiai": "(6) Trục xe."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8709:ct:23#tay lái hoặc các cần lái",
+   "ten": "Tay lái hoặc các cần lái",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:23",
+   "chuGiai": "(7) Tay lái hoặc các cần lái."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8709:ct:24#hệ thống phanh và bộ phận của chúng",
+   "ten": "Hệ thống phanh và bộ phận của chúng",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:24",
+   "chuGiai": "(8) Hệ thống phanh và bộ phận của chúng"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8709:ct:5#tốc độ tối đa của chúng khi chở hàng thư",
+   "ten": "Tốc độ tối đa của chúng khi chở hàng thường không vượt quá 30 đến 35 km/h",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:5",
+   "chuGiai": "(2) Tốc độ tối đa của chúng khi chở hàng thường không vượt quá 30 đến 35 km/h."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8709:ct:6#bán kính khi quay vòng của chúng gần bằn",
+   "ten": "Bán kính khi quay vòng của chúng gần bằng chiều dài xe",
+   "nhom": "8709",
+   "nguon": "nhom:8709:ct:6",
+   "chuGiai": "(3) Bán kính khi quay vòng của chúng gần bằng chiều dài xe."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8710:ct:19#các xích được chế tạo đặc biệt dùng cho ",
+   "ten": "Các xích được chế tạo đặc biệt dùng cho xe tăng",
+   "nhom": "8710",
+   "nguon": "nhom:8710:ct:19",
+   "chuGiai": "(2) Các xích được chế tạo đặc biệt dùng cho xe tăng."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8710:ct:20#các bánh xe đặc biệt dùng cho ô tô bọc t",
+   "ten": "Các bánh xe đặc biệt dùng cho ô tô bọc thép",
+   "nhom": "8710",
+   "nguon": "nhom:8710:ct:20",
+   "chuGiai": "(3) Các bánh xe đặc biệt dùng cho ô tô bọc thép."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8710:ct:21#các bánh đẩy dùng cho xích xe tăng",
+   "ten": "Các bánh đẩy dùng cho xích xe tăng",
+   "nhom": "8710",
+   "nguon": "nhom:8710:ct:21",
+   "chuGiai": "(4) Các bánh đẩy dùng cho xích xe tăng."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8712:ct:4#các xe đạp đôi",
+   "ten": "Các xe đạp đôi",
+   "nhom": "8712",
+   "nguon": "nhom:8712:ct:4",
+   "chuGiai": "(2) Các xe đạp đôi."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8712:ct:7#xe đạp hai bánh được lắp bộ đế thăng bằn",
+   "ten": "Xe đạp hai bánh được lắp bộ đế thăng bằng gắn vào moay-ơ (đùm bạc đạn) bánh xe sau",
+   "nhom": "8712",
+   "nguon": "nhom:8712:ct:7",
+   "chuGiai": "(5) Xe đạp hai bánh được lắp bộ đế thăng bằng gắn vào moay-ơ (đùm bạc đạn) bánh xe sau."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8712:ct:8#các xe đạp đua",
+   "ten": "Các xe đạp đua",
+   "nhom": "8712",
+   "nguon": "nhom:8712:ct:8",
+   "chuGiai": "(6) Các xe đạp đua."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8714:ct:11#bộ bàn đạp và bộ phận của chúng (đĩa, đù",
+   "ten": "Bộ bàn đạp và bộ phận của chúng (đĩa, đùi, trục, v",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:11",
+   "chuGiai": "(7) Bộ bàn đạp và bộ phận của chúng (đĩa, đùi, trục, v.v...), các bàn đạp và bộ phận của nó (trục,v.v...); các bánh tỳ (cố định bàn đạp với chân đạp)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8714:ct:12#cần đạp khởi động, các cần và khớp điều ",
+   "ten": "Cần đạp khởi động, các cần và khớp điều khiển khác",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:12",
+   "chuGiai": "(8) Cần đạp khởi động, các cần và khớp điều khiển khác."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8714:ct:14#ghi đông, khớp nối ghi đông và tay cầm (",
+   "ten": "Ghi đông, khớp nối ghi đông và tay cầm (bằng lie, bằng plastic, v",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:14",
+   "chuGiai": "(10) Ghi đông, khớp nối ghi đông và tay cầm (bằng lie, bằng plastic, v.v...)"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8714:ct:15#vỏ yên",
+   "ten": "vỏ yên",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:15",
+   "chuGiai": "(11) Yên xe và cọc yên (seat-posts); vỏ yên."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8714:ct:15#yên xe và cọc yên (seat-posts)",
+   "ten": "Yên xe và cọc yên (seat-posts)",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:15",
+   "chuGiai": "(11) Yên xe và cọc yên (seat-posts); vỏ yên."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8714:ct:16#càng xe, bao gồm cả càng xe kiểu ống lồn",
+   "ten": "Càng xe, bao gồm cả càng xe kiểu ống lồng và các bộ phận của nó (mũ, lưỡi, càng xe, v",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:16",
+   "chuGiai": "(12) Càng xe, bao gồm cả càng xe kiểu ống lồng và các bộ phận của nó (mũ, lưỡi, càng xe, v.v...)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8714:ct:17#các ống tuýp và các rắc co cho khung",
+   "ten": "Các ống tuýp và các rắc co cho khung",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:17",
+   "chuGiai": "(13) Các ống tuýp và các rắc co cho khung."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8714:ct:18#các giảm sóc thủy lực và các bộ phận của",
+   "ten": "Các giảm sóc thủy lực và các bộ phận của chúng",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:18",
+   "chuGiai": "(14) Các giảm sóc thủy lực và các bộ phận của chúng."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8714:ct:19#các chắn bùn và giá đỡ của nó (cần chống",
+   "ten": "Các chắn bùn và giá đỡ của nó (cần chống, thanh kẹp, v",
+   "nhom": "8714",
+   "nguon": "nhom:8714:ct:19",
+   "chuGiai": "(15) Các chắn bùn và giá đỡ của nó (cần chống, thanh kẹp, v.v...)"
+  }
+ ]
+}

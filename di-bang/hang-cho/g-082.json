@@ -1,0 +1,206 @@
+{
+ "goi": "g-082",
+ "thuVien": "thu-vien/29-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2939:ct:70#hydrohydrastinine",
+   "ten": "Hydrohydrastinine",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:70",
+   "chuGiai": "(25) Hydrohydrastinine."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2939:ct:71#oxohydrastinine",
+   "ten": "Oxohydrastinine",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:71",
+   "chuGiai": "(26) Oxohydrastinine."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2939:ct:72#tropine (tropan-3-ol)",
+   "ten": "Tropine (tropan-3-ol)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:72",
+   "chuGiai": "(27) Tropine (tropan-3-ol)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2939:ct:73#tropinone",
+   "ten": "Tropinone",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:73",
+   "chuGiai": "(28) Tropinone."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2939:ct:74#cephaeline",
+   "ten": "Cephaeline",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:74",
+   "chuGiai": "(20) Cephaeline."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2939:ct:77#alkaloit từ nấm",
+   "ten": "Alkaloit từ nấm",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:77",
+   "chuGiai": "(1) Alkaloit từ nấm: Viridicatin* (Penicillium viridactum); Rugulovasine A (penicillium alkaloid), sporidesmin A (một chất độc gây ra bệnh chàm (pithomycotoxicosis) ở động vật); cytochalasin b; teolocidin B4 (indole alkaloid tumor promotor); penitrem D (tremorgenic mycotoxin); roquefortine (phô mai xanh)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2939:ct:78#alkaloit từ động vật",
+   "ten": "Alkaloit từ động vật",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:78",
+   "chuGiai": "(2) Alkaloit từ động vật: Histrinocotoxin* (spiro piperidine từ nọc ếch độc Nam Mỹ); samandarine; epabitidine; Castoramine và muscopyridine (tách ra từ hươu xạ (musk deer) and hải ly Canada)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2939:ct:79#alkaloit từ côn trùng",
+   "ten": "Alkaloit từ côn trùng",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:79",
+   "chuGiai": "(3) Alkaloit từ côn trùng: Coccinelline* Subcoccinella 7-punctata (7-spotted ladybird); 2-isopropyl-methoxypyrazine (Harmonia axyridis (bọ cánh cứng Châu Á nhiều màu)); danaidone (từ pheromone từ bướm vua Châu Phi); glomerine (từ động vật chân rết Châu Âu); epilachnene (từ azamacrolide từ bọ dừa Bắc Mỹ); polyazamacrolide Subcoccinella 24-punctata (từ bọ rùa 24 đốm)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2939:ct:8#etylmorphine, dạng bột kết tinh màu trắn",
+   "ten": "Etylmorphine, dạng bột kết tinh màu trắng, không mùi",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:8",
+   "chuGiai": "(4) Etylmorphine, dạng bột kết tinh màu trắng, không mùi; được dùng gây ngủ và gây mê, thuốc gây tê tại chỗ."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2939:ct:8#được dùng gây ngủ và gây mê, thuốc gây t",
+   "ten": "được dùng gây ngủ và gây mê, thuốc gây tê tại chỗ",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:8",
+   "chuGiai": "(4) Etylmorphine, dạng bột kết tinh màu trắng, không mùi; được dùng gây ngủ và gây mê, thuốc gây tê tại chỗ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2939:ct:80#alkaloit từ sinh vật biển",
+   "ten": "Alkaloit từ sinh vật biển",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:80",
+   "chuGiai": "(4) Alkaloit từ sinh vật biển: Varacin* (từ mực biển); manzamine (từ bọt biển Okinawan); convolutamine D (từ động vật rêu); tetrodotoxin (từ cá nóc Nhật Bản); Eudistomin (chủ yếu tách được từ sinh vật biển tunicates của loài Eudistoma)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2939:ct:81#alkaloit từ vi khuẩn",
+   "ten": "Alkaloit từ vi khuẩn",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:81",
+   "chuGiai": "(5) Alkaloit từ vi khuẩn: Rất hiếm trong tự nhiên. Procyanine*.\n***"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2939:ct:9#codeine (metylmorphin, monometyl ete của",
+   "ten": "Codeine (metylmorphin, monometyl ete của morphine)",
+   "nhom": "2939",
+   "nguon": "nhom:2939:ct:9",
+   "chuGiai": "(5) Codeine (metylmorphin, monometyl ete của morphine). Có trong thuốc phiện cùng với morphine. Dạng tinh thể; dùng như là một thuốc giảm đau thay thế morphine."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2940:ct:10#galactoza*",
+   "ten": "Galactoza*",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:10",
+   "chuGiai": "(1) Galactoza*. Là đồng phân của glucoza. Thu được từ quá trình thủy phân lactoza. Có trong chất pectin và mucilage. Kết tinh khi tinh khiết."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2940:ct:11#sorboza (sorbenose)",
+   "ten": "Sorboza (sorbenose)",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:11",
+   "chuGiai": "(2) Sorboza (sorbenose). Là đồng phân của glucoza. Dạng bột kết tinh màu trắng, tan tốt trong nước. Dùng để tổng hợp axit ascorbic (vitamin C) và trong điều chế môi trường nuôi cấy."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2940:ct:12#xiloza (đường gỗ) (c5h10o5)",
+   "ten": "Xiloza (đường gỗ) (C5H10O5)",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:12",
+   "chuGiai": "(3) Xiloza (đường gỗ) (C5H10O5). Dạng tinh thể màu trắng. Dùng trong dược."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2940:ct:13#trihaloza, là đồng phân của sucrose, rib",
+   "ten": "Trihaloza, là đồng phân của sucrose, Riboza và arabinoza, là đồng phân của xylose",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:13",
+   "chuGiai": "(4) Trihaloza, là đồng phân của sucrose, Riboza và arabinoza, là đồng phân của xylose. Kaffinoza (C18H32O16). Fucoza, rhamnoza (C6H12O5), digitoxose (C6H12O4) và các đường deoxy khác. Các loại đường này là sản phẩm quan trọng trong phòng thí nghiệm."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2940:ct:18#hydroxypropyl sucroza*",
+   "ten": "Hydroxypropyl sucroza*",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:18",
+   "chuGiai": "(1) Hydroxypropyl sucroza*. Là một ete đường."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2940:ct:20#sucroza octa - axetat",
+   "ten": "Sucroza octa - axetat",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:20",
+   "chuGiai": "(3) Sucroza octa - axetat. Là dạng bột màu trắng, hút ẩm. Được sử dụng như cồn biến tính, dùng trong sản xuất chất kết dính, chất hóa dẻo và thuốc diệt côn trùng, dùng trong công nghiệp giấy và như chất hồ vải."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2940:ct:21#sucroza mono - axetat",
+   "ten": "Sucroza mono - axetat",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:21",
+   "chuGiai": "(4) Sucroza mono - axetat. Có đặc tính hoạt động bề mặt."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2940:ct:22#sucroza axetat isobutyrat",
+   "ten": "Sucroza axetat isobutyrat",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:22",
+   "chuGiai": "(5) Sucroza axetat isobutyrat. Được sử dụng làm tác nhân biến tính trong vecni."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2940:ct:23#lactiol (inn) (4-o-β-d-galactopyranosyl-",
+   "ten": "Lactiol (INN) (4-O-β-D-galactopyranosyl-D-glucitol)",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:23",
+   "chuGiai": "(6) Lactiol (INN) (4-O-β-D-galactopyranosyl-D-glucitol). Được dùng như chất làm ngọt."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2940:ct:24#glycozit không tự nhiên (trừ những sản p",
+   "ten": "Glycozit không tự nhiên (trừ những sản phẩm thuộc các nhóm 29",
+   "nhom": "2940",
+   "nguon": "nhom:2940:ct:24",
+   "chuGiai": "(7) Glycozit không tự nhiên (trừ những sản phẩm thuộc các nhóm 29.37, 29.38 hoặc 29.39), trong đó liên kết glycosidic là một chức acetat hình thành bởi sự ete hóa tại nguyên tử cacbon anomeric (ví dụ, tribenoside (INN)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2941:ct:10#các kháng sinh khác, ví dụ, sarkomycin, ",
+   "ten": "Các kháng sinh khác, ví dụ, sarkomycin, vacomycin",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:10",
+   "chuGiai": "(7) Các kháng sinh khác, ví dụ, sarkomycin, vacomycin."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2941:ct:5#chất có liên quan đến đường, ví dụ, stre",
+   "ten": "Chất có liên quan đến đường, ví dụ, streptomycins*",
+   "nhom": "2941",
+   "nguon": "nhom:2941:ct:5",
+   "chuGiai": "(2) Chất có liên quan đến đường, ví dụ, streptomycins*."
+  }
+ ]
+}

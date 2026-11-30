@@ -1,0 +1,206 @@
+{
+ "goi": "g-063",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2919:ct:8#axit inositolhexaphosphoric và inositolh",
+   "ten": "Axit inositolhexaphosphoric và inositolhexaphosphates",
+   "nhom": "2919",
+   "nguon": "nhom:2919:ct:8",
+   "chuGiai": "(2) Axit inositolhexaphosphoric và inositolhexaphosphates."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2919:ct:9#tributyl phosphat*",
+   "ten": "Tributyl phosphat*",
+   "nhom": "2919",
+   "nguon": "nhom:2919:ct:9",
+   "chuGiai": "(3) Tributyl phosphat*. Là chất lỏng không mầu, không mùi; được sử dụng làm chất hóa dẻo."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2920:ct:10#methyl hydrogen sulphate (ch3oso2oh)",
+   "ten": "Methyl hydrogen sulphate (CH3OSO2OH)",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:10",
+   "chuGiai": "(1) Methyl hydrogen sulphate (CH3OSO2OH). Dạng lỏng dầu."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2920:ct:11#dimethyl sulphate ((ch3o)2so2)*",
+   "ten": "Dimethyl sulphate ((CH3O)2SO2)*",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:11",
+   "chuGiai": "(2) Dimethyl sulphate ((CH3O)2SO2)*. Là chất lỏng không màu hoặc màu vàng nhạt với mùi thoảng nhẹ của bạc hà; độc, ăn mòn, gây chảy nước mắt và gây tổn thương đường hô hấp. Được sử dụng trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2920:ct:12#ethyl hydrogen sulphate (c2h5oso2oh)",
+   "ten": "Ethyl hydrogen sulphate (C2H5OSO2OH)",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:12",
+   "chuGiai": "(3) Ethyl hydrogen sulphate (C2H5OSO2OH). Dạng siro lỏng"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2920:ct:13#diethyl sulphate ((c2h5o)2so2)",
+   "ten": "Diethyl sulphate ((C2H5O)2SO2)",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:13",
+   "chuGiai": "(4) Diethyl sulphate ((C2H5O)2SO2). Dạng lỏng với mùi thơm của bạc hà."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2920:ct:20#diguaiacyl carbonate*",
+   "ten": "Diguaiacyl carbonate*",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:20",
+   "chuGiai": "(1) Diguaiacyl carbonate*. Là dạng bột trắng nhẹ kết tinh, có mùi thoảng nhẹ của guaiacol. Được sử dụng trong y học và làm chất trung gian trong tổng hợp nước hoa."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2920:ct:21#tetraethyl orthocarbonate (c(oc2h5)4)",
+   "ten": "Tetraethyl orthocarbonate (C(OC2H5)4)",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:21",
+   "chuGiai": "(2) Tetraethyl orthocarbonate (C(OC2H5)4)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2920:ct:22#diethyl carbonate (c(oc2h5)2)",
+   "ten": "Diethyl carbonate (C(OC2H5)2)",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:22",
+   "chuGiai": "(3) Diethyl carbonate (C(OC2H5)2)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2920:ct:23#bis(4-tert-butylcyclohexyl) peroxodicarb",
+   "ten": "Bis(4-tert-butylcyclohexyl) peroxodicarbonate",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:23",
+   "chuGiai": "(4) Bis(4-tert-butylcyclohexyl) peroxodicarbonate."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2920:ct:24#tert-butylperoxy 2-ethylhexyl carbonate",
+   "ten": "tert-Butylperoxy 2-ethylhexyl carbonate",
+   "nhom": "2920",
+   "nguon": "nhom:2920:ct:24",
+   "chuGiai": "(5) tert-Butylperoxy 2-ethylhexyl carbonate."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2921:ct:10#etylamin*",
+   "ten": "Etylamin*",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:10",
+   "chuGiai": "(4) Etylamin*."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2921:ct:11#dietylamin",
+   "ten": "Dietylamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:11",
+   "chuGiai": "(5) Dietylamin."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2921:ct:12#allylisopropylamin",
+   "ten": "Allylisopropylamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:12",
+   "chuGiai": "(6) Allylisopropylamin."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2921:ct:15#etylendiamin (h2nch2ch2nh2)",
+   "ten": "Etylendiamin (H2NCH2CH2NH2)",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:15",
+   "chuGiai": "(1) Etylendiamin (H2NCH2CH2NH2). Là chất lỏng, có tính ăn mòn da, không màu với mùi amoniac nhẹ; các muối của nó."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2921:ct:16#hexametylenediamin",
+   "ten": "Hexametylenediamin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:16",
+   "chuGiai": "(2) Hexametylenediamin: (H2N(CH2)6NH2) và muối của nó*. Dạng tinh thể hình kim, hoặc dạng tấm dài, với mùi đặc trưng. Có tác dụng độc với da và gây thương tổn; được sử dụng trong sản xuất sợi nhân tạo (polyamid)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2921:ct:20#anillin (c6h5nh2) (phenylamin) và muối c",
+   "ten": "Anillin (C6H5NH2) (phenylamin) và muối của nó*",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:20",
+   "chuGiai": "(1) Anillin (C6H5NH2) (phenylamin) và muối của nó*. Anillin là chất lỏng nhờn, không màu, có mùi thơm nhẹ. Nó được sử dụng rộng rãi trong sản xuất thuốc nhuộm, dược phẩm,…."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2921:ct:28#toluidin*",
+   "ten": "Toluidin*",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:28",
+   "chuGiai": "(2) Toluidin*."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2921:ct:29#diphenylamin ((c6h5)2nh) là amin bậc 2",
+   "ten": "Diphenylamin ((C6H5)2NH) là amin bậc 2",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:29",
+   "chuGiai": "(3) Diphenylamin ((C6H5)2NH) là amin bậc 2. Kết tinh thành dạng lá không màu, nhỏ; được sử dụng trong tổng hợp hữu cơ (thuốc nhuộm,...)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2921:ct:30#1 - naphthylamin (α - naphthylamin) (c10",
+   "ten": "1 - Naphthylamin (α - naphthylamin) (C10H7NH2)*",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:30",
+   "chuGiai": "(4) 1 - Naphthylamin (α - naphthylamin) (C10H7NH2)*. Kết tinh dạng hình kim, màu trắng nhưng cũng có thể ở dạng khối hoặc dạng phiến kết tinh, màu trắng hoặc hơi nâu; có mùi dễ chịu. Chuyển thành màu tím nhạt khi để ngoài ánh sáng. Được sử dụng trong tổng hợp hữu cơ và cho tuyển nổi quặng đồng,…."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2921:ct:31#2 - naphthylamin (β - naphthylamin)",
+   "ten": "2 - Naphthylamin (β - naphthylamin)",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:31",
+   "chuGiai": "(5) 2 - Naphthylamin (β - naphthylamin). (C10H7NH2). Bột màu trắng hoặc phiến lóng lánh như xà cừ, không mùi; được sử dụng trong tổng hợp hữu cơ (thuốc nhuộm,…). Sản phẩm này có thể gây ung thư vì vậy phải cẩn thận khi tiếp xúc."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2921:ct:32#xylidin",
+   "ten": "Xylidin",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:32",
+   "chuGiai": "(6) Xylidin."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2921:ct:33#amphetamin (inn) (amphetamin)",
+   "ten": "Amphetamin (INN) (Amphetamin)",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:33",
+   "chuGiai": "(7) Amphetamin (INN) (Amphetamin)"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2921:ct:35#o - , m-, p -phenylenediamin (c6h4(nh2)2",
+   "ten": "o - , m-, p -Phenylenediamin (C6H4(NH2)2)*",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:35",
+   "chuGiai": "(1) o - , m-, p -Phenylenediamin (C6H4(NH2)2)*."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2921:ct:39#diaminotoluenes (ch3c6h3(nh2)2)",
+   "ten": "Diaminotoluenes (CH3C6H3(NH2)2)",
+   "nhom": "2921",
+   "nguon": "nhom:2921:ct:39",
+   "chuGiai": "(2) Diaminotoluenes (CH3C6H3(NH2)2)."
+  }
+ ]
+}

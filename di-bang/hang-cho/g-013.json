@@ -1,0 +1,62 @@
+{
+ "goi": "g-013",
+ "thuVien": "thu-vien/13-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1302:ct:22#chiết xuất nước thu được từ lõi cây cass",
+   "ten": "Chiết xuất nước thu được từ lõi cây cassia",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:22",
+   "chuGiai": "(15) Chiết xuất nước thu được từ lõi cây cassia. Tuy nhiên, quả và lõi cây cassia bị loại trừ (nhóm 12.11)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1302:ct:23#gôm \"kino\", một loại nhựa cô đặc của một",
+   "ten": "Gôm \"Kino\", một loại nhựa cô đặc của một số cây nhiệt đới được dùng làm thuốc và thuộc da",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:23",
+   "chuGiai": "(16) Gôm \"Kino\", một loại nhựa cô đặc của một số cây nhiệt đới được dùng làm thuốc và thuộc da."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1302:ct:25#nhựa đu đủ (papaw), đã hoặc chưa làm khô",
+   "ten": "Nhựa đu đủ (papaw), đã hoặc chưa làm khô, nhưng chưa được tinh chế thành enzym đu đủ",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:25",
+   "chuGiai": "(18) Nhựa đu đủ (papaw), đã hoặc chưa làm khô, nhưng chưa được tinh chế thành enzym đu đủ. (Những giọt nhựa cô đọng có thể được quan sát qua kính hiển vi). Nhóm này không bao gồm papain (nhóm 35.07)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1302:ct:27#chiết xuất từ vỏ hạt điều",
+   "ten": "Chiết xuất từ vỏ hạt điều",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:27",
+   "chuGiai": "(20) Chiết xuất từ vỏ hạt điều. Tuy nhiên, nhóm này không bao gồm chất polymer của chiết xuất dung dịch của vỏ hạt điều (thường thuộc nhóm 39.11)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1302:ct:62#bột lá mầm từ hạt me (tamarindus indica)",
+   "ten": "Bột lá mầm từ hạt me (tamarindus indica)",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:62",
+   "chuGiai": "(5) Bột lá mầm từ hạt me (tamarindus indica). Bột này được phân loại trong nhóm này cả trong trường hợp được cải biến qua xử lý bằng nhiệt hoặc hoá chất."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1302:ct:7#chiết xuất từ hublong (hoa bia)",
+   "ten": "Chiết xuất từ hublong (hoa bia)",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:7",
+   "chuGiai": "(3) Chiết xuất từ hublong (hoa bia)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1302:ct:9#chiết xuất từ rễ cây có chứa chất roteno",
+   "ten": "Chiết xuất từ rễ cây có chứa chất rotenone (dây mật, cubé, timbo, barbasco",
+   "nhom": "1302",
+   "nguon": "nhom:1302:ct:9",
+   "chuGiai": "(5) Chiết xuất từ rễ cây có chứa chất rotenone (dây mật, cubé, timbo, barbasco,...)"
+  }
+ ]
+}

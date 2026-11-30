@@ -1,0 +1,206 @@
+{
+ "goi": "g-067",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2925:ct:3#sacarin hoặc 1,2-benzisothiazolin-3-one ",
+   "ten": "Sacarin hoặc 1,2-benzisothiazolin-3-one 1,1-dioxide và muối của nó*",
+   "nhom": "2925",
+   "nguon": "nhom:2925:ct:3",
+   "chuGiai": "(1) Sacarin hoặc 1,2-benzisothiazolin-3-one 1,1-dioxide và muối của nó*. Sacarin là bột kết tinh màu trắng, không mùi, có vị rất ngọt; muối natri và amoni của nó có độ ngọt kém hơn nhưng hòa tan tốt hơn. Dạng viên có chứa duy nhất một trong những sản phẩm này vẫn nằm trong nhóm này."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2925:ct:5#sunccinimit, được sử dụng trong tổng hợp",
+   "ten": "Sunccinimit, được sử dụng trong tổng hợp hóa học",
+   "nhom": "2925",
+   "nguon": "nhom:2925:ct:5",
+   "chuGiai": "(2) Sunccinimit, được sử dụng trong tổng hợp hóa học."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2925:ct:6#phthalimit, được sử dụng trong tổng hợp ",
+   "ten": "Phthalimit, được sử dụng trong tổng hợp hóa học",
+   "nhom": "2925",
+   "nguon": "nhom:2925:ct:6",
+   "chuGiai": "(3) Phthalimit, được sử dụng trong tổng hợp hóa học."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2925:ct:7#glutethimit",
+   "ten": "Glutethimit",
+   "nhom": "2925",
+   "nguon": "nhom:2925:ct:7",
+   "chuGiai": "(4) Glutethimit. Chất hướng thần - xem danh mục ở cuối của Chương 29."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2926:ct:10#benzonitrile",
+   "ten": "Benzonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:10",
+   "chuGiai": "(7) Benzonitrile."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2926:ct:11#acetone cyanohydrin",
+   "ten": "Acetone cyanohydrin",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:11",
+   "chuGiai": "(8) Acetone cyanohydrin."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2926:ct:12#cyanoacetamide",
+   "ten": "Cyanoacetamide",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:12",
+   "chuGiai": "(9) Cyanoacetamide."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2926:ct:13#cyanopinacoline",
+   "ten": "Cyanopinacoline",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:13",
+   "chuGiai": "(10) Cyanopinacoline."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2926:ct:14#hydroxyphenylacetonitrile",
+   "ten": "Hydroxyphenylacetonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:14",
+   "chuGiai": "(11) Hydroxyphenylacetonitrile."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2926:ct:15#iminodiacetonitrile",
+   "ten": "Iminodiacetonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:15",
+   "chuGiai": "(12) Iminodiacetonitrile."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2926:ct:16#nitrobenzonitrile",
+   "ten": "Nitrobenzonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:16",
+   "chuGiai": "(13) Nitrobenzonitrile."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2926:ct:17#naphthonitrile",
+   "ten": "Naphthonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:17",
+   "chuGiai": "(14) Naphthonitrile."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2926:ct:18#nitrophenylacetonitrile",
+   "ten": "Nitrophenylacetonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:18",
+   "chuGiai": "(15) Nitrophenylacetonitrile."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2926:ct:19#phenylcyanamide",
+   "ten": "Phenylcyanamide",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:19",
+   "chuGiai": "(16) Phenylcyanamide."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2926:ct:20#tricyanotrimethylamine",
+   "ten": "Tricyanotrimethylamine",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:20",
+   "chuGiai": "(17) Tricyanotrimethylamine."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2926:ct:21#methadone-intermediate (inn) - xem danh ",
+   "ten": "Methadone-intermediate (INN) - xem danh mục ở cuối Chương 29",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:21",
+   "chuGiai": "(18) Methadone-intermediate (INN) - xem danh mục ở cuối Chương 29."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2926:ct:22#alpha-phenylacetoacetonitrile (apaan)*",
+   "ten": "alpha-Phenylacetoacetonitrile (APAAN)*",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:22",
+   "chuGiai": "(19) alpha-Phenylacetoacetonitrile (APAAN)*. 3-Oxo-2-phenylbutanenitrile. Xem danh mục tại trang VI-29-Danh mục I-14. III. Tiền chất."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2926:ct:3#acrylonitril*",
+   "ten": "Acrylonitril*",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:3",
+   "chuGiai": "(1) Acrylonitril*. Chất lỏng linh động không màu."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2926:ct:5#1-cyanoguanidine (dicyandiamide)*",
+   "ten": "1-Cyanoguanidine (dicyandiamide)*",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:5",
+   "chuGiai": "(2) 1-Cyanoguanidine (dicyandiamide)*. Tinh thể trắng, tinh khiết."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2926:ct:6#acetaldehyde cyanohydrin",
+   "ten": "Acetaldehyde cyanohydrin",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:6",
+   "chuGiai": "(3) Acetaldehyde cyanohydrin."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2926:ct:7#acetonitrile",
+   "ten": "Acetonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:7",
+   "chuGiai": "(4) Acetonitrile."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2926:ct:8#adiponitrile",
+   "ten": "Adiponitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:8",
+   "chuGiai": "(5) Adiponitrile."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2926:ct:9#aminophenylacetonitrile",
+   "ten": "Aminophenylacetonitrile",
+   "nhom": "2926",
+   "nguon": "nhom:2926:ct:9",
+   "chuGiai": "(6) Aminophenylacetonitrile."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2927:ct:12#các hợp chất có công thức chung",
+   "ten": "Các hợp chất có công thức chung",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:12",
+   "chuGiai": "(3) Các hợp chất có công thức chung:"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2927:ct:16#amino azo benzen sulphonic axit",
+   "ten": "Amino azo benzen sulphonic axit",
+   "nhom": "2927",
+   "nguon": "nhom:2927:ct:16",
+   "chuGiai": "(5) Amino azo benzen sulphonic axit."
+  }
+ ]
+}

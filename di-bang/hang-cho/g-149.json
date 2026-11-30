@@ -1,0 +1,182 @@
+{
+ "goi": "g-149",
+ "thuVien": "thu-vien/84-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8401:ct:44#các loại máy dùng để tách chất đồng vị c",
+   "ten": "Các loại máy dùng để tách chất đồng vị của uranium bằng cách làm khuyếch tán khí ga",
+   "nhom": "8401",
+   "nguon": "nhom:8401:ct:44",
+   "chuGiai": "(2) Các loại máy dùng để tách chất đồng vị của uranium bằng cách làm khuyếch tán khí ga. Trong các máy này, hexa -florua uranium dạng khí lọt vào bên trong động cơ (có thể là hình ống) qua một vách ngăn xốp (rào chắn) và được tách làm hai phần, trong đó một phần là U 325 và hơi khác với phần kia là khí ga. Khi hoạt động này được lặp lại nhiều lần, người ta có thể thu được hexa florua của U 235 ở dạng nguyên chất."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8401:ct:54#bằng một sự lắp ráp",
+   "ten": "Bằng một sự lắp ráp",
+   "nhom": "8401",
+   "nguon": "nhom:8401:ct:54",
+   "chuGiai": "(3) Bằng một sự lắp ráp:"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8401:ct:6#bộ điều tốc và, có thể bộ phận phản xạ c",
+   "ten": "Bộ điều tốc và, có thể bộ phận phản xạ của neutron (ví dụ",
+   "nhom": "8401",
+   "nguon": "nhom:8401:ct:6",
+   "chuGiai": "(2) Bộ điều tốc và, có thể bộ phận phản xạ của neutron (ví dụ: beril, graphit, nước thông thường, nước nặng và một số loại hyro - cacbua, như dinephil hoặc temephil)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8401:ct:7#bộ phận làm mát, cần thiết cho việc giảm",
+   "ten": "Bộ phận làm mát, cần thiết cho việc giảm sức nóng do lò phản ứng sản sinh (ví dụ",
+   "nhom": "8401",
+   "nguon": "nhom:8401:ct:7",
+   "chuGiai": "(3) Bộ phận làm mát, cần thiết cho việc giảm sức nóng do lò phản ứng sản sinh (ví dụ: khí các bon dioxide, heli, nước tự nhiên, nước nặng, natri hoặc bismut tan chảy, hỗn hợp tan chảy natri và kali, muối tan chảy, một số loại hydro cacbua,...thường được sử dụng cho mục đích này). Tuy nhiên, máy điều tốc cũng thường xuyên đảm bảo chức năng làm lạnh."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8401:ct:8#các thanh điều khiển, bằng chất liệu có ",
+   "ten": "Các thanh điều khiển, bằng chất liệu có khả năng hấp thụ neutron cao (ví dụ",
+   "nhom": "8401",
+   "nguon": "nhom:8401:ct:8",
+   "chuGiai": "(4) Các thanh điều khiển, bằng chất liệu có khả năng hấp thụ neutron cao (ví dụ: bo, catmin, haffini) hoặc bằng các hợp kim, hợp chất nguyên liệu này."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8402:ct:7#các nồi hơi sưởi có hình ống khói (ví dụ",
+   "ten": "Các nồi hơi sưởi có hình ống khói (ví dụ",
+   "nhom": "8402",
+   "nguon": "nhom:8402:ct:7",
+   "chuGiai": "(1) Các nồi hơi sưởi có hình ống khói (ví dụ: nồi hơi của đầu máy xe lửa) trong đó phần thân của nồi hơi được tạo ra bởi các ống lưu hành trong đó khí ga nóng của lò."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8402:ct:9#các nồi hơi dạng kết hợp thường là loại ",
+   "ten": "Các nồi hơi dạng kết hợp thường là loại kết hợp của hai dạng trên",
+   "nhom": "8402",
+   "nguon": "nhom:8402:ct:9",
+   "chuGiai": "(3) Các nồi hơi dạng kết hợp thường là loại kết hợp của hai dạng trên."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8404:ct:13#các dụng cụ rửa sạch, làm sạch cặn nồi h",
+   "ten": "Các dụng cụ rửa sạch, làm sạch cặn nồi hơi",
+   "nhom": "8404",
+   "nguon": "nhom:8404:ct:13",
+   "chuGiai": "(11) Các dụng cụ rửa sạch, làm sạch cặn nồi hơi."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8404:ct:17#thiết bị ngưng tụ trên bề mặt, bao gồm m",
+   "ten": "Thiết bị ngưng tụ trên bề mặt, bao gồm một vỏ hình trụ bao quanh hệ thống ống",
+   "nhom": "8404",
+   "nguon": "nhom:8404:ct:17",
+   "chuGiai": "(1) Thiết bị ngưng tụ trên bề mặt, bao gồm một vỏ hình trụ bao quanh hệ thống ống. Hơi nước được dẫn vào vỏ hình trụ, và nước lạnh lưu thông qua các đường ống (hoặc đôi khi ngược lại) do đó ngưng tụ hơi nước."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8404:ct:4#bộ làm nóng sơ bộ khí, cũng sử dụng nhiệ",
+   "ten": "Bộ làm nóng sơ bộ khí, cũng sử dụng nhiệt thừa",
+   "nhom": "8404",
+   "nguon": "nhom:8404:ct:4",
+   "chuGiai": "(2) Bộ làm nóng sơ bộ khí, cũng sử dụng nhiệt thừa. Dụng cụ này chủ yếu gồm một buồng chứa khí, trong đó bộ phận trao đổi nhiệt có cấu tạo khác nhau ví dụ, kiểu ống trong đó khí thải nóng tuần hoàn làm nóng không khí trong buồng; kiểu tấm trong đó không khí và khí thải tuần hoàn riêng trong các khoang hẹp liền kề nhau. Một số máy còn được gắn thêm các tấm hãm quay."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8404:ct:6#bộ khử quá nhiệt, dùng để tránh cho nhiệ",
+   "ten": "Bộ khử quá nhiệt, dùng để tránh cho nhiệt độ của bộ phận quá nhiệt tăng đến mức quá cao",
+   "nhom": "8404",
+   "nguon": "nhom:8404:ct:6",
+   "chuGiai": "(4) Bộ khử quá nhiệt, dùng để tránh cho nhiệt độ của bộ phận quá nhiệt tăng đến mức quá cao. Thông thường, chúng được lắp đặt giữa hai phần của bộ phận quá nhiệt, gồm phần thân bằng gang trong đó hơi nước đi qua và được làm mát bằng dòng nước."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8404:ct:7#bộ thu hơi nước, thân ống dùng để thu hơ",
+   "ten": "Bộ thu hơi nước, thân ống dùng để thu hơi nước từ một nhóm nồi hơi",
+   "nhom": "8404",
+   "nguon": "nhom:8404:ct:7",
+   "chuGiai": "(5) Bộ thu hơi nước, thân ống dùng để thu hơi nước từ một nhóm nồi hơi."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8404:ct:9#bộ tích nhiệt hoặc thu nhiệt, được dùng ",
+   "ten": "Bộ tích nhiệt hoặc thu nhiệt, được dùng để giữ nhiệt dư thừa từ nồi hơi",
+   "nhom": "8404",
+   "nguon": "nhom:8404:ct:9",
+   "chuGiai": "(7) Bộ tích nhiệt hoặc thu nhiệt, được dùng để giữ nhiệt dư thừa từ nồi hơi."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8405:ct:13#bằng cách nhúng nhiều lần khối đất đèn v",
+   "ten": "Bằng cách nhúng nhiều lần khối đất đèn vào nước",
+   "nhom": "8405",
+   "nguon": "nhom:8405:ct:13",
+   "chuGiai": "(1) Bằng cách nhúng nhiều lần khối đất đèn vào nước."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8405:ct:14#bằng cách hoà dần dần đất đèn trong nước",
+   "ten": "Bằng cách hoà dần dần đất đèn trong nước",
+   "nhom": "8405",
+   "nguon": "nhom:8405:ct:14",
+   "chuGiai": "(2) Bằng cách hoà dần dần đất đèn trong nước."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8405:ct:15#bằng cách nhỏ nước vào đất đèn",
+   "ten": "Bằng cách nhỏ nước vào đất đèn",
+   "nhom": "8405",
+   "nguon": "nhom:8405:ct:15",
+   "chuGiai": "(3) Bằng cách nhỏ nước vào đất đèn."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8406:ct:4#một stator bao gồm một vỏ, mà rôto được ",
+   "ten": "Một stator bao gồm một vỏ, mà rôto được đỡ và quay tròn trong đó",
+   "nhom": "8406",
+   "nguon": "nhom:8406:ct:4",
+   "chuGiai": "(2) Một stator bao gồm một vỏ, mà rôto được đỡ và quay tròn trong đó; bao gồm một hệ thống các cánh quạt tĩnh hoặc các vòi ống để dẫn hướng hơi nước lên cánh của rôto."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8412:ct:22#các loại động cơ, trừ tuabin hoặc các lo",
+   "ten": "Các loại động cơ, trừ tuabin hoặc các loại bánh xe thuộc nhóm 84",
+   "nhom": "8412",
+   "nguon": "nhom:8412:ct:22",
+   "chuGiai": "(1) Các loại động cơ, trừ tuabin hoặc các loại bánh xe thuộc nhóm 84.10, hoạt động bằng năng lượng sinh ra từ sóng biển (rô to Savonius có hai guồng nước hình bán trụ) từ thủy triều."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8412:ct:27#hệ thống thủy lực, bao gồm một tập hợp c",
+   "ten": "Hệ thống thủy lực, bao gồm một tập hợp các bộ phận đẩy thủy (chủ yếu gồm",
+   "nhom": "8412",
+   "nguon": "nhom:8412:ct:27",
+   "chuGiai": "(6) Hệ thống thủy lực, bao gồm một tập hợp các bộ phận đẩy thủy (chủ yếu gồm: một bơm thủy lực, một động cơ điện, van điều khiển và một bình chứa dầu), xi lanh và các ống dẫn hoặc ống tuýp được dùng để nối xi lanh với tập hợp các bộ phận trên, toàn bộ các chi tiết trên tạo nên bộ máy vận hành theo đúng quy định trong Chú giải 4 của phần XVI (xem phần Chú giải Tổng quát của Phần XVI). Các thiết bị này chủ yếu được dùng trong ngành công chính."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8412:ct:4#động cơ phản lực thuận dòng",
+   "ten": "Động cơ phản lực thuận dòng",
+   "nhom": "8412",
+   "nguon": "nhom:8412:ct:4",
+   "chuGiai": "(1) Động cơ phản lực thuận dòng."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8412:ct:6#động cơ phản lực xung",
+   "ten": "Động cơ phản lực xung",
+   "nhom": "8412",
+   "nguon": "nhom:8412:ct:6",
+   "chuGiai": "(2) Động cơ phản lực xung."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8412:ct:9#động cơ tên lửa",
+   "ten": "Động cơ tên lửa",
+   "nhom": "8412",
+   "nguon": "nhom:8412:ct:9",
+   "chuGiai": "(3) Động cơ tên lửa."
+  }
+ ]
+}

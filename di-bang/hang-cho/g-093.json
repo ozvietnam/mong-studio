@@ -1,0 +1,206 @@
+{
+ "goi": "g-093",
+ "thuVien": "thu-vien/38-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3801:ct:15#graphite dạng keo hoặc graphite dạng bán",
+   "ten": "Graphite dạng keo hoặc graphite dạng bán keo",
+   "nhom": "3801",
+   "nguon": "nhom:3801:ct:15",
+   "chuGiai": "(2) Graphite dạng keo hoặc graphite dạng bán keo."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3802:ct:12#diatomite hoạt tính",
+   "ten": "Diatomite hoạt tính",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:12",
+   "chuGiai": "(1) Diatomite hoạt tính. Bao gồm đất tảo cát (kieselguhr) hoặc đất hóa thạch silic được lựa chọn khác, được khử canxi nếu cần thiết bằng các axit, được nung có sự tiếp xúc của các tác nhân thiêu kết như natri clorua hoặc natri carbonate và sau đó được nghiền và phân loại bởi các biện pháp thích hợp. Tuy nhiên, diatomite được nung mà không có thêm các tác nhân thiêu kết thì bị loại trừ (nhóm 25.12)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3802:ct:15#đất sét hoạt tính và đất hoạt tính",
+   "ten": "Đất sét hoạt tính và đất hoạt tính",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:15",
+   "chuGiai": "(3) Đất sét hoạt tính và đất hoạt tính. Các loại này bao gồm đất sét hoặc đất có chứa đất sét ở dạng keo chọn lọc được hoạt hóa, tùy theo mục đích sử dụng của chúng bằng axit hoặc kiềm, được làm khô rồi nghiền. Khi được hoạt hóa bằng kiềm, chúng thành chất nhũ hóa, chất huyền phù và các chất kết tụ; đặc biệt, các sản phẩm này được sử dụng trong việc sản xuất các chế phẩm đánh bóng hoặc làm sạch, và, do các đặc tính nổi trội của chúng, được sử dụng cho việc cải thiện cát làm khuôn và bùn khoan. Khi được hoạt hóa bằng axit, chúng được sử dụng chủ yếu để khử màu dầu, chất béo hoặc sáp động vật, thực vật và khoáng chất."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3802:ct:16#bauxit hoạt hóa",
+   "ten": "Bauxit hoạt hóa",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:16",
+   "chuGiai": "(4) Bauxit hoạt hóa. Bauxit thường được hoạt hóa bằng kiềm hoặc bằng cách xử lý nhiệt thích hợp. Nó được sử dụng chủ yếu như là một chất xúc tác, một chất làm khô và tác nhân khử màu."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3802:ct:25#muội xương thu được bằng cách nung xương",
+   "ten": "Muội xương thu được bằng cách nung xương đã tách mỡ trong một bình kín",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:25",
+   "chuGiai": "(1) Muội xương thu được bằng cách nung xương đã tách mỡ trong một bình kín. Nó là một sản phẩm màu đen có nhiều lỗ rỗng chỉ chứa một hàm lượng thấp carbon tinh khiết (khoảng 10 đến 20% trọng lượng của nó trừ khi được xử lý bằng axit thì hàm lượng carbon cao hơn nhiều). Nó ở dạng bột, hạt, bột nhão, hoặc mảnh có hình dạng xương hoặc mảnh xương được sử dụng cho chế phẩm của nó. Muội xương là một chất khử màu được sử dụng rất rộng rãi trong nhiều ngành công nghiệp, đặc biệt trong công nghiệp đường, và nó cũng được sử dụng như một thuốc màu đen, ví dụ, sử dụng trong sản xuất chất đánh bóng và một số loại mực."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3802:ct:27#muội máu thu được bằng cách nung máu khô",
+   "ten": "Muội máu thu được bằng cách nung máu khô trong một bình kín",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:27",
+   "chuGiai": "(2) Muội máu thu được bằng cách nung máu khô trong một bình kín. Nó thường được sử dụng như một tác nhân khử màu."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3802:ct:28#muội ngà thu được bằng cách nung nóng cá",
+   "ten": "Muội ngà thu được bằng cách nung nóng các phế thải của ngà",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:28",
+   "chuGiai": "(3) Muội ngà thu được bằng cách nung nóng các phế thải của ngà. Sản phẩm này, thường ở dạng bột màu đen sẫm, rất mịn hoặc dạng hình nón không đều, nhỏ, được sử dụng làm thuốc vẽ cho họa sỹ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3802:ct:30#muội da thuộc, muội của sừng, muội của m",
+   "ten": "Muội da thuộc, muội của sừng, muội của móng, muội của mai rùa",
+   "nhom": "3802",
+   "nguon": "nhom:3802:ct:30",
+   "chuGiai": "(4) Muội da thuộc, muội của sừng, muội của móng, muội của mai rùa,...."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3806:ct:22#lưu huỳnh và selen cũng là những chất xú",
+   "ten": "lưu huỳnh và selen cũng là những chất xúc tác hữu ích",
+   "nhom": "3806",
+   "nguon": "nhom:3806:ct:22",
+   "chuGiai": "(3) Axit nhựa cây và colophan đã bị khử (đã được tách hydro) được điều chế, ví dụ, bằng sự đốt nóng axit nhựa cây hoặc colophan tới một nhiệt độ vừa phải hoặc, ở nhiệt độ cao, bằng cách sử dụng xúc tác axit; lưu huỳnh và selen cũng là những chất xúc tác hữu ích. Chúng được sử dụng trong điều chế vecni,...."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3806:ct:24#các este rượu monohydric của axit nhựa c",
+   "ten": "Các este rượu monohydric của axit nhựa cây hoặc colophan",
+   "nhom": "3806",
+   "nguon": "nhom:3806:ct:24",
+   "chuGiai": "(5) Các este rượu monohydric của axit nhựa cây hoặc colophan. Các este được phân loại ở đây bao gồm cả những chất đã biết như “resinat” hoặc “abietat”, ví dụ, este metyl, este etyl và este benzyl và “metyl hydroabietat”, những este đó được sử dụng, cụ thể, như các chất hóa dẻo cho dầu bóng (lacquer) cellulose."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3806:ct:25#các hỗn hợp rượu dihydroabietyl, tetrahy",
+   "ten": "Các hỗn hợp rượu dihydroabietyl, tetrahydroabietyl và dehydroabietyl (“abietyl alcohol”)",
+   "nhom": "3806",
+   "nguon": "nhom:3806:ct:25",
+   "chuGiai": "(6) Các hỗn hợp rượu dihydroabietyl, tetrahydroabietyl và dehydroabietyl (“abietyl alcohol”)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3806:ct:5#chiết xuất dung môi từ gỗ gốc cây thông",
+   "ten": "Chiết xuất dung môi từ gỗ gốc cây thông",
+   "nhom": "3806",
+   "nguon": "nhom:3806:ct:5",
+   "chuGiai": "(2) Chiết xuất dung môi từ gỗ gốc cây thông."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3806:ct:6#chưng cất phân đoạn của dầu tall, một sả",
+   "ten": "Chưng cất phân đoạn của dầu tall, một sản phẩm phụ của công nghiệp giấy và bột giấy",
+   "nhom": "3806",
+   "nguon": "nhom:3806:ct:6",
+   "chuGiai": "(3) Chưng cất phân đoạn của dầu tall, một sản phẩm phụ của công nghiệp giấy và bột giấy."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3807:ct:10#dầu hắc ín gỗ được sản xuất trong quá tr",
+   "ten": "Dầu hắc ín gỗ được sản xuất trong quá trình chưng cất hắc ín gỗ",
+   "nhom": "3807",
+   "nguon": "nhom:3807:ct:10",
+   "chuGiai": "(2) Dầu hắc ín gỗ được sản xuất trong quá trình chưng cất hắc ín gỗ. Dầu nhẹ (chứa hydrocarbon béo, terpene và xeton bậc cao) được sử dụng cho việc sản xuất nước tắm cho cừu và thuốc phun cho làm vườn, và dầu nặng (chứa hydrocarbon béo và hydrocarbon thơm, xeton bậc cao và phenol bậc cao) giúp cho ngâm tẩm gỗ và để chiết xuất creosote gỗ."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3807:ct:12#creosote gỗ là một thành phần thiết yếu ",
+   "ten": "Creosote gỗ là một thành phần thiết yếu của hắc ín gỗ",
+   "nhom": "3807",
+   "nguon": "nhom:3807:ct:12",
+   "chuGiai": "(3) Creosote gỗ là một thành phần thiết yếu của hắc ín gỗ. Nó thường thu được bằng cách chưng cất hắc ín thu được từ các loại gỗ cây không có nhựa, tách nó từ phân đoạn thích hợp với NaOH, axit hóa lại và chưng cất lại. Nó là một chất lỏng không màu nhưng xuất hiện màu dưới sự tác động của không khí và ánh sáng, có mùi khói, là chất ăn mòn da và được sử dụng trong nông nghiệp như chất tẩy uế và khử trùng. Không nên nhầm lẫn với dầu creosote hoặc creosote khoáng được phân loại trong nhóm 27.07."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3807:ct:17#hắc ín gỗ (nhựa hắc ín gỗ), là phần cặn ",
+   "ten": "Hắc ín gỗ (nhựa hắc ín gỗ), là phần cặn của quá trình chưng cất hắc ín gỗ",
+   "nhom": "3807",
+   "nguon": "nhom:3807:ct:17",
+   "chuGiai": "(1) Hắc ín gỗ (nhựa hắc ín gỗ), là phần cặn của quá trình chưng cất hắc ín gỗ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3807:ct:19#hắc ín sulphat, là phần cặn thu được sau",
+   "ten": "Hắc ín sulphat, là phần cặn thu được sau khi chưng cất dầu tall",
+   "nhom": "3807",
+   "nguon": "nhom:3807:ct:19",
+   "chuGiai": "(3) Hắc ín sulphat, là phần cặn thu được sau khi chưng cất dầu tall,...."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3807:ct:22#hắc ín cho quá trình ủ rượu, bia được sử",
+   "ten": "Hắc ín cho quá trình ủ rượu, bia được sử dụng nóng để phủ mặt ngoài thùng bia",
+   "nhom": "3807",
+   "nguon": "nhom:3807:ct:22",
+   "chuGiai": "(1) Hắc ín cho quá trình ủ rượu, bia được sử dụng nóng để phủ mặt ngoài thùng bia. Nó thường thu được từ quá trình nấu chảy hỗn hợp colophan, sáp parafin và dầu colophan, hoặc hỗn hợp dầu colophan và dầu thực vật (như là dầu hạt lanh, dầu của hạt bông hoặc dầu cây cải dầu (colza))."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3809:ct:10#các tác nhân làm giảm độ bóng được điều ",
+   "ten": "Các tác nhân làm giảm độ bóng được điều chế để giảm độ láng hoặc độ bóng của vải sợi",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:10",
+   "chuGiai": "(5) Các tác nhân làm giảm độ bóng được điều chế để giảm độ láng hoặc độ bóng của vải sợi. Nhìn chung, chúng bao gồm các thuốc màu huyền phù (oxit titan, oxit kẽm, lithopone,...) được làm ổn định bởi các ete cellulose, gelatin, keo, các tác nhân hoạt động bề mặt,...."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3809:ct:13#các tác nhân làm láng bóng nhằm để tạo r",
+   "ten": "Các tác nhân làm láng bóng nhằm để tạo ra độ láng và bóng trên vải sợi",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:13",
+   "chuGiai": "(7) Các tác nhân làm láng bóng nhằm để tạo ra độ láng và bóng trên vải sợi. Nhìn chung, chúng là các nhũ tương của parafin, sáp, polyolefin hoặc polyglycol."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3809:ct:16#các tác nhân chống dính bết, chúng được ",
+   "ten": "Các tác nhân chống dính bết, chúng được điều chế để giảm độ bết vào nhau của sợi động vật",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:16",
+   "chuGiai": "(10) Các tác nhân chống dính bết, chúng được điều chế để giảm độ bết vào nhau của sợi động vật. Chúng thường là các tác nhân clo hóa hoặc oxi hóa hoặc có các công thức đặc biệt của các chất tạo thành nhựa tổng hợp."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3809:ct:17#các tác nhân hồ vải được sử dụng để làm ",
+   "ten": "Các tác nhân hồ vải được sử dụng để làm cho sợi bền hơn trong thao tác dệt",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:17",
+   "chuGiai": "(11) Các tác nhân hồ vải được sử dụng để làm cho sợi bền hơn trong thao tác dệt. Các chế phẩm này thường dựa trên tinh bột, các dẫn xuất của tinh bột hoặc các chất kết dính polyme tổng hợp hoặc tự nhiên khác. Các chất này có thể cũng chứa các chất thấm ướt, các tác nhân làm mềm hóa, các chất béo, sáp hoặc các vật liệu khác. Nhóm này cũng bao gồm các sáp hồ sợi dọc đã nhũ tương hóa và các chất béo đã nhũ tương hóa được điều chế cho hồ vải."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3809:ct:18#chất không thấm dầu nhằm để sản xuất chấ",
+   "ten": "Chất không thấm dầu nhằm để sản xuất chất hoàn tất không thấm dầu trong vải dệt",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:18",
+   "chuGiai": "(12) Chất không thấm dầu nhằm để sản xuất chất hoàn tất không thấm dầu trong vải dệt. Nhìn chung, chúng là các chất nhũ tương hoặc các dung dịch của hợp chất flo hữu cơ chẳng hạn như các axit carboxylic đã pertlo hóa, và có thể chứa các nhựa đã cải biến (các chất trương nở)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:3809:ct:21#chất kết dính sử dụng để liên kết các ph",
+   "ten": "Chất kết dính sử dụng để liên kết các phần tử thuốc màu vào hỗn hợp chất phủ",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:21",
+   "chuGiai": "(1) Chất kết dính sử dụng để liên kết các phần tử thuốc màu vào hỗn hợp chất phủ. Chúng là các chế phẩm dựa trên các sản phẩm tự nhiên chẳng hạn như casein, tinh bột, các dẫn xuất của tinh bột, protein đậu nành, keo động vật, alginate hoặc dẫn xuất của cellulose."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:3809:ct:23#các tác nhân tăng độ thấm ướt",
+   "ten": "Các tác nhân tăng độ thấm ướt",
+   "nhom": "3809",
+   "nguon": "nhom:3809:ct:23",
+   "chuGiai": "(3) Các tác nhân tăng độ thấm ướt. Các chế phẩm này được sử dụng để tăng độ co giãn, độ bền xé rách, độ chịu bục và độ bền đối với sự mài mòn của giấy ướt hoặc sản phẩm không dệt."
+  }
+ ]
+}

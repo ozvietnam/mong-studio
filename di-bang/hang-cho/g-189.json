@@ -1,0 +1,38 @@
+{
+ "goi": "g-189",
+ "thuVien": "thu-vien/85-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8543:ct:20#thiết bị điện tử dùng cho thuốc lá điện ",
+   "ten": "Thiết bị điện tử dùng cho thuốc lá điện tử và các thiết bị điện hóa hơi cá nhân tương tự",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:20",
+   "chuGiai": "(11) Thiết bị điện tử dùng cho thuốc lá điện tử và các thiết bị điện hóa hơi cá nhân tương tự."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8543:ct:25#các thiết bị phát tia cực tím, thường đư",
+   "ten": "Các thiết bị phát tia cực tím, thường được sử dụng trong công nghiệp",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:25",
+   "chuGiai": "(12) Các thiết bị phát tia cực tím, thường được sử dụng trong công nghiệp."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8543:ct:28#máy cung cấp năng lượng cho hàng rào điệ",
+   "ten": "Máy cung cấp năng lượng cho hàng rào điện",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:28",
+   "chuGiai": "(15) Máy cung cấp năng lượng cho hàng rào điện."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8543:ct:5#máy gia tốc hạt",
+   "ten": "Máy gia tốc hạt",
+   "nhom": "8543",
+   "nguon": "nhom:8543:ct:5",
+   "chuGiai": "(1) Máy gia tốc hạt. Đây là những thiết bị dùng để truyền động năng cao cho các hạt tích điện (electron, proton, v v ..)."
+  }
+ ]
+}

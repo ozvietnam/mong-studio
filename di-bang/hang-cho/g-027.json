@@ -1,0 +1,206 @@
+{
+ "goi": "g-027",
+ "thuVien": "thu-vien/25-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2501:ct:11#muối (ví dụ, muối ăn) đã được iốt hóa ho",
+   "ten": "Muối (ví dụ, muối ăn) đã được iốt hóa hoặc phosphat hóa nhẹ, v",
+   "nhom": "2501",
+   "nguon": "nhom:2501:ct:11",
+   "chuGiai": "(1) Muối (ví dụ, muối ăn) đã được iốt hóa hoặc phosphat hóa nhẹ, v.v, hoặc đã được xử lý thành dạng khô."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2501:ct:12#muối có thêm chất chống đóng bánh hoặc c",
+   "ten": "Muối có thêm chất chống đóng bánh hoặc chất chảy tự do",
+   "nhom": "2501",
+   "nguon": "nhom:2501:ct:12",
+   "chuGiai": "(2) Muối có thêm chất chống đóng bánh hoặc chất chảy tự do"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2501:ct:13#muối đã được làm biến chất bằng một quá ",
+   "ten": "Muối đã được làm biến chất bằng một quá trình nào đó",
+   "nhom": "2501",
+   "nguon": "nhom:2501:ct:13",
+   "chuGiai": "(3) Muối đã được làm biến chất bằng một quá trình nào đó"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2503:ct:3#lưu huỳnh chưa tinh chế tách chiết từ kh",
+   "ten": "Lưu huỳnh chưa tinh chế tách chiết từ khoáng lưu huỳnh bằng cách nấu chảy",
+   "nhom": "2503",
+   "nguon": "nhom:2503:ct:3",
+   "chuGiai": "(2) Lưu huỳnh chưa tinh chế tách chiết từ khoáng lưu huỳnh bằng cách nấu chảy. Quá trình này có thể được tiến hành trong lò nung lưu huỳnh (calcaroni), lò nung (lò Gill..),..., hoặc có thể tiến hành ngay tại mỏ bằng cách thúc hơi quá nhiệt qua các ống dẫn được đặt chìm dưới lỗ khoan (phương pháp Frasch)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2505:ct:5#các loại cát feldspathic, được dùng tron",
+   "ten": "Các loại cát feldspathic, được dùng trong ngành công nghiệp gốm sứ",
+   "nhom": "2505",
+   "nguon": "nhom:2505:ct:5",
+   "chuGiai": "(3) Các loại cát feldspathic, được dùng trong ngành công nghiệp gốm sứ"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2517:ct:10#đá cuội và đá lửa",
+   "ten": "Đá cuội và đá lửa",
+   "nhom": "2517",
+   "nguon": "nhom:2517:ct:10",
+   "chuGiai": "(2) Đá cuội và đá lửa"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2517:ct:11#hạt, mảnh vụn và bột của các đá của nhóm",
+   "ten": "Hạt, mảnh vụn và bột của các đá của nhóm 25",
+   "nhom": "2517",
+   "nguon": "nhom:2517:ct:11",
+   "chuGiai": "(3) Hạt, mảnh vụn và bột của các đá của nhóm 25.15 hoặc 25.16"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2517:ct:9#đá cuội, sỏi, và đá vỡ hoặc nghiền",
+   "ten": "Đá cuội, sỏi, và đá vỡ hoặc nghiền",
+   "nhom": "2517",
+   "nguon": "nhom:2517:ct:9",
+   "chuGiai": "(1) Đá cuội, sỏi, và đá vỡ hoặc nghiền"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2519:ct:3#magiê oxit nung chảy, thu được bằng cách",
+   "ten": "Magiê oxit nung chảy, thu được bằng cách nung chảy",
+   "nhom": "2519",
+   "nguon": "nhom:2519:ct:3",
+   "chuGiai": "(1) Magiê oxit nung chảy, thu được bằng cách nung chảy. Nó thường không màu nhưng cũng có thể có màu hơi vàng hoặc hơi xanh. Nó ít hoà tan hơn so với các loại magiê khác và được sử dụng như trong sản xuất nồi nấu kim loại hoặc các phần tử gia nhiệt cho lò điện."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2519:ct:4#magiê nung trơ (thiêu kết), thu được bằn",
+   "ten": "Magiê nung trơ (thiêu kết), thu được bằng cách nung ở nhiệt độ cao (khoảng 1400-1800°C)",
+   "nhom": "2519",
+   "nguon": "nhom:2519:ct:4",
+   "chuGiai": "(2) Magiê nung trơ (thiêu kết), thu được bằng cách nung ở nhiệt độ cao (khoảng 1400-1800°C). Magiê thiêu kết có thể chứa lượng nhỏ các oxit khác (ví dụ oxit sắt hoặc oxit crom) được thêm trước khi thiêu kết nhằm mục đích hạ thấp nhiệt độ thiêu kết. Nó được dùng trong sản xuất gạch chịu lửa."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2520:ct:7#thạch cao plaster có thêm các chất tạo m",
+   "ten": "Thạch cao plaster có thêm các chất tạo màu",
+   "nhom": "2520",
+   "nguon": "nhom:2520:ct:7",
+   "chuGiai": "(2) Thạch cao plaster có thêm các chất tạo màu."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2525:ct:7#màng mỏng cho thiết bị ngưng tụ, thường ",
+   "ten": "màng mỏng cho thiết bị ngưng tụ, thường có độ dày từ 25 đến 200 micromet (microns) hoặc",
+   "nhom": "2525",
+   "nguon": "nhom:2525:ct:7",
+   "chuGiai": "(1) màng mỏng cho thiết bị ngưng tụ, thường có độ dày từ 25 đến 200 micromet (microns) hoặc"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2528:ct:3#kernite hoặc tincal, natri borate cũng đ",
+   "ten": "Kernite hoặc tincal, natri borate cũng được biết đến như là \"borax tự nhiên)",
+   "nhom": "2528",
+   "nguon": "nhom:2528:ct:3",
+   "chuGiai": "(1) Kernite hoặc tincal, natri borate cũng được biết đến như là \"borax tự nhiên)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2528:ct:4#pandermite và priceite, borate canxi",
+   "ten": "Pandermite và priceite, borate canxi",
+   "nhom": "2528",
+   "nguon": "nhom:2528:ct:4",
+   "chuGiai": "(2) Pandermite và priceite, borate canxi"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2528:ct:5#boracite, magiê chloroborat",
+   "ten": "Boracite, magiê chloroborat",
+   "nhom": "2528",
+   "nguon": "nhom:2528:ct:5",
+   "chuGiai": "(3) Boracite, magiê chloroborat."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2530:ct:15#hổ phách là loại nhựa hoá thạch (còn đượ",
+   "ten": "Hổ phách là loại nhựa hoá thạch (còn được biết với tên \"succinite\" hoặc \"Karabé\")",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:15",
+   "chuGiai": "(2) Hổ phách là loại nhựa hoá thạch (còn được biết với tên \"succinite\" hoặc \"Karabé\"). Nhìn chung nó có các màu từ vàng đến da cam thẫm. Cần tránh nhầm lẫn hổ phách hoặc succunite với ambergris (hổ phách xám), chất được tiết ra từ cá voi được xếp vào nhóm 05.10."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2530:ct:17#đá jet là một loại than non đặc",
+   "ten": "Đá jet là một loại than non đặc",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:17",
+   "chuGiai": "(3) Đá jet là một loại than non đặc. Nó có màu đen nhánh, rất dễ chạm đục và có độ bóng cao. Mặc dù được ứng dụng trong sản xuất kim hoàn, nhưng nó không được coi như là một loại đá quý theo mục đích của chương này"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2530:ct:23#arsenic sulphide tự nhiên",
+   "ten": "Arsenic sulphide tự nhiên",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:23",
+   "chuGiai": "(1) Arsenic sulphide tự nhiên. Gồm hai dạng chính là:"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2530:ct:27#alunite, còn được gọi là đá phèn bởi vì ",
+   "ten": "Alunite, còn được gọi là đá phèn bởi vì nó được dùng trong sản xuất phèn",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:27",
+   "chuGiai": "(2) Alunite, còn được gọi là đá phèn bởi vì nó được dùng trong sản xuất phèn. Đó là dạng giống đá, màu xám đỏ, hoặc màu hơi vàng, và dính màu lên ngón tay."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2530:ct:28#cũng như chlorite và perlite, các khoáng",
+   "ten": "cũng như chlorite và perlite, các khoáng này về mặt hoá học có quan hệ với vermiculite",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:28",
+   "chuGiai": "(3) Vermiculite, là khoáng chất gắn liền với mica và có màu tương tự, nhưng thường ở dạng vảy nhỏ hơn; cũng như chlorite và perlite, các khoáng này về mặt hoá học có quan hệ với vermiculite. Các loại khoáng này bị trương nở khi nung và sau đó tạo thành các vật liệu cách nhiệt. Tuy nhiên, ở dạng trương nở (hoặc tróc vảy) chúng được xếp vào nhóm 68.06."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2530:ct:33#đá vôi (được hiểu là “đá in” và được dùn",
+   "ten": "Đá vôi (được hiểu là “đá in” và được dùng trong ngành công nghiệp in), ở dạng thô",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:33",
+   "chuGiai": "(8) Đá vôi (được hiểu là “đá in” và được dùng trong ngành công nghiệp in), ở dạng thô."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2530:ct:34#đồ gốm vỡ, các mảnh gạch vỡ và các miếng",
+   "ten": "Đồ gốm vỡ, các mảnh gạch vỡ và các miếng bê tông vỡ",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:34",
+   "chuGiai": "(9) Đồ gốm vỡ, các mảnh gạch vỡ và các miếng bê tông vỡ."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2530:ct:35#quặng của các kim loại đất hiếm (ví dụ",
+   "ten": "Quặng của các kim loại đất hiếm (ví dụ",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:35",
+   "chuGiai": "(10) Quặng của các kim loại đất hiếm (ví dụ: bastnasite, xenotime, gadolinite) nhưng không bao gồm manazite và các quặng khác được sử dụng duy nhất hoặc chủ yếu để tách uranium hoặc thorium (nhóm 26.12)"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2530:ct:39#chiolite tự nhiên, mà, giống như criolit",
+   "ten": "chiolite tự nhiên, mà, giống như criolite, có thể được xem như là natri fluoroaluminate",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:39",
+   "chuGiai": "(14) Cryolite tự nhiên, chủ yếu thu được từ Greenland, màu trắng tuyết, đôi khi nhuốm màu, sáng bóng và hầu như trong suốt, được dùng như chất gây chảy đặc biệt trong việc sản xuất nhôm bằng điện phân; chiolite tự nhiên, mà, giống như criolite, có thể được xem như là natri fluoroaluminate. Nhóm này không bao gồm các fluoride được sản xuất bằng hoá chất có thành phần tương tự đối với cryolite và chiolite (nhóm 28.26)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2530:ct:4#ochres (màu vàng, nâu, đỏ, đỏ tây ban nh",
+   "ten": "Ochres (màu vàng, nâu, đỏ, đỏ Tây Ban Nha)",
+   "nhom": "2530",
+   "nguon": "nhom:2530:ct:4",
+   "chuGiai": "(1) Ochres (màu vàng, nâu, đỏ, đỏ Tây Ban Nha)"
+  }
+ ]
+}

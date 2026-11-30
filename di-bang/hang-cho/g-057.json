@@ -1,0 +1,206 @@
+{
+ "goi": "g-057",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2912:ct:14#2-butenal (crotonaldehyde) (ch3ch = chch",
+   "ten": "2-Butenal (crotonaldehyde) (CH3CH = CHCHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:14",
+   "chuGiai": "(2) 2-Butenal (crotonaldehyde) (CH3CH = CHCHO). Tìm thấy trong các sản phẩm đầu tiên khi chưng cất rượu thô; chất lỏng không màu, mùi xộc khó chịu."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2912:ct:15#citral",
+   "ten": "Citral",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:15",
+   "chuGiai": "(3) Citral. Dạng chất lỏng với mùi dễ chịu, tìm thấy trong tinh dầu của cam quýt, chanh và đặc biệt trong dầu xả."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2912:ct:16#citronellaldehyde",
+   "ten": "Citronellaldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:16",
+   "chuGiai": "(4) Citronellaldehyde. Có trong tinh dầu chanh."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2912:ct:18#phellandral hoặc tetrahydrocuminaldehyde",
+   "ten": "Phellandral hoặc tetrahydrocuminaldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:18",
+   "chuGiai": "(1) Phellandral hoặc tetrahydrocuminaldehyde. Tìm thấy trong tinh dầu cây thì là và dầu khuynh điệp."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2912:ct:19#cyclocitrals a và b",
+   "ten": "Cyclocitrals A và B",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:19",
+   "chuGiai": "(2) Cyclocitrals A và B. Tạo thành từ citral."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2912:ct:20#perillaldehyde",
+   "ten": "Perillaldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:20",
+   "chuGiai": "(3) Perillaldehyde. Tìm thấy trong tinh dầu của Perila makeninsis."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2912:ct:21#safranal",
+   "ten": "Safranal",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:21",
+   "chuGiai": "(4) Safranal."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2912:ct:23#benzaldehyt (c6h5cho)*",
+   "ten": "Benzaldehyt (C6H5CHO)*",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:23",
+   "chuGiai": "(1) Benzaldehyt (C6H5CHO)*. Là chất lỏng có tính khúc xạ cao, không màu, có mùi hắc đặc trưng của quả hạnh đắng; Dùng trong tổng hợp hữu cơ và trong y học…"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2912:ct:24#cinnamaldehyt (c6h5ch = chcho )",
+   "ten": "Cinnamaldehyt (C6H5CH = CHCHO )",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:24",
+   "chuGiai": "(2) Cinnamaldehyt (C6H5CH = CHCHO ). Dạng dung dịch màu hơi vàng có tính nhớt, có mùi đặc trưng của cây quế; dùng cho công nghệ nước hoa."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2912:ct:25#α-amylcinnamaldehyde",
+   "ten": "α-Amylcinnamaldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:25",
+   "chuGiai": "(3) α-Amylcinnamaldehyde."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2912:ct:26#3-p-cumenyl-2-methylpropionaldehyde",
+   "ten": "3-p-Cumenyl-2-methylpropionaldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:26",
+   "chuGiai": "(4) 3-p-Cumenyl-2-methylpropionaldehyde."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2912:ct:27#phenylacetaldehyde (c6h5ch2cho)",
+   "ten": "Phenylacetaldehyde (C6H5CH2CHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:27",
+   "chuGiai": "(5) Phenylacetaldehyde (C6H5CH2CHO). Dạng chất lỏng với mùi đặc trưng của hoa huệ, dạ hương; dùng trong công nghệ nước hoa."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2912:ct:33#aldol (ch3ch(oh)ch2cho)",
+   "ten": "Aldol (CH3CH(OH)CH2CHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:33",
+   "chuGiai": "(1) Aldol (CH3CH(OH)CH2CHO). Được tạo thành do sự cô đặc của acetaldehyde; là chất lỏng không màu, khi để lắng, sẽ polyme hóa tạo một khối kết tinh (paraldol). Dùng trong tổng hợp hữu cơ, sản xuất nhựa, trong quá trình tuyển nổi khoáng vật."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2912:ct:34#hydroxycitronellaldehyde (c10h20o2)",
+   "ten": "Hydroxycitronellaldehyde (C10H20O2)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:34",
+   "chuGiai": "(2) Hydroxycitronellaldehyde (C10H20O2). Chất lỏng không màu, dạng hơi sánh có mùi của cây huệ tây; dùng như chất định hương trong công nghiệp nước hoa."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2912:ct:35#glycollaldehyde (ch2(oh)cho)",
+   "ten": "Glycollaldehyde (CH2(OH)CHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:35",
+   "chuGiai": "(3) Glycollaldehyde (CH2(OH)CHO). Kết tinh thành tinh thể không màu."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2912:ct:36#vanilin (4-hydroxy-3-methoxybenzaldehyde",
+   "ten": "Vanilin (4-hydroxy-3-methoxybenzaldehyde)*",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:36",
+   "chuGiai": "(4) Vanilin (4-hydroxy-3-methoxybenzaldehyde)*. Ete metyl của 3,4-dihydroxybenzaldehyde (protocatechualdehyde); tìm thấy trong vani. Dạng tinh thể hình kim sáng hoặc chất bột trắng kết tinh."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2912:ct:37#ethylvanillin (3-ethoxy-4-hydroxybenzald",
+   "ten": "Ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:37",
+   "chuGiai": "(5) Ethylvanillin (3-ethoxy-4-hydroxybenzaldehyde). Tinh thể trắng mịn."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2912:ct:38#salicylaldehyde (o-hydroxybenzaldehyde) ",
+   "ten": "Salicylaldehyde (o-hydroxybenzaldehyde) HOC6",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:38",
+   "chuGiai": "(6) Salicylaldehyde (o-hydroxybenzaldehyde) HOC6.H4CHO. Dạng lỏng nhớt không màu, có mùi đặc trưng của hạnh nhân đắng; dùng trong quá trình sản xuất nước hoa tổng hợp."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2912:ct:39#3,4-dihydroxybenzaldehyde (protocatechua",
+   "ten": "3,4-Dihydroxybenzaldehyde (protocatechualdehyde) ((HO)2C6H3CHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:39",
+   "chuGiai": "(7) 3,4-Dihydroxybenzaldehyde (protocatechualdehyde) ((HO)2C6H3CHO). Tinh thể lóng lánh, không màu."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2912:ct:40#anisaldehyde (ch3oc6h4cho) (p-methoxyben",
+   "ten": "Anisaldehyde (CH3OC6H4CHO) (p-methoxybenzaldehyde)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:40",
+   "chuGiai": "(8) Anisaldehyde (CH3OC6H4CHO) (p-methoxybenzaldehyde). Tìm thấy trong tinh dầu hồi và cây thì là; dạng chất lỏng không màu. Dùng trong công nghiệp sản xuất nước hoa dưới tên \"tinh dầu cây táo gai (aubepine)\"."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2912:ct:42#trioxan (trioxymetylen)*",
+   "ten": "Trioxan (trioxymetylen)*",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:42",
+   "chuGiai": "(1) Trioxan (trioxymetylen)*. Là polyme rắn của formaldehyt; dạng kết tinh màu trắng, tan trong nước, rượu hoặc ete."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2912:ct:43#paraldehyde",
+   "ten": "Paraldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:43",
+   "chuGiai": "(2) Paraldehyde. Là một polyme của etanal; chất lỏng không màu với mùi dễ chịu của ete, dễ bắt lửa. Dùng trong tổng hợp hữu cơ, dùng như thuốc ngủ và thuốc khử trùng trong y học, …"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2912:ct:44#metaldehyde",
+   "ten": "Metaldehyde",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:44",
+   "chuGiai": "(3) Metaldehyde. Cũng là một polyme của etanal; bột kết tinh màu trắng, không tan trong nước. Nhóm này chỉ bao gồm metaldehyde ở dạng bột hoặc tinh thể."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2912:ct:6#metanal (formaldehyt) (hcho)",
+   "ten": "Metanal (formaldehyt) (HCHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:6",
+   "chuGiai": "(1) Metanal (formaldehyt) (HCHO). Thu được bằng cách oxy hóa xúc tác của metanol. Chất khí, không màu, có mùi hắc, dễ tan trong nước. Dạng dung dịch nước khoảng 40% của nó được biết tới là formalin hoặc formol, là chất lỏng không màu, có mùi xộc vào mũi gây ngạt thở. Những dung dịch này có thể chứa metanol như một chất ổn định."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2912:ct:8#etanal (axetaldehyt) (ch3cho)",
+   "ten": "Etanal (axetaldehyt) (CH3CHO)",
+   "nhom": "2912",
+   "nguon": "nhom:2912:ct:8",
+   "chuGiai": "(2) Etanal (axetaldehyt) (CH3CHO). Thu được từ oxy hóa etanol hoặc từ axetylen. Chất lỏng linh động, không màu với mùi cay, mùi hoa quả; có tính ăn mòn da; dễ bay hơi, dễ bắt lửa; có thể trộn lẫn với nước, rượu và ete. Dùng trong tổng hợp hữu cơ để sản xuất nhựa, vecni, hoặc trong y tế như 1 chất chống khuẩn."
+  }
+ ]
+}

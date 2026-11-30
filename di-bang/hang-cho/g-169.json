@@ -1,0 +1,38 @@
+{
+ "goi": "g-169",
+ "thuVien": "thu-vien/84-6.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8461:ct:16#máy cưa",
+   "ten": "Máy cưa",
+   "nhom": "8461",
+   "nguon": "nhom:8461:ct:16",
+   "chuGiai": "(6) Máy cưa. Phụ thuộc vào hình dạng của dụng cụ được sử dụng có thể phân biệt thành những loại sau đây:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8461:ct:20#máy cắt đứt",
+   "ten": "Máy cắt đứt",
+   "nhom": "8461",
+   "nguon": "nhom:8461:ct:20",
+   "chuGiai": "(7) Máy cắt đứt. Những máy công cụ này khác với máy cưa do những công dụng của dụng cụ mà máy sử dụng. Loại sau sử dụng dụng cụ như dao tiện hoặc đĩa kim loại hoặc vật liệu mài."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8461:ct:29#máy chạm khắc, trừ những loại được xếp v",
+   "ten": "Máy chạm khắc, trừ những loại được xếp vào nhóm 84",
+   "nhom": "8461",
+   "nguon": "nhom:8461:ct:29",
+   "chuGiai": "(9) Máy chạm khắc, trừ những loại được xếp vào nhóm 84.59 hoặc 84.60."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8461:ct:9#máy chuốt",
+   "ten": "Máy chuốt",
+   "nhom": "8461",
+   "nguon": "nhom:8461:ct:9",
+   "chuGiai": "(4) Máy chuốt. Dụng cụ (dao chuốt) được kéo hoặc đẩy qua vật hoặc ngang qua một lỗ, để gia công bề mặt. Những loại khác nhau của máy chuốt là máy chuốt dọc hoặc ngang với rãnh trượt đơn; máy đôi (\"duplex\") bao gồm hai rãnh trượt, mỗi cái hoạt động trên một dao chuốt hoặc chuốt ép là những máy chuốt đứng tác động trên dao chuốt bằng lực ép."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-201",
+ "thuVien": "thu-vien/90-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9010:ct:14#máy tách hoặc cắt phim (chẳng hạn cắt từ",
+   "ten": "Máy tách hoặc cắt phim (chẳng hạn cắt từ một cuộn phim dài 35 mm thành 2 cuộn 16mm)",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:14",
+   "chuGiai": "(2) Máy tách hoặc cắt phim (chẳng hạn cắt từ một cuộn phim dài 35 mm thành 2 cuộn 16mm)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9010:ct:15#máy in ảnh và các máy thu nhỏ và phóng t",
+   "ten": "Máy in ảnh và các máy thu nhỏ và phóng to của điện ảnh (các máy in quang học)",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:15",
+   "chuGiai": "(3) Máy in ảnh và các máy thu nhỏ và phóng to của điện ảnh (các máy in quang học)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9010:ct:16#các máy hiệu ứng quang học",
+   "ten": "Các máy hiệu ứng quang học",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:16",
+   "chuGiai": "(4) Các máy hiệu ứng quang học."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9010:ct:17#các thiết bị điều khiển âm thanh để biên",
+   "ten": "Các thiết bị điều khiển âm thanh để biên tập và đồng bộ hoá các phim có âm thanh",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:17",
+   "chuGiai": "(5) Các thiết bị điều khiển âm thanh để biên tập và đồng bộ hoá các phim có âm thanh."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9010:ct:19#các máy làm sạch phim",
+   "ten": "Các máy làm sạch phim",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:19",
+   "chuGiai": "(7) Các máy làm sạch phim; máy xử lý các phim âm bản bị mờ trước khi in lại; máy kết hợp làm sạch và xử lý phim; máy làm sạch các âm bản."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9010:ct:19#máy kết hợp làm sạch và xử lý phim",
+   "ten": "máy kết hợp làm sạch và xử lý phim",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:19",
+   "chuGiai": "(7) Các máy làm sạch phim; máy xử lý các phim âm bản bị mờ trước khi in lại; máy kết hợp làm sạch và xử lý phim; máy làm sạch các âm bản."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9010:ct:19#máy làm sạch các âm bản",
+   "ten": "máy làm sạch các âm bản",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:19",
+   "chuGiai": "(7) Các máy làm sạch phim; máy xử lý các phim âm bản bị mờ trước khi in lại; máy kết hợp làm sạch và xử lý phim; máy làm sạch các âm bản."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9010:ct:19#máy xử lý các phim âm bản bị mờ trước kh",
+   "ten": "máy xử lý các phim âm bản bị mờ trước khi in lại",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:19",
+   "chuGiai": "(7) Các máy làm sạch phim; máy xử lý các phim âm bản bị mờ trước khi in lại; máy kết hợp làm sạch và xử lý phim; máy làm sạch các âm bản."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9010:ct:21#máy dán (hoạt động bằng tay hoặc bằng bà",
+   "ten": "Máy dán (hoạt động bằng tay hoặc bằng bàn đạp",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:21",
+   "chuGiai": "(9) Máy dán (hoạt động bằng tay hoặc bằng bàn đạp ...)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9010:ct:22#các bàn đồng bộ để dựng phim",
+   "ten": "Các bàn đồng bộ để dựng phim",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:22",
+   "chuGiai": "(10) Các bàn đồng bộ để dựng phim. Chúng được làm khớp với một đầu đọc ảnh và một đầu đọc âm thanh. Chẳng hạn các thiết bị ấy có thể được sử dụng để đồng bộ các hình ảnh với phần âm thanh đã thu."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9010:ct:24#các máy đánh số các phiên bản phim bằng ",
+   "ten": "Các máy đánh số các phIên bản phim bằng hình thức đục lỗ",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:24",
+   "chuGiai": "(11) Các máy đánh số các phIên bản phim bằng hình thức đục lỗ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9010:ct:25#các bàn dựng phim để thao tác các cuộn p",
+   "ten": "Các bàn dựng phim để thao tác các cuộn phim được khớp với thiết bị cuốn lại phim",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:25",
+   "chuGiai": "(12) Các bàn dựng phim để thao tác các cuộn phim được khớp với thiết bị cuốn lại phim. Các máy cuốn lại phim chuyên dụng sử dụng để cuộn phim âm bản (ví dụ sau khi in); các máy đo và đếm phim để kiểm tra độ dài của các bộ phim (các máy đếm được trình bày riêng biệt thì bị loại trừ, xem nhóm 90.29)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9010:ct:26#các thiết bị lồng phụ đề cho phim",
+   "ten": "Các thiết bị lồng phụ đề cho phim",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:26",
+   "chuGiai": "(13) Các thiết bị lồng phụ đề cho phim."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9010:ct:27#các bộ nhìn dùng cho việc biên tập phim ",
+   "ten": "Các bộ nhìn dùng cho việc biên tập phim điện ảnh sau khi in",
+   "nhom": "9010",
+   "nguon": "nhom:9010:ct:27",
+   "chuGiai": "(14) Các bộ nhìn dùng cho việc biên tập phim điện ảnh sau khi in. Chúng có thể được sử dụng kết hợp với một máy ghi hoặc một máy sao lại âm thanh."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9011:ct:9#và gồm hoặc những loại thông dụng, hoặc ",
+   "ten": "và gồm hoặc những loại thông dụng, hoặc những mẫu riêng biệt có thể lắp vào máy",
+   "nhom": "9011",
+   "nguon": "nhom:9011:ct:9",
+   "chuGiai": "(2) Các kính hiển vi dùng để thực hiện việc đo hoặc kiểm tra trong một số quá trình sản xuất nhất định; và gồm hoặc những loại thông dụng, hoặc những mẫu riêng biệt có thể lắp vào máy. Trong số các máy trên có thể kể ra: các kính hiển vi so sánh (dùng để kiểm tra sự hoàn thiện bề mặt của sản phẩm chính xác so với sản phẩm chuẩn); các kính hiển vi đọc tọa độ (để định vị các bộ phận của đồng hồ đeo tay hoặc đồng hồ thời gian); kính hiển vi của những người làm công cụ hoặc các kính hiển vi đo đạc khác (để kiểm tra các đường ren, các mặt cắt của các bộ phận đã gia công bằng máy, những dao phay để cắt gọt các khớp răng...), các kính hiển vi xách tay nhỏ dùng để đặt trực tiếp lên vật cần xem xét (những bộ phận mang dấu in các hòn bi của máy Brinen (thử độ cứng), các con chữ in, các bản in,...); "
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9012:ct:4#một thiết bị phóng và gia tốc các điện t",
+   "ten": "Một thiết bị phóng và gia tốc các điện tử (gọi là súng điện tử)",
+   "nhom": "9012",
+   "nguon": "nhom:9012:ct:4",
+   "chuGiai": "(1) Một thiết bị phóng và gia tốc các điện tử (gọi là súng điện tử)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9012:ct:6#một bàn soi mẫu",
+   "ten": "Một bàn soi mẫu",
+   "nhom": "9012",
+   "nguon": "nhom:9012:ct:6",
+   "chuGiai": "(3) Một bàn soi mẫu."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9012:ct:7#các bơm này đôi khi tự kết nối với thiết",
+   "ten": "các bơm này đôi khi tự kết nối với thiết bị",
+   "nhom": "9012",
+   "nguon": "nhom:9012:ct:7",
+   "chuGiai": "(4) Một thiết bị bơm chân không dùng để duy trì chân không trong đèn điện tử; các bơm này đôi khi tự kết nối với thiết bị."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9012:ct:7#một thiết bị bơm chân không dùng để duy ",
+   "ten": "Một thiết bị bơm chân không dùng để duy trì chân không trong đèn điện tử",
+   "nhom": "9012",
+   "nguon": "nhom:9012:ct:7",
+   "chuGiai": "(4) Một thiết bị bơm chân không dùng để duy trì chân không trong đèn điện tử; các bơm này đôi khi tự kết nối với thiết bị."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9012:ct:8#những thiết bị giúp cho việc quan sát bằ",
+   "ten": "Những thiết bị giúp cho việc quan sát bằng mắt trên màn huỳnh quang và ghi lại hình ảnh",
+   "nhom": "9012",
+   "nguon": "nhom:9012:ct:8",
+   "chuGiai": "(5) Những thiết bị giúp cho việc quan sát bằng mắt trên màn huỳnh quang và ghi lại hình ảnh."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9012:ct:9#các giá và bảng điều khiển gồm các cơ qu",
+   "ten": "Các giá và bảng điều khiển gồm các cơ quan kiểm soát và điều chỉnh chùm điện tử",
+   "nhom": "9012",
+   "nguon": "nhom:9012:ct:9",
+   "chuGiai": "(6) Các giá và bảng điều khiển gồm các cơ quan kiểm soát và điều chỉnh chùm điện tử."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9013:ct:14#cũng tương tự như các mặt hàng được cung",
+   "ten": "cũng tương tự như các mặt hàng được cung cấp hệ thống quang học",
+   "nhom": "9013",
+   "nguon": "nhom:9013:ct:14",
+   "chuGiai": "(3) “Những mắt kính gắn lên cửa” để nhìn ra bên ngoài; cũng tương tự như các mặt hàng được cung cấp hệ thống quang học."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9013:ct:14#“những mắt kính gắn lên cửa” để nhìn ra ",
+   "ten": "“Những mắt kính gắn lên cửa” để nhìn ra bên ngoài",
+   "nhom": "9013",
+   "nguon": "nhom:9013:ct:14",
+   "chuGiai": "(3) “Những mắt kính gắn lên cửa” để nhìn ra bên ngoài; cũng tương tự như các mặt hàng được cung cấp hệ thống quang học."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9013:ct:15#các kính ngắm và các bộ ngắm bằng khúc x",
+   "ten": "Các kính ngắm và các bộ ngắm bằng khúc xạ hoặc phản xạ dùng cho vũ khí ở dạng riêng lẻ",
+   "nhom": "9013",
+   "nguon": "nhom:9013:ct:15",
+   "chuGiai": "(4) Các kính ngắm và các bộ ngắm bằng khúc xạ hoặc phản xạ dùng cho vũ khí ở dạng riêng lẻ; các thiết bị quang học thích hợp dùng để lắp trên vũ khí, hoặc được thiết kế để lắp trên súng ngắn thì được phân loại theo vũ khí, xem Chú giải 1(d) của Chương 93."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9013:ct:17#ống nội soi sợi quang học dùng trong côn",
+   "ten": "Ống nội soi sợi quang học dùng trong công nghiệp",
+   "nhom": "9013",
+   "nguon": "nhom:9013:ct:17",
+   "chuGiai": "(6) Ống nội soi sợi quang học dùng trong công nghiệp. Ống nội soi sợi quang học dùng trong y tế (đèn nội soi) bị loại trừ (nhóm 90.18)"
+  }
+ ]
+}

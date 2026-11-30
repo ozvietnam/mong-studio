@@ -1,0 +1,206 @@
+{
+ "goi": "g-170",
+ "thuVien": "thu-vien/84-7.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8463:ct:10#máy rèn, trong đó các ống hoặc thanh phả",
+   "ten": "Máy rèn, trong đó các ống hoặc thanh phải qua khuôn nền quay để thu nhỏ đường kính",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:10",
+   "chuGiai": "(6) Máy rèn, trong đó các ống hoặc thanh phải qua khuôn nền quay để thu nhỏ đường kính."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8463:ct:11#máy tiện ép",
+   "ten": "Máy tiện ép",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:11",
+   "chuGiai": "(7) Máy tiện ép. Những máy này khác máy tiện thuộc nhóm 84.58 vì trên thực tế, chúng làm việc bằng việc biến dạng kim loại."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8463:ct:12#máy sản xuất những ống mềm bằng dải kim ",
+   "ten": "Máy sản xuất những ống mềm bằng dải kim loại xoắn ốc",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:12",
+   "chuGiai": "(8) Máy sản xuất những ống mềm bằng dải kim loại xoắn ốc."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8463:ct:4#máy kéo dây, dùng để chuốt bóng thanh, ố",
+   "ten": "Máy kéo dây, dùng để chuốt bóng thanh, ống, khuôn, hình, dây và các sản phẩm tương tự",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:4",
+   "chuGiai": "(1) Máy kéo dây, dùng để chuốt bóng thanh, ống, khuôn, hình, dây và các sản phẩm tương tự."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8463:ct:5#máy lăn ren, ren trên bulông hoặc vít th",
+   "ten": "Máy lăn ren, ren trên bulông hoặc vít thu được là do gia công cán và ép nhưng không cắt",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:5",
+   "chuGiai": "(2) Máy lăn ren, ren trên bulông hoặc vít thu được là do gia công cán và ép nhưng không cắt."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8463:ct:8#máy dùng để xoắn dây kim loại mỏng thành",
+   "ten": "Máy dùng để xoắn dây kim loại mỏng thành hình lò xo trong việc sản xuất dây tóc bóng đèn",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:8",
+   "chuGiai": "(4) Máy dùng để xoắn dây kim loại mỏng thành hình lò xo trong việc sản xuất dây tóc bóng đèn."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8463:ct:9#máy tán đinh loại trừ máy ép của nhóm 84",
+   "ten": "Máy tán đinh loại trừ máy ép của nhóm 84",
+   "nhom": "8463",
+   "nguon": "nhom:8463:ct:9",
+   "chuGiai": "(5) Máy tán đinh loại trừ máy ép của nhóm 84.62."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8464:ct:20#máy cắt thủy tinh, loại dùng bánh xe hoặ",
+   "ten": "Máy cắt thủy tinh, loại dùng bánh xe hoặc dùng kim cương",
+   "nhom": "8464",
+   "nguon": "nhom:8464:ct:20",
+   "chuGiai": "(1) Máy cắt thủy tinh, loại dùng bánh xe hoặc dùng kim cương."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8464:ct:22#máy mài chỉnh hình, mài bóng",
+   "ten": "Máy mài chỉnh hình, mài bóng",
+   "nhom": "8464",
+   "nguon": "nhom:8464:ct:22",
+   "chuGiai": "(3) Máy mài chỉnh hình, mài bóng,... được dùng chủ yếu để làm nhẵn các góc cạnh, các mặt đế phẳng, hoặc đẽo gọt những hình khuôn."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8464:ct:23#máy đánh bóng",
+   "ten": "Máy đánh bóng",
+   "nhom": "8464",
+   "nguon": "nhom:8464:ct:23",
+   "chuGiai": "(4) Máy đánh bóng. Đôi khi việc đánh bóng được thực hiện theo sau bởi một quá trình hoàn thiện đặc biệt hơn nữa, như làm nhẵn bằng máy có đĩa bọc nỉ; những máy đó cũng được xếp vào nhóm này."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8464:ct:24#máy chạm khắc loại dùng đá mài hoặc dùng",
+   "ten": "Máy chạm khắc loại dùng đá mài hoặc dùng kim cương",
+   "nhom": "8464",
+   "nguon": "nhom:8464:ct:24",
+   "chuGiai": "(5) Máy chạm khắc loại dùng đá mài hoặc dùng kim cương; Tuy nhiên, máy chạm khắc bằng phun cát thì không thuộc nhóm này (nhóm 84.24)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8464:ct:24#tuy nhiên, máy chạm khắc bằng phun cát t",
+   "ten": "Tuy nhiên, máy chạm khắc bằng phun cát thì không thuộc nhóm này (nhóm 84",
+   "nhom": "8464",
+   "nguon": "nhom:8464:ct:24",
+   "chuGiai": "(5) Máy chạm khắc loại dùng đá mài hoặc dùng kim cương; Tuy nhiên, máy chạm khắc bằng phun cát thì không thuộc nhóm này (nhóm 84.24)"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8464:ct:8#máy cắt bằng dây hình xoắn ốc",
+   "ten": "Máy cắt bằng dây hình xoắn ốc",
+   "nhom": "8464",
+   "nguon": "nhom:8464:ct:8",
+   "chuGiai": "(3) Máy cắt bằng dây hình xoắn ốc. Những máy này hoạt động bằng những dây thép liên tục bao gồm những tao của dây được xoắn theo hình xoắn ốc và được điều khiển bằng một hệ thống puly có rãnh. Dây này, được hỗ trợ bằng hỗn hợp bào mòn của sa thạch bột và nước, cắt vào đá bằng lực ma sát."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8465:ct:13#máy mài, máy chà nhám và máy đánh bóng",
+   "ten": "Máy mài, máy chà nhám và máy đánh bóng",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:13",
+   "chuGiai": "(5) Máy mài, máy chà nhám và máy đánh bóng. Máy mài sử dụng đá mài, được dùng chủ yếu cho các sản phẩm cứng như dừa ngà, cao su cứng, sừng và ngà voi."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8465:ct:17#máy lắp ráp",
+   "ten": "Máy lắp ráp",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:17",
+   "chuGiai": "(7) Máy lắp ráp."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8465:ct:22#máy khoan",
+   "ten": "Máy khoan",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:22",
+   "chuGiai": "(8) Máy khoan. Loại máy này chỉ dùng để khoan một lỗ tròn dùng một dụng cụ quay tròn (trục chính hoặc mũi khoan). Tâm của dụng cụ và của lỗ được khoan nằm trên tâm của trục chính. Nhóm này bao gồm máy khoan một trục chính và nhiều trục chính, máy khoan nút mắt gỗ và máy khoan đóng chốt. Máy khoan CNC cũng thuộc nhóm này."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8465:ct:23#máy đục mộng",
+   "ten": "Máy đục mộng",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:23",
+   "chuGiai": "(9) Máy đục mộng. Những máy này cắt những hốc không phải là hình trụ bằng cách dùng một cái đục, một chuôi lỗ mộng hoặc đường mũi khoan,… ví dụ như máy đục hàng, khía rãnh hoặc máy làm mộng."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8465:ct:24#máy xẻ, dập nổi, chia nhỏ, xén và cắt mỏ",
+   "ten": "Máy xẻ, dập nổi, chia nhỏ, xén và cắt mỏng",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:24",
+   "chuGiai": "(10) Máy xẻ, dập nổi, chia nhỏ, xén và cắt mỏng. Tất cả những máy chuyển đổi một vật cần gia công bằng cơ học mà không loại bỏ những mẫu gỗ."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8465:ct:33#máy cắt cưa tỉa cành cây hoặc máy buckin",
+   "ten": "Máy cắt cưa tỉa cành cây hoặc máy bucking machines",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:33",
+   "chuGiai": "(12) Máy cắt cưa tỉa cành cây hoặc máy bucking machines."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8465:ct:34#máy móc bóc vỏ gỗ (máy tróc vỏ gỗ, v",
+   "ten": "Máy móc bóc vỏ gỗ (máy tróc vỏ gỗ, v",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:34",
+   "chuGiai": "(13) Máy móc bóc vỏ gỗ (máy tróc vỏ gỗ, v.v..), trừ máy bóc vỏ bằng tia nước phun thuộc nhóm 84.24 và trống bóc vỏ thuộc nhóm 84.79."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8465:ct:35#máy khoan mắt gỗ để chế biến gỗ (ví dụ, ",
+   "ten": "Máy khoan mắt gỗ để chế biến gỗ (ví dụ, dùng để làm bột giấy)",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:35",
+   "chuGiai": "(14) Máy khoan mắt gỗ để chế biến gỗ (ví dụ, dùng để làm bột giấy)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8465:ct:43#máy móc được sử dụng trong công nghiệp s",
+   "ten": "Máy móc được sử dụng trong công nghiệp sản xuất bút chì",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:43",
+   "chuGiai": "(2) Máy móc được sử dụng trong công nghiệp sản xuất bút chì."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8465:ct:44#máy dùng để đục mộng hoặc khoan các tà v",
+   "ten": "Máy dùng để đục mộng hoặc khoan các tà vẹt đường sắt",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:44",
+   "chuGiai": "(3) Máy dùng để đục mộng hoặc khoan các tà vẹt đường sắt."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8465:ct:45#máy chạm gỗ, máy khắc, kể cả máy sao ché",
+   "ten": "Máy chạm gỗ, máy khắc, kể cả máy sao chép",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:45",
+   "chuGiai": "(4) Máy chạm gỗ, máy khắc, kể cả máy sao chép."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8465:ct:46#máy nghiền bột gỗ",
+   "ten": "Máy nghiền bột gỗ",
+   "nhom": "8465",
+   "nguon": "nhom:8465:ct:46",
+   "chuGiai": "(5) Máy nghiền bột gỗ. Nhưng nhóm này không bao gồm máy nghiền xơ dùng trong công nghiệp bột giấy (nhóm 84.39)."
+  }
+ ]
+}

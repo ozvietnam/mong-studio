@@ -1,0 +1,38 @@
+{
+ "goi": "g-112",
+ "thuVien": "thu-vien/51-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5101:ct:12#lông cừu đã tẩy",
+   "ten": "Lông cừu đã tẩy",
+   "nhom": "5101",
+   "nguon": "nhom:5101:ct:12",
+   "chuGiai": "(2) Lông cừu đã tẩy: Là lông mà lượng chất nhờn bám vào đã được tẩy hoàn toàn trong quá trình rửa bằng nước nóng hoặc xà phòng hay bằng các dung dịch tẩy rửa khác hoặc dung dịch kiềm."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5101:ct:14#lông đóng băng",
+   "ten": "Lông đóng băng",
+   "nhom": "5101",
+   "nguon": "nhom:5101:ct:14",
+   "chuGiai": "(4) Lông đóng băng: Lông cừu được đưa vặo nơi có nhiệt độ đủ thấp để mỡ đóng băng. Lớp nhờn này sau đó ở trạng thái dễ vỡ và có thể rũ ra khỏi lông cừu cùng với phần lớn những tạp chất tự nhiên khác bám vào lông cừu bởi lớp mỡ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5103:ct:4#phế liệu sợi",
+   "ten": "Phế liệu sợi",
+   "nhom": "5103",
+   "nguon": "nhom:5103:ct:4",
+   "chuGiai": "(2) Phế liệu sợi: như những sợi bị đứt, sợi rối, sợi bị thắt nút được thu nhặt trong quá trình xe sợi, chập sợi, kéo sợi, dệt, đan, v.v..."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5103:ct:6#phế liệu như là lông cừu của các đệm cũ",
+   "ten": "Phế liệu như là lông cừu của các đệm cũ",
+   "nhom": "5103",
+   "nguon": "nhom:5103:ct:6",
+   "chuGiai": "(4) Phế liệu như là lông cừu của các đệm cũ."
+  }
+ ]
+}

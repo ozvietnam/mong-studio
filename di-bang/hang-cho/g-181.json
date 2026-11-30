@@ -1,0 +1,206 @@
+{
+ "goi": "g-181",
+ "thuVien": "thu-vien/85-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8504:ct:17#thiết bị biến đổi bán dẫn, dựa trên nguy",
+   "ten": "Thiết bị biến đổi bán dẫn, dựa trên nguyên lý dẫn điện một chiều của tinh thể bán dẫn",
+   "nhom": "8504",
+   "nguon": "nhom:8504:ct:17",
+   "chuGiai": "(1) Thiết bị biến đổi bán dẫn, dựa trên nguyên lý dẫn điện một chiều của tinh thể bán dẫn. Chúng bao gồm một linh kiện bán dẫn như là yếu tố biến đổi và các thiết bị khác (ví dụ như cánh tản nhiệt, các giải băng dẫn, thiết bị điều chỉnh, ổn áp, mạch điều khiển)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8504:ct:21#các thiết bị biến đổi, phóng điện khí, v",
+   "ten": "Các thiết bị biến đổi, phóng điện khí, ví dụ",
+   "nhom": "8504",
+   "nguon": "nhom:8504:ct:21",
+   "chuGiai": "(2) Các thiết bị biến đổi, phóng điện khí, ví dụ:"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8505:ct:11#phanh điện từ",
+   "ten": "Phanh điện từ",
+   "nhom": "8505",
+   "nguon": "nhom:8505:ct:11",
+   "chuGiai": "(5) Phanh điện từ."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8505:ct:13#đầu nâng hoạt động bằng điện từ",
+   "ten": "Đầu nâng hoạt động bằng điện từ",
+   "nhom": "8505",
+   "nguon": "nhom:8505:ct:13",
+   "chuGiai": "(6) Đầu nâng hoạt động bằng điện từ."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8505:ct:2#nam châm điện",
+   "ten": "Nam châm điện",
+   "nhom": "8505",
+   "nguon": "nhom:8505:ct:2",
+   "chuGiai": "(1) Nam châm điện"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8505:ct:4#nam châm vĩnh cửu và các mặt hàng được d",
+   "ten": "Nam châm vĩnh cửu và các mặt hàng được dùng làm nam châm vĩnh cửu sau khi từ hoá",
+   "nhom": "8505",
+   "nguon": "nhom:8505:ct:4",
+   "chuGiai": "(2) Nam châm vĩnh cửu và các mặt hàng được dùng làm nam châm vĩnh cửu sau khi từ hoá."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8505:ct:7#mâm cặp, kẹp bằng nam châm điện hoặc bằn",
+   "ten": "Mâm cặp, kẹp bằng nam châm điện hoặc bằng nam châm vĩnh cửu và các thiết bị giữ tương tự",
+   "nhom": "8505",
+   "nguon": "nhom:8505:ct:7",
+   "chuGiai": "(3) Mâm cặp, kẹp bằng nam châm điện hoặc bằng nam châm vĩnh cửu và các thiết bị giữ tương tự."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8505:ct:9#các khớp nối và ly hợp điện từ",
+   "ten": "Các khớp nối và ly hợp điện từ",
+   "nhom": "8505",
+   "nguon": "nhom:8505:ct:9",
+   "chuGiai": "(4) Các khớp nối và ly hợp điện từ."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8506:ct:5#các pin ướt, trong đó chất điện phân ở d",
+   "ten": "Các pin ướt, trong đó chất điện phân ở dạng lỏng, và rất dễ bị chảy",
+   "nhom": "8506",
+   "nguon": "nhom:8506:ct:5",
+   "chuGiai": "(1) Các pin ướt, trong đó chất điện phân ở dạng lỏng, và rất dễ bị chảy. Do vậy, pin ướt rất nhạy cảm với hướng đặt pin."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8506:ct:8#các pin nồng độ, chất điện phân ở các nồ",
+   "ten": "Các pin nồng độ, chất điện phân ở các nồng độ khác nhau ở mỗi điện cực",
+   "nhom": "8506",
+   "nguon": "nhom:8506:ct:8",
+   "chuGiai": "(4) Các pin nồng độ, chất điện phân ở các nồng độ khác nhau ở mỗi điện cực."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8509:ct:12#các thiết bị để phun chất làm bóng lên s",
+   "ten": "Các thiết bị để phun chất làm bóng lên sàn trước khi đánh bóng",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:12",
+   "chuGiai": "(2) Các thiết bị để phun chất làm bóng lên sàn trước khi đánh bóng. Thiết bị này thường được gắn với chi tiết làm nóng để làm chảy sáp."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8509:ct:13#các thiết bị hủy rác trong nhà bếp",
+   "ten": "Các thiết bị hủy rác trong nhà bếp",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:13",
+   "chuGiai": "(3) Các thiết bị hủy rác trong nhà bếp. Các thiết bị này được thiết kế gắn kèm vào trong chậu rửa và được sử dụng để xay các chất thải nhà bếp."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8509:ct:14#máy bóc vô, máy cắt miếng, máy cắt",
+   "ten": "Máy bóc vô, máy cắt miếng, máy cắt",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:14",
+   "chuGiai": "(4) Máy bóc vô, máy cắt miếng, máy cắt... dùng để cắt khoai tây hoặc các loại rau khác."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8509:ct:16#máy mài và làm sạch dao",
+   "ten": "Máy mài và làm sạch dao",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:16",
+   "chuGiai": "(6) Máy mài và làm sạch dao."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8509:ct:17#bàn chải đánh răng chạy bằng điện",
+   "ten": "Bàn chải đánh răng chạy bằng điện",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:17",
+   "chuGiai": "(7) Bàn chải đánh răng chạy bằng điện."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8509:ct:18#các máy tạo ẩm và hút (khử) ẩm không khí",
+   "ten": "Các máy tạo ẩm và hút (khử) ẩm không khí",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:18",
+   "chuGiai": "(8) Các máy tạo ẩm và hút (khử) ẩm không khí."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8509:ct:7#máy xay và trộn thực phẩm, ví dụ, xay th",
+   "ten": "Máy xay và trộn thực phẩm, ví dụ, xay thịt, cá, rau, hoặc trái cây",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:7",
+   "chuGiai": "(2) Máy xay và trộn thực phẩm, ví dụ, xay thịt, cá, rau, hoặc trái cây; máy xay đa chức năng (dùng cho cà phê, gạo, lúa mạch, đậu Hà Lan...); máy lắc sữa; máy trộn kem; máy trộn kem trái cây; máy nhào trộn bột; máy đánh nước sốt mayonne; và các máy xay và trộn tương tự khác (bao gồm cả các bộ phận có thể thay lắp lẫn được, cũng có thể được sử dụng để cắt hoặc các thao tác khác)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8509:ct:7#máy xay đa chức năng (dùng cho cà phê, g",
+   "ten": "máy xay đa chức năng (dùng cho cà phê, gạo, lúa mạch, đậu Hà Lan",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:7",
+   "chuGiai": "(2) Máy xay và trộn thực phẩm, ví dụ, xay thịt, cá, rau, hoặc trái cây; máy xay đa chức năng (dùng cho cà phê, gạo, lúa mạch, đậu Hà Lan...); máy lắc sữa; máy trộn kem; máy trộn kem trái cây; máy nhào trộn bột; máy đánh nước sốt mayonne; và các máy xay và trộn tương tự khác (bao gồm cả các bộ phận có thể thay lắp lẫn được, cũng có thể được sử dụng để cắt hoặc các thao tác khác)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8509:ct:8#các máy ép trái cây, ép rau",
+   "ten": "Các máy ép trái cây, ép rau",
+   "nhom": "8509",
+   "nguon": "nhom:8509:ct:8",
+   "chuGiai": "(3) Các máy ép trái cây, ép rau."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8511:ct:10#các dynamo magneto",
+   "ten": "Các dynamo magneto",
+   "nhom": "8511",
+   "nguon": "nhom:8511:ct:10",
+   "chuGiai": "(3) Các dynamo magneto. Chúng kết hợp một magneto và một dinamo trong một tổ hợp chung với một truyền động chung và thường được sử dụng trên các xe gắn máy."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8511:ct:8#các magneto có phần ứng xoay",
+   "ten": "Các magneto có phần ứng xoay",
+   "nhom": "8511",
+   "nguon": "nhom:8511:ct:8",
+   "chuGiai": "(1) Các magneto có phần ứng xoay. Các magneto này kết hợp ở dạng máy phát xoay chiều mà trong đó phần ứng được cuốn bằng 1 cuộn dây sơ cấp điện áp thấp, quay giữa các cực của một nam châm vĩnh cửu. Cuộn sơ cấp nối với một thiết bị đóng ngắt và với một tụ điện, và sự đóng, ngắt đột ngột của dòng điện trong cuộn dây này, làm phát sinh ra một điện áp cao ở cuộn thứ cấp. Toàn bộ được lắp trên một vỏ, trên nắp vỏ có một cần phân phối để cung cấp điện áp lần lượt cho các bugi."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8511:ct:9#các magneto có phần ứng cố định",
+   "ten": "Các magneto có phần ứng cố định",
+   "nhom": "8511",
+   "nguon": "nhom:8511:ct:9",
+   "chuGiai": "(2) Các magneto có phần ứng cố định. Có hai loại. Trong cả hai loại dây phần ứng, phần đóng ngắt và tụ điện là tĩnh; nhưng trong đó có một loại là nam châm quay, trong khi đó ở loại còn lại, nam châm cũng tĩnh và vật dẫn bằng thép mềm sẽ quay giữa nam châm và cuộn dây phần ứng."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8512:ct:14#còi, còi báo hiệu và các thiết bị báo tí",
+   "ten": "Còi, còi báo hiệu và các thiết bị báo tín hiệu âm thanh bằng điện khác",
+   "nhom": "8512",
+   "nguon": "nhom:8512:ct:14",
+   "chuGiai": "(12) Còi, còi báo hiệu và các thiết bị báo tín hiệu âm thanh bằng điện khác."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8512:ct:17#cần gạt nước, bao gồm cần gạt nước kép, ",
+   "ten": "Cần gạt nước, bao gồm cần gạt nước kép, được điều khiển bằng một động cơ điện",
+   "nhom": "8512",
+   "nguon": "nhom:8512:ct:17",
+   "chuGiai": "(15) Cần gạt nước, bao gồm cần gạt nước kép, được điều khiển bằng một động cơ điện."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8512:ct:18#gạt và chống tạo sương và tuyết",
+   "ten": "Gạt và chống tạo sương và tuyết",
+   "nhom": "8512",
+   "nguon": "nhom:8512:ct:18",
+   "chuGiai": "(16) Gạt và chống tạo sương và tuyết. Chúng bao gồm một dây điện trở được lồng vào trong khung để gắn vào kính chắn gió."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-046",
+ "thuVien": "thu-vien/28-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2844:ct:106#của thori",
+   "ten": "của thori",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:106",
+   "chuGiai": "(3) của thori:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2844:ct:118#gốm kim loại bao gồm các kim loại khác n",
+   "ten": "Gốm kim loại bao gồm các kim loại khác nhau (ví dụ",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:118",
+   "chuGiai": "(3) Gốm kim loại bao gồm các kim loại khác nhau (ví dụ. thép không gỉ) cùng với urani dioxit (UO2) plutoni dioxit (PuO2) urani cacbua (UC) hoặc plutoni cacbua (PuC) (hoặc các hợp chất này trộn với thori oxit hoặc cacbua)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2844:ct:15#ion hóa khí",
+   "ten": "Ion hóa khí",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:15",
+   "chuGiai": "(1) Ion hóa khí."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2844:ct:16#phát huỳnh quang",
+   "ten": "Phát huỳnh quang",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:16",
+   "chuGiai": "(2) Phát huỳnh quang."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2844:ct:17#làm mờ bản ảnh",
+   "ten": "Làm mờ bản ảnh",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:17",
+   "chuGiai": "(3) Làm mờ bản ảnh."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2844:ct:37#muối radi (clorua, bromua, sulphat",
+   "ten": "Muối radi (clorua, bromua, sulphat",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:37",
+   "chuGiai": "(1) Muối radi (clorua, bromua, sulphat,...) được dùng làm nguồn phóng xạ cho điều trị ung thư hoặc cho các một số thực nghiệm trong vật lý."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2844:ct:38#các hợp chất đồng vị phóng xạ đã đề cập ",
+   "ten": "Các hợp chất đồng vị phóng xạ đã đề cập theo mục (III) (B) ở trên",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:38",
+   "chuGiai": "(2) Các hợp chất đồng vị phóng xạ đã đề cập theo mục (III) (B) ở trên."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2844:ct:51#nước nặng đã được chiếu xạ hoặc triti hó",
+   "ten": "Nước nặng đã được chiếu xạ hoặc Triti hóa",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:51",
+   "chuGiai": "(1) Nước nặng đã được chiếu xạ hoặc Triti hóa: sau khi tồn tại một thời gian dài khác nhau trong lò phản ứng, một vài deuterium ở dạng nước nặng bị chuyển hóa, bằng cách hấp thụ các hạt neutron, để thành tritium và như vậy nước nặng lại trở nên có tính phóng xạ."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2844:ct:52#khối nhiên liệu đã qua sử dụng (bức xạ) ",
+   "ten": "Khối nhiên liệu đã qua sử dụng (bức xạ) (Cartidge), nhìn chung hoạt độ phóng xạ rất cao",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:52",
+   "chuGiai": "(2) Khối nhiên liệu đã qua sử dụng (bức xạ) (Cartidge), nhìn chung hoạt độ phóng xạ rất cao. chủ yếu được dùng cho mục đích thu hồi lại các chất có khả năng phân tách và kết hợp có chứa trong chúng (xem Phần (IV) dưới đây)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2844:ct:66#urani tự nhiên",
+   "ten": "Urani tự nhiên",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:66",
+   "chuGiai": "(1) Urani tự nhiên."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2844:ct:71#thori",
+   "ten": "Thori",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:71",
+   "chuGiai": "(2) Thori."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2844:ct:77#plutoni",
+   "ten": "Plutoni",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:77",
+   "chuGiai": "(3) Plutoni."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2844:ct:82#urani 233",
+   "ten": "Urani 233",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:82",
+   "chuGiai": "(1) Urani 233: nó thu được từ thori 232 trong lò phản ứng hạt nhân, mà lần lượt chuyển thành thori 233, protactini 233 và urani 233."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2844:ct:83#urani 235",
+   "ten": "Urani 235",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:83",
+   "chuGiai": "(2) Urani 235: đây là đồng vị phân hạch duy nhất của uran, nó tồn tại trong tự nhiên, chiếm 0,71% uran tự nhiên."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2844:ct:85#plutoni 239",
+   "ten": "Plutoni 239",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:85",
+   "chuGiai": "(3) Plutoni 239: thu được từ urani 238 trong lò phản ứng hạt nhân, nó được lần lượt chuyển sang dạng urani 239, neptuni 239 và plutoni 239."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2844:ct:91#của urani",
+   "ten": "của urani",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:91",
+   "chuGiai": "(1) của urani:"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2844:ct:98#của plutoni",
+   "ten": "của plutoni",
+   "nhom": "2844",
+   "nguon": "nhom:2844:ct:98",
+   "chuGiai": "(2) của plutoni:"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2845:ct:4#hydro hoặc deuteri nặng",
+   "ten": "Hydro hoặc deuteri nặng",
+   "nhom": "2845",
+   "nguon": "nhom:2845:ct:4",
+   "chuGiai": "(1) Hydro hoặc deuteri nặng. Nó được tách ra từ hydro bình thường trong đó nó tồn tại ở tỉ lệ là 1/6500."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2845:ct:5#nước nặng, là deuteri oxit",
+   "ten": "Nước nặng, là deuteri oxit",
+   "nhom": "2845",
+   "nguon": "nhom:2845:ct:5",
+   "chuGiai": "(2) Nước nặng, là deuteri oxit. Tồn tại ở nước bình thường với tỷ lệ 1/6500. Thông thường thu được như một chất thải của quá trình điện phân nước. Được dùng như nguồn deuteri, và trong lò phản ứng hạt nhân để làm chậm lại các notron làm phân chia các nguyên tử urani."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2845:ct:7#các đồng vị của lithi được coi là lithi ",
+   "ten": "Các đồng vị của lithi được coi là lithi 6 hoặc 7, và các hợp chất của chúng",
+   "nhom": "2845",
+   "nguon": "nhom:2845:ct:7",
+   "chuGiai": "(4) Các đồng vị của lithi được coi là lithi 6 hoặc 7, và các hợp chất của chúng."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2845:ct:8#các đồng vị của cacbon được hiểu là cacb",
+   "ten": "Các đồng vị của cacbon được hiểu là cacbon 13 và hợp chất của nó",
+   "nhom": "2845",
+   "nguon": "nhom:2845:ct:8",
+   "chuGiai": "(5) Các đồng vị của cacbon được hiểu là cacbon 13 và hợp chất của nó."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2846:ct:10#các hợp chất kim loại đất hiếm khác",
+   "ten": "Các hợp chất kim loại đất hiếm khác",
+   "nhom": "2846",
+   "nguon": "nhom:2846:ct:10",
+   "chuGiai": "(2) Các hợp chất kim loại đất hiếm khác. Oxit ytri (yttria), oxit tecbi (terbia), hỗn hợp oxit ytebi (yterbia) và oxit của các kim loại đất hiếm khác trong thương mại được coi là tinh khiết. Nhóm bao gồm hỗn hợp muối được tạo ra trực tiếp từ các hỗn hợp của oxit như ở trên."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2846:ct:4#các hợp chất của xeri",
+   "ten": "Các hợp chất của xeri",
+   "nhom": "2846",
+   "nguon": "nhom:2846:ct:4",
+   "chuGiai": "(1) Các hợp chất của xeri."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2849:ct:10#cachua tungsten",
+   "ten": "Cachua tungsten",
+   "nhom": "2849",
+   "nguon": "nhom:2849:ct:10",
+   "chuGiai": "(7) Cachua tungsten. Thu được bằng cách nung bột kim loại hoặc oxit kim loại với muội cacbon trong lò nung điện; là dạng bột không bị phân hủy bởi nước, có độ ổn định hoá học cao. Điểm nóng chảy cao; rất cứng và chịu được nhiệt. Nó có tính dẫn tương tự như của kim loại, và nó liên kết dễ dàng với sắt kim loại. Được sử dụng làm các hợp chất tôi cứng, ví dụ, trong tôi luyện các đầu của dụng cụ (thường kết hợp với chất gắn như côban hoặc ni ken)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2849:ct:11#các loại cacbua khác",
+   "ten": "Các loại cacbua khác",
+   "nhom": "2849",
+   "nguon": "nhom:2849:ct:11",
+   "chuGiai": "(8) Các loại cacbua khác. Molypden, vanadi, titan, tantal hoặc niobi cacbua, được điều chế từ bột kim loại hoặc oxit kim loại và muội than trong lò nung điện; được sử dụng với các mục đích giống như cacbua tungsten. Chúng cũng còn có dạng cacbua khác như cacbua magan và cacbua crom."
+  }
+ ]
+}

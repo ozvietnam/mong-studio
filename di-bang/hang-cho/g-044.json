@@ -1,0 +1,206 @@
+{
+ "goi": "g-044",
+ "thuVien": "thu-vien/28-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2842:ct:24#natri asenat (ortho-, meta- và pyroasena",
+   "ten": "Natri asenat (ortho-, meta- và pyroasenat)",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:24",
+   "chuGiai": "(6) Natri asenat (ortho-, meta- và pyroasenat). Hợp chất quan trọng nhất là dinatri hydro orthoasenat (Na2HAsO4) (với 7 hoặc 12 H2O, phụ thuộc vào nhiệt độ kết tinh) và trinatri orthoasenat (khan hoặc với 12 H2O). Được điều chế từ asenious oxit và natri nitrat. Dạng tinh thể không màu hoặc dạng bột màu hơi xanh. Được sử dụng trong các chế phẩm thuốc chữa bệnh (dung dịch Pearson), hoặc dùng làm thuốc khử trùng, thuốc trừ sâu, và điều chế các asenat khác; cũng được sử dụng trong in vải dệt."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2842:ct:25#kali asenat",
+   "ten": "Kali asenat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:25",
+   "chuGiai": "(7) Kali asenat. Mono- và dibasic kali orthoasenat, được điều chế bằng phương pháp tương tự như natri asenat. Dạng tinh thể không màu, hòa tan trong nước. Được dùng làm thuốc khử trùng hoặc thuốc trừ sâu; cho thuộc da; cho in vải dệt,..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2842:ct:26#canxi asenat",
+   "ten": "Canxi asenat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:26",
+   "chuGiai": "(8) Canxi asenat. Tricanxi diorthoasenat Ca3(AsO4)2, thường chứa tạp chất là canxi asenat. Thu được bởi phản ứng của CaCl2 và natri asenat. Bột trắng, không hòa tan trong nước. Được sử dụng trong nông nghiệp như thuốc trừ sâu."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2842:ct:27#đồng asenat",
+   "ten": "Đồng asenat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:27",
+   "chuGiai": "(9) Đồng asenat. Đồng II orthoasenat (Cu3(AsO4)2).Thu được từ natri orthoasenat và đồng sunphat (hoặc clorua). Bột màu xanh, không hòa tan trong nước. Được sử dụng làm chất diệt ký sinh trùng trong trồng nho và cho các chế phẩm sơn chống bẩn."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2842:ct:28#chì asenat",
+   "ten": "Chì asenat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:28",
+   "chuGiai": "(10) Chì asenat. Tri chì diorthoasenat (Pb3(AsO4)2), và axit orthoasenat. Chỉ hòa tan một phần trong nước. Dạng bột, bột nhão hoặc nhũ dịch màu trắng. Được sử dụng trong điều chế thuốc trừ sâu."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2842:ct:29#các asenat khác",
+   "ten": "Các asenat khác",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:29",
+   "chuGiai": "(11) Các asenat khác. Chúng bao gồm asenat của nhôm (thuốc trừ sâu) hoặc của coban (bột màu hồng, được sử dụng trong gốm)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2842:ct:35#cadimi selenua",
+   "ten": "Cadimi selenua",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:35",
+   "chuGiai": "(1) Cadimi selenua. Được sử dụng trong sản xuất thủy tinh chống lóa và các chất màu."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2842:ct:36#natri selenit",
+   "ten": "Natri selenit",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:36",
+   "chuGiai": "(2) Natri selenit. Được sử dụng chế tạo thủy tinh có màu đỏ tươi, hoặc để che bớt màu xanh của thủy tinh."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2842:ct:37#amoni và natri selenat",
+   "ten": "Amoni và natri selenat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:37",
+   "chuGiai": "(3) Amoni và natri selenat. Được sử dụng làm thuốc trừ sâu; muối natri cũng được sử dụng trong y học."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2842:ct:38#kali selenat",
+   "ten": "Kali selenat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:38",
+   "chuGiai": "(4) Kali selenat. Được sử dụng trong ngành ảnh."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2842:ct:42#bismut telluride",
+   "ten": "Bismut telluride",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:42",
+   "chuGiai": "(1) Bismut telluride. Là chất bán dẫn cho pin nhiệt điện."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2842:ct:43#natri hoặc kali tellurates",
+   "ten": "Natri hoặc kali tellurates",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:43",
+   "chuGiai": "(2) Natri hoặc kali tellurates: Được sử dụng trong y học."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2842:ct:48#clorua amoni với",
+   "ten": "Clorua amoni với",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:48",
+   "chuGiai": "(1) Clorua amoni với:"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2842:ct:5#fulminat",
+   "ten": "Fulminat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:5",
+   "chuGiai": "(1) Fulminat. Fulminat là hợp chất ít hay nhiều thành phần cấu tạo chưa được biết, rất không bền vững, gây nổ khi có va chạm nhẹ hoặc dưới tác động của nhiệt (ví dụ, tia lửa). Chúng tạo thành mồi nổ và được sử dụng trong sản xuất cáp nổ hoặc ngòi nổ."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2842:ct:55#clorua natri với nhôm",
+   "ten": "Clorua natri với nhôm",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:55",
+   "chuGiai": "(2) Clorua natri với nhôm. Dạng bột kết tinh màu trắng, hút nước. Được sử dụng trong thuộc da."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2842:ct:56#clorua canxi với magie",
+   "ten": "Clorua canxi với magie",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:56",
+   "chuGiai": "(3) Clorua canxi với magie. Dạng tinh thể chảy rữa màu trắng. Được sử dụng trong công nghiệp giấy, dệt, tinh bột khoai tây hoặc sơn."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2842:ct:6#xyanat",
+   "ten": "Xyanat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:6",
+   "chuGiai": "(2) Xyanat. Amoni, natri của kali cyanat được sử dụng cho sản xuất hợp chất hữu cơ khác nhau. Đó cũng là Xyanat của kiềm thổ."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2842:ct:61#bismut natri iodua",
+   "ten": "Bismut natri iodua",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:61",
+   "chuGiai": "(1) Bismut natri iodua. Dạng tinh thể đỏ, bị phân hủy trong nước. Được sử dụng trong y học."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2842:ct:62#cadimi kali iodua",
+   "ten": "Cadimi kali iodua",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:62",
+   "chuGiai": "(2) Cadimi kali iodua. Dạng bột chảy rữa màu trắng, chuyển thành màu vàng khi để ngoài không khí. Cũng được sử dụng trong y học."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2842:ct:64#sulphat amoni với",
+   "ten": "Sulphat amoni với",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:64",
+   "chuGiai": "(1) Sulphat amoni với:"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2842:ct:69#natri zircon sulphat",
+   "ten": "Natri zircon sulphat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:69",
+   "chuGiai": "(2) Natri zircon sulphat. Dạng rắn màu trắng. Được sử dụng trong luyện kẽm."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2842:ct:7#thiocyanat",
+   "ten": "Thiocyanat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:7",
+   "chuGiai": "(3) Thiocyanat. Thiocyanat (sulphocyanides) là các muối kim loại của axit thiocyanic không phân lập (HS-C≡N). Quan trọng nhất là:"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2842:ct:70#“muối thio” và các muối kép hoặc phức có",
+   "ten": "“Muối thio” và các muối kép hoặc phức có chứa lưu huỳnh, ví dụ",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:70",
+   "chuGiai": "(3) “Muối thio” và các muối kép hoặc phức có chứa lưu huỳnh, ví dụ: selenosunphua và selenosunphat, thiotellurat, thioasenat, thioasenit và asenosunphua, thiocacbonat, germanosunphua, thioantimonat, thiomolybdat, thiostannat, reineckat."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2842:ct:84#amoni natri orthophosphat (nanh4hpo4",
+   "ten": "Amoni natri orthophosphat (NaNH4HPO4",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:84",
+   "chuGiai": "(1) Amoni natri orthophosphat (NaNH4HPO4.H2O) (muối vi mô). Dạng tinh thể bông không màu, hòa tan trong nước. Được sử dụng làm tuyển nổi hòa tan các oxit kim loại."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2842:ct:85#amoni magiê orthophosphat",
+   "ten": "Amoni magiê orthophosphat",
+   "nhom": "2842",
+   "nguon": "nhom:2842:ct:85",
+   "chuGiai": "(2) Amoni magiê orthophosphat. Dạng bột trắng, rất ít hòa tan trong nước. Được sử dụng cho vải chống cháy và trong y học."
+  }
+ ]
+}

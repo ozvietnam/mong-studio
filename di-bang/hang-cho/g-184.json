@@ -1,0 +1,206 @@
+{
+ "goi": "g-184",
+ "thuVien": "thu-vien/85-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8516:ct:38#ấm, chảo, nồi hơi",
+   "ten": "Ấm, chảo, nồi hơi",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:38",
+   "chuGiai": "(5) Ấm, chảo, nồi hơi; bình ủ để làm nóng sữa, súp và các loại tương tự"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8516:ct:39#máy làm bánh crep",
+   "ten": "Máy làm bánh crep",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:39",
+   "chuGiai": "(6) Máy làm bánh crep."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8516:ct:40#máy làm bánh quế",
+   "ten": "Máy làm bánh quế",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:40",
+   "chuGiai": "(7) Máy làm bánh quế."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8516:ct:41#máy sấy đĩa và máy hâm nóng thức ăn",
+   "ten": "Máy sấy đĩa và máy hâm nóng thức ăn",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:41",
+   "chuGiai": "(8) Máy sấy đĩa và máy hâm nóng thức ăn"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8516:ct:42#chảo rán và chảo chao dầu mỡ (chảo sâu)",
+   "ten": "Chảo rán và chảo chao dầu mỡ (chảo sâu)",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:42",
+   "chuGiai": "(9) Chảo rán và chảo chao dầu mỡ (chảo sâu)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8516:ct:43#thiết bị rang cà phê",
+   "ten": "Thiết bị rang cà phê",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:43",
+   "chuGiai": "(10) Thiết bị rang cà phê."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8516:ct:44#chai gia nhiệt",
+   "ten": "Chai gia nhiệt",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:44",
+   "chuGiai": "(11) Chai gia nhiệt."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8516:ct:45#máy làm sữa chua và pho mát",
+   "ten": "Máy làm sữa chua và pho mát",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:45",
+   "chuGiai": "(12) Máy làm sữa chua và pho mát."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8516:ct:46#thiết bị khử trùng trước khi bảo quản",
+   "ten": "Thiết bị khử trùng trước khi bảo quản",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:46",
+   "chuGiai": "(13) Thiết bị khử trùng trước khi bảo quản."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8516:ct:47#thiết bị làm bắp rang bơ",
+   "ten": "Thiết bị làm bắp rang bơ",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:47",
+   "chuGiai": "(14) Thiết bị làm bắp rang bơ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8516:ct:48#thiết bị sấy khô mặt và các thiết bị tươ",
+   "ten": "Thiết bị sấy khô mặt và các thiết bị tương tự",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:48",
+   "chuGiai": "(15) Thiết bị sấy khô mặt và các thiết bị tương tự."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8516:ct:50#giá để khăn và các thanh làm nóng các kh",
+   "ten": "Giá để khăn và các thanh làm nóng các khăn này",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:50",
+   "chuGiai": "(17) Giá để khăn và các thanh làm nóng các khăn này."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8516:ct:51#thiết bị làm nóng giường",
+   "ten": "Thiết bị làm nóng giường",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:51",
+   "chuGiai": "(18) Thiết bị làm nóng giường."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8516:ct:53#nồi hơi rửa không có cơ chế cơ khí",
+   "ten": "Nồi hơi rửa không có cơ chế cơ khí",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:53",
+   "chuGiai": "(20) Nồi hơi rửa không có cơ chế cơ khí."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8516:ct:6#nồi đun nước nóng bằng điện cực trong đó",
+   "ten": "Nồi đun nước nóng bằng điện cực trong đó một dòng xoay chiều đi qua nước giữa hai điện cực",
+   "nhom": "8516",
+   "nguon": "nhom:8516:ct:6",
+   "chuGiai": "(4) Nồi đun nước nóng bằng điện cực trong đó một dòng xoay chiều đi qua nước giữa hai điện cực."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8517:ct:10#bộ chuông báo, đưa ra thông báo có cuộc ",
+   "ten": "Bộ chuông báo, đưa ra thông báo có cuộc gọi",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:10",
+   "chuGiai": "(4) Bộ chuông báo, đưa ra thông báo có cuộc gọi. Những thiết bị này có thể là chuông âm thanh mà sinh ra âm thanh chuông điện tử hoặc cơ khí như là một cái chuông hay chuông điện. Một vài bộ điện thoại gắn với đèn mà hoạt động nối với chuông để cung cấp tín hiệu khả kiến chỉ báo có cuộc gọi đến."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8517:ct:11#thiết bị chuyển mạch hoặc “móc chuyển mạ",
+   "ten": "Thiết bị chuyển mạch hoặc “móc chuyển mạch”, ngắt hoặc cho phép sự di chuyển dòng từ mạng",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:11",
+   "chuGiai": "(5) Thiết bị chuyển mạch hoặc “móc chuyển mạch”, ngắt hoặc cho phép sự di chuyển dòng từ mạng. Nó thường được hoạt động bởi tay cầm điện thoại mà được nhấc ra khỏi hoặc gắn trở lại giá để ống nghe."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8517:ct:12#thiết bị chọn quay số, mà cho phép người",
+   "ten": "Thiết bị chọn quay số, mà cho phép người gọi thu được một kết nối",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:12",
+   "chuGiai": "(6) Thiết bị chọn quay số, mà cho phép người gọi thu được một kết nối. Bộ chọn có thể là các nút nhấn hoặc kiểu bàn phím hoặc loại quay số kiểu trống hoặc quay tròn."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8517:ct:21#điện thoại di động tế bào hoặc điện thoạ",
+   "ten": "Điện thoại di động tế bào hoặc điện thoại di động",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:21",
+   "chuGiai": "(1) Điện thoại di động tế bào hoặc điện thoại di động."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8517:ct:22#điện thoại vệ tinh",
+   "ten": "Điện thoại vệ tinh",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:22",
+   "chuGiai": "(2) Điện thoại vệ tinh."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8517:ct:34#thiết bị nhận tin nhắn (ví dụ thiết bị n",
+   "ten": "Thiết bị nhận tin nhắn (ví dụ thiết bị nhận tín hiệu điện báo đánh chữ)",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:34",
+   "chuGiai": "(2) Thiết bị nhận tin nhắn (ví dụ thiết bị nhận tín hiệu điện báo đánh chữ). Trong một số trường hợp thiết bị thu và thiết bị phát có thể tạo thành một tổ hợp máy thu-phát."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8517:ct:35#thiết bị điện báo hình ảnh",
+   "ten": "Thiết bị điện báo hình ảnh",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:35",
+   "chuGiai": "(3) Thiết bị điện báo hình ảnh. Các thiết bị chụp ảnh phụ trợ với các thiết bị này (ví dụ thiết bị rửa ảnh) thuộc Chương 90."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8517:ct:37#bảng chuyển mạch và tổng đài tự động",
+   "ten": "Bảng chuyển mạch và tổng đài tự động",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:37",
+   "chuGiai": "(1) Bảng chuyển mạch và tổng đài tự động."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8517:ct:43#tổng đài và trạm điện thoại không tự độn",
+   "ten": "Tổng đài và trạm điện thoại không tự động",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:43",
+   "chuGiai": "(2) Tổng đài và trạm điện thoại không tự động."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8517:ct:50#bộ phát, bộ thu hoặc bộ thu phát dùng do",
+   "ten": "Bộ phát, bộ thu hoặc bộ thu phát dùng do các tín hiệu đo từ xa (viễn trắc)",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:50",
+   "chuGiai": "(4) Bộ phát, bộ thu hoặc bộ thu phát dùng do các tín hiệu đo từ xa (viễn trắc)."
+  }
+ ]
+}

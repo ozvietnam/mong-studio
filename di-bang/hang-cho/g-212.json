@@ -1,0 +1,166 @@
+{
+ "goi": "g-212",
+ "thuVien": "thu-vien/91-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9106:ct:19#đồng hồ ghi tiến trình dùng cho một khoả",
+   "ten": "Đồng hồ ghi tiến trình dùng cho một khoảng thời gian ngắn",
+   "nhom": "9106",
+   "nguon": "nhom:9106:ct:19",
+   "chuGiai": "(11) Đồng hồ ghi tiến trình dùng cho một khoảng thời gian ngắn. Những đồng hồ này đổ chuông sau một số phút nhất định định trước (thường là đến 60 phút); chúng được lắp một máy đồng hồ báo thức và một mặt số thường đánh số từ 0 đến 10, 0 đến 30 hay 0 đến 60. Chúng được sử dụng trong tất cả các lĩnh vực mà thời gian tiến trình cần được kiểm soát."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9106:ct:6#thiết bị chấm công, dùng để ghi lại thời",
+   "ten": "Thiết bị chấm công, dùng để ghi lại thời gian đến hoặc rời khỏi nhà máy, phân xưởng, v",
+   "nhom": "9106",
+   "nguon": "nhom:9106:ct:6",
+   "chuGiai": "(1) Thiết bị chấm công, dùng để ghi lại thời gian đến hoặc rời khỏi nhà máy, phân xưởng, v.v của những người làm công. Chúng bao gồm một chiếc hộp bên trong chứa một đồng hồ thời gian, một thiết bị ghi ngày giờ vận hành bằng máy đồng hồ, một búa và một ruy băng lăn mực. Người làm công đưa thẻ của mình vào máy, vận hành búa bằng cơ hay điện để búa in lên thẻ chính xác ngày, giờ và phút người đó đi qua. Do đó, xem thẻ có thể tính được số giờ người đó có mặt. Loại được sử dụng nhiều nhất là đồng hồ điện hay đồng hồ cơ chạy 8 ngày. Chúng có thể hoạt động độc lập, nối với đồng hồ chính hay đóng vai trò là đồng hồ chính. Trong trường hợp là đồng hồ chính, đôi khi chúng được nối với bộ chuông hay còi (xem Chú giải chi tiết nhóm 91.05)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9108:ct:3#máy cơ",
+   "ten": "máy cơ",
+   "nhom": "9108",
+   "nguon": "nhom:9108:ct:3",
+   "chuGiai": "(1) máy cơ;"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9108:ct:4#máy điện tử, loại lên dây cót",
+   "ten": "máy điện tử, loại lên dây cót",
+   "nhom": "9108",
+   "nguon": "nhom:9108:ct:4",
+   "chuGiai": "(2) máy điện tử, loại lên dây cót;"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9108:ct:5#máy điện tử có bộ cộng hưởng uốn (âm tho",
+   "ten": "máy điện tử có bộ cộng hưởng uốn (âm thoa)",
+   "nhom": "9108",
+   "nguon": "nhom:9108:ct:5",
+   "chuGiai": "(3) máy điện tử có bộ cộng hưởng uốn (âm thoa);"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9108:ct:6#máy thạch anh có bộ hiện số theo công ng",
+   "ten": "máy thạch anh có bộ hiện số theo công nghệ analog (kim)",
+   "nhom": "9108",
+   "nguon": "nhom:9108:ct:6",
+   "chuGiai": "(4) máy thạch anh có bộ hiện số theo công nghệ analog (kim)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9111:ct:4#thân vỏ, nghĩa là phần khung của vỏ",
+   "ten": "Thân vỏ, nghĩa là phần khung của vỏ",
+   "nhom": "9111",
+   "nguon": "nhom:9111:ct:4",
+   "chuGiai": "(1) Thân vỏ, nghĩa là phần khung của vỏ. Chúng có thể có bản lề để lắp đáy và ở đồng hồ bỏ túi, thân vỏ còn có bản lề để lắp nắp trong và vòng đệm gắn vào mặt đồng hồ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9111:ct:5#dây đeo (xích), hàn vào khung vỏ, cùng v",
+   "ten": "Dây đeo (xích), hàn vào khung vỏ, cùng với vòng (khâu) (đồng hồ bỏ túi) và gút",
+   "nhom": "9111",
+   "nguon": "nhom:9111:ct:5",
+   "chuGiai": "(2) Dây đeo (xích), hàn vào khung vỏ, cùng với vòng (khâu) (đồng hồ bỏ túi) và gút."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9111:ct:7#vòng đệm gắn vào mặt đồng hồ, phần để cố",
+   "ten": "Vòng đệm gắn vào mặt đồng hồ, phần để cố định kính",
+   "nhom": "9111",
+   "nguon": "nhom:9111:ct:7",
+   "chuGiai": "(4) Vòng đệm gắn vào mặt đồng hồ, phần để cố định kính. Gờ để cố định kính được gọi một cách chính xác hơn là đường rãnh."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9111:ct:8#đáy, phần đậy kín đồng hồ ở mặt đối diện",
+   "ten": "Đáy, phần đậy kín đồng hồ ở mặt đối diện với mặt kính",
+   "nhom": "9111",
+   "nguon": "nhom:9111:ct:8",
+   "chuGiai": "(5) Đáy, phần đậy kín đồng hồ ở mặt đối diện với mặt kính. Đồng hồ cá nhân thông thường chỉ có một đáy trong khi loại đồng hồ có nắp kim loại che mặt kính có mặt đáy thứ hai tương tự (mặt trên) để bảo vệ mặt kính."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9114:ct:14#khung máy",
+   "ten": "Khung máy",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:14",
+   "chuGiai": "(1) Khung máy: mâm (và bất kỳ mâm phụ), trục (của tang, bánh xe trung tâm, bánh xe chuyền, bánh xe cân bằng, bộ phận điều tốc, bánh răng,.v.v.)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9114:ct:15#thiết bị truyền động cho máy",
+   "ten": "Thiết bị truyền động cho máy",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:15",
+   "chuGiai": "(2) Thiết bị truyền động cho máy: lò xo chính, tang, bọc tang, trục tang và chốt, cơ cấu bánh cóc, lò xo ngàm."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9114:ct:16#bộ truyền động",
+   "ten": "Bộ truyền động",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:16",
+   "chuGiai": "(3) Bộ truyền động: bánh xe trung tâm và bánh răng, bánh xe truyền và bánh răng, bánh lắc và bánh răng."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9114:ct:17#máy chuyển động",
+   "ten": "Máy chuyển động",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:17",
+   "chuGiai": "(4) Máy chuyển động: trục, bánh xe và bánh răng phút, bánh xe kim giờ."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9114:ct:18#bộ phận điều tốc (kiểu mỏ neo hoặc đòn b",
+   "ten": "Bộ phận điều tốc (kiểu mỏ neo hoặc đòn bẩy, khay pin, xy lanh, bánh cóc",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:18",
+   "chuGiai": "(5) Bộ phận điều tốc (kiểu mỏ neo hoặc đòn bẩy, khay pin, xy lanh, bánh cóc...): bánh xe và bánh răng thoát, đòn bẩy, trục khay, trục cán, pin xung, xy lanh."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9114:ct:19#bộ điều tốc",
+   "ten": "Bộ điều tốc",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:19",
+   "chuGiai": "(6) Bộ điều tốc: vành tóc, trục vành tóc, dây tóc (mặt phẳng, Bresguet, hình trụ), âm thoa, chốt, ống kẹp (collet), bộ điều chỉnh, chốt chỉ số (index stud), mâm chỉ số hoặc mũ chân kính, kể cả các bộ phận đặc biệt cho các thiết bị chống sốc."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9114:ct:20#cơ cấu lên giây và lấy giờ",
+   "ten": "Cơ cấu lên giây và lấy giờ",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:20",
+   "chuGiai": "(7) Cơ cấu lên giây và lấy giờ: núm, ti và bánh răng, bánh răng khế, bánh ly hợp, bánh điều chỉnh, bánh cóc, lõi bánh cóc, vòng kẹp (thanh lắc), thanh định vị, lò xo nhảy và lò xo tay gạt."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9114:ct:21#các bộ phận của máy đồng hồ điện tử",
+   "ten": "Các bộ phận của máy đồng hồ điện tử",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:21",
+   "chuGiai": "(8) Các bộ phận của máy đồng hồ điện tử: các mạch cấu tạo của đồng hồ cá nhân bao gồm, ví dụ, một miếng cách điện được in các mạch nối cùng các thành phần riêng biệt khác loại bằng cách in (ví dụ, cuộn cảm, tụ, kháng, điốt và điện trở), có thể đi kèm một mạch tích hợp."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9114:ct:28#chuông của đồng hồ báo thức",
+   "ten": "Chuông của đồng hồ báo thức",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:28",
+   "chuGiai": "(1) Chuông của đồng hồ báo thức: chốt hoặc hãm, đĩa có khấc, bánh xe li hợp, bánh xe chuông, hãm chuông, khay, búa gõ chuông.v.v."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9114:ct:29#chuông của đồng hồ thời gian (loại đĩa k",
+   "ten": "Chuông của đồng hồ thời gian (loại đĩa khóa, loại cơ cấu thanh răng",
+   "nhom": "9114",
+   "nguon": "nhom:9114:ct:29",
+   "chuGiai": "(2) Chuông của đồng hồ thời gian (loại đĩa khóa, loại cơ cấu thanh răng,...): vành hoặc tang và khung bánh răng, hộp cót chuông và bánh xe ổ cót (great wheel), bánh xe hãm (pin wheel), bánh đà (third wheel), warning wheel, lá gió (fly), chốt hãm (detents), levers or fly springs (đòn bay hoặc lò xo), repeater rack, bánh xe hình ốc sên (snail), búa (hammer), khay nâng (lifting piece), trục chính (arbor), bộ điều chỉnh tốc độ (fly wheel) cam tính nhạc giờ (gathering pallet), càng, cào, thanh răng (rack), bi (ball), chuông đĩa (gong), bộ hoà âm."
+  }
+ ]
+}

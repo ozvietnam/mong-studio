@@ -1,0 +1,206 @@
+{
+ "goi": "g-158",
+ "thuVien": "thu-vien/84-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8437:ct:12#máy quạt thóc với những cái sàng dao độn",
+   "ten": "Máy quạt thóc với những cái sàng dao động",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:12",
+   "chuGiai": "(3) Máy quạt thóc với những cái sàng dao động."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8437:ct:13#máy phân loại kiểu dùng từ hoặc điện từ",
+   "ten": "Máy phân loại kiểu dùng từ hoặc điện từ",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:13",
+   "chuGiai": "(4) Máy phân loại kiểu dùng từ hoặc điện từ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8437:ct:14#máy rửa, máy loại bỏ sạn và máy \"whizzin",
+   "ten": "Máy rửa, máy loại bỏ sạn và máy \"whizzing\", có hoặc không có cột sấy khô phụ trợ",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:14",
+   "chuGiai": "(5) Máy rửa, máy loại bỏ sạn và máy \"whizzing\", có hoặc không có cột sấy khô phụ trợ."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8437:ct:15#máy xát hạt",
+   "ten": "Máy xát hạt",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:15",
+   "chuGiai": "(6) Máy xát hạt."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8437:ct:16#máy làm ẩm hạt, có hoặc không có thiết b",
+   "ten": "Máy làm ẩm hạt, có hoặc không có thiết bị sấy hoặc thiết bị cân",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:16",
+   "chuGiai": "(7) Máy làm ẩm hạt, có hoặc không có thiết bị sấy hoặc thiết bị cân."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8437:ct:21#máy trộn hạt với số lượng đã định trước",
+   "ten": "Máy trộn hạt với số lượng đã định trước",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:21",
+   "chuGiai": "(1) Máy trộn hạt với số lượng đã định trước."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8437:ct:28#máy nghiền",
+   "ten": "Máy nghiền",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:28",
+   "chuGiai": "(1) Máy nghiền."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8437:ct:37#máy sàng (“bolter”) để tách bột mì từ hạ",
+   "ten": "Máy sàng (“bolter”) để tách bột mì từ hạt yến mạch đã được xay vỏ ngoài và bột yến mạch",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:37",
+   "chuGiai": "(1) Máy sàng (“bolter”) để tách bột mì từ hạt yến mạch đã được xay vỏ ngoài và bột yến mạch. Máy sàng ly tâm (hoặc “guồng”) gồm những cái trống bên trong được gắn với những thanh đập bên ngoài được bao phủ bởi lưới kim loại mỏng có kích cỡ lưới khác nhau. Máy sàng dao động hoặc máy rây gồm những ổ sàng đung đưa tự do được đặt trên cùng và những cái khay thu thập."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8437:ct:38#máy sàng hoặc “máy lọc sạch”",
+   "ten": "Máy sàng hoặc “máy lọc sạch”",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:38",
+   "chuGiai": "(2) Máy sàng hoặc “máy lọc sạch”. Những máy này phân loại bột lúa mì thô v.v.. và cũng lọc cám bằng cách làm rung những cái sàng mà qua đó một luồng không khí được hút."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8437:ct:39#máy làm sạch cám",
+   "ten": "Máy làm sạch cám",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:39",
+   "chuGiai": "(3) Máy làm sạch cám."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8437:ct:4#máy quạt sạch bao gồm một cái phễu cấp, ",
+   "ten": "Máy quạt sạch bao Gồm một cái phễu cấp, một cái quạt và sàng (thường rung)",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:4",
+   "chuGiai": "(1) Máy quạt sạch bao Gồm một cái phễu cấp, một cái quạt và sàng (thường rung)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8437:ct:40#máy trộn bột mì, cám",
+   "ten": "Máy trộn bột mì, cám",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:40",
+   "chuGiai": "(4) Máy trộn bột mì, cám,...; ngoài ra còn có máy bổ sung vitamin cho bột mì."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8437:ct:48#máy xay ngũ cốc hoặc rau đậu, quả khô",
+   "ten": "Máy xay ngũ cốc hoặc rau đậu, quả khô",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:48",
+   "chuGiai": "(1) Máy xay ngũ cốc hoặc rau đậu, quả khô."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8437:ct:49#máy tách vỏ hoặc đánh bóng gạo",
+   "ten": "Máy tách vỏ hoặc đánh bóng gạo",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:49",
+   "chuGiai": "(2) Máy tách vỏ hoặc đánh bóng gạo."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8437:ct:50#máy tách đậu hà lan, đậu lăng hoặc hạt đ",
+   "ten": "Máy tách đậu Hà Lan, đậu lăng hoặc hạt đậu khô",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:50",
+   "chuGiai": "(3) Máy tách đậu Hà Lan, đậu lăng hoặc hạt đậu khô."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8437:ct:51#máy chế biến yến mạch đã xay hoặc giã",
+   "ten": "Máy chế biến yến mạch đã xay hoặc giã",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:51",
+   "chuGiai": "(4) Máy chế biến yến mạch đã xay hoặc giã, ... có hoặc không kèm những thiết bị nhiệt phụ trợ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8437:ct:6#băng tải sàng, thường được dùng để làm s",
+   "ten": "Băng tải sàng, thường được dùng để làm sạch hạt củ cải đường",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:6",
+   "chuGiai": "(3) Băng tải sàng, thường được dùng để làm sạch hạt củ cải đường. Những băng tải này bao gồm một loạt các con lăn làm băng tải hoạt động liên tục ở dưới cái phễu cấp. Hạt lăn tự do xuống đáy băng tải còn phần bỏ đi nhẹ dính chặt vào bề mặt lông của vải băng tải."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8437:ct:7#máy chuyên dùng lựa chọn và phân loại hạ",
+   "ten": "Máy chuyên Dùng lựa chọn và phân loại hạt để trồng trọt",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:7",
+   "chuGiai": "(4) Máy chuyên Dùng lựa chọn và phân loại hạt để trồng trọt."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8438:ct:102#máy gọt hoa quả thuộc họ cam quýt",
+   "ten": "Máy gọt hoa quả thuộc họ cam quýt",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:102",
+   "chuGiai": "(3) Máy gọt hoa quả thuộc họ cam quýt. Những máy này thường cắt vỏ thành bốn hoặc tách quả ra khỏi vỏ trước khi cắt thành các nửa."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8438:ct:103#dụng cụ bóc vỏ hóa học",
+   "ten": "Dụng cụ bóc vỏ hóa học",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:103",
+   "chuGiai": "(4) Dụng cụ bóc vỏ hóa học. Những máy này thường bao gồm một băng chuyền hoặc thùng rỗng xoay mà trên đó hoa quả hoặc rau được đẩy qua những bình xịt hoặc những bình chứa nước nóng, dung dịch kiềm,... Sau đó hoa quả hoặc rau được đổ mạnh vào một thùng rửa để loại bỏ vỏ. Những máy gọt được phân vào nhóm này dù chúng có được kết hợp với bộ phận làm nóng nước hoặc dung dịch kiềm hoặc không."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8438:ct:11#máy trộn bột nhào hoặc bột bánh ngọt",
+   "ten": "Máy trộn bột nhào hoặc bột bánh ngọt",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:11",
+   "chuGiai": "(1) Máy trộn bột nhào hoặc bột bánh ngọt. Những máy này chủ yếu bao gồm những thùng chứa xoay hoặc tĩnh được trang bị những tay cầm hoặc cánh quạt gắn cố định hoặc chuyển động để nhào trộn bột. Những máy trộn tốc độ cao thường được gắn với lớp vỏ nước làm mát."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8438:ct:118#máy đánh vẩy, lột da, moi ruột hoặc loại",
+   "ten": "Máy đánh vẩy, lột da, moi ruột hoặc loại bỏ đầu, đuôi, xương",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:118",
+   "chuGiai": "(1) Máy đánh vẩy, lột da, moi ruột hoặc loại bỏ đầu, đuôi, xương,.v.v.."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8438:ct:119#máy mổ cá, thái hoặc cắt thành từng miến",
+   "ten": "Máy mổ cá, thái hoặc cắt thành từng miếng (phi lê)",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:119",
+   "chuGiai": "(2) Máy mổ cá, thái hoặc cắt thành từng miếng (phi lê),.v.v.."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8438:ct:120#máy nạy vỏ hoặc cắt nhỏ động vật có vỏ",
+   "ten": "Máy nạy vỏ hoặc cắt nhỏ động vật có vỏ",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:120",
+   "chuGiai": "(3) Máy nạy vỏ hoặc cắt nhỏ động vật có vỏ."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8438:ct:121#máy nghiền để chế biến bột cá từ cá khô",
+   "ten": "Máy nghiền để chế biến bột cá từ cá khô",
+   "nhom": "8438",
+   "nguon": "nhom:8438:ct:121",
+   "chuGiai": "(4) Máy nghiền để chế biến bột cá từ cá khô."
+  }
+ ]
+}

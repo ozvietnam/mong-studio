@@ -1,0 +1,62 @@
+{
+ "goi": "g-140",
+ "thuVien": "thu-vien/75-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:7501:ct:1#sten niken",
+   "ten": "Sten Niken",
+   "nhom": "7501",
+   "nguon": "nhom:7501:ct:1",
+   "chuGiai": "(1) Sten Niken."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:7501:ct:5#các sản phẩm trung gian khác của quá trì",
+   "ten": "Các sản phẩm trung gian khác của quá trình luyện niken",
+   "nhom": "7501",
+   "nguon": "nhom:7501:ct:5",
+   "chuGiai": "(2) Các sản phẩm trung gian khác của quá trình luyện niken."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:7508:ct:16#các kết cấu như khung cửa sổ và các bộ p",
+   "ten": "Các kết cấu như khung cửa sổ và các bộ phận được gia công của chúng",
+   "nhom": "7508",
+   "nguon": "nhom:7508:ct:16",
+   "chuGiai": "(1) Các kết cấu như khung cửa sổ và các bộ phận được gia công của chúng."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:7508:ct:20#lò xo, trừ lò xo đồng hồ thời gian và đồ",
+   "ten": "Lò xo, trừ lò xo đồng hồ thời gian và đồng hồ cá nhân của nhóm 91",
+   "nhom": "7508",
+   "nguon": "nhom:7508:ct:20",
+   "chuGiai": "(5) Lò xo, trừ lò xo đồng hồ thời gian và đồng hồ cá nhân của nhóm 91.14."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:7508:ct:21#các dụng cụ gia đình và dụng cụ vệ sinh ",
+   "ten": "Các dụng cụ gia đình và dụng cụ vệ sinh và các bộ phận của chúng",
+   "nhom": "7508",
+   "nguon": "nhom:7508:ct:21",
+   "chuGiai": "(6) Các dụng cụ gia đình và dụng cụ vệ sinh và các bộ phận của chúng."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:7508:ct:22#phôi cho đúc tiền ở dạng đĩa với phần mé",
+   "ten": "Phôi cho đúc tiền ở dạng đĩa với phần mép nhô lên",
+   "nhom": "7508",
+   "nguon": "nhom:7508:ct:22",
+   "chuGiai": "(7) Phôi cho đúc tiền ở dạng đĩa với phần mép nhô lên."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:7508:ct:4#hoặc",
+   "ten": "hoặc",
+   "nhom": "7508",
+   "nguon": "nhom:7508:ct:4",
+   "chuGiai": "(1) hình dạng đặc biệt (hình sao, vòng, hình đặc thù) để tạo ra bề mặt lớn nhất phù hợp với hàng hoá được mạ và trường hợp của anod dạng thanh (chúng thường có dạng ô van, e lip, hình thoi hoặc hình bình hành) có chiều dài thích hợp để sử dụng làm điện cực anod; hoặc"
+  }
+ ]
+}

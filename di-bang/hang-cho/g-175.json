@@ -1,0 +1,206 @@
+{
+ "goi": "g-175",
+ "thuVien": "thu-vien/84-8.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8475:ct:26#các máy để sản xuất sợi quang học và phô",
+   "ten": "Các máy để sản xuất sợi quang học và phôi của chúng",
+   "nhom": "8475",
+   "nguon": "nhom:8475:ct:26",
+   "chuGiai": "(7) Các máy để sản xuất sợi quang học và phôi của chúng."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8477:ct:10#máy ép đùn",
+   "ten": "Máy ép đùn",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:10",
+   "chuGiai": "(8) Máy ép đùn."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8477:ct:4#máy cắt lỗ van của săm",
+   "ten": "Máy cắt lỗ van của săm",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:4",
+   "chuGiai": "(2) Máy cắt lỗ van của săm."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8477:ct:5#máy và thiết bị cắt chỉ cao su đặc biệt",
+   "ten": "Máy và thiết bị cắt chỉ cao su đặc biệt",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:5",
+   "chuGiai": "(3) Máy và thiết bị cắt chỉ cao su đặc biệt."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8477:ct:6#máy ép tạo hình cao su và plastic",
+   "ten": "Máy ép tạo hình cao su và plastic",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:6",
+   "chuGiai": "(4) Máy ép tạo hình cao su và plastic."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8477:ct:7#máy ép đặc biệt dùng để đúc bột nhựa dẻo",
+   "ten": "Máy ép đặc biệt dùng để đúc bột nhựa dẻo nóng",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:7",
+   "chuGiai": "(5) Máy ép đặc biệt dùng để đúc bột nhựa dẻo nóng."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8477:ct:8#máy ép dùng để làm bản ghi âm dùng cho m",
+   "ten": "Máy ép dùng để làm bản ghi âm dùng cho máy hát đĩa",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:8",
+   "chuGiai": "(6) Máy ép dùng để làm bản ghi âm dùng cho máy hát đĩa."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8477:ct:9#máy dùng để sản xuất sợi lưu hóa",
+   "ten": "Máy dùng để sản xuất sợi lưu hóa",
+   "nhom": "8477",
+   "nguon": "nhom:8477:ct:9",
+   "chuGiai": "(7) Máy dùng để sản xuất sợi lưu hóa."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8478:ct:4#máy tước cọng lá thuốc lá hoặc thái lá",
+   "ten": "Máy tước cọng lá thuốc lá hoặc thái lá",
+   "nhom": "8478",
+   "nguon": "nhom:8478:ct:4",
+   "chuGiai": "(1) Máy tước cọng lá thuốc lá hoặc thái lá."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8478:ct:5#máy chế biến thuốc lá hoặc xì gà, có hoặ",
+   "ten": "Máy chế biến thuốc lá hoặc xì gà, có hoặc không thiết bị đóng gói phụ trợ",
+   "nhom": "8478",
+   "nguon": "nhom:8478:ct:5",
+   "chuGiai": "(2) Máy chế biến thuốc lá hoặc xì gà, có hoặc không thiết bị đóng gói phụ trợ."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8479:ct:101#các thiết bị máy móc dùng để cắt cỏ dại ",
+   "ten": "Các thiết bị máy móc dùng để cắt cỏ dại dưới nước",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:101",
+   "chuGiai": "(19) Các thiết bị máy móc dùng để cắt cỏ dại dưới nước. Các thiết bị này bao gồm một lưỡi hái ngang, nằm dưới mặt nước, quay tròn trên một trục dọc được đỡ bởi một cái khung gắn vào thuyền. Chúng có thể hoạt động bằng tay hoặc bằng động cơ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8479:ct:102#chuông lặn hoặc bộ quần áo thợ lặn bằng ",
+   "ten": "Chuông lặn hoặc bộ quần áo thợ lặn bằng kim loại",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:102",
+   "chuGiai": "(20) Chuông lặn hoặc bộ quần áo thợ lặn bằng kim loại, ... có các cơ chế máy cơ khí."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8479:ct:103#con quay thăng bằng hồi chuyển dùng cho ",
+   "ten": "Con quay thăng bằng hồi chuyển dùng cho tàu thủy hoặc cho các ứng dụng tương tự",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:103",
+   "chuGiai": "(21) Con quay thăng bằng hồi chuyển dùng cho tàu thủy hoặc cho các ứng dụng tương tự; nhưng không bao gồm các thiết bị hồi chuyển dùng cho các dụng cụ thuộc Chương 90 (la bàn hồi chuyển, v.v..) và ngư lôi (nhóm 93.06)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8479:ct:105#bộ lau kính chắn gió bằng điện, thủy lực",
+   "ten": "Bộ lau kính chắn gió bằng điện, thủy lực, khí nén, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:105",
+   "chuGiai": "(23) Bộ lau kính chắn gió bằng điện, thủy lực, khí nén, v.v.. dùng cho máy bay, tầu thủy và tất cả các loại phương tiện trừ những máy móc đó dùng cho xe đạp hoặc xe có động cơ (nhóm 85.12). Nhóm này cũng bao gồm bộ phận gắn thanh lau và thanh lau được gắn vào, với điều kiện chúng được nhận biết là dùng để lau được mô tả ở trên; những bộ phận tương tự dùng cho máy lau kính chắn gió của xe có động cơ không được xếp vào nhóm này (nhóm 85.12)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8479:ct:106#thiết bị siêu âm dùng để làm sạch các bộ",
+   "ten": "Thiết bị siêu âm dùng để làm sạch các bộ phận bằng kim loại và nhiều vật khác",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:106",
+   "chuGiai": "(24) Thiết bị siêu âm dùng để làm sạch các bộ phận bằng kim loại và nhiều vật khác; bao gồm ở dạng đầy đủ (có gắn trong cùng một bộ hoặc được coi như bộ phận riêng biệt) gồm một máy phát tần số cao, một hoặc một vài bộ chuyển đổi và bình chứa cho những vật được làm sạch, có thể được xem xét dưới dạng có hoặc không bình chứa. Nhóm này cũng bao gồm bộ chuyển đổi siêu âm cho những thiết bị đó. Thiết bị siêu âm và bộ chuyển đổi chỉ dùng hoặc chủ yếu dùng để làm sạch tấm bán dẫn mỏng hoặc màn hình dẹt không được xếp vào Nhóm này (nhóm 84.86)"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8479:ct:109#máy đánh giầy tự động",
+   "ten": "Máy đánh giầy tự động",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:109",
+   "chuGiai": "(27) Máy đánh giầy tự động."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8479:ct:110#máy dùng để bôi sáp cốc giấy hoặc hộp đự",
+   "ten": "Máy dùng để bôi sáp cốc giấy hoặc hộp đựng giấy, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:110",
+   "chuGiai": "(28) Máy dùng để bôi sáp cốc giấy hoặc hộp đựng giấy, v.v.. bằng cách nhúng."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8479:ct:111#máy đánh bóng sàn nhà công nghiệp",
+   "ten": "Máy đánh bóng sàn nhà công nghiệp",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:111",
+   "chuGiai": "(29) Máy đánh bóng sàn nhà công nghiệp."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8479:ct:112#máy làm mát không khí bằng cách cho bay ",
+   "ten": "Máy làm mát không khí bằng cách cho bay hơi",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:112",
+   "chuGiai": "(30) Máy làm mát không khí bằng cách cho bay hơi."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8479:ct:113#cầu vận chuyển hành khách",
+   "ten": "Cầu vận chuyển hành khách",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:113",
+   "chuGiai": "(31) Cầu vận chuyển hành khách. Những cầu này cho phép hành khách và các cá nhân khác đi bộ từ nhà chờ đến điểm máy bay đỗ, tàu thủy đỗ hoặc phà dừng, mà không phải đi ra ngoài trời, Cầu này thường bao gồm một tổ hợp mái vòm, 02 hoặc nhiều hơn các đường dẫn hình chữ nhật lồng vào nhau, các cột nâng thẳng đứng với các bánh goòng để chuyển hướng, và một cabin được đặt ở phần trước của cầu. Chúng bao gồm các thiết bị điện cơ hoặc thủy lực được thiết kế để di động cầu theo chiều ngang, dọc và tỏa tròn (tức là các phần lồng vào nhau, cabin, cột nâng thẳng đứng,….) nhằm mục đích điều chỉnh cầu tới vị trí phù hợp với các cửa máy bay cụ thể hoặc tới cầu cảng (lối vào) của tàu thủy hoặc phà. Cầu vận chuyển hành khách loại sử dụng ở hải cảng có thể được trang bị thêm một thiết bị được cài đặt phía t"
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8479:ct:23#máy ép, máy nghiền, máy xay, máy trộn, v",
+   "ten": "Máy ép, máy nghiền, máy xay, máy trộn, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:23",
+   "chuGiai": "(2) Máy ép, máy nghiền, máy xay, máy trộn, v.v.., không được thiết kế cho hàng hóa hoặc ngành công nghiệp cụ thể nào."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8479:ct:25#và máy dập ghim để nối đai truyền bằng v",
+   "ten": "và máy dập ghim để nối đai truyền bằng vải, cao su hoặc các vật liệu khác",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:25",
+   "chuGiai": "(4) Máy tán khoen hoặc tán đinh rivê thích hợp cho việc dập khoen hoặc đinh rivê lên bất kỳ loại vật liệu nào như vải, giấy bìa, plastic hoặc da thuộc; và máy dập ghim để nối đai truyền bằng vải, cao su hoặc các vật liệu khác."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8479:ct:27#máy rung điện từ để gắn với các thiết bị",
+   "ten": "Máy rung điện từ để gắn với các thiết bị truyền, sàng, nén, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:27",
+   "chuGiai": "(6) Máy rung điện từ để gắn với các thiết bị truyền, sàng, nén, v.v bao gồm một bàn đế mang một nam châm điện và hai thanh kim loại đỡ một trọng lượng được giữ vào vị trí bằng hai thanh kim loại đỡ một khối nặng xác định, được cố định vào vị trí bởi hai bộ lò xo cách nam châm với một khoảng cách thích hợp từ; khối nặng lần lượt được hút bởi từ tính và đẩy lại bằng lò xo."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8479:ct:28#robot công nghiệp đa năng",
+   "ten": "Robot công nghiệp đa năng",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:28",
+   "chuGiai": "(7) Robot công nghiệp đa năng. Robot công nghiệp là những máy móc tự động được lập trình để lặp đi lặp lại một chu trình chuyển động. Bằng cách sử dụng cảm biến, robot công nghiệp có thể lấy thông tin về môi trường hoạt động của chúng và phân tích thông tin đó nhằm điều chỉnh cách thức hoạt động cho phù hợp với những biến động trong môi trường hoạt động đó."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8479:ct:36#máy rải vữa, bê tông (loại trừ máy trộn ",
+   "ten": "Máy rải vữa, bê tông (loại trừ máy trộn bê tông hoặc nhào vữa - nhóm 84",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:36",
+   "chuGiai": "(1) Máy rải vữa, bê tông (loại trừ máy trộn bê tông hoặc nhào vữa - nhóm 84.74 hoặc 87.05)."
+  }
+ ]
+}

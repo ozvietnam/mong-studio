@@ -1,0 +1,62 @@
+{
+ "goi": "g-010",
+ "thuVien": "thu-vien/10-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1001:ct:2#lúa mì thường, mềm, nửa cứng hoặc cứng v",
+   "ten": "Lúa mì thường, mềm, nửa cứng hoặc cứng và thường có vết bột nứt",
+   "nhom": "1001",
+   "nguon": "nhom:1001:ct:2",
+   "chuGiai": "(1) Lúa mì thường, mềm, nửa cứng hoặc cứng và thường có vết bột nứt;"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1001:ct:3#lúa mì durum (xem chú giải phân nhóm 1 c",
+   "ten": "Lúa mì Durum (xem Chú giải phân nhóm 1 của Chương này)",
+   "nhom": "1001",
+   "nguon": "nhom:1001:ct:3",
+   "chuGiai": "(2) Lúa mì Durum (xem Chú giải phân nhóm 1 của Chương này). Lúa mì Durum thường có màu từ vàng hổ phách ngả sang nâu; nó thường có vết nứt có màu trắng đục, giống sừng, trong mờ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1006:ct:4#gạo đã xát sơ bộ, tức là, gạo còn nguyên",
+   "ten": "Gạo đã xát sơ bộ, tức là, gạo còn nguyên hạt nhưng một phần vỏ lụa đã bị tách",
+   "nhom": "1006",
+   "nguon": "nhom:1006:ct:4",
+   "chuGiai": "(3) Gạo đã xát sơ bộ, tức là, gạo còn nguyên hạt nhưng một phần vỏ lụa đã bị tách."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1006:ct:8#gạo tấm, là loại gạo bị vỡ trong quá trì",
+   "ten": "Gạo tấm, là loại gạo bị vỡ trong quá trình chế biến",
+   "nhom": "1006",
+   "nguon": "nhom:1006:ct:8",
+   "chuGiai": "(5) Gạo tấm, là loại gạo bị vỡ trong quá trình chế biến."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1008:ct:3#kiều mạch",
+   "ten": "Kiều mạch",
+   "nhom": "1008",
+   "nguon": "nhom:1008:ct:3",
+   "chuGiai": "(1) Kiều mạch: Loại ngũ cốc này còn được gọi là lúa mỳ đen, thuộc họ Polygonaceae, tương đối khác với họ Gramineae mà bao gồm phần lớn các loại ngũ cốc khác."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1008:ct:4#kê, hạt tròn màu vàng rơm và bao gồm các",
+   "ten": "Kê, hạt tròn màu vàng rơm và bao gồm các loại",
+   "nhom": "1008",
+   "nguon": "nhom:1008:ct:4",
+   "chuGiai": "(2) Kê, hạt tròn màu vàng rơm và bao gồm các loại: Setaria, Pennisetum, Echinochloa, Eleusine (kể cả Eleusine coracana (Coracan)), Panicum, Digitaria sanguinalis và Eragrostis tef."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1008:ct:5#hạt cây thóc chim, là hạt có màu rơm, bó",
+   "ten": "Hạt cây thóc chim, là hạt có màu rơm, bóng, thon 2 đầu",
+   "nhom": "1008",
+   "nguon": "nhom:1008:ct:5",
+   "chuGiai": "(3) Hạt cây thóc chim, là hạt có màu rơm, bóng, thon 2 đầu."
+  }
+ ]
+}

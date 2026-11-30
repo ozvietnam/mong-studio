@@ -1,0 +1,206 @@
+{
+ "goi": "g-104",
+ "thuVien": "thu-vien/44-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4401:ct:3#các khúc ngắn, thường còn vỏ",
+   "ten": "Các khúc ngắn, thường còn vỏ",
+   "nhom": "4401",
+   "nguon": "nhom:4401:ct:3",
+   "chuGiai": "(1) Các khúc ngắn, thường còn vỏ."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4401:ct:4#gỗ chẻ hay thanh củi",
+   "ten": "Gỗ chẻ hay thanh củi",
+   "nhom": "4401",
+   "nguon": "nhom:4401:ct:4",
+   "chuGiai": "(2) Gỗ chẻ hay thanh củi."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4401:ct:5#cành con, bó, que thô, thân dây leo, gốc",
+   "ten": "Cành con, bó, que thô, thân dây leo, gốc và rễ cây",
+   "nhom": "4401",
+   "nguon": "nhom:4401:ct:5",
+   "chuGiai": "(3) Cành con, bó, que thô, thân dây leo, gốc và rễ cây."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4404:ct:2#gỗ đai thùng, gồm gỗ chẻ cây liễu, phi, ",
+   "ten": "Gỗ đai thùng, gồm gỗ chẻ cây liễu, phi, bạch dương",
+   "nhom": "4404",
+   "nguon": "nhom:4404:ct:2",
+   "chuGiai": "(1) Gỗ đai thùng, gồm gỗ chẻ cây liễu, phi, bạch dương... Có thể có vỏ hoặc bào thô, và được sử dụng để sản xuất đai thùng tròn, rào chắn... Gỗ đai thùng thường được cuộn hoặc bó lại."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4404:ct:4#cọc chẻ, bao gồm thân hay cành cây của g",
+   "ten": "Cọc chẻ, bao gồm thân hay cành cây của gỗ chẻ dọc",
+   "nhom": "4404",
+   "nguon": "nhom:4404:ct:4",
+   "chuGiai": "(2) Cọc chẻ, bao gồm thân hay cành cây của gỗ chẻ dọc. Chúng phần lón được sử dụng làm vật đỡ trong làm vườn và nông nghiệp, làm hàng rào hoặc trong một số trường hợp làm làm trần nhà hay làm nền."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4409:ct:6#ván có rìa hoặc đầu tròn",
+   "ten": "Ván có rìa hoặc đầu tròn",
+   "nhom": "4409",
+   "nguon": "nhom:4409:ct:6",
+   "chuGiai": "(1) Ván có rìa hoặc đầu tròn."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4410:ct:10#một vài loại ván dăm đã hoặc chưa bọc mộ",
+   "ten": "một vài loại ván dăm đã hoặc chưa bọc một hoặc cả hai mặt bằng ván sợi",
+   "nhom": "4410",
+   "nguon": "nhom:4410:ct:10",
+   "chuGiai": "(2) một vài loại ván dăm đã hoặc chưa bọc một hoặc cả hai mặt bằng ván sợi;"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4410:ct:11#một vài loại ván dăm và vài loại ván sợi",
+   "ten": "một vài loại ván dăm và vài loại ván sợi được lắp ghép theo bất cứ trật tự nào",
+   "nhom": "4410",
+   "nguon": "nhom:4410:ct:11",
+   "chuGiai": "(3) một vài loại ván dăm và vài loại ván sợi được lắp ghép theo bất cứ trật tự nào."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4410:ct:5#ván xốp, được sản xuất từ sợi gỗ mỏng có",
+   "ten": "Ván xốp, được sản xuất từ sợi gỗ mỏng có chiều dài ít hơn hai lần chiều rộng",
+   "nhom": "4410",
+   "nguon": "nhom:4410:ct:5",
+   "chuGiai": "(2) Ván xốp, được sản xuất từ sợi gỗ mỏng có chiều dài ít hơn hai lần chiều rộng. Những sợi gỗ mỏng được trộn với các chất liên kết (thường là không thấm nước) như là nhựa isocyanate hoặc nhựa phenolic, xen kẽ nhau và được đặt một cách ngẫu nhiên, do đó tạo ra một thảm dày. Thảm này được xử lý nhiệt và áp suất trở nên có cấu trúc, rắn, đồng nhất có độ bền cao và không thấm nước."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4410:ct:9#ván dăm được phủ một hay hai mặt bằng vá",
+   "ten": "ván dăm được phủ một hay hai mặt bằng ván sợi",
+   "nhom": "4410",
+   "nguon": "nhom:4410:ct:9",
+   "chuGiai": "(1) ván dăm được phủ một hay hai mặt bằng ván sợi;"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4411:ct:10#ván mềm (softboard)",
+   "ten": "Ván mềm (Softboard)",
+   "nhom": "4411",
+   "nguon": "nhom:4411:ct:10",
+   "chuGiai": "(3) Ván mềm (Softboard). Loại ván sợi này không được ép như các loại ván sợi khác làm từ quy trình sản xuất ướt. Nó thường có tỷ trọng 0,35 g/cm3 hoặc thấp hơn. Loại ván này chủ yếu được dùng vào việc cách nhiệt hoặc cách âm trong xây dựng. Các loại tấm cách nhiệt cách âm đặc biệt được dùng làm vật liệu bao ngoài hoặc vật liệu lót."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4412:ct:2#điều này làm cho panel khoẻ hơn và, cân ",
+   "ten": "điều này làm cho panel khoẻ hơn và, cân bằng được độ co, giảm độ vênh",
+   "nhom": "4412",
+   "nguon": "nhom:4412:ct:2",
+   "chuGiai": "(1) Gỗ dán bao gồm ít nhất ba tấm gỗ được dán và ép với nhau và thường được xếp để các vân của các lớp kế tiếp nhau ở một góc; điều này làm cho panel khoẻ hơn và, cân bằng được độ co, giảm độ vênh. Từng tấm gỗ cấu thành được gọi là \"lớp\" và gỗ dán thường được tạo thành từ một số lớp lẻ, lớp ở giữa được gọi là \"lõi\"."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4412:ct:5#gỗ ghép tương tự",
+   "ten": "Gỗ ghép tương tự",
+   "nhom": "4412",
+   "nguon": "nhom:4412:ct:5",
+   "chuGiai": "(3) Gỗ ghép tương tự. Nhóm này có thể phân thành 2 loại:"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4415:ct:4#hòm và hộp có thành, đáy và nắp cứng, đư",
+   "ten": "Hòm và hộp có thành, đáy và nắp cứng, được sử dụng phổ biến để đóng gói và vận chuyển",
+   "nhom": "4415",
+   "nguon": "nhom:4415:ct:4",
+   "chuGiai": "(1) Hòm và hộp có thành, đáy và nắp cứng, được sử dụng phổ biến để đóng gói và vận chuyển."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4416:ct:7#các dải gỗ được tách ra từ một phần thân",
+   "ten": "Các dải gỗ được tách ra từ một phần thân cây dọc theo hướng đường tia tâm",
+   "nhom": "4416",
+   "nguon": "nhom:4416:ct:7",
+   "chuGiai": "(1) Các dải gỗ được tách ra từ một phần thân cây dọc theo hướng đường tia tâm. Các ván cong như vậy cũng có thể được cưa phẳng thêm trên một trong các mặt chính, mặt kia chỉ cần chỉnh thêm bằng rìu hay dao."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4417:ct:6#thân chổi hoặc thân bàn chải bằng gỗ",
+   "ten": "Thân chổi hoặc thân bàn chải bằng gỗ",
+   "nhom": "4417",
+   "nguon": "nhom:4417:ct:6",
+   "chuGiai": "(4) Thân chổi hoặc thân bàn chải bằng gỗ. Chúng là những miếng gỗ, đã hoặc chưa hoàn thiện, được tạo dáng để có thể thành đầu chổi hay bàn chải. Đôi khi chúng có thể gồm hơn một miếng gỗ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4420:ct:5#các hộp bằng gỗ sơn mài (theo kiểu trung",
+   "ten": "Các hộp bằng gỗ sơn mài (theo kiểu Trung quốc hay Nhật Bản)",
+   "nhom": "4420",
+   "nguon": "nhom:4420:ct:5",
+   "chuGiai": "(1) Các hộp bằng gỗ sơn mài (theo kiểu Trung quốc hay Nhật Bản); hòm và hộp bằng gỗ, để đựng dao, kéo, thiết bị khoa học...; hộp đựng thuốc lá hít và các loại hộp nhỏ khác để bỏ túi, túi xách hoặc mang theo bên người; hộp đựng văn phòng phẩm...; hộp đựng đồ khâu vá; lọ đựng thuốc lá hay hộp kẹo. Tuy nhiên, nhóm này loại trừ các hộp đựng gia vị nhà bếp thông thường,… (nhóm 44.19)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4420:ct:5#hòm và hộp bằng gỗ, để đựng dao, kéo, th",
+   "ten": "hòm và hộp bằng gỗ, để đựng dao, kéo, thiết bị khoa học",
+   "nhom": "4420",
+   "nguon": "nhom:4420:ct:5",
+   "chuGiai": "(1) Các hộp bằng gỗ sơn mài (theo kiểu Trung quốc hay Nhật Bản); hòm và hộp bằng gỗ, để đựng dao, kéo, thiết bị khoa học...; hộp đựng thuốc lá hít và các loại hộp nhỏ khác để bỏ túi, túi xách hoặc mang theo bên người; hộp đựng văn phòng phẩm...; hộp đựng đồ khâu vá; lọ đựng thuốc lá hay hộp kẹo. Tuy nhiên, nhóm này loại trừ các hộp đựng gia vị nhà bếp thông thường,… (nhóm 44.19)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4420:ct:7#tượng nhỏ, tượng thú, tượng người và các",
+   "ten": "Tượng nhỏ, tượng thú, tượng người và các đồ trang trí khác",
+   "nhom": "4420",
+   "nguon": "nhom:4420:ct:7",
+   "chuGiai": "(3) Tượng nhỏ, tượng thú, tượng người và các đồ trang trí khác."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4421:ct:12#các dụng cụ đo sức chứa loại trừ đồ làm ",
+   "ten": "Các dụng cụ đo sức chứa loại trừ đồ làm bếp của nhóm 44",
+   "nhom": "4421",
+   "nguon": "nhom:4421:ct:12",
+   "chuGiai": "(7) Các dụng cụ đo sức chứa loại trừ đồ làm bếp của nhóm 44.19."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4421:ct:13#tay cầm bằng gỗ cho dao ăn, thìa và dĩa",
+   "ten": "Tay cầm bằng gỗ cho dao ăn, thìa và dĩa",
+   "nhom": "4421",
+   "nguon": "nhom:4421:ct:13",
+   "chuGiai": "(8) Tay cầm bằng gỗ cho dao ăn, thìa và dĩa."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4421:ct:5#lõi cuộn chỉ, ống sợi, suốt sợi, guồng c",
+   "ten": "Lõi cuộn chỉ, ống sợi, suốt sợi, guồng cuốn chỉ may",
+   "nhom": "4421",
+   "nguon": "nhom:4421:ct:5",
+   "chuGiai": "(1) Lõi cuộn chỉ, ống sợi, suốt sợi, guồng cuốn chỉ may... Những mặt hàng này thường có thân (hoặc lõi) bằng gỗ đã tiện trên đó các sợi hoặc dây mịn có thể được cuốn; thân ống có thể hình trụ hay hình nón, thường có lỗ rãnh trung tâm, và có thể có gờ ở một hay cả hai đầu. Nhóm cũng bao gồm ống chỉ được làm từ một thân ống trung tâm bằng gỗ đã tiện có các đầu bằng gỗ hoặc vật liệu khác được lắp và được sử dụng, ví dụ, cho dây cách điện."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4421:ct:6#chuồng thỏ, chuồng gà, tổ ong, chuồng nó",
+   "ten": "Chuồng thỏ, chuồng gà, tổ ong, chuồng nói chung, cũi chó, máng ăn",
+   "nhom": "4421",
+   "nguon": "nhom:4421:ct:6",
+   "chuGiai": "(2) Chuồng thỏ, chuồng gà, tổ ong, chuồng nói chung, cũi chó, máng ăn; ách cho gia súc."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4421:ct:6#ách cho gia súc",
+   "ten": "ách cho gia súc",
+   "nhom": "4421",
+   "nguon": "nhom:4421:ct:6",
+   "chuGiai": "(2) Chuồng thỏ, chuồng gà, tổ ong, chuồng nói chung, cũi chó, máng ăn; ách cho gia súc."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4421:ct:7#bàn thợ mộc",
+   "ten": "bàn thợ mộc",
+   "nhom": "4421",
+   "nguon": "nhom:4421:ct:7",
+   "chuGiai": "(3) Vật dụng để trang trí sân khấu; bàn thợ mộc; các bàn có các dụng cụ căng bằng vít để giữ chỉ ngang, được sử dụng trong khâu sách bằng tay; thang và bậc thang; giàn, ký tự, dấu hiệu chỉ đường, con số; ký hiệu; nhãn hiệu trong nghề làm vườn...; tăm; lưới mắt cáo và các tấm chắn; cổng chắn đường ngang; màn cuốn, màn kiểu Venetian và các kiểu khác; nút thùng rượu; khuôn gỗ; trục của mành trúc; mắc áo; tấm gỗ trải áo để giặt; bàn gỗ để ủi; kẹp quần áo; chốt; mái chèo, mái chèo nhỏ, bánh lái; quan tài."
+  }
+ ]
+}

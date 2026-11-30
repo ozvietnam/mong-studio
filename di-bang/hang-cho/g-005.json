@@ -1,0 +1,62 @@
+{
+ "goi": "g-005",
+ "thuVien": "thu-vien/06-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0602:ct:2#cây, cây bụi và bụi cây các loại (cây rừ",
+   "ten": "Cây, cây bụi và bụi cây các loại (cây rừng, cây ăn quả, cây cảnh v",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:2",
+   "chuGiai": "(1) Cây, cây bụi và bụi cây các loại (cây rừng, cây ăn quả, cây cảnh v.v...), kể cả thân/gốc dùng để ghép."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0602:ct:3#cây và cây giống các loại để cấy trồng, ",
+   "ten": "Cây và cây giống các loại để cấy trồng, trừ những loại thuộc nhóm 06",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:3",
+   "chuGiai": "(2) Cây và cây giống các loại để cấy trồng, trừ những loại thuộc nhóm 06.01."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0602:ct:4#rễ sống của cây",
+   "ten": "Rễ sống của cây",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:4",
+   "chuGiai": "(3) Rễ sống của cây."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0602:ct:5#cành ghép (mắt ghép hoặc chồi)",
+   "ten": "cành ghép (mắt ghép hoặc chồi)",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:5",
+   "chuGiai": "(4) Cành giâm chưa mọc rễ; cành ghép (mắt ghép hoặc chồi); cành giâm và chồi gốc."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0602:ct:5#cành giâm chưa mọc rễ",
+   "ten": "Cành giâm chưa mọc rễ",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:5",
+   "chuGiai": "(4) Cành giâm chưa mọc rễ; cành ghép (mắt ghép hoặc chồi); cành giâm và chồi gốc."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0602:ct:5#cành giâm và chồi gốc",
+   "ten": "cành giâm và chồi gốc",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:5",
+   "chuGiai": "(4) Cành giâm chưa mọc rễ; cành ghép (mắt ghép hoặc chồi); cành giâm và chồi gốc."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0602:ct:6#hệ sợi nấm gồm đám thể sợi nấm, đã hoặc ",
+   "ten": "Hệ sợi nấm gồm đám thể sợi nấm, đã hoặc chưa trộn đất hoặc chất thực vật",
+   "nhom": "0602",
+   "nguon": "nhom:0602:ct:6",
+   "chuGiai": "(5) Hệ sợi nấm gồm đám thể sợi nấm, đã hoặc chưa trộn đất hoặc chất thực vật."
+  }
+ ]
+}

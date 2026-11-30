@@ -1,0 +1,94 @@
+{
+ "goi": "g-092",
+ "thuVien": "thu-vien/37-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3701:ct:5#các tấm, phim cắt và phim nguyên gói dùn",
+   "ten": "Các tấm, phim cắt và phim nguyên gói dùng cho chuyên nghiệp và nghiệp dư",
+   "nhom": "3701",
+   "nguon": "nhom:3701:ct:5",
+   "chuGiai": "(1) Các tấm, phim cắt và phim nguyên gói dùng cho chuyên nghiệp và nghiệp dư."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3701:ct:6#các tấm dùng chụp x quang và phim ở dạng",
+   "ten": "Các tấm dùng chụp X quang và phim ở dạng phẳng kể cả loại dùng cho X quang nha khoa",
+   "nhom": "3701",
+   "nguon": "nhom:3701:ct:6",
+   "chuGiai": "(2) Các tấm dùng chụp X quang và phim ở dạng phẳng kể cả loại dùng cho X quang nha khoa. Những mặt hàng này thường được phủ lớp chất nhạy cả hai mặt."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3701:ct:7#các tấm xử lý máy ảnh dùng để in bản khắ",
+   "ten": "Các tấm xử lý máy ảnh dùng để in bản khắc ảnh, in ảnh lithô, vv",
+   "nhom": "3701",
+   "nguon": "nhom:3701:ct:7",
+   "chuGiai": "(3) Các tấm xử lý máy ảnh dùng để in bản khắc ảnh, in ảnh lithô, vv..."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3702:ct:6#phim dùng trong điện ảnh, với chiều rộng",
+   "ten": "Phim dùng trong điện ảnh, với chiều rộng thông thường là 35, 16, 9",
+   "nhom": "3702",
+   "nguon": "nhom:3702:ct:6",
+   "chuGiai": "(1) Phim dùng trong điện ảnh, với chiều rộng thông thường là 35, 16, 9.5 hoặc 8 mm."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3702:ct:7#phim camera \"tĩnh\" dạng cuộn",
+   "ten": "Phim camera \"tĩnh\" dạng cuộn",
+   "nhom": "3702",
+   "nguon": "nhom:3702:ct:7",
+   "chuGiai": "(2) Phim camera \"tĩnh\" dạng cuộn."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3703:ct:3#giấy và vật liệu dệt để tạo ra ảnh dương",
+   "ten": "Giấy và vật liệu dệt để tạo ra ảnh dương bản",
+   "nhom": "3703",
+   "nguon": "nhom:3703:ct:3",
+   "chuGiai": "(1) Giấy và vật liệu dệt để tạo ra ảnh dương bản. Những loại này có thể được dùng trong công việc nghiệp dư, chuyên nghiệp, chụp X quang, điện tâm đồ, ghi âm, photocopy, vv..."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3703:ct:4#giấy kiểu \"tấm\" và \"phim\" được dùng để t",
+   "ten": "Giấy kiểu \"tấm\" và \"phim\" được dùng để tạo ra âm bản bằng cách phơi sáng trong camera",
+   "nhom": "3703",
+   "nguon": "nhom:3703:ct:4",
+   "chuGiai": "(2) Giấy kiểu \"tấm\" và \"phim\" được dùng để tạo ra âm bản bằng cách phơi sáng trong camera."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3703:ct:5#giấy ferricyanide, fero-gallate, vv",
+   "ten": "Giấy ferricyanide, fero-gallate, vv",
+   "nhom": "3703",
+   "nguon": "nhom:3703:ct:5",
+   "chuGiai": "(3) Giấy ferricyanide, fero-gallate, vv.., dùng để tạo ra phơi bản in, vv.."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3707:ct:3#nhũ tương (xem phần chú giải tổng quát c",
+   "ten": "Nhũ tương (xem phần Chú giải tổng quát của Chương này)",
+   "nhom": "3707",
+   "nguon": "nhom:3707:ct:3",
+   "chuGiai": "(1) Nhũ tương (xem phần Chú giải tổng quát của Chương này)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3707:ct:8#toner dùng để thay đổi màu sắc của hình ",
+   "ten": "Toner dùng để thay đổi màu sắc của hình ảnh (ví dụ, sulphide natri)",
+   "nhom": "3707",
+   "nguon": "nhom:3707:ct:8",
+   "chuGiai": "(5) Toner dùng để thay đổi màu sắc của hình ảnh (ví dụ, sulphide natri)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3707:ct:9#chất tẩy dùng để tẩy những vết ố tạo ra ",
+   "ten": "Chất tẩy dùng để tẩy những vết ố tạo ra trong quá trình tráng, hãm ảnh",
+   "nhom": "3707",
+   "nguon": "nhom:3707:ct:9",
+   "chuGiai": "(6) Chất tẩy dùng để tẩy những vết ố tạo ra trong quá trình tráng, hãm ảnh... (ví dụ, potash alum)."
+  }
+ ]
+}

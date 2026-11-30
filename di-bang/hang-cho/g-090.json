@@ -1,0 +1,206 @@
+{
+ "goi": "g-090",
+ "thuVien": "thu-vien/35-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3501:ct:2#casein là thành phần protein chính có tr",
+   "ten": "Casein là thành phần protein chính có trong sữa",
+   "nhom": "3501",
+   "nguon": "nhom:3501:ct:2",
+   "chuGiai": "(1) Casein là thành phần protein chính có trong sữa. Chất này lấy từ sữa gầy bằng sự kết tủa (đóng cục), thường cùng với axit hoặc men dịch vị (rennet). Nhóm này bao gồm nhiều loại casein khác nhau mà khác nhau theo phương pháp đóng cục, như axit casein, caseinogen và casein rennet (paracasein)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3501:ct:4#caseinate (muối của casein) bao gồm natr",
+   "ten": "Caseinate (muối của casein) bao gồm natri và muối amoni được coi như \"casein hòa tan\"",
+   "nhom": "3501",
+   "nguon": "nhom:3501:ct:4",
+   "chuGiai": "(2) Caseinate (muối của casein) bao gồm natri và muối amoni được coi như \"casein hòa tan\"; các loại muối này thường được sử dụng để tạo ra các sản phẩm thực phẩm cô đặc và dược phẩm. Canxi caseinate được dùng trong việc chế biến thực phẩm hoặc như là chất keo hồ, theo như đặc tính của nó"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3501:ct:4#các loại muối này thường được sử dụng để",
+   "ten": "các loại muối này thường được sử dụng để tạo ra các sản phẩm thực phẩm cô đặc và dược phẩm",
+   "nhom": "3501",
+   "nguon": "nhom:3501:ct:4",
+   "chuGiai": "(2) Caseinate (muối của casein) bao gồm natri và muối amoni được coi như \"casein hòa tan\"; các loại muối này thường được sử dụng để tạo ra các sản phẩm thực phẩm cô đặc và dược phẩm. Canxi caseinate được dùng trong việc chế biến thực phẩm hoặc như là chất keo hồ, theo như đặc tính của nó"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3502:ct:1#albumin là protein động vật hoặc thực vậ",
+   "ten": "Albumin là protein động vật hoặc thực vật",
+   "nhom": "3502",
+   "nguon": "nhom:3502:ct:1",
+   "chuGiai": "(1) Albumin là protein động vật hoặc thực vật. Protein động vật thì quan trọng hơn và bao gồm lòng trắng trứng (ovalbumin), albumin máu (albumin huyết thanh), albumin sữa (lactalbumin) và albumin cá. Không giống như casein, chúng có thể tan trong nước cũng như tan trong kiềm và các dung dịch này đông lại dưới sự tác động của nhiệt độ."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3503:ct:10#các loại keo cá (trừ keo bong bóng cá)",
+   "ten": "Các loại keo cá (trừ keo bong bóng cá)",
+   "nhom": "3503",
+   "nguon": "nhom:3503:ct:10",
+   "chuGiai": "(2) Các loại keo cá (trừ keo bong bóng cá). Các loại keo này thu được từ tác động của nước nóng lên phế liệu của cá (da, xương sụn, xương, vây cá, vv...), và thường ở thể lỏng của gelatin."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3503:ct:9#keo xương, keo da sống, keo dây thần kin",
+   "ten": "Keo xương, keo da sống, keo dây thần kinh, keo gân",
+   "nhom": "3503",
+   "nguon": "nhom:3503:ct:9",
+   "chuGiai": "(1) Keo xương, keo da sống, keo dây thần kinh, keo gân. Những loại keo này có màu từ vàng tới nâu nặng mùi và thường là các tấm dầy hơn, cứng hơn, giòn hơn gelatin thô. Chúng cũng có ở dạng chuỗi hạt, mảnh, vv...."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3504:ct:10#keratin thu được từ tóc, móng, sừng, món",
+   "ten": "Keratin thu được từ tóc, móng, sừng, móng guốc, lông vũ, vv",
+   "nhom": "3504",
+   "nguon": "nhom:3504:ct:10",
+   "chuGiai": "(4) Keratin thu được từ tóc, móng, sừng, móng guốc, lông vũ, vv...."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3504:ct:5#peptonate là các dẫn xuất của peptones",
+   "ten": "Peptonate là các dẫn xuất của peptones",
+   "nhom": "3504",
+   "nguon": "nhom:3504:ct:5",
+   "chuGiai": "(2) Peptonate là các dẫn xuất của peptones. Chúng được sử dụng chủ yếu trong dược phẩm; quan trọng nhất là peptonate sắt và peptonate măng gan."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3504:ct:9#glycinin, protein từ đậu tương",
+   "ten": "Glycinin, protein từ đậu tương",
+   "nhom": "3504",
+   "nguon": "nhom:3504:ct:9",
+   "chuGiai": "(3) Glycinin, protein từ đậu tương."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3505:ct:10#các tinh bột biến tính khác, ví dụ",
+   "ten": "Các tinh bột biến tính khác, ví dụ",
+   "nhom": "3505",
+   "nguon": "nhom:3505:ct:10",
+   "chuGiai": "(5) Các tinh bột biến tính khác, ví dụ:"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3505:ct:16#keo tinh bột, thu được bằng việc xử lý t",
+   "ten": "Keo tinh bột, thu được bằng việc xử lý tinh bột với kiềm (ví dụ, natri hydroxit)",
+   "nhom": "3505",
+   "nguon": "nhom:3505:ct:16",
+   "chuGiai": "(2) Keo tinh bột, thu được bằng việc xử lý tinh bột với kiềm (ví dụ, natri hydroxit)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3505:ct:3#dextrin, thu được",
+   "ten": "Dextrin, thu được",
+   "nhom": "3505",
+   "nguon": "nhom:3505:ct:3",
+   "chuGiai": "(1) Dextrin, thu được:"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3505:ct:7#tinh bột tan (amylogen)",
+   "ten": "Tinh bột tan (amylogen)",
+   "nhom": "3505",
+   "nguon": "nhom:3505:ct:7",
+   "chuGiai": "(2) Tinh bột tan (amylogen): là một sản phẩm trung gian thu được trong quá trình chuyển hóa của tinh bột thành dextrin, được chế biến bằng cách đun sôi tinh bột trong nước, hoặc giữ tinh bột lâu trong khi kết hợp với axit loãng lạnh. Nhóm này cũng bao gồm tinh bột hòa tan có chứa một lượng rất nhỏ cao lanh, dùng chủ yếu thêm vào bột giấy xenlulô trong quá trình sản xuất giấy."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3506:ct:8#keo hoặc chất kết dính khác thu được từ ",
+   "ten": "Keo hoặc chất kết dính khác thu được từ quá trình xử lý hóa học gôm tự nhiên",
+   "nhom": "3506",
+   "nguon": "nhom:3506:ct:8",
+   "chuGiai": "(2) Keo hoặc chất kết dính khác thu được từ quá trình xử lý hóa học gôm tự nhiên."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3506:ct:9#chất kết dính có thành phần cơ bản là si",
+   "ten": "Chất kết dính có thành phần cơ bản là silicat, vv",
+   "nhom": "3506",
+   "nguon": "nhom:3506:ct:9",
+   "chuGiai": "(3) Chất kết dính có thành phần cơ bản là silicat, vv..."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3507:ct:27#rennet (chất lên men trong phòng thí ngh",
+   "ten": "Rennet (chất lên men trong phòng thí nghiệm, chymosin, enzyme đông sữa - rennin)",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:27",
+   "chuGiai": "(1) Rennet (chất lên men trong phòng thí nghiệm, chymosin, enzyme đông sữa - rennin)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3507:ct:30#enzyme tụy (enzyme pancreatic)",
+   "ten": "Enzyme tụy (enzyme pancreatic)",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:30",
+   "chuGiai": "(2) Enzyme tụy (enzyme pancreatic)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3507:ct:34#pepsin",
+   "ten": "Pepsin",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:34",
+   "chuGiai": "(3) Pepsin."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3507:ct:37#enzyme mạch nha",
+   "ten": "Enzyme mạch nha",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:37",
+   "chuGiai": "(4) Enzyme mạch nha."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3507:ct:40#papain, bromelains, ficin",
+   "ten": "Papain, bromelains, ficin",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:40",
+   "chuGiai": "(5) Papain, bromelains, ficin."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3507:ct:46#amylases và proteases thu được từ vi sin",
+   "ten": "Amylases và proteases thu được từ vi sinh vật",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:46",
+   "chuGiai": "(6) Amylases và proteases thu được từ vi sinh vật."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3507:ct:62#β-amylases",
+   "ten": "β-Amylases",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:62",
+   "chuGiai": "(7) β-Amylases."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3507:ct:64#enzyme pectin",
+   "ten": "Enzyme pectin",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:64",
+   "chuGiai": "(8) Enzyme pectin."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:3507:ct:66#invertase (β-fructofruanosidase)",
+   "ten": "Invertase (β-fructofruanosidase)",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:66",
+   "chuGiai": "(9) Invertase (β-fructofruanosidase)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:3507:ct:69#isomerase glucose",
+   "ten": "Isomerase glucose",
+   "nhom": "3507",
+   "nguon": "nhom:3507:ct:69",
+   "chuGiai": "(10) Isomerase glucose."
+  }
+ ]
+}

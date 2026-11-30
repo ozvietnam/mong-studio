@@ -1,0 +1,206 @@
+{
+ "goi": "g-220",
+ "thuVien": "thu-vien/96-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9601:ct:26#tay cầm và thân (giá) bàn chải, để riêng",
+   "ten": "Tay cầm và thân (giá) bàn chải, để riêng rẽ",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:26",
+   "chuGiai": "(2) Tay cầm và thân (giá) bàn chải, để riêng rẽ."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9601:ct:27#các loại hộp khác nhau, hộp đựng kẹo cac",
+   "ten": "Các loại hộp khác nhau, hộp đựng kẹo cachou, hộp bảo vệ đồng hồ",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:27",
+   "chuGiai": "(3) Các loại hộp khác nhau, hộp đựng kẹo cachou, hộp bảo vệ đồng hồ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9601:ct:29#dao rọc giấy, mở thư, cái đánh dấu sách",
+   "ten": "Dao rọc giấy, mở thư, cái đánh dấu sách",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:29",
+   "chuGiai": "(5) Dao rọc giấy, mở thư, cái đánh dấu sách."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9601:ct:30#khung ảnh, khung tranh, v",
+   "ten": "Khung ảnh, khung tranh, v",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:30",
+   "chuGiai": "(6) Khung ảnh, khung tranh, v.v."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9601:ct:31#bọc sách",
+   "ten": "Bọc sách",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:31",
+   "chuGiai": "(7) Bọc sách."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9601:ct:32#các vật phẩm dùng cho tôn giáo",
+   "ten": "Các vật phẩm dùng cho tôn giáo",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:32",
+   "chuGiai": "(8) Các vật phẩm dùng cho tôn giáo."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9601:ct:33#kim móc, kim đan",
+   "ten": "Kim móc, kim đan",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:33",
+   "chuGiai": "(9) Kim móc, kim đan."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9601:ct:35#xỏ giầy",
+   "ten": "Xỏ giầy",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:35",
+   "chuGiai": "(11) Xỏ giầy."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9601:ct:36#các vật phẩm phục vụ bàn ăn như giá để d",
+   "ten": "Các vật phẩm phục vụ bàn ăn như giá để dao, vòng để thìa nhỏ và khăn ăn",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:36",
+   "chuGiai": "(12) Các vật phẩm phục vụ bàn ăn như giá để dao, vòng để thìa nhỏ và khăn ăn."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9601:ct:37#sừng và gạc treo để trang trí (vật kỷ ni",
+   "ten": "Sừng và gạc treo để trang trí (vật kỷ niệm thành tích, v",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:37",
+   "chuGiai": "(13) Sừng và gạc treo để trang trí (vật kỷ niệm thành tích, v.v.)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9601:ct:38#đá màu chạm nổi và đá màu chạm chìm, trừ",
+   "ten": "Đá màu chạm nổi và đá màu chạm chìm, trừ loại dùng làm đồ trang sức",
+   "nhom": "9601",
+   "nguon": "nhom:9601:ct:38",
+   "chuGiai": "(14) Đá màu chạm nổi và đá màu chạm chìm, trừ loại dùng làm đồ trang sức."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9602:ct:20#các vật phẩm đúc khuôn hoặc chạm trổ làm",
+   "ten": "Các vật phẩm đúc khuôn hoặc chạm trổ làm bằng sáp",
+   "nhom": "9602",
+   "nguon": "nhom:9602:ct:20",
+   "chuGiai": "(1) Các vật phẩm đúc khuôn hoặc chạm trổ làm bằng sáp:"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9602:ct:30#các sản phẩm đúc hoặc chạm khắc bằng par",
+   "ten": "Các sản phẩm đúc hoặc chạm khắc bằng paraphin (đặc biệt là bình chứa axit fluo hydric)",
+   "nhom": "9602",
+   "nguon": "nhom:9602:ct:30",
+   "chuGiai": "(2) Các sản phẩm đúc hoặc chạm khắc bằng paraphin (đặc biệt là bình chứa axit fluo hydric)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9602:ct:31#các sản phẩm đúc hoặc chạm khắc bằng ste",
+   "ten": "Các sản phẩm đúc hoặc chạm khắc bằng stearin",
+   "nhom": "9602",
+   "nguon": "nhom:9602:ct:31",
+   "chuGiai": "(3) Các sản phẩm đúc hoặc chạm khắc bằng stearin."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9602:ct:33#các sản phẩm đúc hoặc chạm khắc bằng côp",
+   "ten": "Các sản phẩm đúc hoặc chạm khắc bằng côpan (thường là các đồ giả hổ phách)",
+   "nhom": "9602",
+   "nguon": "nhom:9602:ct:33",
+   "chuGiai": "(5) Các sản phẩm đúc hoặc chạm khắc bằng côpan (thường là các đồ giả hổ phách)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9603:ct:19#bàn chải răng, kể cả bàn chải đánh hàm r",
+   "ten": "Bàn chải răng, kể cả bàn chải đánh hàm răng giả",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:19",
+   "chuGiai": "(1) Bàn chải răng, kể cả bàn chải đánh hàm răng giả."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9603:ct:20#bàn chải xoa xà phòng để cạo râu",
+   "ten": "Bàn chải xoa xà phòng để cạo râu",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:20",
+   "chuGiai": "(2) Bàn chải xoa xà phòng để cạo râu."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9603:ct:22#bàn chải bằng cao su hoặc bằng plastic đ",
+   "ten": "Bàn chải bằng cao su hoặc bằng plastic đúc liền khối, dùng cho vệ sinh (cọ rửa tay",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:22",
+   "chuGiai": "(4) Bàn chải bằng cao su hoặc bằng plastic đúc liền khối, dùng cho vệ sinh (cọ rửa tay...), dùng để cọ hố xí, v.v."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9603:ct:23#bàn chải quần áo, mũ hoặc giầy, bàn chải",
+   "ten": "Bàn chải quần áo, mũ hoặc giầy, bàn chải lược",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:23",
+   "chuGiai": "(5) Bàn chải quần áo, mũ hoặc giầy, bàn chải lược."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9603:ct:25#chổi và bàn chải dùng để quét đường, sàn",
+   "ten": "Chổi và bàn chải dùng để quét đường, sàn nhà",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:25",
+   "chuGiai": "(7) Chổi và bàn chải dùng để quét đường, sàn nhà,..."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9603:ct:26#bàn chải xe ôtô chuyên dụng bằng vật liệ",
+   "ten": "Bàn chải xe ôtô chuyên dụng bằng vật liệu dệt, đã hoặc chưa thấm, tẩm các chất tẩy rửa",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:26",
+   "chuGiai": "(8) Bàn chải xe ôtô chuyên dụng bằng vật liệu dệt, đã hoặc chưa thấm, tẩm các chất tẩy rửa."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9603:ct:27#các bàn chải lông động vật (ngựa, chó",
+   "ten": "Các bàn chải lông động vật (ngựa, chó",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:27",
+   "chuGiai": "(9) Các bàn chải lông động vật (ngựa, chó...)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9603:ct:28#bàn chải để thoa dầu cho vũ khí, xe đạp",
+   "ten": "Bàn chải để thoa dầu cho vũ khí, xe đạp",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:28",
+   "chuGiai": "(10) Bàn chải để thoa dầu cho vũ khí, xe đạp..."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9603:ct:29#bàn chải lau đĩa nhạc, kể cả loại gắn và",
+   "ten": "Bàn chải lau đĩa nhạc, kể cả loại gắn vào đầu từ để tự động lau đĩa",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:29",
+   "chuGiai": "(11) Bàn chải lau đĩa nhạc, kể cả loại gắn vào đầu từ để tự động lau đĩa."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9603:ct:30#bàn chải để lau con chữ in và thanh con ",
+   "ten": "Bàn chải để lau con chữ in và thanh con chữ in của máy đánh chữ",
+   "nhom": "9603",
+   "nguon": "nhom:9603:ct:30",
+   "chuGiai": "(12) Bàn chải để lau con chữ in và thanh con chữ in của máy đánh chữ."
+  }
+ ]
+}

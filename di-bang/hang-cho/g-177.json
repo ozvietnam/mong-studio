@@ -1,0 +1,206 @@
+{
+ "goi": "g-177",
+ "thuVien": "thu-vien/84-8.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8479:ct:86#máy tra dầu mỡ tự động dạng bơm",
+   "ten": "Máy tra dầu mỡ tự động dạng bơm",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:86",
+   "chuGiai": "(4) Máy tra dầu mỡ tự động dạng bơm."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8479:ct:87#máy nhúng diêm",
+   "ten": "Máy nhúng diêm",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:87",
+   "chuGiai": "(5) Máy nhúng diêm."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8479:ct:88#máy sơn hoặc phủ nhựa vào thùng trừ nhữn",
+   "ten": "Máy sơn hoặc phủ nhựa vào thùng trừ những thiết bị phun thuộc nhóm 84",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:88",
+   "chuGiai": "(6) Máy sơn hoặc phủ nhựa vào thùng trừ những thiết bị phun thuộc nhóm 84.24."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8479:ct:89#máy phủ điện cực hàn",
+   "ten": "Máy phủ điện cực hàn",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:89",
+   "chuGiai": "(7) Máy phủ điện cực hàn."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8479:ct:90#máy làm sạch hoặc phủ lại trục lăn mực l",
+   "ten": "Máy làm sạch hoặc phủ lại trục lăn mực làm từ gelatin",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:90",
+   "chuGiai": "(8) Máy làm sạch hoặc phủ lại trục lăn mực làm từ gelatin."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8479:ct:91#máy phủ chất nhạy sáng lên nền trừ loại ",
+   "ten": "Máy phủ chất nhạy sáng lên nền trừ loại thuộc nhóm 84",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:91",
+   "chuGiai": "(9) Máy phủ chất nhạy sáng lên nền trừ loại thuộc nhóm 84.86."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8479:ct:92#máy làm mờ kính bằng quá trình axít",
+   "ten": "Máy làm mờ kính bằng quá trình axít",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:92",
+   "chuGiai": "(10) Máy làm mờ kính bằng quá trình axít."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8479:ct:95#máy cuốn ruy băng cạc vào trục cạc",
+   "ten": "Máy cuốn ruy băng cạc vào trục cạc",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:95",
+   "chuGiai": "(13) Máy cuốn ruy băng cạc vào trục cạc."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8479:ct:96#máy đế giầy bằng dây thừng (giầy vải đế ",
+   "ten": "Máy đế giầy bằng dây thừng (giầy vải đế cói đen)",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:96",
+   "chuGiai": "(14) Máy đế giầy bằng dây thừng (giầy vải đế cói đen)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8479:ct:97#máy giặt, chà sạch hoặc tẩy bụi lông vũ ",
+   "ten": "Máy giặt, chà sạch hoặc tẩy bụi lông vũ nhồi đệm",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:97",
+   "chuGiai": "(15) Máy giặt, chà sạch hoặc tẩy bụi lông vũ nhồi đệm."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8479:ct:98#máy nhồi chăn lông vịt hoặc nhồi đệm",
+   "ten": "Máy nhồi chăn lông vịt hoặc nhồi đệm",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:98",
+   "chuGiai": "(16) Máy nhồi chăn lông vịt hoặc nhồi đệm"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8479:ct:99#máy quét chất mài mòn trên bất kỳ loại n",
+   "ten": "Máy quét chất mài mòn trên bất kỳ loại nền nào (vải, giấy, v",
+   "nhom": "8479",
+   "nguon": "nhom:8479:ct:99",
+   "chuGiai": "(17) Máy quét chất mài mòn trên bất kỳ loại nền nào (vải, giấy, v.v..)"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8480:ct:14#khuôn lạnh kim loại",
+   "ten": "Khuôn lạnh kim loại",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:14",
+   "chuGiai": "(1) Khuôn lạnh kim loại. Những khuôn này tạo ra hình của một hộp kim loại bao gồm một hoặc nhiều bộ phận có thể điều chỉnh được, tái tạo ra hình của vật yêu cầu, trong một hình rỗng."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8480:ct:15#khuôn đúc ép, trong đó kim loại nấu chảy",
+   "ten": "Khuôn đúc ép, trong đó kim loại nấu chảy được đặt dưới sức ép",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:15",
+   "chuGiai": "(2) Khuôn đúc ép, trong đó kim loại nấu chảy được đặt dưới sức ép. Chúng thường bao gồm hai khuôn lạnh kim loại bổ sung, với những chỗ rỗng tương ứng với những hình dáng của sản phẩm yêu cầu trong mặt đối diện của chúng; trong một số trường hợp các nửa của khuôn nén kim loại nóng chảy đến một nhiệt độ nhất định."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8480:ct:16#khuôn dùng để thiêu kết bột kim loại",
+   "ten": "Khuôn dùng để thiêu kết bột kim loại",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:16",
+   "chuGiai": "(3) Khuôn dùng để thiêu kết bột kim loại. Những khuôn này được nung nóng. Đôi khi những khuôn này cũng dùng để thiêu kết bột carbide kim loại hoặc bột gốm."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8480:ct:17#khuôn hình trụ dùng cho máy đúc khuôn ly",
+   "ten": "Khuôn hình trụ dùng cho máy đúc khuôn ly tâm (ví dụ, dùng để đúc ống sắt, nòng súng)",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:17",
+   "chuGiai": "(4) Khuôn hình trụ dùng cho máy đúc khuôn ly tâm (ví dụ, dùng để đúc ống sắt, nòng súng)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8480:ct:22#khuôn dùng cho các đồ thủy tinh rỗng bên",
+   "ten": "Khuôn dùng cho các đồ thủy tinh rỗng bên trong, dùng cho những đồ cách nhiệt, cách điện",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:22",
+   "chuGiai": "(3) Khuôn dùng cho các đồ thủy tinh rỗng bên trong, dùng cho những đồ cách nhiệt, cách điện,..."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8480:ct:23#khuôn hình làm kính cho thợ tiện",
+   "ten": "Khuôn hình làm kính cho thợ tiện",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:23",
+   "chuGiai": "(4) Khuôn hình làm kính cho thợ tiện."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8480:ct:24#khuôn làm bằng thép hoặc gang, dùng để l",
+   "ten": "Khuôn làm bằng thép hoặc gang, dùng để làm thấu kính hoặc gọng kính đeo mắt",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:24",
+   "chuGiai": "(5) Khuôn làm bằng thép hoặc gang, dùng để làm thấu kính hoặc gọng kính đeo mắt,..."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8480:ct:29#khuôn để liên kết chất mài mòn thành đá ",
+   "ten": "Khuôn để liên kết chất mài mòn thành đá mài dạng hình tròn",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:29",
+   "chuGiai": "(3) Khuôn để liên kết chất mài mòn thành đá mài dạng hình tròn."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8480:ct:33#khuôn đúc lốp cao su lưu hoá",
+   "ten": "Khuôn đúc lốp cao su lưu hoá",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:33",
+   "chuGiai": "(1) Khuôn đúc lốp cao su lưu hoá. Những khuôn này bao gồm 02 khuôn lạnh kim loại có thể điều chỉnh được, làm nóng bằng hơi nước hoặc bằng điện, gồm một loại túi hình tròn chứa khí (túi khí) hoặc túi chứa đầy nước nóng (túi nước), túi này ép lốp vào bề mặt khuôn một cách chắc chắn."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8480:ct:34#khuôn để đúc hoặc lưu hóa các sản phẩm c",
+   "ten": "Khuôn để đúc hoặc lưu hóa các sản phẩm cao su khác",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:34",
+   "chuGiai": "(2) Khuôn để đúc hoặc lưu hóa các sản phẩm cao su khác."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8480:ct:35#chúng có thể hoạt động bởi trọng lực, ho",
+   "ten": "chúng có thể hoạt động bởi trọng lực, hoặc bằng phun hoặc nén",
+   "nhom": "8480",
+   "nguon": "nhom:8480:ct:35",
+   "chuGiai": "(3) Khuôn để sản xuất các sản phẩm nhựa (plastic), có hoặc không được làm nóng bằng điện hoặc cách khác; chúng có thể hoạt động bởi trọng lực, hoặc bằng phun hoặc nén."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8481:ct:14#van một chiều (ví dụ, van một chiều dạng",
+   "ten": "Van một chiều (ví dụ, van một chiều dạng lá lật và van bi)",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:14",
+   "chuGiai": "(3) Van một chiều (ví dụ, van một chiều dạng lá lật và van bi)."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8481:ct:15#van an toàn, van xả, v",
+   "ten": "Van an toàn, van xả, v",
+   "nhom": "8481",
+   "nguon": "nhom:8481:ct:15",
+   "chuGiai": "(4) Van an toàn, van xả, v.v.., có hoặc không đi kèm với một còi báo."
+  }
+ ]
+}

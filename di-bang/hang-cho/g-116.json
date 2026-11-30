@@ -1,0 +1,54 @@
+{
+ "goi": "g-116",
+ "thuVien": "thu-vien/56-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5602:ct:5#hoặc",
+   "ten": "hoặc",
+   "nhom": "5602",
+   "nguon": "nhom:5602:ct:5",
+   "chuGiai": "(1) dập một mảnh hoặc tấm vải từ xơ dệt staple (tự nhiên hoặc nhân tạo), không có nền vải dệt, với những chiếc kim đã được cắt nấc; hoặc"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5605:ct:3#sợi làm bằng vật liệu dệt bất kỳ (bao gồ",
+   "ten": "Sợi làm bằng vật liệu dệt bất kỳ (bao gồm",
+   "nhom": "5605",
+   "nguon": "nhom:5605:ct:3",
+   "chuGiai": "(2) Sợi làm bằng vật liệu dệt bất kỳ (bao gồm: sợi monofilament, dải và các dạng tương tự, và sợi giấy) được bọc kim loại dải bất kỳ một quá trình nào khác. Loại này bao gồm sợi đã được bọc kim loại bằng phương pháp kết tủa điện phân, hoặc bằng việc tạo cho nó một lớp bọc bằng chất kết dính (ví dụ: gelatin) và sau đó tiến hành trộn lẫn với bột kim loại (ví dụ: nhôm hoặc đồng)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5607:ct:2#dây xe, chão bện (cordage), dây thừng và",
+   "ten": "Dây xe, chão bện (cordage), dây thừng và cáp chưa tết hoặc bện",
+   "nhom": "5607",
+   "nguon": "nhom:5607:ct:2",
+   "chuGiai": "(1) Dây xe, chão bện (cordage), dây thừng và cáp chưa tết hoặc bện."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:5607:ct:6#dây xe, chão bện (cordage), dây thừng và",
+   "ten": "Dây xe, chão bện (cordage), dây thừng và cáp đã tết hoặc bện",
+   "nhom": "5607",
+   "nguon": "nhom:5607:ct:6",
+   "chuGiai": "(2) Dây xe, chão bện (cordage), dây thừng và cáp đã tết hoặc bện"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:5608:ct:1#tấm lưới được thắt nút bằng sợi xe, chão",
+   "ten": "Tấm lưới được thắt nút bằng sợi xe, chão bện (cordage) hoặc thừng",
+   "nhom": "5608",
+   "nguon": "nhom:5608:ct:1",
+   "chuGiai": "(1) Tấm lưới được thắt nút bằng sợi xe, chão bện (cordage) hoặc thừng."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:5608:ct:3#lưới đánh cá và các loại lưới khác đã ho",
+   "ten": "Lưới đánh cá và các loại lưới khác đã hoàn thiện, từ vật liệu dệt",
+   "nhom": "5608",
+   "nguon": "nhom:5608:ct:3",
+   "chuGiai": "(2) Lưới đánh cá và các loại lưới khác đã hoàn thiện, từ vật liệu dệt"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "goi": "g-020",
+ "thuVien": "thu-vien/19-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1901:ct:21#các loại bột, thu được từ việc làm khô h",
+   "ten": "Các loại bột, thu được từ việc làm khô hỗn hợp sữa với đường và bột",
+   "nhom": "1901",
+   "nguon": "nhom:1901:ct:21",
+   "chuGiai": "(1) Các loại bột, thu được từ việc làm khô hỗn hợp sữa với đường và bột."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1901:ct:22#các chế phẩm là hỗn hợp của bột trứng, s",
+   "ten": "Các chế phẩm là hỗn hợp của bột trứng, sữa bột, chiết xuất malt và bột cacao",
+   "nhom": "1901",
+   "nguon": "nhom:1901:ct:22",
+   "chuGiai": "(2) Các chế phẩm là hỗn hợp của bột trứng, sữa bột, chiết xuất malt và bột cacao."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1901:ct:26#các sản phẩm có tên gọi “knödel”, “klöss",
+   "ten": "Các sản phẩm có tên gọi “Knödel”, “Klösse”, “Nockerln” có chứa các thành phần như",
+   "nhom": "1901",
+   "nguon": "nhom:1901:ct:26",
+   "chuGiai": "(6) Các sản phẩm có tên gọi “Knödel”, “Klösse”, “Nockerln” có chứa các thành phần như: bột hòn, bột ngũ cốc, bánh mì vụn, chất béo, đường, trứng, gia vị, men, mứt hoặc quả. Tuy nhiên, các sản phẩm loại này được chế biến từ bột khoai tây thì được phân loại ở Chương 20."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1905:ct:17#bánh nướng không bột (ví dụ, bánh trứng ",
+   "ten": "Bánh nướng không bột (ví dụ, bánh trứng đường được làm từ lòng trắng trứng với đường)",
+   "nhom": "1905",
+   "nguon": "nhom:1905:ct:17",
+   "chuGiai": "(11) Bánh nướng không bột (ví dụ, bánh trứng đường được làm từ lòng trắng trứng với đường)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1905:ct:18#bánh xèo và bánh crêpe",
+   "ten": "Bánh xèo và bánh crêpe",
+   "nhom": "1905",
+   "nguon": "nhom:1905:ct:18",
+   "chuGiai": "(12) Bánh xèo và bánh crêpe"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1905:ct:19#bánh kít, được làm từ bột nhào có cho th",
+   "ten": "Bánh kít, được làm từ bột nhào có cho thêm một số thành phần như",
+   "nhom": "1905",
+   "nguon": "nhom:1905:ct:19",
+   "chuGiai": "(13) Bánh kít, được làm từ bột nhào có cho thêm một số thành phần như: pho mát, trứng, kem, bơ, muối, tiêu, hạt nhục đậu khấu và đối với loại bánh kít vùng lorraine thì có thêm thăn lợn hun khói hay thịt giăm bông (ham)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1905:ct:4#bánh mì thường, thường chỉ gồm có bột ng",
+   "ten": "Bánh mì thường, thường chỉ gồm có bột ngũ cốc, bột nở và muối",
+   "nhom": "1905",
+   "nguon": "nhom:1905:ct:4",
+   "chuGiai": "(1) Bánh mì thường, thường chỉ gồm có bột ngũ cốc, bột nở và muối."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1905:ct:5#bánh mỳ có thêm gluten, dùng cho người m",
+   "ten": "Bánh mỳ có thêm gluten, dùng cho người mắc bệnh tiểu đường",
+   "nhom": "1905",
+   "nguon": "nhom:1905:ct:5",
+   "chuGiai": "(2) Bánh mỳ có thêm gluten, dùng cho người mắc bệnh tiểu đường."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1905:ct:6#bánh không men hoặc matzos (không cho bộ",
+   "ten": "Bánh không men hoặc matzos (không cho bột nở)",
+   "nhom": "1905",
+   "nguon": "nhom:1905:ct:6",
+   "chuGiai": "(3) Bánh không men hoặc matzos (không cho bột nở)."
+  }
+ ]
+}

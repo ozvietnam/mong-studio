@@ -1,0 +1,206 @@
+{
+ "goi": "g-204",
+ "thuVien": "thu-vien/90-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9018:ct:101#dụng cụ và máy móc để thiến",
+   "ten": "Dụng cụ và máy móc để thiến",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:101",
+   "chuGiai": "(2) Dụng cụ và máy móc để thiến: dụng cụ thiến, e-tô và kẹp, que vặn (để làm teo tinh hoàn), mỏ cặp và kìm, dụng cụ cắt buồng trứng, v.v..."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9018:ct:102#dụng cụ và đồ chuyên dụng cho đỡ đẻ",
+   "ten": "Dụng cụ và đồ chuyên dụng cho đỡ đẻ",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:102",
+   "chuGiai": "(3) Dụng cụ và đồ chuyên dụng cho đỡ đẻ: dây, băng buộc và vòng cổ, kẹp và móc đỡ đẻ, máy đỡ bò đẻ, v.v..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9018:ct:103#các dụng cụ khác",
+   "ten": "Các dụng cụ khác",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:103",
+   "chuGiai": "(4) Các dụng cụ khác: bơm phụt để thụ tinh nhân tạo; dao cắt đuôi; dao cắt sừng; ống phun để chữa các bệnh đường hô hấp, tiêu hoá, tiết niệu, sinh dục, v.v..., các bộ phận ở súc vật; các dụng cụ chuyên dùng để giữ chặt, tức là những dụng cụ làm cho con vật bất động trong quá trình phẫu thuật (như dụng cụ vành mõm, xích chân, v.v...); bơm tiêm chuyên dụng để bơm thuốc và bơm chứa thuốc gây mê hay thuốc khác (huyết thanh, văcxin, v.v...) để phun từ xa vào súc vật đang thả bằng súng trường hay súng ngắn dùng khí nén, máy viên thuốc (dụng cụ cho uống thuốc viên); bộ cương đặc biệt để cho uống; cặp móc cho vết nẻ móng (để chữa móng bị nứt cho trâu, bò); kính soi giới tính để xác định giới tính của gà con, v.v..."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9018:ct:111#máy điện chẩn đoán, bao gồm",
+   "ten": "Máy điện chẩn đoán, bao gồm",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:111",
+   "chuGiai": "(1) Máy điện chẩn đoán, bao gồm:"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9018:ct:124#các máy điều trị dùng điện",
+   "ten": "Các máy điều trị dùng điện",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:124",
+   "chuGiai": "(2) Các máy điều trị dùng điện. Khác với các máy chẩn đoán, các máy này chủ yếu dùng để điều trị các chứng bệnh như viêm dây thần kinh, đau dây thần kinh, liệt nửa người, viêm tĩnh mạch, tuyến nội tiết kém. Một số trong những máy này đôi khi được dùng kết hợp với các thiết bị phẫu thuật điện ở đoạn (7) dưới đây."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9018:ct:127#các máy sốc điện, để chữa các bệnh tâm t",
+   "ten": "Các máy sốc điện, để chữa các bệnh tâm thần hay thần kinh",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:127",
+   "chuGiai": "(5) Các máy sốc điện, để chữa các bệnh tâm thần hay thần kinh."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9018:ct:128#máy khử rung tim dùng để phục hồi nhịp đ",
+   "ten": "Máy khử rung tim dùng để phục hồi nhịp đập bình thường của tim bằng cách sử dụng dòng điện",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:128",
+   "chuGiai": "(6) Máy khử rung tim dùng để phục hồi nhịp đập bình thường của tim bằng cách sử dụng dòng điện."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9018:ct:129#các máy phẫu thuật điện, dùng dòng cao t",
+   "ten": "Các máy phẫu thuật điện, dùng dòng cao tần và những dụng cụ thích hợp (kim, que thăm",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:129",
+   "chuGiai": "(7) Các máy phẫu thuật điện, dùng dòng cao tần và những dụng cụ thích hợp (kim, que thăm...) để làm một trong các điện cực. Chúng có thể được dùng để cắt các mô (gọi là dao mổ điện) cùng một lưỡi trích điện, hoặc để làm đông máu trong các mạch ở vùng đang mổ. Một số trong những máy móc này được kết hợp với nhau bằng cách sử dụng các cần điều khiển, chúng có thể được làm để hoạt động thay thế cho nhau như máy cắt bằng điện hay máy làm đông máu bằng điện."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9018:ct:131#chúng thường được lắp trên xe đẩy và thư",
+   "ten": "chúng thường được lắp trên xe đẩy và thường gồm cả một cần trẻ em",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:131",
+   "chuGiai": "(9) Lồng ấp nhân tạo cho trẻ em, chủ yếu gồm một buồng ngủ nhỏ bằng plastic trong suốt, các thiết bị điện để sưởi ấm, các dụng cụ đảm bảo an toàn và báo động cũng như các máy lọc và điều chỉnh oxy và không khí; chúng thường được lắp trên xe đẩy và thường gồm cả một cần trẻ em."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9018:ct:27#kim (sử dụng cho khâu vết mổ, nối vết th",
+   "ten": "Kim (sử dụng cho khâu vết mổ, nối vết thương, tiêm chủng, lấy máu, tiêm dưới da, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:27",
+   "chuGiai": "(1) Kim (sử dụng cho khâu vết mổ, nối vết thương, tiêm chủng, lấy máu, tiêm dưới da, v.v...)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9018:ct:28#lưỡi (mũi) trích (để tiêm chủng, trích m",
+   "ten": "Lưỡi (mũi) trích (để tiêm chủng, trích máu, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:28",
+   "chuGiai": "(2) Lưỡi (mũi) trích (để tiêm chủng, trích máu, v.v...)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9018:ct:29#dùi chọc (để chích hút)(lấy mật, nhiều m",
+   "ten": "Dùi chọc (để chích hút)(lấy mật, nhiều mục đích, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:29",
+   "chuGiai": "(3) Dùi chọc (để chích hút)(lấy mật, nhiều mục đích, v.v...)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9018:ct:30#dao mổ và dao phẫu thuật các loại",
+   "ten": "Dao mổ và dao phẫu thuật các loại",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:30",
+   "chuGiai": "(4) Dao mổ và dao phẫu thuật các loại."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9018:ct:31#ống (dây) thông (tuyến tiền liệt, bọng đ",
+   "ten": "Ống (dây) thông (tuyến tiền liệt, bọng đái, niệu đạo",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:31",
+   "chuGiai": "(5) Ống (dây) thông (tuyến tiền liệt, bọng đái, niệu đạo...)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9018:ct:32#banh (soi mũi, miệng, thanh quản, âm đạo",
+   "ten": "Banh (soi mũi, miệng, thanh quản, âm đạo, trực tràng, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:32",
+   "chuGiai": "(6) Banh (soi mũi, miệng, thanh quản, âm đạo, trực tràng, v.v...)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9018:ct:33#gương và gương phản xạ (để khám mắt, tha",
+   "ten": "Gương và gương phản xạ (để khám mắt, thanh quản, tai, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:33",
+   "chuGiai": "(7) Gương và gương phản xạ (để khám mắt, thanh quản, tai, v.v...)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9018:ct:34#kéo, kẹp, kìm nhổ răng, dao cắt đục máng",
+   "ten": "Kéo, kẹp, kìm nhổ răng, dao cắt đục máng, chuỳ, búa, cưa, dao, thìa nạo, dao phết",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:34",
+   "chuGiai": "(8) Kéo, kẹp, kìm nhổ răng, dao cắt đục máng, chuỳ, búa, cưa, dao, thìa nạo, dao phết."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9018:ct:35#ống thông dò, ống thông đường tiểu, ống ",
+   "ten": "Ống thông dò, ống thông đường tiểu, ống hút v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:35",
+   "chuGiai": "(9) Ống thông dò, ống thông đường tiểu, ống hút v.v...."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9018:ct:36#mũi đốt (dao đốt nhiệt, mũi đốt điện, mũ",
+   "ten": "Mũi đốt (dao đốt nhiệt, mũi đốt điện, mũi vi đốt, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:36",
+   "chuGiai": "(10) Mũi đốt (dao đốt nhiệt, mũi đốt điện, mũi vi đốt, v.v...)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9018:ct:38#banh miệng vết mổ (môi, hàm, bụng, amiđa",
+   "ten": "Banh miệng vết mổ (môi, hàm, bụng, amiđan, gan, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:38",
+   "chuGiai": "(12) Banh miệng vết mổ (môi, hàm, bụng, amiđan, gan, v.v...)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9018:ct:39#panh - xơ (thanh quản, niệu đạo, thực qu",
+   "ten": "Panh - xơ (thanh quản, niệu đạo, thực quản, tử cung, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:39",
+   "chuGiai": "(13) Panh - xơ (thanh quản, niệu đạo, thực quản, tử cung, v.v.. .)"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9018:ct:41#cặp mép (để khâu, v",
+   "ten": "Cặp mép (để khâu, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:41",
+   "chuGiai": "(15) Cặp mép (để khâu, v.v...)"
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9018:ct:42#các loại bơm tiêm (thủy tinh, kim loại, ",
+   "ten": "Các loại bơm tiêm (thủy tinh, kim loại, hỗn hợp thủy tinh và kim loại, nhựa, v",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:42",
+   "chuGiai": "(16) Các loại bơm tiêm (thủy tinh, kim loại, hỗn hợp thủy tinh và kim loại, nhựa, v.v...), ví dụ để tiêm, chọc hút, gây mê, rửa vết thương, hút (có hay không có bơm), mắt, tai, thanh quản, tử cung, phụ khoa, v.v..."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9018:ct:43#ghim bấm dùng trong phẫu thuật để đóng k",
+   "ten": "Ghim bấm dùng trong phẫu thuật để đóng kín vết mổ",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:43",
+   "chuGiai": "(17) Ghim bấm dùng trong phẫu thuật để đóng kín vết mổ."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9018:ct:46#ống nghe",
+   "ten": "Ống nghe",
+   "nhom": "9018",
+   "nguon": "nhom:9018:ct:46",
+   "chuGiai": "(1) Ống nghe."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "goi": "g-024",
+ "thuVien": "thu-vien/22-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2208:ct:14#rượu mùi ratafia",
+   "ten": "Rượu mùi ratafia",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:14",
+   "chuGiai": "(8) Rượu mùi ratafia. Đây là các loại rượu mùi thu được từ các loại nước ép quả; chúng thường được pha thêm một lượng nhỏ các chất thơm (rượu mùi ratafia anh đào, phúc bồn đen, phúc bồn tử, mơ...)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2208:ct:17#rượu arrack, rượu mạnh thu được từ gạo h",
+   "ten": "Rượu arrack, rượu mạnh thu được từ gạo hoặc từ rượu vang cọ",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:17",
+   "chuGiai": "(11) Rượu arrack, rượu mạnh thu được từ gạo hoặc từ rượu vang cọ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2208:ct:18#rượu mạnh thu được từ việc chưng cất nướ",
+   "ten": "Rượu mạnh thu được từ việc chưng cất nước ép quả minh quyết đã lên men",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:18",
+   "chuGiai": "(12) Rượu mạnh thu được từ việc chưng cất nước ép quả minh quyết đã lên men."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2208:ct:19#các loại rượu khai vị có chứa cồn (rượu ",
+   "ten": "Các loại rượu khai vị có chứa cồn (rượu absinth (ngải đắng), rượu đắng",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:19",
+   "chuGiai": "(13) Các loại rượu khai vị có chứa cồn (rượu absinth (ngải đắng), rượu đắng...) trừ các loại có thành phần cơ bản là rượu vang từ nho tươi được phân loại vào nhóm 22.05."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2208:ct:20#nước chanh có cồn (không phải dược phẩm)",
+   "ten": "Nước chanh có cồn (không phải dược phẩm)",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:20",
+   "chuGiai": "(14) Nước chanh có cồn (không phải dược phẩm)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2208:ct:24#rượu mạnh thu được từ chưng cất mật củ c",
+   "ten": "Rượu mạnh thu được từ chưng cất mật củ cải đường lên men",
+   "nhom": "2208",
+   "nguon": "nhom:2208:ct:24",
+   "chuGiai": "(18) Rượu mạnh thu được từ chưng cất mật củ cải đường lên men."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2209:ct:4#giấm làm từ rượu vang",
+   "ten": "Giấm làm từ rượu vang",
+   "nhom": "2209",
+   "nguon": "nhom:2209:ct:4",
+   "chuGiai": "(1) Giấm làm từ rượu vang. Đó là một dung dịch có màu vàng nhạt đến màu đỏ tuỳ theo loại rượu vang được chế biến; nó có một hương vị đặc biệt (bouquet) nhờ vào sự tồn tại, ví dụ, của các este có trong rượu vang."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2209:ct:5#giấm làm từ bia hoặc từ malt",
+   "ten": "Giấm làm từ bia hoặc từ malt",
+   "nhom": "2209",
+   "nguon": "nhom:2209:ct:5",
+   "chuGiai": "(2) Giấm làm từ bia hoặc từ malt; giấm làm từ vang táo, vang lê hoặc từ các loại quả đã lên men khác. Các loại giấm này thường có màu vàng nhạt."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2209:ct:5#giấm làm từ vang táo, vang lê hoặc từ cá",
+   "ten": "giấm làm từ vang táo, vang lê hoặc từ các loại quả đã lên men khác",
+   "nhom": "2209",
+   "nguon": "nhom:2209:ct:5",
+   "chuGiai": "(2) Giấm làm từ bia hoặc từ malt; giấm làm từ vang táo, vang lê hoặc từ các loại quả đã lên men khác. Các loại giấm này thường có màu vàng nhạt."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2209:ct:6#giấm làm từ rượu mạnh, không có màu ở tr",
+   "ten": "Giấm làm từ rượu mạnh, không có màu ở trạng thái tự nhiên",
+   "nhom": "2209",
+   "nguon": "nhom:2209:ct:6",
+   "chuGiai": "(3) Giấm làm từ rượu mạnh, không có màu ở trạng thái tự nhiên."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2209:ct:7#giấm làm từ các loại hạt ngũ cốc, mật, k",
+   "ten": "Giấm làm từ các loại hạt ngũ cốc, mật, khoai tây đã thuỷ phân, lactoserum",
+   "nhom": "2209",
+   "nguon": "nhom:2209:ct:7",
+   "chuGiai": "(4) Giấm làm từ các loại hạt ngũ cốc, mật, khoai tây đã thuỷ phân, lactoserum,...."
+  }
+ ]
+}

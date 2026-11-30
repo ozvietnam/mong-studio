@@ -1,0 +1,150 @@
+{
+ "goi": "g-025",
+ "thuVien": "thu-vien/23-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2302:ct:11#các phế liệu từ quá trình làm sạch thùng",
+   "ten": "Các phế liệu từ quá trình làm sạch thùng chứa, hầm chứa của tàu, thuyền",
+   "nhom": "2302",
+   "nguon": "nhom:2302:ct:11",
+   "chuGiai": "(1) Các phế liệu từ quá trình làm sạch thùng chứa, hầm chứa của tàu, thuyền..., có thành phần tương tự với các thành phần nêu trên."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2302:ct:12#vỏ lụa của gạo trong công đoạn tẩy trắng",
+   "ten": "Vỏ lụa của gạo trong công đoạn tẩy trắng gạo",
+   "nhom": "2302",
+   "nguon": "nhom:2302:ct:12",
+   "chuGiai": "(2) Vỏ lụa của gạo trong công đoạn tẩy trắng gạo."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2302:ct:4#cám gồm có phần vỏ ngoài của hạt ngũ cốc",
+   "ten": "Cám gồm có phần vỏ ngoài của hạt ngũ cốc dính một phần nội nhũ và một ít bột",
+   "nhom": "2302",
+   "nguon": "nhom:2302:ct:4",
+   "chuGiai": "(1) Cám gồm có phần vỏ ngoài của hạt ngũ cốc dính một phần nội nhũ và một ít bột."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2303:ct:10#bã phế liệu của một số công đoạn chưng c",
+   "ten": "Bã phế liệu của một số công đoạn chưng cất rượu từ các loại hạt, khoai tây",
+   "nhom": "2303",
+   "nguon": "nhom:2303:ct:10",
+   "chuGiai": "(4) Bã phế liệu của một số công đoạn chưng cất rượu từ các loại hạt, khoai tây..."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2303:ct:11#bã làm từ củ cải đường (phế thải thu đượ",
+   "ten": "Bã làm từ củ cải đường (phế thải thu được sau quá trình chưng cất mật của củ cải đường)",
+   "nhom": "2303",
+   "nguon": "nhom:2303:ct:11",
+   "chuGiai": "(5) Bã làm từ củ cải đường (phế thải thu được sau quá trình chưng cất mật của củ cải đường)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2303:ct:7#bã ngũ cốc (đại mạch, mạch đen",
+   "ten": "Bã ngũ cốc (đại mạch, mạch đen",
+   "nhom": "2303",
+   "nguon": "nhom:2303:ct:7",
+   "chuGiai": "(1) Bã ngũ cốc (đại mạch, mạch đen...), thu được trong quá trình sản xuất bia và bao gồm phần hạt đã được ép kiệt đọng lại trong các thùng ủ sau khi chắt nước hèm."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2303:ct:8#mầm của malt tách ra từ hạt malt trong q",
+   "ten": "Mầm của malt tách ra từ hạt malt trong quá trình sấy trong lò",
+   "nhom": "2303",
+   "nguon": "nhom:2303:ct:8",
+   "chuGiai": "(2) Mầm của malt tách ra từ hạt malt trong quá trình sấy trong lò."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2303:ct:9#phế thải của hoa bia (houblon) đã hoàn t",
+   "ten": "Phế thải của hoa bia (houblon) đã hoàn toàn được ép kiệt",
+   "nhom": "2303",
+   "nguon": "nhom:2303:ct:9",
+   "chuGiai": "(3) Phế thải của hoa bia (houblon) đã hoàn toàn được ép kiệt."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2308:ct:3#sồi và hạt dẻ ngựa",
+   "ten": "Sồi và hạt dẻ ngựa",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:3",
+   "chuGiai": "(1) Sồi và hạt dẻ ngựa."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2308:ct:4#lõi bắp ngô sau khi tách hạt",
+   "ten": "Lõi bắp ngô sau khi tách hạt",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:4",
+   "chuGiai": "(2) Lõi bắp ngô sau khi tách hạt; thân và lá ngô."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2308:ct:4#thân và lá ngô",
+   "ten": "thân và lá ngô",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:4",
+   "chuGiai": "(2) Lõi bắp ngô sau khi tách hạt; thân và lá ngô."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2308:ct:5#cọng, lá của cà rốt hoặc của củ cải đườn",
+   "ten": "Cọng, lá của cà rốt hoặc của củ cải đường",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:5",
+   "chuGiai": "(3) Cọng, lá của cà rốt hoặc của củ cải đường."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2308:ct:6#phần vỏ ngoài của rau (vỏ quả đậu hoặc v",
+   "ten": "Phần vỏ ngoài của rau (vỏ quả đậu hoặc vỏ đậu Hà Lan",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:6",
+   "chuGiai": "(4) Phần vỏ ngoài của rau (vỏ quả đậu hoặc vỏ đậu Hà Lan,...)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2308:ct:7#các phế thải từ quả (như vỏ và lõi táo, ",
+   "ten": "Các phế thải từ quả (như vỏ và lõi táo, lê",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:7",
+   "chuGiai": "(5) Các phế thải từ quả (như vỏ và lõi táo, lê...) và bã quả (từ việc ép nho, táo, lê, quả chi cam quýt,...), ngay cả khi chúng cũng có thể được sử dụng để chiết xuất lấy pectine."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2308:ct:8#cám thu được như là sản phẩm phụ từ việc",
+   "ten": "Cám thu được như là sản phẩm phụ từ việc nghiền hạt mù tạt",
+   "nhom": "2308",
+   "nguon": "nhom:2308:ct:8",
+   "chuGiai": "(6) Cám thu được như là sản phẩm phụ từ việc nghiền hạt mù tạt."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2309:ct:16#các chất dinh dưỡng \"chức năng\"",
+   "ten": "Các chất dinh dưỡng \"chức năng\"",
+   "nhom": "2309",
+   "nguon": "nhom:2309:ct:16",
+   "chuGiai": "(3) Các chất dinh dưỡng \"chức năng\". Các loại này là các chất thúc đẩy việc hấp thụ carbohydrate, protein và muối khoáng. Chúng bao gồm vitamin, các nguyên tố vi lượng và kháng sinh. Nếu thiếu hoặc không có các chất dinh dưỡng này sẽ dẫn đến rối loạn về sức khoẻ của động vật."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2309:ct:3#hoặc",
+   "ten": "hoặc",
+   "nhom": "2309",
+   "nguon": "nhom:2309:ct:3",
+   "chuGiai": "(2) để đạt được một chế độ ăn hàng ngày phù hợp bằng cách bổ sung vào thức ăn cơ bản được sản xuất ở trang trại bằng các chất hữu cơ hoặc vô cơ (thức ăn bổ sung); hoặc"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2309:ct:36#các chế phẩm dùng cho chó, mèo",
+   "ten": "Các chế phẩm dùng cho chó, mèo",
+   "nhom": "2309",
+   "nguon": "nhom:2309:ct:36",
+   "chuGiai": "(1) Các chế phẩm dùng cho chó, mèo,..., gồm hỗn hợp giữa thịt, phụ phẩm thịt sau giết mổ và các thành phần khác, được đóng bao bì kín khí và có chứa một lượng tương đương với lượng cần thiết cho một bữa ăn."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-108",
+ "thuVien": "thu-vien/48-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:4802:ct:10#giấy và bìa làm nền để chuyển thành giấy",
+   "ten": "Giấy và bìa làm nền để chuyển thành giấy và bìa tráng cao lanh của nhóm 48",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:10",
+   "chuGiai": "(4) Giấy và bìa làm nền để chuyển thành giấy và bìa tráng cao lanh của nhóm 48.10."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:4802:ct:12#giấy in tạp chí và giấy in sách (kể cả g",
+   "ten": "Giấy in tạp chí và giấy in sách (kể cả giấy in khổ lớn và mỏng)",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:12",
+   "chuGiai": "(1) Giấy in tạp chí và giấy in sách (kể cả giấy in khổ lớn và mỏng);"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:4802:ct:13#giấy để in offset",
+   "ten": "Giấy để in offset",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:13",
+   "chuGiai": "(2) Giấy để in offset;"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:4802:ct:15#giấy cho áp-phích, giấy để vẽ, giấy làm ",
+   "ten": "Giấy cho áp-phích, giấy để vẽ, giấy làm vở hoặc sổ tay, giấy viết thư và giấy học trò",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:15",
+   "chuGiai": "(4) Giấy cho áp-phích, giấy để vẽ, giấy làm vở hoặc sổ tay, giấy viết thư và giấy học trò;"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:4802:ct:17#giấy cho sổ kế toán, giấy cuộn cho máy c",
+   "ten": "Giấy cho sổ kế toán, giấy cuộn cho máy cộng",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:17",
+   "chuGiai": "(6) Giấy cho sổ kế toán, giấy cuộn cho máy cộng;"
+  },
+  {
+   "stt": 6,
+   "id": "nhom:4802:ct:18#giấy làm phong bì và hồ sơ",
+   "ten": "Giấy làm phong bì và hồ sơ",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:18",
+   "chuGiai": "(7) Giấy làm phong bì và hồ sơ;"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:4802:ct:19#giấy ghi, giấy in mẫu sẵn (form bond pap",
+   "ten": "Giấy ghi, giấy in mẫu sẵn (form bond paper) và giấy văn phòng phẩm liên tục",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:19",
+   "chuGiai": "(8) Giấy ghi, giấy in mẫu sẵn (form bond paper) và giấy văn phòng phẩm liên tục;"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:4802:ct:20#giấy bảo mật như giấy làm tờ séc, tem, t",
+   "ten": "Giấy bảo mật như giấy làm tờ séc, tem, tiền hoặc giấy tương tự",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:20",
+   "chuGiai": "(9) Giấy bảo mật như giấy làm tờ séc, tem, tiền hoặc giấy tương tự."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:4802:ct:7#giấy và bìa loại dùng như nền cho giấy h",
+   "ten": "Giấy và bìa loại dùng như nền cho giấy hoặc bìa nhạy sáng, nhạy nhiệt hoặc nhạy điện",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:7",
+   "chuGiai": "(1) Giấy và bìa loại dùng như nền cho giấy hoặc bìa nhạy sáng, nhạy nhiệt hoặc nhạy điện;"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:4802:ct:9#giấy làm nền để sản xuất giấy dán tường",
+   "ten": "Giấy làm nền để sản xuất giấy dán tường",
+   "nhom": "4802",
+   "nguon": "nhom:4802:ct:9",
+   "chuGiai": "(3) Giấy làm nền để sản xuất giấy dán tường."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:4803:ct:3#tấm xenlulo và màng xơ sợi xenlulo",
+   "ten": "Tấm xenlulo và màng xơ sợi xenlulo",
+   "nhom": "4803",
+   "nguon": "nhom:4803:ct:3",
+   "chuGiai": "(2) Tấm xenlulo và màng xơ sợi xenlulo. Tuy vậy, các sản phẩm như vậy ở dạng cuộn có chiều rộng không vượt quá 36cm hoặc đã được cắt theo kích thước hoặc hình dáng bất kỳ trừ loại nhắc đến trong Chú giải 8 của Chương này và các sản phẩm khác của tấm xenlulo hoặc màng xơ sợi xenlulo thuộc nhóm 48.18, 48.19 hoặc 48.23."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:4805:ct:6#giấy lọc và bìa lọc (kể cả giấy cho túi ",
+   "ten": "Giấy lọc và bìa lọc (kể cả giấy cho túi chè)",
+   "nhom": "4805",
+   "nguon": "nhom:4805:ct:6",
+   "chuGiai": "(4) Giấy lọc và bìa lọc (kể cả giấy cho túi chè)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:4805:ct:7#giấy nỉ và bìa nỉ",
+   "ten": "Giấy nỉ và bìa nỉ",
+   "nhom": "4805",
+   "nguon": "nhom:4805:ct:7",
+   "chuGiai": "(5) Giấy nỉ và bìa nỉ."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:4805:ct:8#giấy thấm",
+   "ten": "Giấy thấm",
+   "nhom": "4805",
+   "nguon": "nhom:4805:ct:8",
+   "chuGiai": "(6) Giấy thấm."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:4808:ct:10#giấy và bìa được rập nổi",
+   "ten": "Giấy và bìa được rập nổi",
+   "nhom": "4808",
+   "nguon": "nhom:4808:ct:10",
+   "chuGiai": "(3) Giấy và bìa được rập nổi"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:4808:ct:12#giấy và bìa đục lỗ",
+   "ten": "Giấy và bìa đục lỗ",
+   "nhom": "4808",
+   "nguon": "nhom:4808:ct:12",
+   "chuGiai": "(4) Giấy và bìa đục lỗ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:4808:ct:3#giấy và bìa đã tạo sóng",
+   "ten": "Giấy và bìa đã tạo sóng",
+   "nhom": "4808",
+   "nguon": "nhom:4808:ct:3",
+   "chuGiai": "(1) Giấy và bìa đã tạo sóng."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:4808:ct:6#giấy đã làm chun hoặc làm nhăn",
+   "ten": "Giấy đã làm chun hoặc làm nhăn",
+   "nhom": "4808",
+   "nguon": "nhom:4808:ct:6",
+   "chuGiai": "(2) Giấy đã làm chun hoặc làm nhăn."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:4813:ct:4#dạng ống có kích thước của một điếu thuố",
+   "ten": "Dạng ống có kích thước của một điếu thuốc",
+   "nhom": "4813",
+   "nguon": "nhom:4813:ct:4",
+   "chuGiai": "(2) Dạng ống có kích thước của một điếu thuốc."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:4813:ct:6#dạng cuộn có chiều rộng trên 5cm",
+   "ten": "Dạng cuộn có chiều rộng trên 5cm",
+   "nhom": "4813",
+   "nguon": "nhom:4813:ct:6",
+   "chuGiai": "(4) Dạng cuộn có chiều rộng trên 5cm."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:4814:ct:6#có bề mặt không bằng phẳng do sự hợp nhấ",
+   "ten": "Có bề mặt không bằng phẳng do sự hợp nhất, trong quá trình sản xuất, của các mảnh gỗ, rơm",
+   "nhom": "4814",
+   "nguon": "nhom:4814:ct:6",
+   "chuGiai": "(2) Có bề mặt không bằng phẳng do sự hợp nhất, trong quá trình sản xuất, của các mảnh gỗ, rơm,... Các tấm phủ tường này thường có tên là giấy “ingrain”. Chúng có thể được trang trí ở bề mặt (ví dụ, sơn) hoặc không trang trí. Giấy ingrain không trang trí thường được sơn sau khi đã được dán lên tường."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:4816:ct:12#giấy tự nhân bản",
+   "ten": "Giấy tự nhân bản",
+   "nhom": "4816",
+   "nguon": "nhom:4816:ct:12",
+   "chuGiai": "(2) Giấy tự nhân bản."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:4816:ct:14#giấy chuyển nhiệt",
+   "ten": "Giấy chuyển nhiệt",
+   "nhom": "4816",
+   "nguon": "nhom:4816:ct:14",
+   "chuGiai": "(3) Giấy chuyển nhiệt."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:4816:ct:18#giấy cho giấy nến nhân bản và giấy nến n",
+   "ten": "Giấy cho giấy nến nhân bản và giấy nến nhân bản",
+   "nhom": "4816",
+   "nguon": "nhom:4816:ct:18",
+   "chuGiai": "(1) Giấy cho giấy nến nhân bản và giấy nến nhân bản."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:4816:ct:22#giấy cho tấm in ofset và tấm in offset",
+   "ten": "Giấy cho tấm in ofset và tấm in offset",
+   "nhom": "4816",
+   "nguon": "nhom:4816:ct:22",
+   "chuGiai": "(2) Giấy cho tấm in ofset và tấm in offset"
+  }
+ ]
+}

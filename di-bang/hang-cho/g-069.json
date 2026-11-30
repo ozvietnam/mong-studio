@@ -1,0 +1,206 @@
+{
+ "goi": "g-069",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2928:ct:25#diphenylcarbazide",
+   "ten": "Diphenylcarbazide",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:25",
+   "chuGiai": "(20) Diphenylcarbazide."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2928:ct:26#semicarbazide (carbamylhydrazine)",
+   "ten": "Semicarbazide (carbamylhydrazine)",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:26",
+   "chuGiai": "(21) Semicarbazide (carbamylhydrazine)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2928:ct:27#phenylsemicarbazide (1-carbamyl-2-phenyl",
+   "ten": "Phenylsemicarbazide (1-carbamyl-2-phenylhydrazine)",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:27",
+   "chuGiai": "(22) Phenylsemicarbazide (1-carbamyl-2-phenylhydrazine)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2928:ct:28#muối và bazơ của quaternary hydrazin",
+   "ten": "Muối và bazơ của quaternary hydrazin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:28",
+   "chuGiai": "(23) Muối và bazơ của quaternary hydrazin."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2928:ct:29#hydrazides của axit carboxylic",
+   "ten": "Hydrazides của axit carboxylic",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:29",
+   "chuGiai": "(24) Hydrazides của axit carboxylic."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2928:ct:30#hydrazidin",
+   "ten": "Hydrazidin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:30",
+   "chuGiai": "(25) Hydrazidin."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2928:ct:6#phenylhydrazin*",
+   "ten": "Phenylhydrazin*",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:6",
+   "chuGiai": "(1) Phenylhydrazin*."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2928:ct:7#tolylhydrazin",
+   "ten": "Tolylhydrazin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:7",
+   "chuGiai": "(2) Tolylhydrazin."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2928:ct:8#methylphenylhydrazin",
+   "ten": "Methylphenylhydrazin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:8",
+   "chuGiai": "(3) Methylphenylhydrazin."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2928:ct:9#bromophenylhydrazin",
+   "ten": "Bromophenylhydrazin",
+   "nhom": "2928",
+   "nguon": "nhom:2928:ct:9",
+   "chuGiai": "(4) Bromophenylhydrazin."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2929:ct:10#dimethylnitrosamine",
+   "ten": "Dimethylnitrosamine",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:10",
+   "chuGiai": "(7) Dimethylnitrosamine."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2929:ct:11#methyltrinitrophenylnitramine (tetryl),…",
+   "ten": "Methyltrinitrophenylnitramine (tetryl),… Được dùng như chất nổ",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:11",
+   "chuGiai": "(8) Methyltrinitrophenylnitramine (tetryl),… Được dùng như chất nổ."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2929:ct:12#nitroguanidine",
+   "ten": "Nitroguanidine",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:12",
+   "chuGiai": "(9) Nitroguanidine. Chất nổ."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2929:ct:2#isoxyanat*",
+   "ten": "Isoxyanat*",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:2",
+   "chuGiai": "(1) Isoxyanat*"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2929:ct:5#isoxyanit (carbylamine)",
+   "ten": "Isoxyanit (carbylamine)",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:5",
+   "chuGiai": "(2) Isoxyanit (carbylamine)."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2929:ct:6#azít của axit carboxylic",
+   "ten": "Azít của axit carboxylic",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:6",
+   "chuGiai": "(3) Azít của axit carboxylic."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2929:ct:8#canxixyclamat (canxicyclohexylsulphanat)",
+   "ten": "Canxixyclamat (canxicyclohexylsulphanat)",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:8",
+   "chuGiai": "(5) Canxixyclamat (canxicyclohexylsulphanat)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2929:ct:9#octamethylpyrophosphoramide (ompa)",
+   "ten": "Octamethylpyrophosphoramide (OMPA)",
+   "nhom": "2929",
+   "nguon": "nhom:2929:ct:9",
+   "chuGiai": "(6) Octamethylpyrophosphoramide (OMPA)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2930:ct:10#thiuram mono-, di- hoặc tetrasulphua",
+   "ten": "Thiuram mono-, di- hoặc tetrasulphua",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:10",
+   "chuGiai": "(3) Thiuram mono-, di- hoặc tetrasulphua. Các dẫn xuất thay thế alkyl (ví dụ , tetraetyl thiuram disulphua) được sử dụng làm chất xúc tiến lưu hóa cao su."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2930:ct:15#methionin*",
+   "ten": "Methionin*",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:15",
+   "chuGiai": "(1) Methionin*. Dạng bột hoặc dạng tấm nhỏ màu trắng. Là một axit amino. Là thành phần thiết yếu trong dinh dưỡng con người mà cơ thể không thể tự tổng hợp được."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2930:ct:16#dimetyl sulphua, diphenyl sulphua",
+   "ten": "Dimetyl sulphua, diphenyl sulphua",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:16",
+   "chuGiai": "(2) Dimetyl sulphua, diphenyl sulphua. Là dạng lỏng không màu với mùi rất khó chịu."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2930:ct:17#bis(2-hydroxyethyl)sulfide hoặc thiodigl",
+   "ten": "Bis(2-hydroxyethyl)sulfide hoặc thiodiglycol (INN)",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:17",
+   "chuGiai": "(3) Bis(2-hydroxyethyl)sulfide hoặc thiodiglycol (INN); dung dịch được sử dụng như dung môi cho thuốc nhuộm trong in vải."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2930:ct:17#dung dịch được sử dụng như dung môi cho ",
+   "ten": "dung dịch được sử dụng như dung môi cho thuốc nhuộm trong in vải",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:17",
+   "chuGiai": "(3) Bis(2-hydroxyethyl)sulfide hoặc thiodiglycol (INN); dung dịch được sử dụng như dung môi cho thuốc nhuộm trong in vải."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2930:ct:18#thioanilin hoặc 4,4’ - diaminodiphenyl s",
+   "ten": "Thioanilin hoặc 4,4’ - diaminodiphenyl sulphua",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:18",
+   "chuGiai": "(4) Thioanilin hoặc 4,4’ - diaminodiphenyl sulphua."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2930:ct:20#thioure (h2ncsnh2) là diamit của axit th",
+   "ten": "Thioure (H2NCSNH2) là diamit của axit thiocarbonic và là lưu huỳnh tương tự của ure",
+   "nhom": "2930",
+   "nguon": "nhom:2930:ct:20",
+   "chuGiai": "(1) Thioure (H2NCSNH2) là diamit của axit thiocarbonic và là lưu huỳnh tương tự của ure. Tinh thể trắng, bóng láng. Được sử dụng trong ngành ảnh, chất phụ trợ trong nhuộm, và để sản xuất các hợp chất trung gian trong công nghiệp nhuộm và dược."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "goi": "g-185",
+ "thuVien": "thu-vien/85-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8517:ct:57#thẻ giao diện mạng (ví dụ thẻ giao diện ",
+   "ten": "Thẻ giao diện mạng (ví dụ thẻ giao diện Ethernet)",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:57",
+   "chuGiai": "(1) Thẻ giao diện mạng (ví dụ thẻ giao diện Ethernet)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8517:ct:58#modem (kết hợp điều biến-giải biến)",
+   "ten": "Modem (kết hợp điều biến-giải biến)",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:58",
+   "chuGiai": "(2) Modem (kết hợp điều biến-giải biến)."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8517:ct:59#bộ định tuyến, cầu, “hub”, bộ lặp và bộ ",
+   "ten": "Bộ định tuyến, cầu, “hub”, bộ lặp và bộ điều hợp kênh",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:59",
+   "chuGiai": "(3) Bộ định tuyến, cầu, “hub”, bộ lặp và bộ điều hợp kênh."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8517:ct:7#thiết bị phát, một micro mà chuyển đổi c",
+   "ten": "Thiết bị phát, một micro mà chuyển đổi các sóng âm thanh thành một dòng điều biến",
+   "nhom": "8517",
+   "nguon": "nhom:8517:ct:7",
+   "chuGiai": "(1) Thiết bị phát, một micro mà chuyển đổi các sóng âm thanh thành một dòng điều biến."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8518:ct:18#loa điện từ hoặc điện động",
+   "ten": "Loa điện từ hoặc điện động",
+   "nhom": "8518",
+   "nguon": "nhom:8518:ct:18",
+   "chuGiai": "(1) Loa điện từ hoặc điện động. Trong loa điện từ phần phần ứng hoặc lưỡi gà bằng sắt mềm được đặt trong từ trường của một nam châm vĩnh cửu dưới sự tác động của cuộn dây mà dòng điện đi qua. Từ trường thay đổi tương ứng với dòng điện này, và một màng rung gắn cố định với phần ứng hoặc bộ lưỡi gà sẽ tạo ra rung động tương ứng trong không khí. Loa điện động về cơ bản bao gồm một cuộn dây đặt trong từ trường của nam châm vĩnh cửu hoặc nam châm điện mà nó được kích hoạt bởi dòng điện biến thiên. Cuộn dây được nối cố định với một màng rung."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8518:ct:19#loa áp điện hoạt động trên nguyên lý của",
+   "ten": "Loa áp điện hoạt động trên nguyên lý của một số tinh thể tự nhiên",
+   "nhom": "8518",
+   "nguon": "nhom:8518:ct:19",
+   "chuGiai": "(2) Loa áp điện hoạt động trên nguyên lý của một số tinh thể tự nhiên\n................."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8518:ct:6#các micro than",
+   "ten": "Các micro than",
+   "nhom": "8518",
+   "nguon": "nhom:8518:ct:6",
+   "chuGiai": "(1) Các micro than. Chúng hoạt động dựa trên sự thay đổi điện trở của các hạt than, tạo ra bởi sự thay đổi áp suất tác động lên chúng khi có sự thay đổi sóng âm đưa tới từ màng rung. Các hạt (bột) than này được nhét đầy vào trong một vỏ giữa 2 điện cực, một trong hai điện cực này tạo thành hoặc được gắn vào tấm màng rung."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8519:ct:21#máy hát/máy quay đĩa (record player)",
+   "ten": "Máy hát/máy quay đĩa (Record player)",
+   "nhom": "8519",
+   "nguon": "nhom:8519:ct:21",
+   "chuGiai": "(1) Máy hát/máy quay đĩa (Record player). Những thiết bị này tạo ra âm thanh từ bản ghi (đĩa có rãnh) bởi bộ khuếch đại và loa điện, các dao động cơ học được biến đổi thành dao động điện thông qua một đầu đọc âm (đầu kim máy quay đĩa). Chúng có thể được gắn với một thiết bị tự động cho phép phát một loạt các bản ghi một cách lần lượt."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8519:ct:22#thiết bị ghi âm phim chiếu bóng mà nó gh",
+   "ten": "Thiết bị ghi âm phim chiếu bóng mà nó ghi âm bằng phương pháp quang điện",
+   "nhom": "8519",
+   "nguon": "nhom:8519:ct:22",
+   "chuGiai": "(2) Thiết bị ghi âm phim chiếu bóng mà nó ghi âm bằng phương pháp quang điện. Âm thanh có thể được ghi lại bằng hiệu ứng quang điện lên phim dưới dạng dải tại (a) các vị trí khác nhau hoặc (b) mật độ khác nhau."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8519:ct:24#thiết bị tái tạo âm thanh quay phim",
+   "ten": "Thiết bị tái tạo âm thanh quay phim",
+   "nhom": "8519",
+   "nguon": "nhom:8519:ct:24",
+   "chuGiai": "(3) Thiết bị tái tạo âm thanh quay phim. Các thiết bị này được trang bị với một bộ đọc gắn với đầu đọc âm quang điện và một thiết bị ghép điện tích (CCD)."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8522:ct:10#kim đầu đọc có hoặc không gắn xaphia và ",
+   "ten": "Kim đầu đọc có hoặc không gắn xaphia và kim cương",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:10",
+   "chuGiai": "(8) Kim đầu đọc có hoặc không gắn xaphia và kim cương."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8522:ct:11#thiết bị tạo rãnh",
+   "ten": "Thiết bị tạo rãnh",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:11",
+   "chuGiai": "(9) Thiết bị tạo rãnh. Chúng là những bộ phận của máy thu. Chúng làm nhiệm vụ biến các rung động âm thành các rung động cơ học và làm thay đổi hình dạng các rãnh."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8522:ct:12#đồ nội thất có thiết kế và cấu trúc đặc ",
+   "ten": "Đồ nội thất có thiết kế và cấu trúc đặc biệt cho các thiết bị ghi và tái tạo âm thanh",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:12",
+   "chuGiai": "(10) Đồ nội thất có thiết kế và cấu trúc đặc biệt cho các thiết bị ghi và tái tạo âm thanh."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8522:ct:14#các mũi kim từ",
+   "ten": "các mũi kim từ",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:14",
+   "chuGiai": "(12) Các bộ phận và đồ phụ trợ chuyên dụng khác sử dụng cho thiết bị thu và tái tạo âm thanh bằng từ tính, ví dụ như các đầu xoá và thanh xoá và máy xóa bằng từ; các mũi kim từ; mặt chia mức chỉ vị trí đạt được trong việc đọc."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8522:ct:14#mặt chia mức chỉ vị trí đạt được trong v",
+   "ten": "mặt chia mức chỉ vị trí đạt được trong việc đọc",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:14",
+   "chuGiai": "(12) Các bộ phận và đồ phụ trợ chuyên dụng khác sử dụng cho thiết bị thu và tái tạo âm thanh bằng từ tính, ví dụ như các đầu xoá và thanh xoá và máy xóa bằng từ; các mũi kim từ; mặt chia mức chỉ vị trí đạt được trong việc đọc."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8522:ct:15#thiết bị chân không để giữ băng từ tiếp ",
+   "ten": "thiết bị chân không để giữ băng từ tiếp xúc với đầu ghi hoặc đầu đọc",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:15",
+   "chuGiai": "(13) Các bộ phận và đồ phụ trợ đặc biệt khác sử dụng cho thiết bị ghi và tái tạo hình ảnh, ví dụ, trống ghi tín hiệu video; thiết bị chân không để giữ băng từ tiếp xúc với đầu ghi hoặc đầu đọc; thiết bị cuộn băng…"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8522:ct:15#thiết bị cuộn băng…",
+   "ten": "thiết bị cuộn băng…",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:15",
+   "chuGiai": "(13) Các bộ phận và đồ phụ trợ đặc biệt khác sử dụng cho thiết bị ghi và tái tạo hình ảnh, ví dụ, trống ghi tín hiệu video; thiết bị chân không để giữ băng từ tiếp xúc với đầu ghi hoặc đầu đọc; thiết bị cuộn băng…"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8522:ct:4#hệ thống đọc quang học bằng tia lade",
+   "ten": "Hệ thống đọc quang học bằng tia lade",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:4",
+   "chuGiai": "(2) Hệ thống đọc quang học bằng tia lade."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8522:ct:5#đầu đọc âm thanh bằng từ (đầu từ) được d",
+   "ten": "Đầu đọc âm thanh bằng từ (đầu từ) được dùng để ghi, phát lại hoặc xóa âm thanh",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:5",
+   "chuGiai": "(3) Đầu đọc âm thanh bằng từ (đầu từ) được dùng để ghi, phát lại hoặc xóa âm thanh."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8522:ct:7#đầu đọc âm thanh quang điện",
+   "ten": "Đầu đọc âm thanh quang điện",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:7",
+   "chuGiai": "(5) Đầu đọc âm thanh quang điện."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8522:ct:8#thiết bị để cuộn băng hoặc để nhả băng",
+   "ten": "Thiết bị để cuộn băng hoặc để nhả băng",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:8",
+   "chuGiai": "(6) Thiết bị để cuộn băng hoặc để nhả băng. Về cơ bản thiết bị này thường có 2 giá đỡ trục, có ít nhất một trong hai cái gắn với một bộ phận truyền chuyển động quay."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8522:ct:9#cần máy đĩa hát, mâm đỡ mặt quay đĩa hát",
+   "ten": "Cần máy đĩa hát, mâm đỡ mặt quay đĩa hát",
+   "nhom": "8522",
+   "nguon": "nhom:8522:ct:9",
+   "chuGiai": "(7) Cần máy đĩa hát, mâm đỡ mặt quay đĩa hát."
+  }
+ ]
+}

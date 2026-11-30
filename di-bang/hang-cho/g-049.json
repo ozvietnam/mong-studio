@@ -1,0 +1,206 @@
+{
+ "goi": "g-049",
+ "thuVien": "thu-vien/29-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2901:ct:11#butan (c4h10) có 4 nguyên tử cacbon",
+   "ten": "Butan (C4H10) có 4 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:11",
+   "chuGiai": "(2) Butan (C4H10) có 4 nguyên tử cacbon."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2901:ct:12#pentan có 5 nguyên tử cacbon",
+   "ten": "Pentan có 5 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:12",
+   "chuGiai": "(3) Pentan có 5 nguyên tử cacbon."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2901:ct:13#hexan - có 6 nguyên tử cacbon",
+   "ten": "Hexan - có 6 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:13",
+   "chuGiai": "(4) Hexan - có 6 nguyên tử cacbon."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2901:ct:14#heptan - có 7 nguyên tử cacbon",
+   "ten": "Heptan - có 7 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:14",
+   "chuGiai": "(5) Heptan - có 7 nguyên tử cacbon."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2901:ct:15#octan - có 8 nguyên tử cacbon",
+   "ten": "Octan - có 8 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:15",
+   "chuGiai": "(6) Octan - có 8 nguyên tử cacbon."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2901:ct:16#nonan - có 9 nguyên tử cacbon",
+   "ten": "Nonan - có 9 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:16",
+   "chuGiai": "(7) Nonan - có 9 nguyên tử cacbon."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2901:ct:17#decan - có 10 nguyên tử cacbon",
+   "ten": "Decan - có 10 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:17",
+   "chuGiai": "(8) Decan - có 10 nguyên tử cacbon."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2901:ct:18#pentadecan - có 15 nguyên tử cacbon",
+   "ten": "Pentadecan - có 15 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:18",
+   "chuGiai": "(9) Pentadecan - có 15 nguyên tử cacbon."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2901:ct:19#triacontan - có 30 nguyên tử cacbon",
+   "ten": "Triacontan - có 30 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:19",
+   "chuGiai": "(10) Triacontan - có 30 nguyên tử cacbon."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2901:ct:20#hexacontan - có 60 nguyên tử cacbon",
+   "ten": "Hexacontan - có 60 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:20",
+   "chuGiai": "(11) Hexacontan - có 60 nguyên tử cacbon."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2901:ct:27#monoethylenic hydrocarbon",
+   "ten": "Monoethylenic hydrocarbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:27",
+   "chuGiai": "(1) Monoethylenic hydrocarbon."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2901:ct:43#polyethylenic hydrocarbon",
+   "ten": "Polyethylenic hydrocarbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:43",
+   "chuGiai": "(2) Polyethylenic hydrocarbon."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2901:ct:50#dãy acetylene",
+   "ten": "Dãy acetylene",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:50",
+   "chuGiai": "(3) Dãy acetylene."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2901:ct:57#những hydrocarbon ethylene- acetylene",
+   "ten": "Những hydrocarbon ethylene- acetylene",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:57",
+   "chuGiai": "(4) Những hydrocarbon ethylene- acetylene."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2901:ct:9#etan (c2h6) có 2 nguyên tử cacbon",
+   "ten": "Etan (C2H6) có 2 nguyên tử cacbon",
+   "nhom": "2901",
+   "nguon": "nhom:2901:ct:9",
+   "chuGiai": "(1) Etan (C2H6) có 2 nguyên tử cacbon."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2902:ct:13#những xyclan đa vòng gồm",
+   "ten": "Những xyclan đa vòng gồm",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:13",
+   "chuGiai": "(2) Những xyclan đa vòng gồm:"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2902:ct:17#những xyclen bao gồm",
+   "ten": "Những xyclen bao gồm",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:17",
+   "chuGiai": "(3) Những xyclen bao gồm:"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2902:ct:27#là chất lỏng không màu",
+   "ten": "là chất lỏng không màu",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:27",
+   "chuGiai": "(1) Pinen, có thành phần trong nhựa thông, dầu gỗ thông, dầu quế,…; là chất lỏng không màu."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2902:ct:27#pinen, có thành phần trong nhựa thông, d",
+   "ten": "Pinen, có thành phần trong nhựa thông, dầu gỗ thông, dầu quế,…",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:27",
+   "chuGiai": "(1) Pinen, có thành phần trong nhựa thông, dầu gỗ thông, dầu quế,…; là chất lỏng không màu."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2902:ct:28#camphen, có trong dầu nhục đậu khấu, dầu",
+   "ten": "Camphen, có trong dầu nhục đậu khấu, dầu petitgrain",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:28",
+   "chuGiai": "(2) Camphen, có trong dầu nhục đậu khấu, dầu petitgrain,..."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2902:ct:29#dipenten là những hỗn hợp của đồng phân ",
+   "ten": "dipenten là những hỗn hợp của đồng phân quang học của limonene",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:29",
+   "chuGiai": "(3) Limonen*, tìm thấy trong tinh dầu chanh; dipenten là những hỗn hợp của đồng phân quang học của limonene. Dipenten thô bị loại trừ (nhóm 38.05)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2902:ct:29#limonen*, tìm thấy trong tinh dầu chanh",
+   "ten": "Limonen*, tìm thấy trong tinh dầu chanh",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:29",
+   "chuGiai": "(3) Limonen*, tìm thấy trong tinh dầu chanh; dipenten là những hỗn hợp của đồng phân quang học của limonene. Dipenten thô bị loại trừ (nhóm 38.05)."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2902:ct:41#styrene (c6h5ch = ch2)*",
+   "ten": "Styrene (C6H5CH = CH2)*",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:41",
+   "chuGiai": "(1) Styrene (C6H5CH = CH2)*. Là chất lỏng không màu, nhờn được dùng chủ yếu trong quá trình sản xuất plastic (polystyren) và cao su tổng hợp."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2902:ct:42#etylbenzen (c6h5",
+   "ten": "Etylbenzen (C6H5",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:42",
+   "chuGiai": "(2) Etylbenzen (C6H5.C2H5). Chất lỏng không màu, dễ bốc cháy, linh động, có trong hắc ín, thông thường được sản xuất từ etylen và benzen."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2902:ct:43#cumen (c6h5ch (ch3)2)",
+   "ten": "Cumen (C6H5CH (CH3)2)",
+   "nhom": "2902",
+   "nguon": "nhom:2902:ct:43",
+   "chuGiai": "(3) Cumen (C6H5CH (CH3)2). Chất lỏng không màu, có trong một số loại dầu mỏ. Dùng chủ yếu trong qúa trình sản xuất phenol, axeton α - metylstyren hoặc được dùng như một dung môi."
+  }
+ ]
+}

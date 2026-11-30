@@ -1,0 +1,70 @@
+{
+ "goi": "g-003",
+ "thuVien": "thu-vien/04-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0406:ct:2#pho mát tươi (kể cả pho mát chế biến từ ",
+   "ten": "Pho mát tươi (kể cả pho mát chế biến từ whey hoặc buttermilk) và curd",
+   "nhom": "0406",
+   "nguon": "nhom:0406:ct:2",
+   "chuGiai": "(1) Pho mát tươi (kể cả pho mát chế biến từ whey hoặc buttermilk) và curd. Pho mát tươi là pho mát chưa ủ chín hoặc chưa xử lý, được dùng ngay sau khi chế biến (ví dụ: Ricotta, Broccio, pho mát cottage, pho mát kem, Mozzarella)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0406:ct:3#pho mát đã xát nhỏ hoặc đã làm thành bột",
+   "ten": "Pho mát đã xát nhỏ hoặc đã làm thành bột",
+   "nhom": "0406",
+   "nguon": "nhom:0406:ct:3",
+   "chuGiai": "(2) Pho mát đã xát nhỏ hoặc đã làm thành bột."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0406:ct:4#pho mát đã chế biến, còn gọi là pho mát ",
+   "ten": "Pho mát đã chế biến, còn gọi là pho mát chế biến",
+   "nhom": "0406",
+   "nguon": "nhom:0406:ct:4",
+   "chuGiai": "(3) Pho mát đã chế biến, còn gọi là pho mát chế biến. Nó được sản xuất bằng cách nghiền, trộn, nấu chảy và nhũ hoá, dưới tác động của nhiệt và tác nhân nhũ hoá hoặc axit hóa (kể cả muối tan chảy), một hay nhiều loại pho mát và một hay nhiều thành phần sau: kem hoặc những sản phẩm bơ sữa khác, muối, gia vị, hương liệu, phẩm màu và nước."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0406:ct:5#pho mát vân xanh và pho mát khác có vân ",
+   "ten": "Pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti",
+   "nhom": "0406",
+   "nguon": "nhom:0406:ct:5",
+   "chuGiai": "(4) Pho mát vân xanh và pho mát khác có vân được sản xuất từ men Penicillium roqueforti."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0406:ct:6#pho mát mềm (ví dụ",
+   "ten": "Pho mát mềm (ví dụ",
+   "nhom": "0406",
+   "nguon": "nhom:0406:ct:6",
+   "chuGiai": "(5) Pho mát mềm (ví dụ: Camembert, Brie)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0406:ct:7#pho mát cứng vừa và pho mát cứng (ví dụ",
+   "ten": "Pho mát cứng vừa và pho mát cứng (ví dụ",
+   "nhom": "0406",
+   "nguon": "nhom:0406:ct:7",
+   "chuGiai": "(6) Pho mát cứng vừa và pho mát cứng (ví dụ: Cheddar, Gouda, Gruyère, Parmesan)."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0410:ct:3#trứng rùa",
+   "ten": "Trứng rùa",
+   "nhom": "0410",
+   "nguon": "nhom:0410:ct:3",
+   "chuGiai": "(1) Trứng rùa. Trứng của rùa sông hoặc rùa biển; có thể sống, làm khô hoặc bảo quản cách khác."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0410:ct:5#tổ yến",
+   "ten": "Tổ yến",
+   "nhom": "0410",
+   "nguon": "nhom:0410:ct:5",
+   "chuGiai": "(2) Tổ yến. Chúng gồm chất tiết ra bởi chim yến, chất tiết này rắn lại nhanh chóng khi tiếp xúc với không khí."
+  }
+ ]
+}

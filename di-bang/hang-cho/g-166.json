@@ -1,0 +1,206 @@
+{
+ "goi": "g-166",
+ "thuVien": "thu-vien/84-6.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8449:ct:10#máy hoàn thiện nỉ",
+   "ten": "Máy hoàn thiện nỉ",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:10",
+   "chuGiai": "(5) Máy hoàn thiện nỉ: chẳng hạn như làm mượt và tạo độ bóng, cạo,.v.v.."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8449:ct:14#máy dùng để tạo phớt lông động vật thành",
+   "ten": "Máy dùng để tạo phớt lông động vật thành các hình mũ",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:14",
+   "chuGiai": "(1) Máy dùng để tạo phớt lông động vật thành các hình mũ. Chúng bao gồm một hệ thống con lăn cấp lông cho các bàn chải quay hoặc các băng kim máy chải quay, và những con lăn này đưa lông lên trên ống hình nón xoay bằng kim loại đã đục lỗ (hoặc lưới thép mịn hình nón). Một luồng không khí mạnh hút lông vào bề mặt của ống hình nón tạo thành một lớp trên bề mặt của nó."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8449:ct:16#máy ép con lăn để hoàn thiện nỉ hóa cho ",
+   "ten": "Máy ép con lăn để hoàn thiện nỉ hóa cho các hình mũ",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:16",
+   "chuGiai": "(3) Máy ép con lăn để hoàn thiện nỉ hóa cho các hình mũ"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8449:ct:17#máy kéo căng mà trên đó hình mũ được gia",
+   "ten": "Máy kéo căng mà trên đó hình mũ được gia cố thêm và góc hình nón được làm tròn",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:17",
+   "chuGiai": "(4) Máy kéo căng mà trên đó hình mũ được gia cố thêm và góc hình nón được làm tròn."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8449:ct:18#máy tạo vành mũ, bằng cách đưa các gờ, c",
+   "ten": "Máy tạo vành mũ, bằng cách đưa các gờ, cạnh xuyên qua các con lăn hình nón",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:18",
+   "chuGiai": "(5) Máy tạo vành mũ, bằng cách đưa các gờ, cạnh xuyên qua các con lăn hình nón."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8449:ct:19#máy đánh bóng, máy mà loại bỏ lông thừa ",
+   "ten": "Máy đánh bóng, máy mà loại bỏ lông thừa ra khỏi bề mặt bằng đá bọt hoặc vải nhám",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:19",
+   "chuGiai": "(6) Máy đánh bóng, máy mà loại bỏ lông thừa ra khỏi bề mặt bằng đá bọt hoặc vải nhám."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8449:ct:20#máy đốt lông dùng để đốt lông ra khỏi bề",
+   "ten": "Máy đốt lông dùng để đốt lông ra khỏi bề mặt của hình mũ",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:20",
+   "chuGiai": "(7) Máy đốt lông dùng để đốt lông ra khỏi bề mặt của hình mũ"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8449:ct:23#máy ép cát",
+   "ten": "Máy ép cát",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:23",
+   "chuGiai": "(10) Máy ép cát; những máy này ép các túi cát nóng vào mặt bên trong của hình mũ ép lên trên các phần hổng, do vậy khôi phục bề mặt nỉ bị nhào trộn bởi các thao tác trước."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8449:ct:24#máy có những miếng để xoay tạo bề mặt bó",
+   "ten": "Máy có những miếng để xoay tạo bề mặt bóng mượt cho nỉ",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:24",
+   "chuGiai": "(11) Máy có những miếng để xoay tạo bề mặt bóng mượt cho nỉ."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8449:ct:7#máy chà xà phòng dùng để xát xà phòng lê",
+   "ten": "Máy chà xà phòng dùng để xát xà phòng lên tấm ni đã được tạo hình một phần",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:7",
+   "chuGiai": "(2) Máy chà xà phòng dùng để xát xà phòng lên tấm ni đã được tạo hình một phần."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8449:ct:8#máy cán làm chắc",
+   "ten": "Máy cán làm chắc",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:8",
+   "chuGiai": "(3) Máy cán làm chắc. Tấm nỉ, đã được xát xà phòng trước đó, được dập mạnh bằng búa để hoàn thành quá trình tạo phớt. Những máy cán như vậy cũng được phân loại ở đây thậm chí mặc dù, hiếm khi, chúng có thể được sử dụng để làm chắc các sản phẩm dệt nhỏ hoặc các sản phẩm dệt kim; mặt khác, loại trừ các máy cán quay loại chủ yếu sử dụng để cán hoặc kết nỉ lại các sản phẩm dệt (nhóm 84.51)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8449:ct:9#máy dùng để sản xuất nỉ được gia cố",
+   "ten": "Máy dùng để sản xuất nỉ được gia cố",
+   "nhom": "8449",
+   "nguon": "nhom:8449:ct:9",
+   "chuGiai": "(4) Máy dùng để sản xuất nỉ được gia cố. Nỉ và tấm phụ trợ vải len có thể được kết lại với nhau bởi hoạt động của một con lăn nhiệt; hoặc một loạt kim có móc có thể được sử dụng để móc các sợi với nhau tạo thành một mảnh vải nền không dệt trước khi tạo nỉ."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8451:ct:10#máy vắt và máy cán là",
+   "ten": "Máy vắt và máy cán là",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:10",
+   "chuGiai": "(2) Máy vắt và máy cán là."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8451:ct:23#máy ngâm kiềm mà trong đó các sợi dệt ho",
+   "ten": "Máy ngâm kiềm mà trong đó các sợi dệt hoặc vải dệt được xử lý bằng xô đa ăn mòn",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:23",
+   "chuGiai": "(1) Máy ngâm kiềm mà trong đó các sợi dệt hoặc vải dệt được xử lý bằng xô đa ăn mòn."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8451:ct:24#chúng làm kín các khe hở và làm tăng độ ",
+   "ten": "chúng làm kín các khe hở và làm tăng độ láng bóng của vải dệt",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:24",
+   "chuGiai": "(2) Máy đập mà trong đó các hàng búa có đầu bằng gỗ hoặc bằng thép đúc, được đặt theo hình xoáy trôn ốc trên một trục lăn, gia cố vải bằng cách đập; chúng làm kín các khe hở và làm tăng độ láng bóng của vải dệt."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8451:ct:25#máy nghiền quay",
+   "ten": "Máy nghiền quay",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:25",
+   "chuGiai": "(3) Máy nghiền quay. Những máy này khép kín các sợi chỉ dọc và ngang và tạo một phần nỉ trên bề mặt."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8451:ct:28#máy chải tuyết, được sử dụng để chải tuy",
+   "ten": "Máy chải tuyết, được sử dụng để chải tuyết các sợi xơ trên bề mặt của vải",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:28",
+   "chuGiai": "(5) Máy chải tuyết, được sử dụng để chải tuyết các sợi xơ trên bề mặt của vải. Chủ yếu chúng bao gồm một trục lăn lớn, được gắn với các thanh hoặc với các khung có bố trí các bàn chải sợi, hoặc gắn với các trục lăn nhỏ hơn được gắn cố định với các đầu dây kim loại nhỏ."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8451:ct:29#máy dùng để đập mặt sau của vải dệt để l",
+   "ten": "Máy dùng để đập mặt sau của vải dệt để làm cho lông ở trên bề mặt dựng đứng lên",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:29",
+   "chuGiai": "(6) Máy dùng để đập mặt sau của vải dệt để làm cho lông ở trên bề mặt dựng đứng lên."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8451:ct:30#các máy tương tự được sử dụng trong việc",
+   "ten": "các máy tương tự được sử dụng trong việc hoàn thiện các mặt hàng nhung gấm",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:30",
+   "chuGiai": "(7) Máy cắt để xén bề mặt của vải cho bằng phẳng sau khi đã chải lông vải bằng bàn chải len; các máy tương tự được sử dụng trong việc hoàn thiện các mặt hàng nhung gấm. Bằng cách sử dụng các phiến hoặc các trục lăn được sử dụng cho mục đích này, có thể đạt được các tác động theo cùng một mẫu hình."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8451:ct:30#máy cắt để xén bề mặt của vải cho bằng p",
+   "ten": "Máy cắt để xén bề mặt của vải cho bằng phẳng sau khi đã chải lông vải bằng bàn chải len",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:30",
+   "chuGiai": "(7) Máy cắt để xén bề mặt của vải cho bằng phẳng sau khi đã chải lông vải bằng bàn chải len; các máy tương tự được sử dụng trong việc hoàn thiện các mặt hàng nhung gấm. Bằng cách sử dụng các phiến hoặc các trục lăn được sử dụng cho mục đích này, có thể đạt được các tác động theo cùng một mẫu hình."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8451:ct:32#máy chải",
+   "ten": "Máy chải",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:32",
+   "chuGiai": "(9) Máy chải; những máy này bao gồm các bàn chải có hình trụ xoay dùng để chải vải dệt sau khi đã được chải sạch lông vụn hoặc sau khi đã được cắt phẳng."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8451:ct:33#máy đốt dùng để loại bỏ lông của sợi dệt",
+   "ten": "Máy đốt dùng để loại bỏ lông của sợi dệt hoặc của mảnh vải",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:33",
+   "chuGiai": "(10) Máy đốt dùng để loại bỏ lông của sợi dệt hoặc của mảnh vải. Những máy này hoạt động bằng cách nhanh chóng đưa mảnh vải qua phía trên các trục lăn nóng hoặc các tấm uốn cong, hoặc qua phía trên ngọn lửa ga."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8451:ct:35#máy mài bằng bột mài dùng để tạo ra bề m",
+   "ten": "Máy mài bằng bột mài dùng để tạo ra bề mặt mịn, phẳng nhẵn trên vải",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:35",
+   "chuGiai": "(12) Máy mài bằng bột mài dùng để tạo ra bề mặt mịn, phẳng nhẵn trên vải."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8451:ct:37#cũng các máy tương tự dùng để ủ nóng các",
+   "ten": "cũng các máy tương tự dùng để ủ nóng các sợi dệt hoặc vải dệt bằng cách xử lý hơi",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:37",
+   "chuGiai": "(14) Máy xử lý vải mà trong đó vải dệt được xử lý hơi để cố định việc hoàn thiện cuối và bố cục mảnh vải; cũng các máy tương tự dùng để ủ nóng các sợi dệt hoặc vải dệt bằng cách xử lý hơi."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8451:ct:38#máy căng vải dùng để khôi phục vải đến đ",
+   "ten": "Máy căng vải dùng để khôi phục vải đến độ rộng chuẩn của nó",
+   "nhom": "8451",
+   "nguon": "nhom:8451:ct:38",
+   "chuGiai": "(15) Máy căng vải dùng để khôi phục vải đến độ rộng chuẩn của nó."
+  }
+ ]
+}

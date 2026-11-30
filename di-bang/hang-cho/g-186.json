@@ -1,0 +1,206 @@
+{
+ "goi": "g-186",
+ "thuVien": "thu-vien/85-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8524:ct:6#mô-đun màn hình dẹt có trình điều khiển ",
+   "ten": "Mô-đun màn hình dẹt có trình điều khiển hoặc mạch điều khiển",
+   "nhom": "8524",
+   "nguon": "nhom:8524:ct:6",
+   "chuGiai": "(2) Mô-đun màn hình dẹt có trình điều khiển hoặc mạch điều khiển: Trình điều khiển hoặc bộ điều khiển được thêm vào ‘tế bào’ của mục (1). Các mô-đun có thể chứa trình điều khiển nhận tín hiệu video hoặc dữ liệu khác (ví dụ, văn bản, hình ảnh, tín hiệu ADP, hoặc dữ liệu đồ họa khác) và chuyển đổi từng pixel của màn hình (thường bao gồm IC trình điều khiển và PCB kết nối tín hiệu video với IC trình điều khiển) hoặc mạch điều khiển nguồn điện cho mô-đun hiển thị hoặc điều khiển thời gian. Chúng có thể kết hợp với bộ đèn nền (đối với màn hình LCD) hoặc khung (khung máy)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8524:ct:7#mô-đun màn hình dẹt có màn cảm ứng",
+   "ten": "Mô-đun màn hình dẹt có màn cảm ứng",
+   "nhom": "8524",
+   "nguon": "nhom:8524:ct:7",
+   "chuGiai": "(3) Mô-đun màn hình dẹt có màn cảm ứng: Màn cảm ứng được gắn vào mô-đun màn hình dẹt hoặc nhúng trong tế bào. Chúng cho phép đầu vào cũng như đầu ra (hiển thị) thông tin như hình ảnh."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8525:ct:10#hoặc",
+   "ten": "hoặc",
+   "nhom": "8525",
+   "nguon": "nhom:8525:ct:10",
+   "chuGiai": "(1) được phát như hình ảnh video đến một thiết bị bên ngoài camera để quan sát hoặc ghi từ xa (ví dụ, máy ảnh truyền hình); hoặc"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8525:ct:4#thiết bị truyền dẫn dùng cho phát thanh ",
+   "ten": "Thiết bị truyền dẫn dùng cho phát thanh vô tuyến hoặc truyền hình",
+   "nhom": "8525",
+   "nguon": "nhom:8525:ct:4",
+   "chuGiai": "(1) Thiết bị truyền dẫn dùng cho phát thanh vô tuyến hoặc truyền hình."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8526:ct:10#các thiết bị rađa cảnh báo tấn công bằng",
+   "ten": "Các thiết bị rađa cảnh báo tấn công bằng đường hàng không",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:10",
+   "chuGiai": "(8) Các thiết bị rađa cảnh báo tấn công bằng đường hàng không."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8526:ct:12#các máy thu phát ra đa",
+   "ten": "Các máy thu phát ra đa",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:12",
+   "chuGiai": "(10) Các máy thu phát ra đa; chúng nhận các xung rađa và truyền các xung này, các xung này thường mang các dữ liệu được xếp chồng để phản hồi lại những xung mà nó nhận được. Máy thu phát được sử dụng trên máy bay để chúng có thể được xác định bởi người điều khiển rađa, và trong bóng thám không để xác định phạm vi và hướng và truyền các thông tin khí tượng."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8526:ct:14#các thiết bị radio để kích nổ mìn hoặc đ",
+   "ten": "Các thiết bị radio để kích nổ mìn hoặc để điều khiển máy móc từ xa",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:14",
+   "chuGiai": "(12) Các thiết bị radio để kích nổ mìn hoặc để điều khiển máy móc từ xa."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8526:ct:2#thiết bị dẫn đường bằng sóng vô tuyến (v",
+   "ten": "Thiết bị dẫn đường bằng sóng vô tuyến (ví dụ",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:2",
+   "chuGiai": "(1) Thiết bị dẫn đường bằng sóng vô tuyến (ví dụ: đèn tín hiệu dẫn đường vô tuyến, phao vô tuyến có gắn ăn-ten cố định hoặc ăn-ten xoay; các thiết bị thu tín hiệu, kể cả la bàn vô tuyến được trang bị ăn-ten phức hợp hoặc ăn-ten có khung định hướng). Nó cũng bao gồm các hệ thống thu định vị toàn cầu (GPS)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8526:ct:5#các thiết bị đo độ cao bằng rađa (thiết ",
+   "ten": "Các thiết bị đo độ cao bằng rađa (thiết bị đo độ cao bằng sóng vô tuyến)",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:5",
+   "chuGiai": "(4) Các thiết bị đo độ cao bằng rađa (thiết bị đo độ cao bằng sóng vô tuyến)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8526:ct:6#rađa khí tượng dò tìm các đám mây hình t",
+   "ten": "Rađa khí tượng dò tìm các đám mây hình thành bão hoặc các bóng bay khí tượng",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:6",
+   "chuGiai": "(5) Rađa khí tượng dò tìm các đám mây hình thành bão hoặc các bóng bay khí tượng."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8526:ct:7#thiết bị dẫn đường ném bom",
+   "ten": "Thiết bị dẫn đường ném bom",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:7",
+   "chuGiai": "(6) Thiết bị dẫn đường ném bom."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8526:ct:8#các thiết bị rađa dùng để xác định kíp n",
+   "ten": "Các thiết bị rađa dùng để xác định kíp nổ bom hoặc đạn ở khoảng cách gần",
+   "nhom": "8526",
+   "nguon": "nhom:8526:ct:8",
+   "chuGiai": "(7) Các thiết bị rađa dùng để xác định kíp nổ bom hoặc đạn ở khoảng cách gần."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8527:ct:4#các thiết bị thu sóng vô tuyến trên xe ô",
+   "ten": "Các thiết bị thu sóng vô tuyến trên xe ô tô",
+   "nhom": "8527",
+   "nguon": "nhom:8527:ct:4",
+   "chuGiai": "(2) Các thiết bị thu sóng vô tuyến trên xe ô tô."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8527:ct:6#radio catset bỏ túi (xem chú giải phân n",
+   "ten": "Radio catset bỏ túi (xem Chú giải Phân nhóm 1 Chương này)",
+   "nhom": "8527",
+   "nguon": "nhom:8527:ct:6",
+   "chuGiai": "(4) Radio catset bỏ túi (xem Chú giải Phân nhóm 1 Chương này)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8528:ct:2#màn hình và máy chiếu, không gắn các thi",
+   "ten": "Màn hình và máy chiếu, không gắn các thiết bị thu sóng truyền hình",
+   "nhom": "8528",
+   "nguon": "nhom:8528:ct:2",
+   "chuGiai": "(1) Màn hình và máy chiếu, không gắn các thiết bị thu sóng truyền hình."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8529:ct:3#ăng ten các loại và các bộ phản xạ ăng t",
+   "ten": "Ăng ten các loại và các bộ phản xạ ăng ten, phát và thu",
+   "nhom": "8529",
+   "nguon": "nhom:8529:ct:3",
+   "chuGiai": "(1) Ăng ten các loại và các bộ phản xạ ăng ten, phát và thu."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8529:ct:5#các hộp hoặc tủ được thiết kế đặc biệt đ",
+   "ten": "Các hộp hoặc tủ được thiết kế đặc biệt để lắp đặt các thiết bị thuộc nhóm 85",
+   "nhom": "8529",
+   "nguon": "nhom:8529:ct:5",
+   "chuGiai": "(3) Các hộp hoặc tủ được thiết kế đặc biệt để lắp đặt các thiết bị thuộc nhóm 85.25 đến 85.28."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8529:ct:6#các bộ chia và lọc tín hiệu ăng ten",
+   "ten": "Các bộ chia và lọc tín hiệu ăng ten",
+   "nhom": "8529",
+   "nguon": "nhom:8529:ct:6",
+   "chuGiai": "(4) Các bộ chia và lọc tín hiệu ăng ten."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8529:ct:7#khung (khung vỏ)",
+   "ten": "Khung (khung vỏ)",
+   "nhom": "8529",
+   "nguon": "nhom:8529:ct:7",
+   "chuGiai": "(5) Khung (khung vỏ).\n***"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8530:ct:4#thiết bị phát tín hiệu hoặc thiết bị bảo",
+   "ten": "Thiết bị phát tín hiệu hoặc thiết bị bảo đảm an toàn",
+   "nhom": "8530",
+   "nguon": "nhom:8530:ct:4",
+   "chuGiai": "(1) Thiết bị phát tín hiệu hoặc thiết bị bảo đảm an toàn. Chúng bao gồm các tín hiệu chấp hành (thường là những đèn mầu, hoặc là các đĩa, các cần di chuyển gắn trên trụ hoặc khung của một số loại), các thiết bị chấp hành và các thiết bị điều khiển (hoạt động thủ công hoặc tự động)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8530:ct:8#thiết bị điều khiển tuyến đường, ví dụ",
+   "ten": "Thiết bị điều khiển tuyến đường, ví dụ",
+   "nhom": "8530",
+   "nguon": "nhom:8530:ct:8",
+   "chuGiai": "(2) Thiết bị điều khiển tuyến đường, ví dụ: thiết bị điều khiển từ xa của các điểm nút. Thực chất, thiết bị này bao gồm thiết bị thao tác cơ khí (trong nhiều trường hợp bao gồm các thiết bị khóa) được gắn trên tuyến đường gần mỗi một điểm nút, và bảng điều khiển và thiết bị được gắn tại một vài nút điều khiển tập trung (hộp tín hiệu...)."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8531:ct:10#các chỉ báo bằng con số",
+   "ten": "Các chỉ báo bằng con số",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:10",
+   "chuGiai": "(2) Các chỉ báo bằng con số. Các tín hiệu xuất hiện dưới dạng các con số được chiếu sáng trên bề mặt của một hộp nhỏ; trong một vài thiết bị kiểu này, cơ chế gọi hoạt động được thực hiện bởi việc quay số của một điện thoại. Cũng như các chỉ báo kiểu đồng hồ trong đó các con số được chỉ dẫn bởi một kim quay tròn quanh đĩa số."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8531:ct:12#chỉ báo thang máy",
+   "ten": "Chỉ báo thang máy",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:12",
+   "chuGiai": "(4) Chỉ báo thang máy. Các chỉ báo này, được hiển thị trên một bảng phát sáng, chỉ vị trí thang máy và hướng đi lên xuống của thang máy."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8531:ct:13#các thiết bị điện báo trong phòng máy dù",
+   "ten": "Các thiết bị điện báo trong phòng máy dùng cho tàu biển",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:13",
+   "chuGiai": "(5) Các thiết bị điện báo trong phòng máy dùng cho tàu biển."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8531:ct:14#các bảng chỉ báo dùng trong các nhà ga đ",
+   "ten": "Các bảng chỉ báo dùng trong các nhà ga để chỉ báo thời gian và sân ga đến và đi của tàu",
+   "nhom": "8531",
+   "nguon": "nhom:8531:ct:14",
+   "chuGiai": "(6) Các bảng chỉ báo dùng trong các nhà ga để chỉ báo thời gian và sân ga đến và đi của tàu."
+  }
+ ]
+}

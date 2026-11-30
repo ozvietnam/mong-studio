@@ -1,0 +1,206 @@
+{
+ "goi": "g-097",
+ "thuVien": "thu-vien/39-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:3907:ct:10#các polyeste",
+   "ten": "Các polyeste",
+   "nhom": "3907",
+   "nguon": "nhom:3907:ct:10",
+   "chuGiai": "(5) Các polyeste. Các polyme này được đặc trưng bởi sự có mặt của các chức este carboxylic trong mạch polyme và chúng thu được, ví dụ, bởi sự ngưng tụ một polyhydric alcohol và một polycarboxylic axit. Do vậy chúng được phân biệt với các polyvinyl este thuộc nhóm 39.05 và các polyacrylic este thuộc nhóm 39.06, trong đó các nhóm este là các nhóm thay thế trên mạch polyme. Các polyeste bao gồm:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:3907:ct:2#các polyaxetal",
+   "ten": "Các Polyaxetal",
+   "nhom": "3907",
+   "nguon": "nhom:3907:ct:2",
+   "chuGiai": "(1) Các Polyaxetal. Các polyme thu được từ một aldehyde, thường là formaldehyde, và được đặc trưng bởi sự có mặt của các chức axetal trong mạch polyme. Chúng không lẫn với các polyvinyl acetal của nhóm 39.05, trong đó chức acetal là chức thay thế trong mạch polyme. Họ của các plastic này bao gồm các copolyme acetal và được xem như các plastic kỹ thuật, được sử dụng để làm giá đỡ, bánh cam, vỏ bọc thiết bị ôtô, quả đấm cửa, bộ đẩy không khí và bơm, gót giày, đồ chơi cơ học, các phụ tùng lắp ráp bên trong đường ống..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:3907:ct:3#các polyete khác",
+   "ten": "Các polyete khác",
+   "nhom": "3907",
+   "nguon": "nhom:3907:ct:3",
+   "chuGiai": "(2) Các polyete khác. Các polyme thu được từ các epoxide, glycol hoặc các vật liệu tương tự và đặc trưng bởi sự có mặt của chức ete trong mạch polyme. Chúng không bị nhầm lẫn với các polyvinyl ete thuộc nhóm 39.05, trong đó các chức ete là các chức thay thế trên mạch polyme. Các polyme quan trọng nhất của nhóm này là poly(oxyethylene) (polyethylene glycol), polyoxypropylene và polyphenylene oxide (PPO) (được gọi tên chính xác hơn là poly(dimethylphenylene-oxide)). Các sản phẩm này có công dụng đa dạng, PPO được sử dụng, như các polyacetal, như các plastic kỹ thuật, polyoxypropylen như là trung gian của xốp polyurethane."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:3907:ct:6#các nhựa epoxide",
+   "ten": "Các nhựa epoxide",
+   "nhom": "3907",
+   "nguon": "nhom:3907:ct:6",
+   "chuGiai": "(3) Các nhựa epoxide. Các polyme được điều chế, ví dụ, bằng cách ngưng tụ epichlorohydrin (1-chloro-2,3-epoxypropane) với bisphenol A (4,4’-isopropylidenediphenol), nhựa novolak (phenolic) hoặc các hợp chất polyhydroxy khác hoặc bằng cách epoxide hóa các polyme chưa no. Bất kể cấu trúc cơ bản nào của polyme, các nhựa này đều được đặc trưng bởi sự có mặt của các nhóm epoxide hoạt động, cho phép chúng sẵn sàng tạo liên kết ngang tại thời gian sử dụng, ví dụ, bằng cách thêm một hợp chất amino, một axit hữu cơ hoặc anhydride, một phức chất boron trifloride hoặc một polyme hữu cơ."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:3907:ct:9#các polycarbonate",
+   "ten": "Các polycarbonate",
+   "nhom": "3907",
+   "nguon": "nhom:3907:ct:9",
+   "chuGiai": "(4) Các polycarbonate. Các polyme thu được, ví dụ, bằng cách ngưng tụ bisphenol A với phosgene phosgene (carbonyl chloride) hoặc diphenyl carbonate và được đặc trưng bởi sự có mặt của các chức carbonic este trong mạch polyme. Chúng có một số ứng dụng công nghiệp, đặc biệt là trong các sản phẩm đúc và được sử dụng như một vật liệu kính."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:3909:ct:15#các polyurethane",
+   "ten": "Các polyurethane",
+   "nhom": "3909",
+   "nguon": "nhom:3909:ct:15",
+   "chuGiai": "(3) Các polyurethane"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:3909:ct:2#các nhựa amino",
+   "ten": "Các nhựa amino",
+   "nhom": "3909",
+   "nguon": "nhom:3909:ct:2",
+   "chuGiai": "(1) Các nhựa amino"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:3909:ct:7#các nhựa phenolic",
+   "ten": "Các nhựa phenolic",
+   "nhom": "3909",
+   "nguon": "nhom:3909:ct:7",
+   "chuGiai": "(2) Các nhựa phenolic"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:3911:ct:5#các polyme với các nhóm isocyanate, chưa",
+   "ten": "Các polyme với các nhóm isocyanate, chưa được chi tiết hay ghi ở nơi khác, chẳng hạn như",
+   "nhom": "3911",
+   "nguon": "nhom:3911:ct:5",
+   "chuGiai": "(4) Các polyme với các nhóm isocyanate, chưa được chi tiết hay ghi ở nơi khác, chẳng hạn như:"
+  },
+  {
+   "stt": 10,
+   "id": "nhom:3912:ct:12#cellulose acetate butyrate và cellulose ",
+   "ten": "Cellulose acetate butyrate và cellulose propionate",
+   "nhom": "3912",
+   "nguon": "nhom:3912:ct:12",
+   "chuGiai": "(3) Cellulose acetate butyrate và cellulose propionate. Đây là các este cellulose tạo thành các plastic có đặc tính chung giống nhau như các chất tạo ra bởi cellulose acetate."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:3912:ct:13#các ete cellulose",
+   "ten": "Các ete cellulose",
+   "nhom": "3912",
+   "nguon": "nhom:3912:ct:13",
+   "chuGiai": "(4) Các ete cellulose. Quan trọng nhất là carboxymethyl cellulose, methyl cellulose, và hydroxyethyl cellulose. Chúng tan trong nước và được sử dụng như chất làm đặc hoặc như các loại keo (xem Chú giải Tổng quát thuộc Chương này, loại trừ b, cho sự phân loại các chất keo). Các ete cellulose thương phẩm quan trọng khác bao gồm etyl cellulo, một loại plastic có trọng lượng nhẹ."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:3912:ct:8#các axetat xenlulo",
+   "ten": "Các axetat xenlulo",
+   "nhom": "3912",
+   "nguon": "nhom:3912:ct:8",
+   "chuGiai": "(1) Các axetat xenlulo. Các chất này được điều chế bằng cách xử lý cellulose (thường là các xơ bông cotton hoặc các loại bột giấy gỗ hóa học hòa tan) bằng acetic anhydride và axit acetic với sự có mặt của một chất xúc tác (ví dụ, axit sulphuric). Khi thêm các chất hóa dẻo thì chúng có thể tạo thành các plastic không dễ cháy và thích hợp cho việc đúc phun ép. Thông thường chúng tồn tại ở dạng bột, hạt nhỏ hoặc hoà tan. Các acetate xenlulo tồn tại ở dạng tấm, màng, que, ống... bị loại trừ (thường thuộc nhóm 39.16, 39.17. 39.20 hoặc 39.21)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:3912:ct:9#các nitrate xenlulo (nitrocellulose)",
+   "ten": "Các nitrate xenlulo (nitrocellulose)",
+   "nhom": "3912",
+   "nguon": "nhom:3912:ct:9",
+   "chuGiai": "(2) Các nitrate xenlulo (nitrocellulose). Các sản phẩm này được điều chế bởi quá trình xử lý cellulose (thường là xơ bông coton) bằng hỗn hợp axit nitric và axit sulphuric."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:3913:ct:10#các chất dẫn xuất hóa học của cao su tự ",
+   "ten": "Các chất dẫn xuất hóa học của cao su tự nhiên",
+   "nhom": "3913",
+   "nguon": "nhom:3913:ct:10",
+   "chuGiai": "(3) Các chất dẫn xuất hóa học của cao su tự nhiên"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:3913:ct:17#dextran, glycogen (“tinh bột động vật”) ",
+   "ten": "Dextran, glycogen (“tinh bột động vật”) và chitin và các plastic được sản xuất từ lignin",
+   "nhom": "3913",
+   "nguon": "nhom:3913:ct:17",
+   "chuGiai": "(4) Dextran, glycogen (“tinh bột động vật”) và chitin và các plastic được sản xuất từ lignin"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:3913:ct:2#axit alginic, các muối và este của nó",
+   "ten": "Axit alginic, các muối và este của nó",
+   "nhom": "3913",
+   "nguon": "nhom:3913:ct:2",
+   "chuGiai": "(1) Axit alginic, các muối và este của nó"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:3913:ct:7#các protein đã làm cứng",
+   "ten": "Các protein đã làm cứng",
+   "nhom": "3913",
+   "nguon": "nhom:3913:ct:7",
+   "chuGiai": "(2) Các protein đã làm cứng"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:3926:ct:11#các cột trao đổi ion được nạp bằng polym",
+   "ten": "Các cột trao đổi ion được nạp bằng polyme thuộc nhóm 39",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:11",
+   "chuGiai": "(8) Các cột trao đổi ion được nạp bằng polyme thuộc nhóm 39.14."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:3926:ct:14#bao cao su tránh thai (phòng ngừa)",
+   "ten": "bao cao su tránh thai (phòng ngừa)",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:3926:ct:14#núm vú giả (hoặc “núm vú của em bé“)",
+   "ten": "Núm vú giả (hoặc “núm vú của em bé“)",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:3926:ct:14#túi chườm nước đá",
+   "ten": "túi chườm nước đá",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:3926:ct:14#túi thụt, rửa và các phụ kiện cho chúng",
+   "ten": "túi thụt, rửa và các phụ kiện cho chúng",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:3926:ct:14#vòng tránh thai",
+   "ten": "vòng tránh thai",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:3926:ct:14#đệm điều dưỡng",
+   "ten": "đệm điều dưỡng",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:3926:ct:14#ống của ống tiêm",
+   "ten": "ống của ống tiêm",
+   "nhom": "3926",
+   "nguon": "nhom:3926:ct:14",
+   "chuGiai": "(11) Núm vú giả (hoặc “núm vú của em bé“); túi chườm nước đá; túi thụt, rửa và các phụ kiện cho chúng; đệm điều dưỡng; vòng tránh thai; bao cao su tránh thai (phòng ngừa); ống của ống tiêm."
+  }
+ ]
+}

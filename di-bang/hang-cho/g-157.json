@@ -1,0 +1,206 @@
+{
+ "goi": "g-157",
+ "thuVien": "thu-vien/84-4.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8433:ct:17#máy hái bông",
+   "ten": "Máy hái bông",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:17",
+   "chuGiai": "(11) Máy hái bông."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8433:ct:18#máy thu hoạch lanh",
+   "ten": "Máy thu hoạch lanh",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:18",
+   "chuGiai": "(12) Máy thu hoạch lanh."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8433:ct:19#máy thu hoạch nho (được kéo hoặc tự hành",
+   "ten": "Máy thu hoạch nho (được kéo hoặc tự hành)",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:19",
+   "chuGiai": "(13) Máy thu hoạch nho (được kéo hoặc tự hành)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8433:ct:20#máy để thu hoạch rau (dùng cho các loại ",
+   "ten": "Máy để thu hoạch rau (dùng cho các loại đỗ, cà chua",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:20",
+   "chuGiai": "(14) Máy để thu hoạch rau (dùng cho các loại đỗ, cà chua,.v.v..)"
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8433:ct:21#máy đào khoai tây (kiểu lưỡi cày, cuốc d",
+   "ten": "Máy đào khoai tây (kiểu lưỡi cày, cuốc dĩa đào đất và kiểu vỉ)",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:21",
+   "chuGiai": "(15) Máy đào khoai tây (kiểu lưỡi cày, cuốc dĩa đào đất và kiểu vỉ)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8433:ct:23#máy thu hoạch thức ăn cho gia súc",
+   "ten": "Máy thu hoạch thức ăn cho gia súc",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:23",
+   "chuGiai": "(17) Máy thu hoạch thức ăn cho gia súc."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8433:ct:24#máy lay và rung cây",
+   "ten": "Máy lay và rung cây",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:24",
+   "chuGiai": "(18) Máy lay và rung cây."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8433:ct:25#máy thu hoạch nông sản khác (hạt có dầu",
+   "ten": "Máy thu hoạch nông sản khác (hạt có dầu",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:25",
+   "chuGiai": "(19) Máy thu hoạch nông sản khác (hạt có dầu,.v.v..)"
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8433:ct:27#máy tách vỏ ra khỏi bắp ngô",
+   "ten": "Máy tách vỏ ra khỏi bắp ngô",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:27",
+   "chuGiai": "(21) Máy tách vỏ ra khỏi bắp ngô; máy đập ngô."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8433:ct:27#máy đập ngô",
+   "ten": "máy đập ngô",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:27",
+   "chuGiai": "(21) Máy tách vỏ ra khỏi bắp ngô; máy đập ngô."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8433:ct:7#máy cắt cỏ, hoặc được điều khiển bằng ta",
+   "ten": "Máy cắt cỏ, hoặc được điều khiển bằng tay hoặc được vận hành bằng động cơ",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:7",
+   "chuGiai": "(1) Máy cắt cỏ, hoặc được điều khiển bằng tay hoặc được vận hành bằng động cơ. Chúng có thể có một lưỡi cắt giống máy cắt cỏ nông nghiệp, những lưỡi cắt quay mà chúng cắt cỏ ngược với một lưới cắt gắn cố định nằm ngang, hoặc một đĩa quay với dao ở rìa ngoài."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8433:ct:8#máy cắt (kể cả những máy cắt cỏ chạy bằn",
+   "ten": "Máy cắt (kể cả những máy cắt cỏ chạy bằng động cơ) dùng để cắt cỏ khô, v",
+   "nhom": "8433",
+   "nguon": "nhom:8433:ct:8",
+   "chuGiai": "(2) Máy cắt (kể cả những máy cắt cỏ chạy bằng động cơ) dùng để cắt cỏ khô, v.v.. Những máy này thường có một thanh cắt nằm ngang và những phần cắt bằng sự dao động của những chiếc răng giữa những răng của thanh cắt, hoặc chúng có thể gồm những đĩa xoay hoặc những trống với những lưỡi dao ở rìa bên ngoài."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8434:ct:20#máy làm bơ liên hợp",
+   "ten": "Máy làm bơ liên hợp",
+   "nhom": "8434",
+   "nguon": "nhom:8434:ct:20",
+   "chuGiai": "(2) Máy làm bơ liên hợp. Những máy này, được sử dụng để sản xuất bơ liên tục, hoạt động chủ yếu là do động cơ điện, làm chuyển động xilanh, tạo ra các vòng quay nhanh mà chuyển đổi kem thành bơ. Bơ được ép thông qua các hệ chuyển động của máy giống như một quá trình diễn ra liên tục."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8434:ct:25#máy ép pho mát (ví dụ loại cơ khí, khí n",
+   "ten": "Máy ép pho mát (ví dụ loại cơ khí, khí nén",
+   "nhom": "8434",
+   "nguon": "nhom:8434:ct:25",
+   "chuGiai": "(3) Máy ép pho mát (ví dụ loại cơ khí, khí nén,.v.v..) được sử dụng đặc biệt trong chế biến pho mát cứng hơn, vừa để tạo hình cho sản phẩm vừa để loại trừ hơi ẩm dư thừa."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8435:ct:7#máy nghiền nho",
+   "ten": "Máy nghiền nho",
+   "nhom": "8435",
+   "nguon": "nhom:8435:ct:7",
+   "chuGiai": "(1) Máy nghiền nho. Những máy này thường bao gồm hai trục có rãnh, hoặc gồm một trục đơn được gắn với các thiết bị để đánh, những thiết bị mà chiết xuất nước từ nho mà không nghiền nát hạt hoặc cuống. Nhóm này bao gồm máy nghiền kết hợp bơm để đẩy nước quả vào những thùng làm lên men."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8435:ct:8#máy tách nước quả ra khỏi nho vừa được é",
+   "ten": "Máy tách nước quả ra khỏi nho vừa được ép xong",
+   "nhom": "8435",
+   "nguon": "nhom:8435:ct:8",
+   "chuGiai": "(2) Máy tách nước quả ra khỏi nho vừa được ép xong. Những máy này nhìn chung gồm một bình chứa đục lỗ được gắn với những thiết bị đập xoay ườn. Một số loại máy kết hợp những thao tác ép và tước xơ."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8436:ct:10#máy đập vỡ bánh khô dầu",
+   "ten": "Máy đập vỡ bánh khô dầu",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:10",
+   "chuGiai": "(1) Máy đập vỡ bánh khô dầu."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8436:ct:11#máy cắt bắp cải và các loại máy khác để ",
+   "ten": "Máy cắt bắp cải và các loại máy khác để thái rau xanh",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:11",
+   "chuGiai": "(2) Máy cắt bắp cải và các loại máy khác để thái rau xanh."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8436:ct:12#máy nghiền hoặc thái củ cải đường, cây c",
+   "ten": "Máy nghiền hoặc thái củ cải đường, cây củ cải, cà rốt, cỏ khô",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:12",
+   "chuGiai": "(3) Máy nghiền hoặc thái củ cải đường, cây củ cải, cà rốt, cỏ khô,..."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8436:ct:13#máy cắt rơm, cỏ khô hoặc cỏ xanh, có hoặ",
+   "ten": "Máy cắt rơm, cỏ khô hoặc cỏ xanh, có hoặc không bao gồm một băng tải để chứa đầy silo",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:13",
+   "chuGiai": "(4) Máy cắt rơm, cỏ khô hoặc cỏ xanh, có hoặc không bao gồm một băng tải để chứa đầy silo."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8436:ct:14#máy nghiền yến mạch hoặc lúa mạch",
+   "ten": "Máy nghiền yến mạch hoặc lúa mạch",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:14",
+   "chuGiai": "(5) Máy nghiền yến mạch hoặc lúa mạch,.v.v.."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8436:ct:15#máy xay bột loại dùng trong trang trại",
+   "ten": "máy xay bột loại dùng trong trang trại",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:15",
+   "chuGiai": "(6) Các loại máy dùng trong trang trại để nghiền hoặc xay lúa mỳ, ngô, lúa mạch và các loại thức ăn cho gia súc khác; máy xay bột loại dùng trong trang trại."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8436:ct:16#máy trộn thức ăn cho gia súc",
+   "ten": "Máy trộn thức ăn cho gia súc",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:16",
+   "chuGiai": "(7) Máy trộn thức ăn cho gia súc."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8436:ct:25#máy tách cành cây, cành con",
+   "ten": "Máy tách cành cây, cành con",
+   "nhom": "8436",
+   "nguon": "nhom:8436:ct:25",
+   "chuGiai": "(5) Máy tách cành cây, cành con, .v.v... sau đó chặt bớt, hạ tỉa, v.v.. dùng những lưỡi chẻ. Những mảnh vụn được dọn bằng máy thiết bị thổi gió."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8437:ct:10#máy phân loại dạng gió xoáy để làm sạch ",
+   "ten": "Máy phân loại dạng gió xoáy để làm sạch ngũ cốc",
+   "nhom": "8437",
+   "nguon": "nhom:8437:ct:10",
+   "chuGiai": "(1) Máy phân loại dạng gió xoáy để làm sạch ngũ cốc."
+  }
+ ]
+}

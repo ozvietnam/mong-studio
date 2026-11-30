@@ -1,0 +1,206 @@
+{
+ "goi": "g-208",
+ "thuVien": "thu-vien/90-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:9027:ct:44#dụng cụ để đo sức căng bề mặt hoặc mặt t",
+   "ten": "Dụng cụ để đo sức căng bề mặt hoặc mặt tiếp xúc của các chất lỏng (ví dụ, cân xoắn)",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:44",
+   "chuGiai": "(19) Dụng cụ để đo sức căng bề mặt hoặc mặt tiếp xúc của các chất lỏng (ví dụ, cân xoắn). Sức căng bề mặt hoặc mặt tiếp xúc của chất lỏng được xác định bằng một trong ba yếu tố sau: trọng lượng một giọt nước rơi từ một ống mao quản cho trước (hoặc một số giọt có thể tích đã biết) (phương pháp trọng lượng giọt); chiều cao tăng lên tự do của chất lỏng trong ống mao quản có đường kính đã định (phương pháp chiều cao mao dẫn); hoặc lực cần thiết để kéo một vòng nhẫn ra khỏi mặt chất lỏng ngâm nó."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:9027:ct:46#dụng cụ thử dầu mỏ và các dẫn xuất từ dầ",
+   "ten": "Dụng cụ thử dầu mỏ và các dẫn xuất từ dầu (cũng như các nhựa đường, bitum, asphalt)",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:46",
+   "chuGiai": "(21) Dụng cụ thử dầu mỏ và các dẫn xuất từ dầu (cũng như các nhựa đường, bitum, asphalt). Chúng bao gồm các thiết bị để xác định điểm chớp cháy, điểm đông, điểm thành keo, điểm chảy, điểm rơi..., của dầu khoáng, điểm chảy của sáp paraphin, hàm lượng nước, hàm lượng cặn, hàm lượng lưu huỳnh, độ quánh mỡ và nhựa đường, điểm đục, điểm đông lạnh,..."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:9027:ct:47#thước đo nồng độ ph và các khí cụ đo thế",
+   "ten": "Thước đo nồng độ pH và các khí cụ đo thế năng oxy hoá khử (thước rH)",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:47",
+   "chuGiai": "(22) Thước đo nồng độ pH và các khí cụ đo thế năng oxy hoá khử (thước rH). Thước pH thường để đo một đại lượng trong đó đánh giá tính chất axit hay kiềm của một dung dịch hoặc hỗn hợp (nước tinh khiết biểu hiện tiêu chuẩn trung tính). Thước rH dùng để đo khả năng oxy hoá hoặc giảm oxy hoá của một dung dịch. Các khí cụ trên sử dụng nhiều nguyên lý khác nhau; trong đó thường dùng nhất là loại dùng hệ thống đo điện, dựa trên việc dùng các điện cực tạo ra các hiệu điện thế tỷ lệ thuận với nồng độ pH hoặc rH của dung dịch. Những khí cụ đó không những dùng để đo mà còn làm chức năng điều chỉnh tự động."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:9027:ct:55#các quang kế dùng để đo cường độ ánh sán",
+   "ten": "Các quang kế dùng để đo cường độ ánh sáng",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:55",
+   "chuGiai": "(29) Các quang kế dùng để đo cường độ ánh sáng. Đặt ánh sáng cần đo và nguồn ánh sáng chuẩn sao cho chúng chiếu lên một mặt phẳng cho trước với cùng một cường độ - thay vì so sánh cường độ hai ánh sáng, người ta so sánh các phổ tương ứng của chúng bằng cách sử dụng quang phổ kế."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:9027:ct:58#các lux kế (dùng để đo độ sáng, bằng đơn",
+   "ten": "Các lux kế (dùng để đo độ sáng, bằng đơn vị “lux”, của một nguồn phát sáng)",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:58",
+   "chuGiai": "(30) Các lux kế (dùng để đo độ sáng, bằng đơn vị “lux”, của một nguồn phát sáng)."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:9027:ct:66#dụng cụ và thiết bị dùng trong phòng thí",
+   "ten": "Dụng cụ và thiết bị dùng trong phòng thí nghiệm lâm sàng để xét nghiệm chẩn đoán in vitro",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:66",
+   "chuGiai": "(33) Dụng cụ và thiết bị dùng trong phòng thí nghiệm lâm sàng để xét nghiệm chẩn đoán in vitro.\n*\n***"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:9027:ct:8#các phổ kế để đo bước sóng của các tia p",
+   "ten": "Các phổ kế để đo bước sóng của các tia phổ phát xạ hoặc phổ hấp thụ",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:8",
+   "chuGiai": "(5) Các phổ kế để đo bước sóng của các tia phổ phát xạ hoặc phổ hấp thụ. Chúng cần có một ống chuẩn trực có khe điều chỉnh được (là nơi mà ánh sáng cần phân tích sẽ đi qua), một hay nhiều lăng kính thủy tinh định hướng được, một kính quan sát và một bàn lăng trụ. Một số quang phổ kế (cụ thể được dùng để phân tích tia hồng ngoại hoặc cực tím) dùng các lăng kính hoặc mạng nhiễu xạ."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:9027:ct:84#việc kết hợp các bộ phận thủy tinh với c",
+   "ten": "Việc kết hợp các bộ phận thủy tinh với các công cụ đo đạc (ví dụ áp kế, nhiệt kế",
+   "nhom": "9027",
+   "nguon": "nhom:9027:ct:84",
+   "chuGiai": "(3) Việc kết hợp các bộ phận thủy tinh với các công cụ đo đạc (ví dụ áp kế, nhiệt kế...) thực tế có thể cung cấp những cơ sở để xem các khí cụ như vậy phù hợp được phân loại trong nhóm này."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:9028:ct:11#công tơ khô",
+   "ten": "Công tơ khô",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:11",
+   "chuGiai": "(2) Công tơ khô."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:9028:ct:15#công tơ tuabin",
+   "ten": "Công tơ tuabin",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:15",
+   "chuGiai": "(1) Công tơ tuabin."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:9028:ct:17#công tơ khoang giãn (công tơ theo chiều ",
+   "ten": "Công tơ khoang giãn (công tơ theo chiều dương)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:17",
+   "chuGiai": "(2) Công tơ khoang giãn (công tơ theo chiều dương)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:9028:ct:19#công tơ piston tịnh tiến (công tơ theo c",
+   "ten": "Công tơ piston tịnh tiến (công tơ theo chiều dương)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:19",
+   "chuGiai": "(3) Công tơ piston tịnh tiến (công tơ theo chiều dương)"
+  },
+  {
+   "stt": 13,
+   "id": "nhom:9028:ct:21#công tơ piston đĩa (công tơ bán dương)",
+   "ten": "Công tơ piston đĩa (công tơ bán dương)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:21",
+   "chuGiai": "(4) Công tơ piston đĩa (công tơ bán dương)"
+  },
+  {
+   "stt": 14,
+   "id": "nhom:9028:ct:23#công tơ piston quay (công tơ bán dương)",
+   "ten": "Công tơ piston quay (công tơ bán dương)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:23",
+   "chuGiai": "(5) Công tơ piston quay (công tơ bán dương)"
+  },
+  {
+   "stt": 15,
+   "id": "nhom:9028:ct:37#công tơ trả trước",
+   "ten": "Công tơ trả trước",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:37",
+   "chuGiai": "(1) Công tơ trả trước."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:9028:ct:40#công tơ trần (chỉ lượng năng lượng tiêu ",
+   "ten": "Công tơ trần (chỉ lượng năng lượng tiêu thụ vượt trên một giá trị trần nào đó)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:40",
+   "chuGiai": "(4) Công tơ trần (chỉ lượng năng lượng tiêu thụ vượt trên một giá trị trần nào đó)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:9028:ct:42#công tơ xung (có một máy phát xung)",
+   "ten": "Công tơ xung (có một máy phát xung)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:42",
+   "chuGiai": "(6) Công tơ xung (có một máy phát xung)."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:9028:ct:43#công tơ phản lực",
+   "ten": "Công tơ phản lực",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:43",
+   "chuGiai": "(7) Công tơ phản lực."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:9028:ct:44#công tơ chứng minh",
+   "ten": "Công tơ chứng minh",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:44",
+   "chuGiai": "(8) Công tơ chứng minh."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:9028:ct:45#công tơ dòng một chiều (công tơ đo theo ",
+   "ten": "Công tơ dòng một chiều (công tơ đo theo Vôn/giờ, Ampe/giờ, Oát/giờ)",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:45",
+   "chuGiai": "(9) Công tơ dòng một chiều (công tơ đo theo Vôn/giờ, Ampe/giờ, Oát/giờ)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:9028:ct:47#công tơ chuẩn để kiểm tra và kiểm định c",
+   "ten": "Công tơ chuẩn để kiểm tra và kiểm định các công tơ khác",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:47",
+   "chuGiai": "(11) Công tơ chuẩn để kiểm tra và kiểm định các công tơ khác."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:9028:ct:8#công tơ ẩm",
+   "ten": "Công tơ ẩm",
+   "nhom": "9028",
+   "nguon": "nhom:9028:ct:8",
+   "chuGiai": "(1) Công tơ ẩm."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:9029:ct:10#công tơ đo lượng sản xuất",
+   "ten": "Công tơ đo lượng sản xuất",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:10",
+   "chuGiai": "(2) Công tơ đo lượng sản xuất."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:9029:ct:15#công tơ đếm giờ làm việc cho máy, môtơ, ",
+   "ten": "Công tơ đếm giờ làm việc cho máy, môtơ, v",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:15",
+   "chuGiai": "(3) Công tơ đếm giờ làm việc cho máy, môtơ, v.v... (công tơ tính giờ hoặc thời gian)"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:9029:ct:17#công tơ nhập",
+   "ten": "Công tơ nhập",
+   "nhom": "9029",
+   "nguon": "nhom:9029:ct:17",
+   "chuGiai": "(4) Công tơ nhập."
+  }
+ ]
+}

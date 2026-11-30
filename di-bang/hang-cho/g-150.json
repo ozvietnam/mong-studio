@@ -1,0 +1,206 @@
+{
+ "goi": "g-150",
+ "thuVien": "thu-vien/84-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8413:ct:14#bơm bánh răng",
+   "ten": "Bơm bánh răng",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:14",
+   "chuGiai": "(1) Bơm bánh răng. Chất lỏng được lưu chuyển bởi răng của các bánh răng có hình dạng đặc biệt."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8413:ct:15#bơm cánh quạt",
+   "ten": "Bơm cánh quạt",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:15",
+   "chuGiai": "(2) Bơm cánh quạt. gồm một rô to có dạng một xi lanh quay lệch trục, có gắn thêm các cánh nhô ra chuyển động tự do xuyên tâm. Hoạt động quay cho phép các cánh trượt duy trì tiếp xúc với thành bên trong của khoang bơm và làm lưu chuyển chất lỏng. Loại này cũng gồm loại bơm mà, thay cho các cánh gạt, có các trục lăn hoặc một bánh có gắn cánh quay nhỏ hoặc có gắn cánh trượt tỏa tia (dạng nan hoa) được gắn với thân máy bơm và tiếp xúc (cọ sát) với một rô to chuyển động lệch trục."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8413:ct:17#bơm trục vít",
+   "ten": "Bơm trục vít",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:17",
+   "chuGiai": "(4) Bơm trục vít. Trong loại bơm này chất lỏng được lưu chuyển theo chiều thẳng đứng trong thân bơm dưới áp lực của các đường ren xoắn ốc liên kết với nhau và cùng quay (bơm có hai hoặc nhiều vít, bơm có trục xoắn, bơm có vít xoắn vô tận)."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8413:ct:26#bơm điện từ",
+   "ten": "Bơm điện từ",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:26",
+   "chuGiai": "(1) Bơm điện từ. Loại bơm này không có các bộ phận chuyển động, tại đó chất lỏng lưu thông nhờ tác động của hiện tượng dẫn điện. Loại bơm này không giống với một số loại bơm dịch chuyển dương chuyển động tịnh tiến (kiểu piston) nhất định, trong đó chuyển động lên xuống của piston được tạo bởi tác động của điện từ, hoặc không giống với các loại bơm hoạt động bởi hiện tượng cảm ứng điện từ."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8413:ct:27#máy phun",
+   "ten": "Máy phun",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:27",
+   "chuGiai": "(2) Máy phun. Trong loại bơm này, động năng sinh ra từ một luồng không khí, hơi nước, nước..., dưới áp suất được phun ra từ một ống, tạo nên lực hút và sinh ra hiệu ứng làm phun ra dòng chất lỏng. Loại máy bơm này gồm một hệ thống phức tạp các ống hội tụ và phân kỳ được đặt trong một ngăn kín, mà từ đó hệ thống các ống được đưa ra."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8413:ct:29#bơm nhũ (bơm nâng bằng khí)",
+   "ten": "Bơm nhũ (bơm nâng bằng khí)",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:29",
+   "chuGiai": "(3) Bơm nhũ (bơm nâng bằng khí). Ở loại bơm này, chất lỏng được trộn lẫn với khí ở dạng nén trong ống thoát, khi đó lực nâng được tạo ra bởi sự giảm độ đậm đặc của chất lỏng được nhũ hóa. Nếu khí nén là không khí, thì được gọi là bơm nhũ (nâng) bằng không khí."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8413:ct:30#các loại bơm, trong đó áp suất hơi nước ",
+   "ten": "Các loại bơm, trong đó áp suất hơi nước hoặc khí tác động trực tiếp lên bề mặt chất lỏng",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:30",
+   "chuGiai": "(4) Các loại bơm, trong đó áp suất hơi nước hoặc khí tác động trực tiếp lên bề mặt chất lỏng. Ví dụ như:"
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8413:ct:37#bánh nâng, có thùng, gầu múc nước",
+   "ten": "Bánh nâng, có thùng, gầu múc nước",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:37",
+   "chuGiai": "(1) Bánh nâng, có thùng, gầu múc nước,..."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8413:ct:38#máy nâng bằng xích hoặc bằng cáp, có thù",
+   "ten": "Máy nâng bằng xích hoặc bằng cáp, có thùng, gầu nước, đấu bằng cao su",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:38",
+   "chuGiai": "(2) Máy nâng bằng xích hoặc bằng cáp, có thùng, gầu nước, đấu bằng cao su,..."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8413:ct:39#máy nâng bằng dây đai kéo",
+   "ten": "Máy nâng bằng dây đai kéo",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:39",
+   "chuGiai": "(3) Máy nâng bằng dây đai kéo: Loại này gồm các băng đai kéo bằng vật liệu dệt hoặc kim loại (dạng có nếp gấp, có nhiều ngăn hoặc hình xoắn ốc,...), trong đó nước được giữ lại bởi hiện tượng mao dẫn, sau đó được đẩy ra bằng lực ly tâm."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8413:ct:40#máy nâng kiểu trục vít acsimét",
+   "ten": "Máy nâng kiểu trục vít Acsimét",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:40",
+   "chuGiai": "(4) Máy nâng kiểu trục vít Acsimét."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8413:ct:7#bơm kiểu màng",
+   "ten": "Bơm kiểu màng",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:7",
+   "chuGiai": "(1) Bơm kiểu màng. Bơm này có gắn một màng rung bằng kim loại, da, ...(được dẫn động trực tiếp hoặc thông qua thiết bị truyền dẫn chất lỏng) qua đó chất lỏng được đưa lên."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8413:ct:8#bơm có đệm dầu (được sử dụng để hút, bơm",
+   "ten": "Bơm có đệm dầu (được sử dụng để hút, bơm, di chuyển chất lỏng nhờn, a xít",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:8",
+   "chuGiai": "(2) Bơm có đệm dầu (được sử dụng để hút, bơm, di chuyển chất lỏng nhờn, a xít...). Trong loại bơm này, lưu chất không bị trộn lẫn với chất lỏng được bơm đóng vai trò của màng ngăn."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8413:ct:9#bơm điện từ",
+   "ten": "Bơm điện từ",
+   "nhom": "8413",
+   "nguon": "nhom:8413:ct:9",
+   "chuGiai": "(3) Bơm điện từ. Trong loại bơm này, kỳ chuyển động tới và ngược lại của piston được tạo ra nhờ tác động của điện từ trường (dao động của tấm chắn mỏng đặt trong môi trường từ tính)."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8415:ct:4#có gắn quạt gió hoặc máy thổi chạy bằng ",
+   "ten": "Có gắn quạt gió hoặc máy thổi chạy bằng động cơ, và",
+   "nhom": "8415",
+   "nguon": "nhom:8415:ct:4",
+   "chuGiai": "(1) Có gắn quạt gió hoặc máy thổi chạy bằng động cơ, và"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8415:ct:6#trong đó các bộ phận nêu trong mục (1) v",
+   "ten": "Trong đó các bộ phận nêu trong mục (1) và (2) được trình bày cùng với nhau",
+   "nhom": "8415",
+   "nguon": "nhom:8415:ct:6",
+   "chuGiai": "(3) Trong đó các bộ phận nêu trong mục (1) và (2) được trình bày cùng với nhau."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8416:ct:11#đầu đốt kết hợp",
+   "ten": "Đầu đốt kết hợp",
+   "nhom": "8416",
+   "nguon": "nhom:8416:ct:11",
+   "chuGiai": "(4) Đầu đốt kết hợp."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8416:ct:15#máy nạp nhiên liệu cơ khí",
+   "ten": "Máy nạp nhiên liệu cơ khí",
+   "nhom": "8416",
+   "nguon": "nhom:8416:ct:15",
+   "chuGiai": "(1) Máy nạp nhiên liệu cơ khí."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8416:ct:17#ghi lò cơ khí",
+   "ten": "Ghi lò cơ khí",
+   "nhom": "8416",
+   "nguon": "nhom:8416:ct:17",
+   "chuGiai": "(2) Ghi lò cơ khí"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8416:ct:5#đầu đốt dầu nặng (bình phun, xịt)",
+   "ten": "Đầu đốt dầu nặng (bình phun, xịt)",
+   "nhom": "8416",
+   "nguon": "nhom:8416:ct:5",
+   "chuGiai": "(1) Đầu đốt dầu nặng (bình phun, xịt)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8416:ct:7#đầu đốt than nghiền",
+   "ten": "Đầu đốt than nghiền",
+   "nhom": "8416",
+   "nguon": "nhom:8416:ct:7",
+   "chuGiai": "(2) Đầu đốt than nghiền."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8416:ct:9#đầu đốt khí ga",
+   "ten": "Đầu đốt khí ga",
+   "nhom": "8416",
+   "nguon": "nhom:8416:ct:9",
+   "chuGiai": "(3) Đầu đốt khí ga."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8417:ct:10#lò đốt than từ gỗ",
+   "ten": "Lò đốt than từ gỗ",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:10",
+   "chuGiai": "(7) Lò đốt than từ gỗ."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8417:ct:11#lò sản xuất xi măng, lò nung gạch và lò ",
+   "ten": "Lò sản xuất xi măng, lò nung gạch và lò nấu thạch cao dạng quay",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:11",
+   "chuGiai": "(8) Lò sản xuất xi măng, lò nung gạch và lò nấu thạch cao dạng quay."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8417:ct:12#lò nung dùng trong công nghiệp thủy tinh",
+   "ten": "Lò nung dùng trong công nghiệp thủy tinh, gốm sứ, kể cả lò dạng tunnel",
+   "nhom": "8417",
+   "nguon": "nhom:8417:ct:12",
+   "chuGiai": "(9) Lò nung dùng trong công nghiệp thủy tinh, gốm sứ, kể cả lò dạng tunnel."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-042",
+ "thuVien": "thu-vien/28-3.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2836:ct:5#amoni carbonat",
+   "ten": "Amoni carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:5",
+   "chuGiai": "(1) Amoni carbonat. Thu được bằng cách đun nóng hỗn hợp phấn và amoni sulphat (hoặc clorua), hoặc bằng cách trộn CO2 với khí NH3 với sự có mặt của hơi nước."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2836:ct:8#natri carbonat",
+   "ten": "Natri carbonat",
+   "nhom": "2836",
+   "nguon": "nhom:2836:ct:8",
+   "chuGiai": "(2) Natri carbonat."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2837:ct:11#kẽm xyanua zn(cn)2",
+   "ten": "Kẽm xyanua Zn(CN)2",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:11",
+   "chuGiai": "(6) Kẽm xyanua Zn(CN)2. Bột màu trắng, không hòa tan trong nước, được sử dụng trong mạ điện."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2837:ct:16#tetraamoni hexacyanoferrate ((nh4)4fe(cn",
+   "ten": "Tetraamoni hexacyanoferrate ((NH4)4Fe(CN)6)",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:16",
+   "chuGiai": "(1) Tetraamoni hexacyanoferrate ((NH4)4Fe(CN)6). Dạng tinh thể hòa tan trong nước. Được sử dụng cho “mạ niken đen\" và dùng làm chất xúc tác trong tổng hợp amoniac."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2837:ct:17#tetranatri hexacyanoferrate (na4fe(cn)6",
+   "ten": "Tetranatri hexacyanoferrate (Na4Fe(CN)6",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:17",
+   "chuGiai": "(2) Tetranatri hexacyanoferrate (Na4Fe(CN)6.10H2O). Dạng tinh thể màu vàng, không bị ảnh hưởng bởi không khí, hòa tan trong nước, đặc biệt khi đun nóng. Được sử dụng điều chế HCN và chất màu xanh phổ, thio - indigo,...; làm cứng thép; trong ngành ảnh; trong nhuộm (làm chất cẩn màu hoặc tạo màu xanh nhẹ); trong in ấn (như tác nhân oxy hóa trong in đen anilin) và làm thuốc diệt nấm."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2837:ct:18#tetrakali hexacyanoferrate (k4fe(cn)6",
+   "ten": "Tetrakali hexacyanoferrate (K4Fe(CN)6",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:18",
+   "chuGiai": "(3) Tetrakali hexacyanoferrate (K4Fe(CN)6.3H2O) Dạng tinh thể màu vàng, tạo bông, hòa tan trong nước, đặc biệt khi đun nóng. Được sử dụng tương tự như tetranatri hexacyanoferrate."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2837:ct:19#dicopper hexacyanoferrate (cu2fe(cn)6",
+   "ten": "Dicopper hexacyanoferrate (Cu2Fe(CN)6",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:19",
+   "chuGiai": "(4) Dicopper hexacyanoferrate (Cu2Fe(CN)6.xH2O) Dạng bột nâu tím, không hòa tan trong nước. Được dùng để điều chế bột màu nâu Florentine hay Vandyck để làm thuốc vẽ trong nghệ thuật."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2837:ct:20#muối kép hexacyanoferrates (ví dụ, dilit",
+   "ten": "Muối kép hexacyanoferrates (ví dụ, diliti, dikali hexacyanoferrate Li2K2(Fe(CN)6)",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:20",
+   "chuGiai": "(5) Muối kép hexacyanoferrates (ví dụ, diliti, dikali hexacyanoferrate Li2K2(Fe(CN)6).3H2O)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2837:ct:25#trinatri hexacyanoferrate (na3fe(cn)6",
+   "ten": "Trinatri hexacyanoferrate (Na3Fe(CN)6",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:25",
+   "chuGiai": "(1) Trinatri hexacyanoferrate (Na3Fe(CN)6.H2O). Thu được bằng cách cho clo tác dụng với hexacyanoferrates (II); tinh thể nâu đỏ, dễ chảy rữa, hòa tan trong nước và độc, dạng dung dịch nước có màu hơi xanh và bị phân hủy bởi ánh sáng. Được sử dụng trong nhuộm và in ấn; trong ngành ảnh; làm cứng thép; trong mạ điện; và là tác nhân oxy hóa trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2837:ct:26#trikali hexacyanoferrate (k3fe(cn)6)",
+   "ten": "Trikali hexacyanoferrate (K3Fe(CN)6)",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:26",
+   "chuGiai": "(2) Trikali hexacyanoferrate (K3Fe(CN)6). Bên ngoài tương tự như trinatri hexacyanua - ferrat nhưng ít chảy rữa. Ứng dụng tương tự như vậy."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2837:ct:4#natri xyanua (nacn)",
+   "ten": "Natri xyanua (NaCN)",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:4",
+   "chuGiai": "(1) Natri xyanua (NaCN). Thu được bởi tác dụng của than cốc hoặc khí hydrocacbon và nitơ khí quyển với Na2CO3, bằng xử lý canxi xyanamit (xem nhóm 31.02) với than hoặc bởi phản ứng giữa bột than đá, natri và khí amoniac. Dạng bột, dạng phiến hoặc nhão, màu trắng, kết tinh, hút ẩm, rất dễ hòa tan trong nước và có mùi vị hơi đắng hạnh nhân. Khi đun nóng tới nhiệt độ nóng chảy nó hấp thụ oxy; cũng có thể cho dạng hydrat. Được bảo quản trong bình đậy kín. Được sử dụng trong tính luyện vàng hoặc bạc, trong mạ vàng hoặc bạc, trong ngành ảnh, trong thuật in thạch bản, như làm chất diệt ký sinh trùng và côn trùng,... Cũng được sử dụng trong điều chế hydro xyanua, xyanua khác và phẩm màu Indigo; trong quy trình tuyển nổi (đặc biệt cho tách gelena từ blende (khoáng) và pyrit từ chalcopyrite)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2837:ct:5#kali xyanua (kcn)",
+   "ten": "Kali xyanua (KCN)",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:5",
+   "chuGiai": "(2) Kali xyanua (KCN). Thu được bằng phương pháp tương tự, có tính chất và cách sử dụng tương tự NaCN."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2837:ct:6#canxi xyanua ca(cn)2",
+   "ten": "Canxi xyanua Ca(CN)2",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:6",
+   "chuGiai": "(3) Canxi xyanua Ca(CN)2. Bột trắng hoặc hơi xám tùy thuộc vào mức độ tinh khiết, hòa tan trong nước. Được sử dụng để diệt côn trùng, nấm và động vật gây hại."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2837:ct:7#niken xyanua ni(cn)2",
+   "ten": "Niken xyanua Ni(CN)2",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:7",
+   "chuGiai": "(4) Niken xyanua Ni(CN)2. Bột hoặc phiến màu hơi xám, ngậm nước; bột màu hơi vàng vô định hình. Được sử dụng trong luyện kim và trong mạ điện."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2837:ct:8#đồng xyanua",
+   "ten": "Đồng xyanua",
+   "nhom": "2837",
+   "nguon": "nhom:2837:ct:8",
+   "chuGiai": "(5) Đồng xyanua."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2839:ct:2#natri silicat",
+   "ten": "Natri silicat",
+   "nhom": "2839",
+   "nguon": "nhom:2839:ct:2",
+   "chuGiai": "(1) Natri silicat. Thu được bằng cách nung chảy cát và Na2CO3 hoặc Na2SO4. Thành phần của chúng là rất đa dạng (monosilicat, metasilicat, polysilicat,...), và mức độ hydrat hóa của chúng và độ hòa tan của chúng cũng phụ thuộc vào phương pháp điều chế và mức độ tinh khiết của chúng. Xuất hiện ở dạng tinh thể hoặc dạng bột không màu, dạng khối đục (thủy tinh nước) hoặc ít nhiều ở dạng dung dịch sền sệt. Chúng được sử dụng để khử keo tụ quặng và được sử dụng để điều khiển quá trình tuyển nổi. Cũng được sử dụng để làm chất độn cho sản xuất xà phòng silicat; làm chất kết dính trong sản xuất giấy bìa hoặc trong than kết tụ; làm nguyên liệu chống cháy; cho bảo quản trứng; trong sản xuất chất kết dính không bị thối rữa; cũng như là tác nhân làm đông cứng trong chế phẩm xi măng chống ăn mòn, matit "
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2839:ct:3#kali silicat",
+   "ten": "Kali silicat",
+   "nhom": "2839",
+   "nguon": "nhom:2839:ct:3",
+   "chuGiai": "(2) Kali silicat. Được sử dụng với mục đích tương tự natri silicat."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2839:ct:4#mangan silicat (mnsio3)",
+   "ten": "Mangan silicat (MnSiO3)",
+   "nhom": "2839",
+   "nguon": "nhom:2839:ct:4",
+   "chuGiai": "(3) Mangan silicat (MnSiO3). Bột màu da cam, không hoà tan trong nước. Được sử dụng tạo màu trong gốm và như một chất làm khô cho sơn hoặc vecni."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2839:ct:5#canxi silicat kết tủa",
+   "ten": "Canxi silicat kết tủa",
+   "nhom": "2839",
+   "nguon": "nhom:2839:ct:5",
+   "chuGiai": "(4) Canxi silicat kết tủa. Bột màu trắng thu được từ kali hoặc natri silicat. Được sử dụng trong sản xuất pisés chống cháy và xi măng hàn răng."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2839:ct:6#bari silicat",
+   "ten": "Bari silicat",
+   "nhom": "2839",
+   "nguon": "nhom:2839:ct:6",
+   "chuGiai": "(5) Bari silicat. Chất bột trắng được dùng để sản xuất oxit bari và thủy tinh quang học."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2839:ct:7#chì silicat",
+   "ten": "Chì silicat",
+   "nhom": "2839",
+   "nguon": "nhom:2839:ct:7",
+   "chuGiai": "(6) Chì silicat. Xuất hiện ở dạng bột hoặc khối màu trắng trong; được sử dụng làm men trong gốm sứ."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2840:ct:10#đồng borat",
+   "ten": "Đồng borat",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:10",
+   "chuGiai": "(6) Đồng borat. Tinh thể xanh, rất rắn, không tan trong nước. Được dùng như một chất màu (các màu gốm sứ) và như một chất khử trùng và thuốc trừ sâu."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2840:ct:11#chì borat",
+   "ten": "Chì borat",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:11",
+   "chuGiai": "(7) Chì borat. Chất bột xám, không hòa tan trong nước. Nó được dùng để chế các chất làm khô, trong làm kính, như một chất màu cho sứ và trong mạ điện."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2840:ct:12#các borat khác",
+   "ten": "Các borat khác",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:12",
+   "chuGiai": "(8) Các borat khác. Cadimi borat được dùng để tráng phủ cho các ống huỳnh quang, Coban borat được dùng như một chất làm khô; kẽm borat như một chất khử trùng, trong vải chống cháy hoặc như một chất gây chảy trong gốm sứ, zircon borat như một chất làm mờ đục."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2840:ct:18#peroxoborat natri (perborac)",
+   "ten": "Peroxoborat natri (perborac)",
+   "nhom": "2840",
+   "nguon": "nhom:2840:ct:18",
+   "chuGiai": "(1) Peroxoborat natri (perborac). Thu được bằng cách cho peroxit natri tác dụng với dung dịch nước của axit boric, hoặc bằng xử lý một dung dịch nước borat natri với peroxit hydro. Dạng bột vô định hình màu trắng hoặc tinh thể màu trắng (với 1 hoặc 4 H2O). Được dùng cho tẩy trắng vải và rơm rạ; để bảo quản da sống; trong sản xuất các chế phẩm giặt tẩy gia đình, bột giặt và chất khử trùng."
+  }
+ ]
+}

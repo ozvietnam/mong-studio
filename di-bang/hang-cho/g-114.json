@@ -1,0 +1,30 @@
+{
+ "goi": "g-114",
+ "thuVien": "thu-vien/54-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:5402:ct:2#sợi monofilament (monophin) có độ mảnh d",
+   "ten": "Sợi monofilament (monophin) có độ mảnh dưới 67 decitex",
+   "nhom": "5402",
+   "nguon": "nhom:5402:ct:2",
+   "chuGiai": "(1) Sợi monofilament (monophin) có độ mảnh dưới 67 decitex."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:5404:ct:2#sợi monofilament tổng hợp",
+   "ten": "Sợi monofilament tổng hợp",
+   "nhom": "5404",
+   "nguon": "nhom:5404:ct:2",
+   "chuGiai": "(1) Sợi monofilament tổng hợp: đây là những filament được ép đùn như là filament đơn. Chúng được phân loại ở đây chỉ khi chúng có độ mảnh từ 67 decitex trở lên và kích thước mặt cắt ngang bất kì không quá 1mm. Sợi monofilament thuộc nhóm này có thể có hình dạng mặt cắt bất kỳ và có thể thu được không chỉ bằng cách ép đùn mà còn bằng cách cán mỏng hoặc ép nóng."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:5404:ct:3#sợi dạng dải và các dạng tương tự làm từ",
+   "ten": "Sợi dạng dải và các dạng tương tự làm từ nguyên liệu dệt tổng hợp",
+   "nhom": "5404",
+   "nguon": "nhom:5404:ct:3",
+   "chuGiai": "(2) Sợi dạng dải và các dạng tương tự làm từ nguyên liệu dệt tổng hợp: Các sợi dải thuộc nhóm này dẹt, có bề rộng không quá 5mm, hoặc được sản xuất bằng cách ép đùn hoặc cắt từ dải rộng hơn hoặc từ các tấm."
+  }
+ ]
+}

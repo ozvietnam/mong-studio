@@ -1,0 +1,206 @@
+{
+ "goi": "g-191",
+ "thuVien": "thu-vien/86-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8602:ct:4#các đầu máy điêzen của ba loại sau",
+   "ten": "Các đầu máy điêzen của ba loại sau",
+   "nhom": "8602",
+   "nguon": "nhom:8602:ct:4",
+   "chuGiai": "(1) Các đầu máy điêzen của ba loại sau:"
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8604:ct:10#các xe phun diệt cỏ dại",
+   "ten": "Các xe phun diệt cỏ dại",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:10",
+   "chuGiai": "(8) Các xe phun diệt cỏ dại."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8604:ct:4#cần cẩu cứu hộ và các loại cần cẩu khác",
+   "ten": "Cần cẩu cứu hộ và các loại cần cẩu khác",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:4",
+   "chuGiai": "(2) Cần cẩu cứu hộ và các loại cần cẩu khác; đầu máy hoặc cần cẩu nâng toa; cần cẩu để nâng hoặc đặt đường ray; cần cẩu để xếp hoặc dỡ hàng hoá tại các nhà ga."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8604:ct:4#cần cẩu để nâng hoặc đặt đường ray",
+   "ten": "cần cẩu để nâng hoặc đặt đường ray",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:4",
+   "chuGiai": "(2) Cần cẩu cứu hộ và các loại cần cẩu khác; đầu máy hoặc cần cẩu nâng toa; cần cẩu để nâng hoặc đặt đường ray; cần cẩu để xếp hoặc dỡ hàng hoá tại các nhà ga."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8604:ct:4#cần cẩu để xếp hoặc dỡ hàng hoá tại các ",
+   "ten": "cần cẩu để xếp hoặc dỡ hàng hoá tại các nhà ga",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:4",
+   "chuGiai": "(2) Cần cẩu cứu hộ và các loại cần cẩu khác; đầu máy hoặc cần cẩu nâng toa; cần cẩu để nâng hoặc đặt đường ray; cần cẩu để xếp hoặc dỡ hàng hoá tại các nhà ga."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8604:ct:4#đầu máy hoặc cần cẩu nâng toa",
+   "ten": "đầu máy hoặc cần cẩu nâng toa",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:4",
+   "chuGiai": "(2) Cần cẩu cứu hộ và các loại cần cẩu khác; đầu máy hoặc cần cẩu nâng toa; cần cẩu để nâng hoặc đặt đường ray; cần cẩu để xếp hoặc dỡ hàng hoá tại các nhà ga."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8604:ct:5#xe có tời kéo",
+   "ten": "Xe có tời kéo",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:5",
+   "chuGiai": "(3) Xe có tời kéo."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8604:ct:6#xe được gắn thiết bị đặc biệt để dọn hoặ",
+   "ten": "Xe được gắn thiết bị đặc biệt để dọn hoặc chèn đá đường ray",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:6",
+   "chuGiai": "(4) Xe được gắn thiết bị đặc biệt để dọn hoặc chèn đá đường ray."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8604:ct:7#xe được gắn máy trộn bê tông sử dụng trê",
+   "ten": "Xe được gắn máy trộn bê tông sử dụng trên đường ray (đối với móng của cột treo cáp điện)",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:7",
+   "chuGiai": "(5) Xe được gắn máy trộn bê tông sử dụng trên đường ray (đối với móng của cột treo cáp điện)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8604:ct:8#xe để kiểm định độ chịu tải của cầu",
+   "ten": "Xe để kiểm định độ chịu tải của cầu",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:8",
+   "chuGiai": "(6) Xe để kiểm định độ chịu tải của cầu."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8604:ct:9#các xe có giàn giáo để lắp đặt và bảo dư",
+   "ten": "Các xe có giàn giáo để lắp đặt và bảo dưỡng đường cáp điện",
+   "nhom": "8604",
+   "nguon": "nhom:8604:ct:9",
+   "chuGiai": "(7) Các xe có giàn giáo để lắp đặt và bảo dưỡng đường cáp điện."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8605:ct:10#toa cứu thương, bệnh viện, toa chụp tia ",
+   "ten": "Toa cứu thương, bệnh viện, toa chụp tia X hoặc các loại toa tương tự",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:10",
+   "chuGiai": "(8) Toa cứu thương, bệnh viện, toa chụp tia X hoặc các loại toa tương tự."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8605:ct:11#toa chở tù",
+   "ten": "Toa chở tù",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:11",
+   "chuGiai": "(9) Toa chở tù."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8605:ct:12#toa bọc thép",
+   "ten": "Toa bọc thép",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:12",
+   "chuGiai": "(10) Toa bọc thép."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8605:ct:13#toa có trang bị đặc biệt với các thiết b",
+   "ten": "Toa có trang bị đặc biệt với các thiết bị vô tuyến hoặc thiết bị điện tín",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:13",
+   "chuGiai": "(11) Toa có trang bị đặc biệt với các thiết bị vô tuyến hoặc thiết bị điện tín."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8605:ct:15#toa triển lãm",
+   "ten": "Toa triển lãm",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:15",
+   "chuGiai": "(13) Toa triển lãm."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8605:ct:4#toa xe lửa bằng cáp kéo",
+   "ten": "Toa xe lửa bằng cáp kéo",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:4",
+   "chuGiai": "(2) Toa xe lửa bằng cáp kéo."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8605:ct:5#toa moóc xe điện",
+   "ten": "Toa moóc xe điện",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:5",
+   "chuGiai": "(3) Toa moóc xe điện."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8605:ct:6#toa đặc biệt để vận chuyển công nhân dướ",
+   "ten": "Toa đặc biệt để vận chuyển công nhân dưới hầm mỏ",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:6",
+   "chuGiai": "(4) Toa đặc biệt để vận chuyển công nhân dưới hầm mỏ."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8605:ct:7#toa cho nhân viên đường sắt ở",
+   "ten": "Toa cho nhân viên đường sắt ở",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:7",
+   "chuGiai": "(5) Toa cho nhân viên đường sắt ở."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8605:ct:8#toa hành lý và toa hỗn hợp người hành lý",
+   "ten": "Toa hành lý và toa hỗn hợp người hành lý",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:8",
+   "chuGiai": "(6) Toa hành lý và toa hỗn hợp người hành lý."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8605:ct:9#toa bưu điện di động",
+   "ten": "Toa bưu điện di động",
+   "nhom": "8605",
+   "nguon": "nhom:8605:ct:9",
+   "chuGiai": "(7) Toa bưu điện di động."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8606:ct:10#toa 2 tầng (ví dụ, để chở ô tô)",
+   "ten": "Toa 2 tầng (ví dụ, để chở ô tô)",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:10",
+   "chuGiai": "(8) Toa 2 tầng (ví dụ, để chở ô tô)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8606:ct:11#toa trang bị đặc biệt để chở gia cầm sốn",
+   "ten": "Toa trang bị đặc biệt để chở gia cầm sống hoặc cá sống",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:11",
+   "chuGiai": "(9) Toa trang bị đặc biệt để chở gia cầm sống hoặc cá sống."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8606:ct:12#toa sàn để chở những toa khác",
+   "ten": "Toa sàn để chở những toa khác",
+   "nhom": "8606",
+   "nguon": "nhom:8606:ct:12",
+   "chuGiai": "(10) Toa sàn để chở những toa khác."
+  }
+ ]
+}

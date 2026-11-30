@@ -1,0 +1,206 @@
+{
+ "goi": "g-199",
+ "thuVien": "thu-vien/89-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8901:ct:3#các tàu thuỷ chở khách và du thuyền",
+   "ten": "Các tàu thuỷ chở khách và du thuyền",
+   "nhom": "8901",
+   "nguon": "nhom:8901:ct:3",
+   "chuGiai": "(1) Các tàu thuỷ chở khách và du thuyền."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8901:ct:4#các loại phà, bao gồm cả phà chở tàu hoả",
+   "ten": "Các loại phà, bao gồm cả phà chở tàu hoả, chở ôtô và phà chạy ở sông nhỏ",
+   "nhom": "8901",
+   "nguon": "nhom:8901:ct:4",
+   "chuGiai": "(2) Các loại phà, bao gồm cả phà chở tàu hoả, chở ôtô và phà chạy ở sông nhỏ."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8901:ct:5#các tàu chở chất lỏng hoặc khí hoá lỏng ",
+   "ten": "Các tàu chở chất lỏng hoặc khí hoá lỏng (chở dầu, chở khí đốt lỏng, chở rượu, v",
+   "nhom": "8901",
+   "nguon": "nhom:8901:ct:5",
+   "chuGiai": "(3) Các tàu chở chất lỏng hoặc khí hoá lỏng (chở dầu, chở khí đốt lỏng, chở rượu, v.v...)"
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8901:ct:6#các tàu đông lạnh để chở thịt, hoa quả, ",
+   "ten": "Các tàu đông lạnh để chở thịt, hoa quả, v",
+   "nhom": "8901",
+   "nguon": "nhom:8901:ct:6",
+   "chuGiai": "(4) Các tàu đông lạnh để chở thịt, hoa quả, v.v..."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8901:ct:9#tàu lướt, tàu cánh ngầm và tàu đệm khí",
+   "ten": "Tàu lướt, tàu cánh ngầm và tàu đệm khí",
+   "nhom": "8901",
+   "nguon": "nhom:8901:ct:9",
+   "chuGiai": "(7) Tàu lướt, tàu cánh ngầm và tàu đệm khí."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8905:ct:13#dàn tự nâng gồm, ngoài bản thân dàn làm ",
+   "ten": "Dàn tự nâng gồm, ngoài bản thân dàn làm việc, còn được trang bị các thiết bị (vỏ, thùng, v",
+   "nhom": "8905",
+   "nguon": "nhom:8905:ct:13",
+   "chuGiai": "(1) Dàn tự nâng gồm, ngoài bản thân dàn làm việc, còn được trang bị các thiết bị (vỏ, thùng, v.v...) cho phép nó nổi trên mặt nước và những cột trụ co duỗi được, hạ xuống chỗ làm việc sao cho chúng trụ trên đáy biển và nâng dàn làm việc cao hơn mặt nước."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8905:ct:15#dàn nửa ngầm, giống với các dàn ngầm, nh",
+   "ten": "Dàn nửa ngầm, giống với các dàn ngầm, nhưng khác ở chỗ phần ngầm không trụ trên đáy biển",
+   "nhom": "8905",
+   "nguon": "nhom:8905:ct:15",
+   "chuGiai": "(3) Dàn nửa ngầm, giống với các dàn ngầm, nhưng khác ở chỗ phần ngầm không trụ trên đáy biển. Khi làm việc, chúng được giữ ở vị trí cố định bằng những đường neo hoặc bằng cách tự cân bằng (đối trọng)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8906:ct:10#tàu có phòng thí nghiệm",
+   "ten": "tàu có phòng thí nghiệm",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:10",
+   "chuGiai": "(4) Tàu nghiên cứu khoa học; tàu có phòng thí nghiệm; tàu khí tượng."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8906:ct:10#tàu khí tượng",
+   "ten": "tàu khí tượng",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:10",
+   "chuGiai": "(4) Tàu nghiên cứu khoa học; tàu có phòng thí nghiệm; tàu khí tượng."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8906:ct:10#tàu nghiên cứu khoa học",
+   "ten": "Tàu nghiên cứu khoa học",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:10",
+   "chuGiai": "(4) Tàu nghiên cứu khoa học; tàu có phòng thí nghiệm; tàu khí tượng."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8906:ct:12#các tàu hoa tiêu",
+   "ten": "Các tàu hoa tiêu",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:12",
+   "chuGiai": "(6) Các tàu hoa tiêu."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8906:ct:13#các tàu phá băng",
+   "ten": "Các tàu phá băng",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:13",
+   "chuGiai": "(7) Các tàu phá băng."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8906:ct:14#các tàu bệnh viện",
+   "ten": "Các tàu bệnh viện",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:14",
+   "chuGiai": "(8) Các tàu bệnh viện."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8906:ct:15#xà lan chở bùn đã nạo vét",
+   "ten": "Xà lan chở bùn đã nạo vét",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:15",
+   "chuGiai": "(9) Xà lan chở bùn đã nạo vét..."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8906:ct:3#tàu chiến các loại, bao gồm",
+   "ten": "Tàu chiến các loại, bao gồm",
+   "nhom": "8906",
+   "nguon": "nhom:8906:ct:3",
+   "chuGiai": "(1) Tàu chiến các loại, bao gồm:"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8907:ct:10#các phao nâng để trục tàu",
+   "ten": "Các phao nâng để trục tàu",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:10",
+   "chuGiai": "(8) Các phao nâng để trục tàu."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8907:ct:11#thiết bị chống thuỷ lôi (chống mìn), loạ",
+   "ten": "Thiết bị chống thuỷ lôi (chống mìn), loại phao này dùng để quét mìn",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:11",
+   "chuGiai": "(9) Thiết bị chống thuỷ lôi (chống mìn), loại phao này dùng để quét mìn."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8907:ct:13#các cấu kiện nổi được thiết kế có chức n",
+   "ten": "Các cấu kiện nổi được thiết kế có chức năng như cổng của ụ nổi (dock-gates)",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:13",
+   "chuGiai": "(11) Các cấu kiện nổi được thiết kế có chức năng như cổng của ụ nổi (dock-gates)."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8907:ct:3#các thùng rỗng hình trụ, dùng để đỡ các ",
+   "ten": "Các thùng rỗng hình trụ, dùng để đỡ các cầu tạm, v",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:3",
+   "chuGiai": "(1) Các thùng rỗng hình trụ, dùng để đỡ các cầu tạm, v.v.... Tuy nhiên, các phao nổi (pontoons) mang đặc điểm của tàu thuyền thì bị loại trừ (nhóm 89.01 hoặc 89.05)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8907:ct:4#thùng nổi dùng để chứa động vật giáp xác",
+   "ten": "Thùng nổi dùng để chứa động vật giáp xác hoặc cá",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:4",
+   "chuGiai": "(2) Thùng nổi dùng để chứa động vật giáp xác hoặc cá."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:8907:ct:5#thùng nổi sử dụng tại một số cảng để cun",
+   "ten": "Thùng nổi sử dụng tại một số cảng để cung cấp nước, dầu",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:5",
+   "chuGiai": "(3) Thùng nổi sử dụng tại một số cảng để cung cấp nước, dầu... cho tàu thuyền"
+  },
+  {
+   "stt": 22,
+   "id": "nhom:8907:ct:6#két son (coffer-dam) để thi công cầu, v",
+   "ten": "Két son (coffer-dam) để thi công cầu, v",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:6",
+   "chuGiai": "(4) Két son (coffer-dam) để thi công cầu, v.v..."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:8907:ct:7#các bến tàu nổi",
+   "ten": "Các bến tàu nổi",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:7",
+   "chuGiai": "(5) Các bến tàu nổi."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:8907:ct:8#các loại phao như phao neo, phao tín hiệ",
+   "ten": "Các loại phao như phao neo, phao tín hiệu, phao phát sáng hoặc phao chuông",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:8",
+   "chuGiai": "(6) Các loại phao như phao neo, phao tín hiệu, phao phát sáng hoặc phao chuông."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:8907:ct:9#đèn hiệu nổi dùng để đánh dấu luồng lạch",
+   "ten": "Đèn hiệu nổi dùng để đánh dấu luồng lạch, báo hiệu các trở ngại trên đường thuỷ, v",
+   "nhom": "8907",
+   "nguon": "nhom:8907:ct:9",
+   "chuGiai": "(7) Đèn hiệu nổi dùng để đánh dấu luồng lạch, báo hiệu các trở ngại trên đường thuỷ, v.v..."
+  }
+ ]
+}

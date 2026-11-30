@@ -1,0 +1,206 @@
+{
+ "goi": "g-060",
+ "thuVien": "thu-vien/29-2.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:2915:ct:10#metyl format (hcooch3)",
+   "ten": "Metyl format (HCOOCH3)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:10",
+   "chuGiai": "(1) Metyl format (HCOOCH3). Dạng chất lỏng không màu, có mùi dễ chịu."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:2915:ct:11#etyl format (hcooc2h5)",
+   "ten": "Etyl format (HCOOC2H5)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:11",
+   "chuGiai": "(2) Etyl format (HCOOC2H5). Dạng chất lỏng không màu, linh động, dễ bay hơi, dễ cháy, có mùi rượu rum."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:2915:ct:17#natri axetat (ch3coona)",
+   "ten": "Natri axetat (CH3COONa)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:17",
+   "chuGiai": "(1) Natri axetat (CH3COONa). Dạng tinh thể không màu và không mùi, hoặc dạng bột khan có màu trắng hoặc màu vàng nhẹ. Dùng như một chất cẩn màu và cho các chế phẩm hóa học."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:2915:ct:18#cobalt axetat ((ch3coo)2co)",
+   "ten": "Cobalt axetat ((CH3COO)2Co)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:18",
+   "chuGiai": "(2) Cobalt axetat ((CH3COO)2Co). Dạng tinh thể dễ chảy rữa màu đỏ tím, có mùi của axit axetic."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:2915:ct:19#canxi axetat ((ch3coo)2ca)",
+   "ten": "Canxi axetat ((CH3COO)2Ca)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:19",
+   "chuGiai": "(3) Canxi axetat ((CH3COO)2Ca). Tinh thể không màu khi ở dạng tinh khiết."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:2915:ct:20#đồng bazơ axetat (ch3coocuoh)",
+   "ten": "Đồng bazơ axetat (CH3COOCuOH)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:20",
+   "chuGiai": "(4) Đồng bazơ axetat (CH3COOCuOH). Dạng hình kim hoặc vảy kết tinh nhỏ, màu xanh da trời; phân rã khi tiếp xúc với không khí và chuyển màu hơi xanh lá cây."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:2915:ct:21#axetat đồng trung tính ((ch3coo)2cu)",
+   "ten": "Axetat đồng trung tính ((CH3COO)2Cu)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:21",
+   "chuGiai": "(5) Axetat đồng trung tính ((CH3COO)2Cu). Dạng bột hoặc tinh thể nhỏ màu xanh da trời hơi có màu xanh lá cây; phân rã khi tiếp xúc với không khí và chuyển thành bột hơi trắng."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:2915:ct:22#axetat chì, dạng trung tính ((ch3",
+   "ten": "Axetat chì, dạng trung tính ((CH3",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:22",
+   "chuGiai": "(6) Axetat chì, dạng trung tính ((CH3.COO)2Pb), hoặc dạng bazơ (ví dụ, Pb(CH3.COO)2.3PbOH2O). Axetat trung tính tồn tại ở dạng tinh thể không màu, hoặc hơi vàng hoặc xanh da trời, độc. Axetat bazơ là dạng bột trắng, nặng, dùng trong y học và làm chất thử cho phân tích hóa học."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:2915:ct:23#axetat của crom, nhôm và sắt, dùng như m",
+   "ten": "axetat của crom, nhôm và sắt, dùng như một chất cẩn màu",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:23",
+   "chuGiai": "(7) Lithi và kali axetat, dùng trong y học; axetat của crom, nhôm và sắt, dùng như một chất cẩn màu."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:2915:ct:23#lithi và kali axetat, dùng trong y học",
+   "ten": "Lithi và kali axetat, dùng trong y học",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:23",
+   "chuGiai": "(7) Lithi và kali axetat, dùng trong y học; axetat của crom, nhôm và sắt, dùng như một chất cẩn màu."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:2915:ct:25#metyl axetat (ch3cooch3)",
+   "ten": "Metyl axetat (CH3COOCH3)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:25",
+   "chuGiai": "(1) Metyl axetat (CH3COOCH3). Có trong những sản phẩm của quá trình chưng cất khô gỗ. Là dạng chất lỏng, có mùi hoa quả; dùng sản xuất tinh dầu hoa quả nhân tạo, và là dung môi cho chất béo, nhựa, cellulose nitrat,…"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:2915:ct:26#etyl axetat (ch3cooc2h5)",
+   "ten": "Etyl axetat (CH3COOC2H5)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:26",
+   "chuGiai": "(2) Etyl axetat (CH3COOC2H5). Dạng chất lỏng không màu, rất linh động, dễ cháy, có mùi hoa quả; nó có thể chứa etanol như là một tạp chất. Dùng như một dung môi cho cellulose nitrat, vecni,..; cũng dùng trong y học như chất chống co thắt và thuốc gây tê, gây mê."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:2915:ct:27#vinyl axetat (ch3cooch = ch2)",
+   "ten": "Vinyl axetat (CH3COOCH = CH2)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:27",
+   "chuGiai": "(3) Vinyl axetat (CH3COOCH = CH2). Chất lỏng không màu, có mùi đặc trưng; là một monomer dùng để sản xuất poly(vinyl axetat) (polyme thuộc nhóm 39.05)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:2915:ct:28#n -propyl và isopropyl axetat",
+   "ten": "n -Propyl và isopropyl axetat",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:28",
+   "chuGiai": "(4) n -Propyl và isopropyl axetat. Dùng để tạo ra tinh dầu hoa quả nhân tạo."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:2915:ct:29#n -butyl axetat",
+   "ten": "n -Butyl axetat",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:29",
+   "chuGiai": "(5) n -Butyl axetat. Chất lỏng không màu; dùng để tạo ra tinh dầu hoa quả nhân tạo và làm dung môi."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:2915:ct:30#isobutyl axetat",
+   "ten": "Isobutyl axetat",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:30",
+   "chuGiai": "(6) Isobutyl axetat. Chất lỏng không màu; dùng tạo ra tinh dầu hoa quả nhân tạo và làm dung môi."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:2915:ct:31#n-pentyl axetat (n-amyl axetat) và 3 - m",
+   "ten": "n-Pentyl axetat (n-amyl axetat) và 3 - metylbutyl axetat (iso-amyl axetat)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:31",
+   "chuGiai": "(7) n-Pentyl axetat (n-amyl axetat) và 3 - metylbutyl axetat (iso-amyl axetat). Dùng để tạo ra tinh dầu hoa quả nhân tạo."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:2915:ct:32#2 - ethoxyethyl acetate",
+   "ten": "2 - Ethoxyethyl acetate",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:32",
+   "chuGiai": "(8) 2 - Ethoxyethyl acetate."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:2915:ct:34#glycerol axetat (mono-, di-, triacetin)",
+   "ten": "Glycerol axetat (mono-, di-, triacetin)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:34",
+   "chuGiai": "(10) Glycerol axetat (mono-, di-, triacetin)."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:2915:ct:5#natri format (hcoona)",
+   "ten": "Natri format (HCOONa)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:5",
+   "chuGiai": "(1) Natri format (HCOONa). Chất bột kết tinh màu trắng dễ chảy rữa; dùng trong y học, trong công nghiệp thuộc da và trong tổng hợp hữu cơ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:2915:ct:52#canxi palmitat, được dùng cho sản xuất n",
+   "ten": "Canxi palmitat, được dùng cho sản xuất nước hoa",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:52",
+   "chuGiai": "(1) Canxi palmitat, được dùng cho sản xuất nước hoa."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:2915:ct:53#nhôm palmitat, dùng sản xuất vải dệt khô",
+   "ten": "Nhôm palmitat, dùng sản xuất vải dệt không thấm nước và chất làm đặc dầu bôi trơn",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:53",
+   "chuGiai": "(2) Nhôm palmitat, dùng sản xuất vải dệt không thấm nước và chất làm đặc dầu bôi trơn."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:2915:ct:58#canxi stearat, dùng cho vải dệt không th",
+   "ten": "Canxi stearat, dùng cho vải dệt không thấm nước",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:58",
+   "chuGiai": "(1) Canxi stearat, dùng cho vải dệt không thấm nước."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:2915:ct:59#magiê stearat, dùng trong sản xuất vecni",
+   "ten": "Magiê stearat, dùng trong sản xuất vecni",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:59",
+   "chuGiai": "(2) Magiê stearat, dùng trong sản xuất vecni."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:2915:ct:6#canxi format ((hcooh)2ca)",
+   "ten": "Canxi format ((HCOOH)2Ca)",
+   "nhom": "2915",
+   "nguon": "nhom:2915:ct:6",
+   "chuGiai": "(2) Canxi format ((HCOOH)2Ca). Dạng tinh thể."
+  }
+ ]
+}

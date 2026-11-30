@@ -1,0 +1,206 @@
+{
+ "goi": "g-014",
+ "thuVien": "thu-vien/14-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:1401:ct:8#rơm ngũ cốc, còn hoặc không còn bông, đã",
+   "ten": "Rơm ngũ cốc, còn hoặc không còn bông, đã được làm sạch, chuội hoặc đã nhuộm (xem dưới đây)",
+   "nhom": "1401",
+   "nguon": "nhom:1401:ct:8",
+   "chuGiai": "(6) Rơm ngũ cốc, còn hoặc không còn bông, đã được làm sạch, chuội hoặc đã nhuộm (xem dưới đây)."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:1401:ct:9#vỏ trong (sợi vỏ) của một số loại cây đo",
+   "ten": "Vỏ trong (sợi vỏ) của một số loại cây đoan (loài Tilia)",
+   "nhom": "1401",
+   "nguon": "nhom:1401:ct:9",
+   "chuGiai": "(7) Vỏ trong (sợi vỏ) của một số loại cây đoan (loài Tilia). Sợi của vỏ này rất bền và dùng tết thừng, dệt thành tấm vải và dệt thành thảm và còn để buộc cây. Nhóm này bao gồm vỏ cây bao báp và vỏ của một số loại liễu hoặc dương, cũng được dùng như vậy."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:1404:ct:15#vỏ cây",
+   "ten": "Vỏ cây",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:15",
+   "chuGiai": "(2) Vỏ cây: vỏ của cây sồi các loại (kể cả sồi đen (sồi nhuộm) và lớp vỏ thứ hai của cây sồi bần), vỏ cây dẻ, cây bulô trắng, cây sơn, “cây hoàng mộc”, cây keo (wattle), cây trinh nữ, cây đước, cây tùng hemlock và cây liễu."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:1404:ct:16#rễ cây và các loại tương tự",
+   "ten": "Rễ cây và các loại tương tự",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:16",
+   "chuGiai": "(3) Rễ cây và các loại tương tự: cây thiên thảo căn, cây chút chít chát (canaigre), cây hoàng liên gai (Berberis vulgaris) và cây alkanet."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:1404:ct:17#quả, quả mọng và hạt",
+   "ten": "Quả, quả mọng và hạt",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:17",
+   "chuGiai": "(4) Quả, quả mọng và hạt: quả đậu Algarobilla, quả vallonia, quả kha tử, quả Libidibi, quả buckthorn (được biết đến là hạt quả vùng Iran, hạt quả vùng Thổ Nhĩ Kỳ, hạt vàng...), hạt và bột quả điều (annatto), vỏ quả óc chó, vỏ quả hạnh nhân."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:1404:ct:18#mụn cây (vú lá)",
+   "ten": "Mụn cây (vú lá)",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:18",
+   "chuGiai": "(5) Mụn cây (vú lá): là các nốt nổi ở lá hoặc trên cây (hạt galle, galle Trung Quốc, galle Alep, galle Hungari...)"
+  },
+  {
+   "stt": 7,
+   "id": "nhom:1404:ct:20#thân cây, lá và hoa",
+   "ten": "Thân cây, lá và hoa",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:20",
+   "chuGiai": "(6) Thân cây, lá và hoa: thân cây, thân và lá cây tùng lam, cây sơn, cây hoàng mộc, cây nhựa ruồi, cây sim, cây hướng dương, cây lá móng, cây cỏ mọc tê, cây chàm; lá cây nhũ hương, hoa cây rum (nghệ cây hoang) và cây bụi nhỏ Á Âu (cây tước kim chỉ tinctoria Genista tinctoria; cây tùng lam).."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:1404:ct:22#địa y",
+   "ten": "Địa y",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:22",
+   "chuGiai": "(7) Địa y: thuốc nhuộm từ cây địa y được biết đến là ocxen (hoặc thuốc nhuộm ocxen), địa y nhuộm và quỳ thu được từ địa y (Rocella tinctoria và Fucipomis, lichen tartareurs và lichen parellus, pustulous lichen hoặc Umbilcaria pustulat)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:1404:ct:29#quả dừa ngà, là hạt (“nut”) của một vài ",
+   "ten": "Quả dừa ngà, là hạt (“nut”) của một vài loại cây cọ mọc chủ yếu ở Nam Mỹ",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:29",
+   "chuGiai": "(1) Quả dừa ngà, là hạt (“nut”) của một vài loại cây cọ mọc chủ yếu ở Nam Mỹ. Cấu tạo, độ cứng và màu sắc của nó giống ngà voi, do đó có tên thường gọi là “ngà thực vật”."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:1404:ct:30#hạt (“nut”) của cọ đum sống chủ yếu ở vù",
+   "ten": "Hạt (“nut”) của cọ đum sống chủ yếu ở vùng Đông và Trung Phi (Eritrea, Somalie, Sudan",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:30",
+   "chuGiai": "(2) Hạt (“nut”) của cọ đum sống chủ yếu ở vùng Đông và Trung Phi (Eritrea, Somalie, Sudan...)"
+  },
+  {
+   "stt": 11,
+   "id": "nhom:1404:ct:31#các loại hạt (\"nut\") tương tự của một số",
+   "ten": "Các loại hạt (\"nut\") tương tự của một số cây cọ khác (ví dụ, quả hạch Tahiti hoặc Pamira)",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:31",
+   "chuGiai": "(3) Các loại hạt (\"nut\") tương tự của một số cây cọ khác (ví dụ, quả hạch Tahiti hoặc Pamira)"
+  },
+  {
+   "stt": 12,
+   "id": "nhom:1404:ct:32#hạt abrus (abrus precatorius) (còn gọi l",
+   "ten": "hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt)",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:32",
+   "chuGiai": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:1404:ct:32#hạt của cây cọ sợi",
+   "ten": "hạt của cây cọ sợi",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:32",
+   "chuGiai": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:1404:ct:32#hạt của cây sậy họ canna indica (hạt cà ",
+   "ten": "Hạt của cây sậy họ Canna indica (hạt cà na)",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:32",
+   "chuGiai": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:1404:ct:32#quả chà là",
+   "ten": "quả chà là",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:32",
+   "chuGiai": "(4) Hạt của cây sậy họ Canna indica (hạt cà na); hạt Abrus (Abrus precatorius) (còn gọi là cây tràng hạt); quả chà là; hạt của cây cọ sợi."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:1404:ct:33#vỏ quả dừa",
+   "ten": "Vỏ quả dừa",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:33",
+   "chuGiai": "(5) Vỏ quả dừa."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:1404:ct:42#rong lươn (ví dụ, zostera marina), một l",
+   "ten": "Rong lươn (ví dụ, Zostera marina), một loài cây ở biển, có hình dạng giống tóc hoặc cỏ",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:42",
+   "chuGiai": "(4) Rong lươn (ví dụ, Zostera marina), một loài cây ở biển, có hình dạng giống tóc hoặc cỏ."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:1404:ct:49#chùy hoa gạo, cây ngũ cốc dùng làm chổi ",
+   "ten": "Chùy hoa gạo, cây ngũ cốc dùng làm chổi (Sorghum vulgare var",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:49",
+   "chuGiai": "(1) Chùy hoa gạo, cây ngũ cốc dùng làm chổi (Sorghum vulgare var. technicum) hoặc cây kê, đã được loại bỏ hạt."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:1404:ct:50#sợi cỏ piassava, một loại xơ thu được từ",
+   "ten": "Sợi cỏ Piassava, một loại xơ thu được từ lá của một số loại cọ nhiệt đới",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:50",
+   "chuGiai": "(2) Sợi cỏ Piassava, một loại xơ thu được từ lá của một số loại cọ nhiệt đới. Loại sợi cỏ được biết đến nhiều nhất là các chủng loại của Brazil và Châu Phi."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:1404:ct:51#rễ của cỏ băng, một loài cây thuộc họ lú",
+   "ten": "Rễ của cỏ băng, một loài cây thuộc họ lúa giống Andropogon, được trồng trên đất cát, khô",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:51",
+   "chuGiai": "(3) Rễ của cỏ băng, một loài cây thuộc họ lúa giống Andropogon, được trồng trên đất cát, khô. Loại cây này, còn được gọi là “cỏ đuôi chồn”, một loại cỏ dùng làm bàn chải, là một loại cỏ được tìm thấy ở Châu Âu, cụ thể là ở Hungary và Italy. Rễ của cỏ băng cần được phân biệt với rễ của cỏ vetiver (cỏ Khus-Khus hay cỏ băng Ấn Độ) là loại cỏ tiết ra tinh dầu, và phân biệt với cỏ băng chữa bệnh, rễ của chúng có đặc tính trị bệnh (nhóm 12.11)."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:1404:ct:53#xơ gomuti lấy từ arenga saccharifera hoặ",
+   "ten": "Xơ Gomuti lấy từ Arenga saccharifera hoặc pinnata",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:53",
+   "chuGiai": "(5) Xơ Gomuti lấy từ Arenga saccharifera hoặc pinnata."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:1404:ct:61#cỏ alfa, nếu không được chế biến cho mục",
+   "ten": "Cỏ alfa, nếu không được chế biến cho mục đích dệt may",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:61",
+   "chuGiai": "(2) Cỏ alfa, nếu không được chế biến cho mục đích dệt may."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:1404:ct:62#sợi hoặc sợi lanh của đậu chổi đã được c",
+   "ten": "sợi hoặc sợi lanh của đậu chổi đã được chải bị loại trừ",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:62",
+   "chuGiai": "(3) Cây đậu chổi thô (chưa là xơ lanh), là loại cây thuộc họ rau đậu có sợi dùng trong công nghiệp dệt; sợi hoặc sợi lanh của đậu chổi đã được chải bị loại trừ"
+  },
+  {
+   "stt": 24,
+   "id": "nhom:1404:ct:65#bột quả dừa ngà, bột quả cọ đum, bột vỏ ",
+   "ten": "Bột quả dừa ngà, bột quả cọ đum, bột vỏ trái dừa hoặc tương tự",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:65",
+   "chuGiai": "(5) Bột quả dừa ngà, bột quả cọ đum, bột vỏ trái dừa hoặc tương tự."
+  },
+  {
+   "stt": 25,
+   "id": "nhom:1404:ct:66#cây địa y (trừ loại sử dụng để nhuộm (xe",
+   "ten": "Cây địa y (trừ loại sử dụng để nhuộm (xem Mục (A)(7)), làm dược liệu hoặc trang trí)",
+   "nhom": "1404",
+   "nguon": "nhom:1404:ct:66",
+   "chuGiai": "(6) Cây địa y (trừ loại sử dụng để nhuộm (xem Mục (A)(7)), làm dược liệu hoặc trang trí). Thạch rau câu, carrageenan và chất làm đặc, làm dày tự nhiên khác được chiết xuất từ nguyên liệu thực vật bị loại trừ (nhóm 13.02). Tảo biển và tảo khác thuộc nhóm 12.12 và tảo đơn bào đã chết (nhóm 21.02) cũng bị loại trừ."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "goi": "g-006",
+ "thuVien": "thu-vien/07-1.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:0703:ct:2#hành tây (gồm cả hành củ để trồng và hàn",
+   "ten": "Hành tây (gồm cả hành củ để trồng và hành lá) và hành, hẹ",
+   "nhom": "0703",
+   "nguon": "nhom:0703:ct:2",
+   "chuGiai": "(1) Hành tây (gồm cả hành củ để trồng và hành lá) và hành, hẹ."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:0703:ct:3#tỏi",
+   "ten": "Tỏi",
+   "nhom": "0703",
+   "nguon": "nhom:0703:ct:3",
+   "chuGiai": "(2) Tỏi."
+  },
+  {
+   "stt": 3,
+   "id": "nhom:0703:ct:4#tỏi tây, hẹ tây và các loại rau họ hành,",
+   "ten": "Tỏi tây, hẹ tây và các loại rau họ hành, tỏi khác",
+   "nhom": "0703",
+   "nguon": "nhom:0703:ct:4",
+   "chuGiai": "(3) Tỏi tây, hẹ tây và các loại rau họ hành, tỏi khác."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:0704:ct:2#súp lơ và súp lơ xanh (ví dụ",
+   "ten": "Súp lơ và súp lơ xanh (ví dụ",
+   "nhom": "0704",
+   "nguon": "nhom:0704:ct:2",
+   "chuGiai": "(1) Súp lơ và súp lơ xanh (ví dụ. Brassica oleracea botrytis và Brassica oleracea var. italica)."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:0704:ct:3#cải bruc-xen",
+   "ten": "Cải Bruc-xen",
+   "nhom": "0704",
+   "nguon": "nhom:0704:ct:3",
+   "chuGiai": "(2) Cải Bruc-xen."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:0704:ct:4#các loại khác dạng bắp thuộc chi brassic",
+   "ten": "Các loại khác dạng bắp thuộc chi Brassica (ví dụ",
+   "nhom": "0704",
+   "nguon": "nhom:0704:ct:4",
+   "chuGiai": "(3) Các loại khác dạng bắp thuộc chi Brassica (ví dụ: Bắp cải trắng, bắp cải vùng Savoy, bắp cải đỏ, bắp cải Trung Quốc), bắp cải vụ xuân, bắp cải xoăn và những loại rau thuộc họ bắp cải lá khác, cũng như các loại bắp cải đã mọc mầm khác và su hào."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:0705:ct:3#rau diếp xoăn rễ củ (cichorium intybus v",
+   "ten": "Rau diếp xoăn rễ củ (Cichorium intybus var",
+   "nhom": "0705",
+   "nguon": "nhom:0705:ct:3",
+   "chuGiai": "(1) Rau diếp xoăn rễ củ (Cichorium intybus var. foliosum)."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:0705:ct:4#rau diếp mạ (cichorium endivia var",
+   "ten": "Rau diếp mạ (Cichorium endivia var",
+   "nhom": "0705",
+   "nguon": "nhom:0705:ct:4",
+   "chuGiai": "(2) Rau diếp mạ (Cichorium endivia var.latifolia)."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:0705:ct:5#rau diếp xoăn cũng được biết đến như rau",
+   "ten": "Rau diếp xoăn cũng được biết đến như rau cúc đắng (Cichorium endivia var",
+   "nhom": "0705",
+   "nguon": "nhom:0705:ct:5",
+   "chuGiai": "(3) Rau diếp xoăn cũng được biết đến như rau cúc đắng (Cichorium endivia var. crispa)."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:0708:ct:2#đậu hà lan (pisum sativum), gồm cả đậu h",
+   "ten": "Đậu Hà Lan (Pisum sativum), gồm cả đậu Hà Lan hạt xanh hoặc đậu làm thức ăn cho gia súc",
+   "nhom": "0708",
+   "nguon": "nhom:0708:ct:2",
+   "chuGiai": "(1) Đậu Hà Lan (Pisum sativum), gồm cả đậu Hà Lan hạt xanh hoặc đậu làm thức ăn cho gia súc."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:0708:ct:3#đậu hạt (vigna spp",
+   "ten": "Đậu hạt (Vigna spp",
+   "nhom": "0708",
+   "nguon": "nhom:0708:ct:3",
+   "chuGiai": "(2) Đậu hạt (Vigna spp., Phaasseolus spp) gồm cả đậu Lima hoặc đậu bơ, đậu xanh, đậu ăn được cả vỏ (rất đa dạng như là đậu lửa, đậu Pháp, đậu tây, đậu dây, đậu sáp hoặc đậu ngủ) và đậu bò (kể cả loại có chấm đen)."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:0708:ct:4#đậu tằm (vicia faba var",
+   "ten": "Đậu tằm (Vicia faba var",
+   "nhom": "0708",
+   "nguon": "nhom:0708:ct:4",
+   "chuGiai": "(3) Đậu tằm (Vicia faba var. major), đậu ngựa (Vicia faba var. equina hoặc var.minor) và đậu dạ hương (Dolichos lablab L.)."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:0708:ct:5#đậu hà lan loại nhỏ (garbanzos)",
+   "ten": "Đậu Hà Lan loại nhỏ (garbanzos)",
+   "nhom": "0708",
+   "nguon": "nhom:0708:ct:5",
+   "chuGiai": "(4) Đậu Hà Lan loại nhỏ (garbanzos)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:0708:ct:6#đậu lăng",
+   "ten": "Đậu lăng",
+   "nhom": "0708",
+   "nguon": "nhom:0708:ct:6",
+   "chuGiai": "(5) Đậu lăng."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:0708:ct:7#hạt guar",
+   "ten": "Hạt Guar",
+   "nhom": "0708",
+   "nguon": "nhom:0708:ct:7",
+   "chuGiai": "(6) Hạt Guar."
+  },
+  {
+   "stt": 16,
+   "id": "nhom:0709:ct:10#quả bí ngô, rau bí, quả bí và quả bầu (c",
+   "ten": "Quả bí ngô, rau bí, quả bí và quả bầu (Cucurbita spp",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:10",
+   "chuGiai": "(9) Quả bí ngô, rau bí, quả bí và quả bầu (Cucurbita spp.)."
+  },
+  {
+   "stt": 17,
+   "id": "nhom:0709:ct:11#ôliu",
+   "ten": "Ôliu",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:11",
+   "chuGiai": "(10) Ôliu."
+  },
+  {
+   "stt": 18,
+   "id": "nhom:0709:ct:12#cây đại hoàng, rau các-đông ăn được, cây",
+   "ten": "Cây đại hoàng, rau Các-đông ăn được, cây thì là, cây bạch hoa và cây chua me đất",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:12",
+   "chuGiai": "(11) Cây đại hoàng, rau Các-đông ăn được, cây thì là, cây bạch hoa và cây chua me đất."
+  },
+  {
+   "stt": 19,
+   "id": "nhom:0709:ct:13#củ cải trắng và mướp tây",
+   "ten": "Củ cải trắng và mướp tây",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:13",
+   "chuGiai": "(12) Củ cải trắng và mướp tây."
+  },
+  {
+   "stt": 20,
+   "id": "nhom:0709:ct:15#măng tre và giá đỗ",
+   "ten": "Măng tre và giá đỗ",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:15",
+   "chuGiai": "(14) Măng tre và giá đỗ."
+  },
+  {
+   "stt": 21,
+   "id": "nhom:0709:ct:2#măng tây",
+   "ten": "Măng tây",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:2",
+   "chuGiai": "(1) Măng tây."
+  },
+  {
+   "stt": 22,
+   "id": "nhom:0709:ct:3#cà tím",
+   "ten": "Cà tím",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:3",
+   "chuGiai": "(2) Cà tím."
+  },
+  {
+   "stt": 23,
+   "id": "nhom:0709:ct:4#cần tây (trừ cần củ thuộc nhóm 07",
+   "ten": "Cần tây (trừ cần củ thuộc nhóm 07",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:4",
+   "chuGiai": "(3) Cần tây (trừ cần củ thuộc nhóm 07.06)."
+  },
+  {
+   "stt": 24,
+   "id": "nhom:0709:ct:5#nấm (bao gồm cả nấm thuộc chi agaricus, ",
+   "ten": "Nấm (bao gồm cả nấm thuộc chi Agaricus, như là nấm trắng thông thường, A",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:5",
+   "chuGiai": "(4) Nấm (bao gồm cả nấm thuộc chi Agaricus, như là nấm trắng thông thường, A.bisporus) nấm thuộc chi Boletus, nấm thuộc chi Cantharellus, Shiitake (Letinus edodes) và nấm Tùng Nhung (Tricholoma matsutake, Tricholoma magnivelare, Tricholoma anatolicum, Tricholoma dulciolens, Tricholoma caligatum) và nấm cục (Tuber spp.)"
+  },
+  {
+   "stt": 25,
+   "id": "nhom:0709:ct:6#quả thuộc chi capsicum hoặc chi pimenta,",
+   "ten": "Quả thuộc chi Capsicum hoặc chi Pimenta, thường là “quả ớt”",
+   "nhom": "0709",
+   "nguon": "nhom:0709:ct:6",
+   "chuGiai": "(5) Quả thuộc chi Capsicum hoặc chi Pimenta, thường là “quả ớt”. Quả thuộc chi Capsicum bao gồm ớt ngọt hoặc ớt chuông (Capsicum annuum var.annuum), là loại dịu và lớn nhất thuộc chi Capsicum và khi ở dạng xanh hoặc chín chúng thường hay được ăn như là một loại rau trong sa lát ,và các loại vị cay hơn thuộc loài Capsicum frutescent và loài Capsicum annuum, gồm ớt cay, ớt đỏ, ớt Ghi-nê, ớt Cayenne, ớt cựa gà... chủ yếu được dùng làm gia vị đồ ăn. Quả thuộc chi Pimenta bao gồm cả ớt Ja-mai-ca (còn gọi là ớt hương, ớt Anh và ớt gia vị). Nhóm này không bao gồm các sản phẩm này khi được làm khô, xay hoặc tán (nhóm 09.04)."
+  }
+ ]
+}

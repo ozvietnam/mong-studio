@@ -1,0 +1,166 @@
+{
+ "goi": "g-190",
+ "thuVien": "thu-vien/85-5.md",
+ "ca": [
+  {
+   "stt": 1,
+   "id": "nhom:8544:ct:13#các dây sơn hay dây tráng men, thường rấ",
+   "ten": "Các dây sơn hay dây tráng men, thường rất mỏng và dùng chủ yếu cho cuộn dây quấn",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:13",
+   "chuGiai": "(1) Các dây sơn hay dây tráng men, thường rất mỏng và dùng chủ yếu cho cuộn dây quấn."
+  },
+  {
+   "stt": 2,
+   "id": "nhom:8544:ct:14#các dây anốt,…",
+   "ten": "Các dây anốt,…",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:14",
+   "chuGiai": "(2) Các dây anốt,…"
+  },
+  {
+   "stt": 3,
+   "id": "nhom:8544:ct:16#cáp ăngten được cách điện",
+   "ten": "Cáp ăngten được cách điện",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:16",
+   "chuGiai": "(4) Cáp ăngten được cách điện."
+  },
+  {
+   "stt": 4,
+   "id": "nhom:8544:ct:17#các cáp dùng cho liên lạc cố định đường ",
+   "ten": "Các cáp dùng cho liên lạc cố định đường dài, thường cách điện bằng khí hoặc dầu",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:17",
+   "chuGiai": "(5) Các cáp dùng cho liên lạc cố định đường dài, thường cách điện bằng khí hoặc dầu."
+  },
+  {
+   "stt": 5,
+   "id": "nhom:8544:ct:18#các cáp ngầm dưới đất có vỏ bọc kim loại",
+   "ten": "Các cáp ngầm dưới đất có vỏ bọc kim loại chống ăn mòn",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:18",
+   "chuGiai": "(6) Các cáp ngầm dưới đất có vỏ bọc kim loại chống ăn mòn."
+  },
+  {
+   "stt": 6,
+   "id": "nhom:8544:ct:19#các cáp dùng trong hầm mỏ",
+   "ten": "Các cáp dùng trong hầm mỏ",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:19",
+   "chuGiai": "(7) Các cáp dùng trong hầm mỏ; các cáp này có vỏ bọc kim loại theo chiều dọc chống lại những ảnh hưởng của ứng lực."
+  },
+  {
+   "stt": 7,
+   "id": "nhom:8544:ct:19#các cáp này có vỏ bọc kim loại theo chiề",
+   "ten": "các cáp này có vỏ bọc kim loại theo chiều dọc chống lại những ảnh hưởng của ứng lực",
+   "nhom": "8544",
+   "nguon": "nhom:8544:ct:19",
+   "chuGiai": "(7) Các cáp dùng trong hầm mỏ; các cáp này có vỏ bọc kim loại theo chiều dọc chống lại những ảnh hưởng của ứng lực."
+  },
+  {
+   "stt": 8,
+   "id": "nhom:8545:ct:22#các mảnh nối (mối nối) dùng để liên kết ",
+   "ten": "Các mảnh nối (mối nối) dùng để liên kết than lò nung lại với nhau",
+   "nhom": "8545",
+   "nguon": "nhom:8545:ct:22",
+   "chuGiai": "(1) Các mảnh nối (mối nối) dùng để liên kết than lò nung lại với nhau."
+  },
+  {
+   "stt": 9,
+   "id": "nhom:8545:ct:23#các anot, các điện cực lưới và tấm chắn ",
+   "ten": "Các anot, các điện cực lưới và tấm chắn cho các đèn điện tử chỉnh lưu",
+   "nhom": "8545",
+   "nguon": "nhom:8545:ct:23",
+   "chuGiai": "(2) Các anot, các điện cực lưới và tấm chắn cho các đèn điện tử chỉnh lưu."
+  },
+  {
+   "stt": 10,
+   "id": "nhom:8545:ct:24#các điện trở đốt nóng, có dạng que, than",
+   "ten": "Các điện trở đốt nóng, có dạng que, thanh, v",
+   "nhom": "8545",
+   "nguon": "nhom:8545:ct:24",
+   "chuGiai": "(3) Các điện trở đốt nóng, có dạng que, thanh, v.v ..., cho nhiều loại thiết bị đốt nóng khác nhau."
+  },
+  {
+   "stt": 11,
+   "id": "nhom:8545:ct:25#các đĩa và các tấm điện trở dùng trong c",
+   "ten": "Các đĩa và các tấm điện trở dùng trong các bộ điều chỉnh điện áp tự động",
+   "nhom": "8545",
+   "nguon": "nhom:8545:ct:25",
+   "chuGiai": "(4) Các đĩa và các tấm điện trở dùng trong các bộ điều chỉnh điện áp tự động."
+  },
+  {
+   "stt": 12,
+   "id": "nhom:8545:ct:26#các tiếp xúc hoặc các điện cực carbon kh",
+   "ten": "Các tiếp xúc hoặc các điện cực carbon khác",
+   "nhom": "8545",
+   "nguon": "nhom:8545:ct:26",
+   "chuGiai": "(5) Các tiếp xúc hoặc các điện cực carbon khác."
+  },
+  {
+   "stt": 13,
+   "id": "nhom:8546:ct:7#các vật cách điện kiểu chuỗi treo",
+   "ten": "Các vật cách điện kiểu chuỗi treo",
+   "nhom": "8546",
+   "nguon": "nhom:8546:ct:7",
+   "chuGiai": "(1) Các vật cách điện kiểu chuỗi treo. Chúng được dùng chủ yếu cho các hệ thống ngoài trời và có nhiều phần tử cách điện. Dây hoặc cáp dẫn điện được gắn cố định tại cuối mỗi điểm lắp đặt, được treo trên một thiết bị đỡ phù hợp (tay cột, cáp treo,..)."
+  },
+  {
+   "stt": 14,
+   "id": "nhom:8546:ct:9#các vật cách điện treo khác (ví dụ, dưới",
+   "ten": "Các vật cách điện treo khác (ví dụ, dưới dạng cầu, chuông, ròng rọc, v",
+   "nhom": "8546",
+   "nguon": "nhom:8546:ct:9",
+   "chuGiai": "(2) Các vật cách điện treo khác (ví dụ, dưới dạng cầu, chuông, ròng rọc, v.v... ) dùng cho những đường dây trên không ứng dụng vào tàu hoả, xe điện, cần trục,..., hoặc cho ăng ten."
+  },
+  {
+   "stt": 15,
+   "id": "nhom:8549:ct:4#phế thải, phế liệu hoặc pin, bộ pin hoặc",
+   "ten": "phế thải, phế liệu hoặc pin, bộ pin hoặc ắc quy điện đã qua sử dụng",
+   "nhom": "8549",
+   "nguon": "nhom:8549:ct:4",
+   "chuGiai": "(1) phế thải, phế liệu hoặc pin, bộ pin hoặc ắc quy điện đã qua sử dụng;"
+  },
+  {
+   "stt": 16,
+   "id": "nhom:8549:ct:5#điện tử dân dụng",
+   "ten": "điện tử dân dụng",
+   "nhom": "8549",
+   "nguon": "nhom:8549:ct:5",
+   "chuGiai": "(2) điện tử dân dụng;"
+  },
+  {
+   "stt": 17,
+   "id": "nhom:8549:ct:6#thiết bị văn phòng, công nghệ thông tin ",
+   "ten": "thiết bị văn phòng, công nghệ thông tin và truyền thông",
+   "nhom": "8549",
+   "nguon": "nhom:8549:ct:6",
+   "chuGiai": "(3) thiết bị văn phòng, công nghệ thông tin và truyền thông;"
+  },
+  {
+   "stt": 18,
+   "id": "nhom:8549:ct:7#thiết bị gia dụng",
+   "ten": "thiết bị gia dụng",
+   "nhom": "8549",
+   "nguon": "nhom:8549:ct:7",
+   "chuGiai": "(4) thiết bị gia dụng;"
+  },
+  {
+   "stt": 19,
+   "id": "nhom:8549:ct:8#dụng cụ điện",
+   "ten": "dụng cụ điện",
+   "nhom": "8549",
+   "nguon": "nhom:8549:ct:8",
+   "chuGiai": "(5) dụng cụ điện;"
+  },
+  {
+   "stt": 20,
+   "id": "nhom:8549:ct:9#các bộ phận điện hoặc điện tử, bao gồm c",
+   "ten": "các bộ phận điện hoặc điện tử, bao gồm cả tấm mạch in",
+   "nhom": "8549",
+   "nguon": "nhom:8549:ct:9",
+   "chuGiai": "(6) các bộ phận điện hoặc điện tử, bao gồm cả tấm mạch in."
+  }
+ ]
+}
