@@ -1,0 +1,186 @@
+{
+  "lo": "lo-002",
+  "moHinh": "gemini-4-hydrogen",
+  "ca": [
+    {
+      "stt": 1,
+      "id": "nhom:4007:ct:4#dây bện (tao dây phức), bất kể độ dày củ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "40070000   Chỉ sợi và dây bện bằng cao su lưu hóa",
+      "thieu": "",
+      "lyDo": "Dây bện bằng cao su lưu hóa bất kể độ dày thuộc nhóm 40.07 và khớp với mã duy nhất 40070000."
+    },
+    {
+      "stt": 2,
+      "id": "nhom:4016:ct:10#nút và vòng đệm cho lọ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "40169390   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Nút và vòng đệm cho lọ bằng cao su lưu hóa không cứng thuộc phân nhóm 4016.93 (miếng đệm, vòng đệm và các miếng chèn khác), mã 40169390."
+    },
+    {
+      "stt": 3,
+      "id": "nhom:4016:ct:11#rôto máy bơm và khuôn đúc",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "40169959   - - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Rôto máy bơm và khuôn đúc bằng cao su lưu hóa không cứng dùng cho máy móc/kỹ thuật thuộc phân nhóm 4016995, không thuộc các dòng riêng 40169951-40169954 nên vào 40169959."
+    },
+    {
+      "stt": 4,
+      "id": "nhom:4016:ct:5#tẩy",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "40169290   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Tẩy bằng cao su lưu hóa (không phải đầu tẩy gắn bút chì 40169210) thuộc 40169290."
+    },
+    {
+      "stt": 5,
+      "id": "nhom:4016:ct:9#các ký tự để đóng dấu ngày tháng và nhữn",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "40169999   - - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Các ký tự bằng cao su lưu hóa để đóng dấu ngày tháng thuộc nhóm 40.16, không thuộc các phân nhóm chi tiết nên vào 40169999."
+    },
+    {
+      "stt": 6,
+      "id": "nhom:4016:ct:9#túi đựng thuốc lá",
+      "ketLuan": "SAI",
+      "maDung": "40169999",
+      "trichQuyetDinh": "40169991   - - - - Khăn trải bàn",
+      "thieu": "",
+      "lyDo": "Mã 40169991 dành cho khăn trải bàn, không phải túi đựng thuốc lá; túi đựng thuốc lá bằng cao su lưu hóa không xốp thuộc 40169999."
+    },
+    {
+      "stt": 7,
+      "id": "nhom:9402:ct:16#tù hay tủ kính đựng dụng cụ đặc biệt hoặ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "94029019   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Tủ hay tủ kính đựng dụng cụ đặc biệt hoặc quần áo, bông băng dùng trong y tế thuộc đồ nội thất y tế 9402901, mã 94029019."
+    },
+    {
+      "stt": 8,
+      "id": "nhom:9402:ct:16#xe khử trùng đẩy tay",
+      "ketLuan": "SAI",
+      "maDung": "94029019",
+      "trichQuyetDinh": "94029015   - - - Giường bệnh (SEN)",
+      "thieu": "",
+      "lyDo": "Xe khử trùng đẩy tay không phải là giường bệnh (94029015), mà thuộc đồ nội thất y tế khác ở mã 94029019."
+    },
+    {
+      "stt": 9,
+      "id": "nhom:9402:ct:8#ghế đặc biệt cho bác sĩ và các nhà phẫu ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "94029019   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Ghế đặc biệt cho bác sĩ và nhà phẫu thuật (không phải ghế nha khoa hay ghế cắt tóc 940210) thuộc đồ nội thất ngành y/giải phẫu mã 94029019."
+    },
+    {
+      "stt": 10,
+      "id": "nhom:9402:ct:9#giường đẻ, thường được lắp một cái chậu ",
+      "ketLuan": "KHONG_DU",
+      "maDung": "",
+      "trichQuyetDinh": "94029015   - - - Giường bệnh (SEN)",
+      "thieu": "phạm vi chú giải SEN đầy đủ của mã 94029015 (giường đẻ có thuộc giường bệnh nằm viện 94029015 hay thuộc loại khác 94029019)",
+      "lyDo": "Đoạn SEN của 94029015 trong tệp lô bị cắt dở và chỉ nêu giường bệnh cho bệnh nhân nằm viện, chưa đủ căn cứ khẳng định giường đẻ chuyên dụng thuộc 94029015 hay 94029019."
+    },
+    {
+      "stt": 11,
+      "id": "nhom:9404:ct:7#túi ngủ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "94043000   - Túi ngủ",
+      "thieu": "",
+      "lyDo": "Túi ngủ khớp trực tiếp với mô tả của mã 94043000."
+    },
+    {
+      "stt": 12,
+      "id": "nhom:9405:ct:22#kính đèn hoặc thông phong đèn (có hình c",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "94059140   - - - Chao đèn hình cầu hoặc thông phong đèn",
+      "thieu": "",
+      "lyDo": "Kính đèn hoặc thông phong đèn bằng thủy tinh khớp trực tiếp với mã 94059140."
+    },
+    {
+      "stt": 13,
+      "id": "nhom:9405:ct:23#bộ phận nhỏ dạng hình trụ bằng thủy tinh",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "94059190   - - - Loại khác",
+      "thieu": "",
+      "lyDo": "Bộ phận bằng thủy tinh dùng cho đèn an toàn của thợ mỏ không thuộc các dòng riêng 94059110-94059150 nên thuộc 94059190."
+    },
+    {
+      "stt": 14,
+      "id": "nhom:9405:ct:9#đèn nến nhiều ngọn, đèn nến, giá cắm nến",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "94055090   - - Loại khác",
+      "thieu": "",
+      "lyDo": "Đèn nến, giá cắm nến là bộ đèn không hoạt động bằng điện, không thuộc loại đốt bằng dầu/đèn bão/đèn thợ mỏ nên thuộc 94055090."
+    },
+    {
+      "stt": 15,
+      "id": "nhom:9503:ct:11#xe mô tô có động cơ cho trẻ em",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "95030010   - Xe đạp ba bánh, xe đẩy, xe có bàn đạp và đồ chơi tương tự có bánh; xe của búp bê",
+      "thieu": "",
+      "lyDo": "Xe mô tô có động cơ cho trẻ em là đồ chơi có bánh thuộc nhóm 95.03 và vào mã 95030010."
+    },
+    {
+      "stt": 16,
+      "id": "nhom:9503:ct:5#xe ba bánh của trẻ em và các mặt hàng tư",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "95030010   - Xe đạp ba bánh, xe đẩy, xe có bàn đạp và đồ chơi tương tự có bánh; xe của búp bê",
+      "thieu": "",
+      "lyDo": "Xe ba bánh của trẻ em (trừ xe đạp hai bánh nhóm 87.12) khớp trực tiếp với mã 95030010."
+    },
+    {
+      "stt": 17,
+      "id": "nhom:9503:ct:7#đồ chơi có bánh xe, có hình dạng động vậ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "95030010   - Xe đạp ba bánh, xe đẩy, xe có bàn đạp và đồ chơi tương tự có bánh; xe của búp bê",
+      "thieu": "",
+      "lyDo": "Đồ chơi có bánh xe hoạt động bằng bàn đạp/tay quay cho trẻ cưỡi thuộc 95030010."
+    },
+    {
+      "stt": 18,
+      "id": "nhom:9503:ct:8#ô tô có bàn đạp, thường có hình dạng mô ",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "95030010   - Xe đạp ba bánh, xe đẩy, xe có bàn đạp và đồ chơi tương tự có bánh; xe của búp bê",
+      "thieu": "",
+      "lyDo": "Ô tô có bàn đạp cho trẻ em khớp trực tiếp với mã 95030010."
+    },
+    {
+      "stt": 19,
+      "id": "nhom:9503:ct:9#đồ chơi có bánh xe hoạt động nhờ cần gạt",
+      "ketLuan": "DUNG",
+      "maDung": "",
+      "trichQuyetDinh": "95030010   - Xe đạp ba bánh, xe đẩy, xe có bàn đạp và đồ chơi tương tự có bánh; xe của búp bê",
+      "thieu": "",
+      "lyDo": "Đồ chơi có bánh xe hoạt động nhờ cần gạt tay thuộc 95030010."
+    },
+    {
+      "stt": 20,
+      "id": "nhom:9504:ct:17#bảng phi tiêu và tiêu",
+      "ketLuan": "SAI",
+      "maDung": "",
+      "trichQuyetDinh": "9504902    - - Đồ chơi ném phi tiêu và các bộ phận và phụ kiện của chúng:",
+      "thieu": "",
+      "lyDo": "Mã 95042020 là bàn bi-a các loại, hoàn toàn sai; bảng phi tiêu và tiêu thuộc phân nhóm 9504902 (95049021 nếu bằng gỗ/giấy/plastic, hoặc 95049029 nếu bằng vật liệu khác)."
+    }
+  ]
+}
